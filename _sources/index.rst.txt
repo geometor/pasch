@@ -15,25 +15,9 @@ Moritz Pasch
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/pasch_sec01_linear_betweenness_separation.svg
-         :alt: Linear Betweenness and Segment Separation in Moritz Pasch's Vorlesungen (1882)
-         :target: vorlesungen_1882/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: First Edition · 1882 (B. G. Teubner, Leipzig) · §§ 1–2 & §§ 8–12 · 4 Tracks
-
-      **Lectures on Modern Geometry (Vorlesungen über neuere Geometrie)** — The complete four-track edition uniting the 1882 German text, original English translation, structural summaries, and critical notes: linear betweenness (*Zwischen*, § 1), Pasch's Planar Separation Axiom (*IV. Grundsatz*, § 2), ideal sheaves without infinity (§§ 8–11), and the hypothetico-deductive criterion (§ 12).
-
-      .. container:: home-actions
-
-         * :doc:`Open Lectures on Modern Geometry → <vorlesungen_1882/index>`
-         * :doc:`§ 1: Linear Betweenness → <vorlesungen_1882/sec_01_betweenness/index>`
-         * :doc:`§ 2 & §§ 8–12: Planar Separation → <vorlesungen_1882/sec_02_planar_separation/index>`
+.. card:: vorlesungen_1882/index
+   :layout: hero
+   :highlights: § 1: Linear Betweenness <vorlesungen_1882/sec_01_betweenness/index>, § 2 & §§ 8–12: Planar Separation <vorlesungen_1882/sec_02_planar_separation/index>
 
 Key Features
 ------------
