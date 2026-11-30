@@ -11,6 +11,9 @@
 :year: 1882
 :tracks: English: index | German: title-de
 :excerpt: Moritz Pasch's foundational 1882 treatise establishing the axioms of linear order, planar separation, ideal sheaves without infinity, and modern hypothetico-deductive rigor.
+:kicker: First Edition · 1882 (B. G. Teubner, Leipzig) · §§ 1–2 & §§ 8–12 · 4 Tracks
+:description: The complete four-track edition uniting the 1882 German text, original English translation, structural summaries.
+:card_image: _static/figures/pasch_sec01_linear_betweenness_separation.svg
 
 .. _pasch-index:
 .. _vorlesungen-index:
