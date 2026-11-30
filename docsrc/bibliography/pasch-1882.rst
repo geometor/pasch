@@ -2,7 +2,7 @@
 :author: Pasch, Moritz (1882).
 :year: 1882
 :citation_key: pasch_1882
-:description: * Pasch, Moritz (1882). Vorlesungen über neuere Geometrie. Leipzig: Verlag von B. G. Teubner, 1882 (iv + 202 pp.). First axiomatization of linear betweenness (§ 1), planar triangle separation (IV. Grundsatz, §…
+:description: Pasch, Moritz (1882). Vorlesungen über neuere Geometrie. Leipzig: Verlag von B. G. Teubner, 1882 (iv + 202 pp.). First axiomatization of linear betweenness (§ 1), planar triangle separation (IV. Grundsatz, §…
 
 .. _cite-pasch-1882:
 
