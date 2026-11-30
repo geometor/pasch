@@ -17,6 +17,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/pasch/about/",
+      "kicker": "GEOMETOR • pasch",
       "description": "The GEOMETOR edition of Moritz Pasch presents the foundational treatise that established modern mathematical axiomatics and resolved the hidden diagrammatic assumptions of Greek and projective geometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -33,6 +34,7 @@
       "type": "article",
       "title": "Bibliography",
       "url": "https://geometor.github.io/pasch/bibliography.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Pasch, Moritz (1882). Vorlesungen über neuere Geometrie. Leipzig: Verlag von B. G. Teubner, 1882 (iv + 202 pp.). First axiomatization of linear betweenness (§ 1), planar triangle separation (IV. Grundsatz, § 2, p. 21; 10. Lehrsatz, p.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -66,6 +68,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/pasch/changelog.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Initialize geometor.pasch (codex archetype): the German geometer whose 1882 Vorlesungen established the axioms of linear order, planar separation, and modern hypothetico-deductive rigor.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -77,6 +80,7 @@
       "type": "section",
       "title": "Connect",
       "url": "https://geometor.github.io/pasch/connect.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -91,6 +95,7 @@
       "type": "article",
       "title": "Demo",
       "url": "https://geometor.github.io/pasch/demos/demo.html",
+      "kicker": "GEOMETOR • pasch",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "Demo"
@@ -101,6 +106,7 @@
       "type": "article",
       "title": "Demos",
       "url": "https://geometor.github.io/pasch/demos/",
+      "kicker": "GEOMETOR • pasch",
       "description": "Executable demonstration scripts in demos/:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -112,6 +118,7 @@
       "type": "article",
       "title": "Bilingual Mathematical & Axiomatic Glossary",
       "url": "https://geometor.github.io/pasch/glossary.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Pasch’s primitive ternary order relation “C lies between A and B on the straight segment AB” (1882 § 1, Grundsätze I–VIII), axiomatizing open segments prior to congruence or measure.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -136,6 +143,7 @@
       "type": "project",
       "title": "Moritz Pasch",
       "url": "https://geometor.github.io/pasch/",
+      "kicker": "GEOMETOR • pasch",
       "description": "Moritz Pasch (1843–1930) laid the cornerstone of modern mathematical axiomatics in 1882—exposing the implicit topological assumptions hidden in Euclid and rebuilding linear order, planar triangle separation (Pasch’s Axiom), and projective…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -148,6 +156,7 @@
       "type": "log",
       "title": "Initialize pasch (codex)",
       "url": "https://geometor.github.io/pasch/log/26.319-000000/",
+      "kicker": "GEOMETOR • pasch",
       "description": "Initialized geometor.pasch (codex archetype) via clerk init: the German geometer whose 1882 Vorlesungen established the axioms of linear order, planar separation, and modern hypothetico-deductive rigor.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -170,6 +179,7 @@
       "type": "article",
       "title": "Log",
       "url": "https://geometor.github.io/pasch/log/",
+      "kicker": "GEOMETOR • pasch",
       "description": "Chronological development and research log for geometor.pasch.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -181,6 +191,7 @@
       "type": "article",
       "title": "src.geometor.pasch.__main__",
       "url": "https://geometor.github.io/pasch/modules/api/src/geometor/pasch/__main__/",
+      "kicker": "GEOMETOR • pasch",
       "description": "Package entry point for python -m geometor.pasch.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -192,6 +203,7 @@
       "type": "article",
       "title": "src.geometor.pasch.app",
       "url": "https://geometor.github.io/pasch/modules/api/src/geometor/pasch/app/",
+      "kicker": "GEOMETOR • pasch",
       "description": "Command-line interface for geometor.pasch.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -203,6 +215,7 @@
       "type": "article",
       "title": "src.geometor.pasch",
       "url": "https://geometor.github.io/pasch/modules/api/src/geometor/pasch/",
+      "kicker": "GEOMETOR • pasch",
       "description": "Public package interface for geometor.pasch.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -214,6 +227,7 @@
       "type": "article",
       "title": "src.geometor.pasch.order",
       "url": "https://geometor.github.io/pasch/modules/api/src/geometor/pasch/order/",
+      "kicker": "GEOMETOR • pasch",
       "description": "Moritz Pasch’s linear betweenness, planar separation axiom (Vorlesungen, 1882), and symbolic order audits of Euclid’s Elements I.16 and I.21.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -225,6 +239,7 @@
       "type": "article",
       "title": "src.geometor.pasch.render",
       "url": "https://geometor.github.io/pasch/modules/api/src/geometor/pasch/render/",
+      "kicker": "GEOMETOR • pasch",
       "description": "Exact SymPy-driven SVG figure builder generating the standalone .euclid-graphic diagrams for geometor/pasch.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -236,6 +251,7 @@
       "type": "article",
       "title": "Modules",
       "url": "https://geometor.github.io/pasch/modules/",
+      "kicker": "GEOMETOR • pasch",
       "description": "API summary for geometor.pasch:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -247,6 +263,7 @@
       "type": "person",
       "title": "Brianchon",
       "url": "https://geometor.github.io/pasch/people/brianchon.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Charles Julien Brianchon (1783–1864)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -267,6 +284,7 @@
       "type": "person",
       "title": "Chasles",
       "url": "https://geometor.github.io/pasch/people/chasles.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Michel Chasles (1793–1880)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -287,6 +305,7 @@
       "type": "person",
       "title": "Darboux",
       "url": "https://geometor.github.io/pasch/people/darboux.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Jean-Gaston Darboux (1842–1917)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -307,6 +326,7 @@
       "type": "person",
       "title": "Desargues",
       "url": "https://geometor.github.io/pasch/people/desargues.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Girard Desargues (1591–1661)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -327,6 +347,7 @@
       "type": "person",
       "title": "Euclid",
       "url": "https://geometor.github.io/pasch/people/euclid.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Euclid of Alexandria (fl. c. 300 BCE)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -349,6 +370,7 @@
       "type": "person",
       "title": "Hilbert",
       "url": "https://geometor.github.io/pasch/people/hilbert.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "David Hilbert (1862–1943)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -371,6 +393,7 @@
       "type": "person",
       "title": "Hoenen",
       "url": "https://geometor.github.io/pasch/people/hoenen.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Peter Hubert Jacob Hoenen, S.J. (1880–1961)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -393,6 +416,7 @@
       "type": "article",
       "title": "People",
       "url": "https://geometor.github.io/pasch/people/",
+      "kicker": "GEOMETOR • pasch",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "People",
@@ -406,6 +430,7 @@
       "type": "person",
       "title": "Klein",
       "url": "https://geometor.github.io/pasch/people/klein.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Felix Klein (1849–1925)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -428,6 +453,7 @@
       "type": "person",
       "title": "Mobius",
       "url": "https://geometor.github.io/pasch/people/mobius.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "August Ferdinand Möbius (1790–1868)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -448,6 +474,7 @@
       "type": "person",
       "title": "Pappus",
       "url": "https://geometor.github.io/pasch/people/pappus.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Pappus of Alexandria (c. 290–c. 350 CE)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -470,6 +497,7 @@
       "type": "person",
       "title": "Pascal",
       "url": "https://geometor.github.io/pasch/people/pascal.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Blaise Pascal (1623–1662)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -492,6 +520,7 @@
       "type": "person",
       "title": "Pasch",
       "url": "https://geometor.github.io/pasch/people/pasch.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Moritz Pasch (1843–1930)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -514,6 +543,7 @@
       "type": "person",
       "title": "Poncelet",
       "url": "https://geometor.github.io/pasch/people/poncelet.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Jean-Victor Poncelet (1788–1867)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -534,6 +564,7 @@
       "type": "person",
       "title": "Russell",
       "url": "https://geometor.github.io/pasch/people/russell.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Bertrand Russell (1872–1970)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -556,6 +587,7 @@
       "type": "person",
       "title": "Staudt",
       "url": "https://geometor.github.io/pasch/people/staudt.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Karl Georg Christian von Staudt (1798–1867)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -578,6 +610,7 @@
       "type": "person",
       "title": "Steiner",
       "url": "https://geometor.github.io/pasch/people/steiner.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Jakob Steiner (1796–1863)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -600,6 +633,7 @@
       "type": "person",
       "title": "Tarski",
       "url": "https://geometor.github.io/pasch/people/tarski.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Alfred Tarski (1901–1983)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -620,6 +654,7 @@
       "type": "person",
       "title": "Vailati",
       "url": "https://geometor.github.io/pasch/people/vailati.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Giovanni Vailati (1863–1909)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -640,6 +675,7 @@
       "type": "person",
       "title": "Veblen",
       "url": "https://geometor.github.io/pasch/people/veblen.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Oswald Veblen (1880–1960)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -660,6 +696,7 @@
       "type": "article",
       "title": "Todos",
       "url": "https://geometor.github.io/pasch/todos/",
+      "kicker": "GEOMETOR • pasch",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "Todos"
@@ -670,6 +707,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/pasch/usage/",
+      "kicker": "GEOMETOR • pasch",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
@@ -685,7 +723,7 @@
       "title": "Lectures on Modern Geometry",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/",
       "subtitle": "Vorlesungen über neuere Geometrie — Moritz Pasch (1882)",
-      "kicker": "First Edition · 1882 (B. G. Teubner, Leipzig) · §§ 1–2 & §§ 8–12 · 4 Tracks",
+      "kicker": "GEOMETOR • pasch",
       "hero_kicker": "First Edition · 1882 (B. G. Teubner, Leipzig) · §§ 1–2 & §§ 8–12 · 4 Tracks",
       "description": "The complete four-track edition uniting the 1882 German text, original English translation, structural summaries.",
       "description_source": "meta",
@@ -696,7 +734,11 @@
         "author": "Moritz Pasch",
         "year": "1882",
         "year_sort": 1882,
-        "year_display": "1882"
+        "year_display": "1882",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "pasch-index",
@@ -710,11 +752,18 @@
       "type": "de",
       "title": "§ 1: Grundlegung & Von der geraden Linie",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01_betweenness/de.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Vorwort und Einleitung (Gießen, 1882)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
       "image_alt": "Moritz Paschs Grundsätze I-VIII der linearen Zwischenbeziehung auf begrenzten geraden Strecken AB.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "pasch-sec-1-de",
         "pasch-unit-1-de"
@@ -726,11 +775,18 @@
       "type": "section",
       "title": "§ 1: Grounding Geometry & Linear Betweenness",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01_betweenness/",
+      "kicker": "GEOMETOR • pasch",
       "description": "Preface & Introduction (Vorwort & Einleitung, Giessen, 1882)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
       "image_alt": "Moritz Pasch's linear betweenness axioms (Grundsätze I-VIII) for open segments AB and four-point separation of collinear pairs.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "pasch-sec-1-en",
         "pasch-unit-1-en"
@@ -742,11 +798,18 @@
       "type": "notes",
       "title": "§ 1 Critical Notes: From Pasch’s Eight Grundsätze to Hilbert Group II",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01_betweenness/notes.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Direct Lineage to Hilbert’s Axioms II 1–3 (1899): Seventeen years after Pasch’s Vorlesungen, David Hilbert (Grundlagen § 3, geometor/hilbert) compressed Pasch’s Grundsätze I–VIII into his Group II linear order axioms (II 1: symmetry…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
       "image_alt": "Moritz Pasch's linear betweenness axioms (Grundsätze I-VIII) for open segments AB and four-point separation of collinear pairs.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "pasch-sec-1-notes",
         "pasch-unit-1-notes"
@@ -758,11 +821,18 @@
       "type": "summary",
       "title": "§ 1 Summary: Bounded Segments & Linear Betweenness Axioms",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01_betweenness/summary.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Bounded Segments Before Infinite Lines (Einleitung): Pasch begins from finite observable straight segments AB and the ternary relation “C lies inside AB” (betweenness) rather than assuming completed infinite lines a priori.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
       "image_alt": "Moritz Pasch's linear betweenness axioms (Grundsätze I-VIII) for open segments AB and four-point separation of collinear pairs.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "pasch-sec-1-summary",
         "pasch-unit-1-summary"
@@ -774,11 +844,18 @@
       "type": "de",
       "title": "§ 2 & §§ 8–12: Von der Ebene, Strahlenbündel & Deduktives Manifest",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02_planar_separation/de.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "§ 2. Von der Ebene — Der IV. Grundsatz (S. 17–27)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg",
       "image_alt": "Paschs IV. Grundsatz der Ebene (1882 S. 21) am Dreieck ABC und deduktiver Nachweis für Euklid I.21.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "pasch-sec-2-de",
         "pasch-unit-2-de"
@@ -790,11 +867,18 @@
       "type": "section",
       "title": "§ 2 & §§ 8–12: Planar Separation Axiom & Ideal Sheaves",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02_planar_separation/",
+      "kicker": "GEOMETOR • pasch",
       "description": "§ 2. On the Plane and Pasch’s Planar Separation Axiom (pp. 17–27)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg",
       "image_alt": "Pasch's IV. Grundsatz (1882 p. 21) on triangle ABC and deductive proof of Euclid I.21 ray exit E on AC.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "pasch-sec-2-en",
         "pasch-unit-2-en"
@@ -806,11 +890,18 @@
       "type": "notes",
       "title": "§ 2 & §§ 8–12 Critical Notes: Closing Euclid’s Gaps & the Birth of Modern Axiomatics",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02_planar_separation/notes.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Closing Euclid’s I.16 and I.21 Order Gaps (`geometor.pasch.order`):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg",
       "image_alt": "Pasch's IV. Grundsatz (1882 p. 21) on triangle ABC and deductive proof of Euclid I.21 ray exit E on AC.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "pasch-sec-2-notes",
         "pasch-unit-2-notes"
@@ -822,11 +913,18 @@
       "type": "summary",
       "title": "§ 2 & §§ 8–12 Summary: Pasch’s Axiom, Finite Sheaves & Formal Deduction",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02_planar_separation/summary.html",
+      "kicker": "GEOMETOR • pasch",
       "description": "Pasch’s Planar Separation Axiom (§ 2, IV. Grundsatz, p. 21): Any coplanar line avoiding vertices A, B, C that enters open side AB must exit through open side AC or open side BC.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg",
       "image_alt": "Pasch's IV. Grundsatz (1882 p. 21) on triangle ABC and deductive proof of Euclid I.21 ray exit E on AC.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "pasch-sec-2-summary",
         "pasch-unit-2-summary"
@@ -839,12 +937,17 @@
       "title": "Vorlesungen über neuere Geometrie",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/title-de.html",
       "subtitle": "Moritz Pasch (Leipzig, 1882)",
+      "kicker": "GEOMETOR • pasch",
       "description": "„Es muss in der That, wenn anders die Geometrie wirklich deductiv sein soll, der Process des Folgerns überall unabhängig sein vom Sinn der geometrischen Begriffe, wie er unabhängig sein muss von den Figuren; nur die in den benutzten…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "Vorlesungen über neuere Geometrie",
       "facets": {
-        "author": "Moritz Pasch"
+        "author": "Moritz Pasch",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "vorlesungen_1882-title-de"
