@@ -52,7 +52,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — 20 geometers, logicians, and philosophers from Euclid and Desargues to Hilbert and Tarski
-      * :doc:`Bibliography <bibliography>` — Primary 1882 Teubner edition, classical antecedents, and critical studies
+      * :doc:`Bibliography </bibliography/index>` — Primary 1882 Teubner edition, classical antecedents, and critical studies
       * :doc:`Glossary <glossary>` — Bilingual German–English axiomatic lexicon (*Zwischen*, *Stammbegriffe*, *Stammsätze*)
 
    .. container:: home-col
@@ -70,10 +70,11 @@ Reference & Project
 
    vorlesungen_1882/index
    people/index
-   bibliography
+   bibliography/index
    glossary
    about/index
    usage/index
    demos/index
    log/index
    modules/index
+   concordance
