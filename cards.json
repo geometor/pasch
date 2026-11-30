@@ -28,38 +28,432 @@
         "about-pasch"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/darboux-1880": {
+      "id": "bibliography/darboux-1880",
+      "docname": "bibliography/darboux-1880",
+      "type": "reference",
+      "title": "Mathematische Annalen",
+      "url": "https://geometor.github.io/pasch/bibliography/darboux-1880.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Darboux, Jean-Gaston (1880). « Sur le théorème fondamental de la géométrie projective. » Mathematische Annalen 17 (1880): 55–61.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Mathematische Annalen",
+      "facets": {
+        "author": "Darboux, Jean-Gaston (1880).",
+        "year": "1880",
+        "year_sort": 1880,
+        "year_display": "1880"
+      },
+      "bib": {
+        "citation_key": "darboux_1880"
+      },
+      "labels": [
+        "cite-darboux-1880"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements",
+      "url": "https://geometor.github.io/pasch/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Euclid (fl. c. 300 BCE; trans. T. L. Heath, 1908). The Thirteen Books of Euclid’s Elements. 3 vols. Cambridge: Cambridge University Press, 1908. Cross-referenced with geometor/euclid and geometor/elements…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements",
+      "facets": {
+        "author": "Euclid (fl. c. 300 BCE; trans. T. L. Heath, 1908).",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/hessenberg-1905": {
+      "id": "bibliography/hessenberg-1905",
+      "docname": "bibliography/hessenberg-1905",
+      "type": "reference",
+      "title": "Mathematische Annalen",
+      "url": "https://geometor.github.io/pasch/bibliography/hessenberg-1905.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Hessenberg, Gerhard (1905). „Beweis des Desarguesschen Satzes aus dem Pascalschen.“ Mathematische Annalen 61 (1905): 161–172.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Mathematische Annalen",
+      "facets": {
+        "author": "Hessenberg, Gerhard (1905).",
+        "year": "1905",
+        "year_sort": 1905,
+        "year_display": "1905"
+      },
+      "bib": {
+        "citation_key": "hessenberg_1905"
+      },
+      "labels": [
+        "cite-hessenberg-1905"
+      ]
+    },
+    "bibliography/hilbert-1899": {
+      "id": "bibliography/hilbert-1899",
+      "docname": "bibliography/hilbert-1899",
+      "type": "reference",
+      "title": "Grundlagen der Geometrie",
+      "url": "https://geometor.github.io/pasch/bibliography/hilbert-1899.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Hilbert, David (1899). Grundlagen der Geometrie. Leipzig: B. G. Teubner, 1899 (Axiom II 4). Cross-referenced with geometor/hilbert.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Grundlagen der Geometrie",
+      "facets": {
+        "author": "Hilbert, David (1899).",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert-1899"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/pasch/bibliography.html",
+      "url": "https://geometor.github.io/pasch/bibliography/",
       "kicker": "GEOMETOR • pasch",
-      "description": "Pasch, Moritz (1882). Vorlesungen über neuere Geometrie. Leipzig: Verlag von B. G. Teubner, 1882 (iv + 202 pp.). First axiomatization of linear betweenness (§ 1), planar triangle separation (IV. Grundsatz, § 2, p. 21; 10. Lehrsatz, p.…",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1930).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-pasch-1882",
-        "cite-euclid-elements",
-        "cite-staudt-1847",
-        "cite-staudt-1857",
-        "cite-pappus-synagoge",
-        "cite-mobius-1827",
-        "cite-steiner-1832",
-        "cite-steiner-1833",
-        "cite-klein-1871",
-        "cite-klein-1873",
-        "cite-darboux-1880",
-        "cite-vailati-1895",
-        "cite-russell-1897",
-        "cite-hilbert-1899",
-        "cite-russell-1903",
-        "cite-hessenberg-1905",
-        "cite-veblen-1910",
-        "cite-hoenen-1954",
-        "cite-tarski-1959"
+        "bibliography"
+      ]
+    },
+    "bibliography/klein-1871": {
+      "id": "bibliography/klein-1871",
+      "docname": "bibliography/klein-1871",
+      "type": "reference",
+      "title": "Mathematische Annalen",
+      "url": "https://geometor.github.io/pasch/bibliography/klein-1871.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Klein, Felix (1871). „Über die sogenannte Nicht-Euklidische Geometrie.“ Mathematische Annalen 4 (1871): 573–625.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Mathematische Annalen",
+      "facets": {
+        "author": "Klein, Felix (1871).",
+        "year": "1871",
+        "year_sort": 1871,
+        "year_display": "1871"
+      },
+      "bib": {
+        "citation_key": "klein_1871"
+      },
+      "labels": [
+        "cite-klein-1871"
+      ]
+    },
+    "bibliography/klein-1873": {
+      "id": "bibliography/klein-1873",
+      "docname": "bibliography/klein-1873",
+      "type": "reference",
+      "title": "Mathematische Annalen",
+      "url": "https://geometor.github.io/pasch/bibliography/klein-1873.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Klein, Felix (1873). „Über die sogenannte Nicht-Euklidische Geometrie (Zweiter Aufsatz).“ Mathematische Annalen 6 (1873): 112–145. Refines order structure and stimulates Pasch’s 1882 Vorlesungen.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Mathematische Annalen",
+      "facets": {
+        "author": "Klein, Felix (1873).",
+        "year": "1873",
+        "year_sort": 1873,
+        "year_display": "1873",
+        "edition_year": "1882"
+      },
+      "bib": {
+        "citation_key": "klein_1873"
+      },
+      "labels": [
+        "cite-klein-1873"
+      ]
+    },
+    "bibliography/mobius-1827": {
+      "id": "bibliography/mobius-1827",
+      "docname": "bibliography/mobius-1827",
+      "type": "reference",
+      "title": "Der barycentrische Calcul",
+      "url": "https://geometor.github.io/pasch/bibliography/mobius-1827.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Möbius, August Ferdinand (1827). Der barycentrische Calcul. Leipzig: Johann Ambrosius Barth, 1827.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Der barycentrische Calcul",
+      "facets": {
+        "author": "Möbius, August Ferdinand (1827).",
+        "year": "1827",
+        "year_sort": 1827,
+        "year_display": "1827"
+      },
+      "bib": {
+        "citation_key": "mobius_1827"
+      },
+      "labels": [
+        "cite-mobius-1827"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Synagoge (Mathematical Collection)",
+      "url": "https://geometor.github.io/pasch/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Pappus of Alexandria (c. 340 CE). Synagoge (Mathematical Collection), Book VII. Ed. Friedrich Hultsch (Berlin: Weidmann, 1876–1878); ed. and trans. Alexander Jones (New York: Springer, 1986). Cross-referenced…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Synagoge (Mathematical Collection)",
+      "facets": {
+        "author": "Pappus of Alexandria (c. 340 CE).",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1986"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/pasch-1882": {
+      "id": "bibliography/pasch-1882",
+      "docname": "bibliography/pasch-1882",
+      "type": "reference",
+      "title": "Vorlesungen über neuere Geometrie",
+      "url": "https://geometor.github.io/pasch/bibliography/pasch-1882.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Pasch, Moritz (1882). Vorlesungen über neuere Geometrie. Leipzig: Verlag von B. G. Teubner, 1882 (iv + 202 pp.). First axiomatization of linear betweenness (§ 1), planar triangle separation (IV. Grundsatz, §…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Vorlesungen über neuere Geometrie",
+      "facets": {
+        "author": "Pasch, Moritz (1882).",
+        "year": "1882",
+        "year_sort": 1882,
+        "year_display": "1882"
+      },
+      "bib": {
+        "citation_key": "pasch_1882"
+      },
+      "labels": [
+        "cite-pasch-1882"
+      ]
+    },
+    "bibliography/russell-1897": {
+      "id": "bibliography/russell-1897",
+      "docname": "bibliography/russell-1897",
+      "type": "reference",
+      "title": "An Essay on the Foundations of Geometry",
+      "url": "https://geometor.github.io/pasch/bibliography/russell-1897.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Russell, Bertrand (1897). An Essay on the Foundations of Geometry. Cambridge: Cambridge University Press, 1897. Cross-referenced with geometor/bertrand-russell.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "An Essay on the Foundations of Geometry",
+      "facets": {
+        "author": "Russell, Bertrand (1897).",
+        "year": "1897",
+        "year_sort": 1897,
+        "year_display": "1897"
+      },
+      "bib": {
+        "citation_key": "russell_1897"
+      },
+      "labels": [
+        "cite-russell-1897"
+      ]
+    },
+    "bibliography/russell-1903": {
+      "id": "bibliography/russell-1903",
+      "docname": "bibliography/russell-1903",
+      "type": "reference",
+      "title": "The Principles of Mathematics",
+      "url": "https://geometor.github.io/pasch/bibliography/russell-1903.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Russell, Bertrand (1903). The Principles of Mathematics, Vol. I, Part VI (Space). Cambridge: Cambridge University Press, 1903.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "The Principles of Mathematics",
+      "facets": {
+        "author": "Russell, Bertrand (1903).",
+        "year": "1903",
+        "year_sort": 1903,
+        "year_display": "1903"
+      },
+      "bib": {
+        "citation_key": "russell_1903"
+      },
+      "labels": [
+        "cite-russell-1903"
+      ]
+    },
+    "bibliography/staudt-1847": {
+      "id": "bibliography/staudt-1847",
+      "docname": "bibliography/staudt-1847",
+      "type": "reference",
+      "title": "Geometrie der Lage",
+      "url": "https://geometor.github.io/pasch/bibliography/staudt-1847.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Staudt, Karl Georg Christian von (1847). Geometrie der Lage. Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1847 (vi + 216 pp.). Cross-referenced with geometor/staudt.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Geometrie der Lage",
+      "facets": {
+        "author": "Staudt, Karl Georg Christian von (1847).",
+        "year": "1847",
+        "year_sort": 1847,
+        "year_display": "1847"
+      },
+      "bib": {
+        "citation_key": "staudt_1847"
+      },
+      "labels": [
+        "cite-staudt-1847"
+      ]
+    },
+    "bibliography/staudt-1857": {
+      "id": "bibliography/staudt-1857",
+      "docname": "bibliography/staudt-1857",
+      "type": "reference",
+      "title": "Beiträge zur Geometrie der Lage, Zweites Heft",
+      "url": "https://geometor.github.io/pasch/bibliography/staudt-1857.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Staudt, Karl Georg Christian von (1857). Beiträge zur Geometrie der Lage, Zweites Heft. Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1857. Cross-referenced with geometor/staudt.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Beiträge zur Geometrie der Lage, Zweites Heft",
+      "facets": {
+        "author": "Staudt, Karl Georg Christian von (1857).",
+        "year": "1857",
+        "year_sort": 1857,
+        "year_display": "1857"
+      },
+      "bib": {
+        "citation_key": "staudt_1857"
+      },
+      "labels": [
+        "cite-staudt-1857"
+      ]
+    },
+    "bibliography/steiner-1832": {
+      "id": "bibliography/steiner-1832",
+      "docname": "bibliography/steiner-1832",
+      "type": "reference",
+      "title": "Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander",
+      "url": "https://geometor.github.io/pasch/bibliography/steiner-1832.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Steiner, Jakob (1832). Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander. Berlin: G. Fincke, 1832.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander",
+      "facets": {
+        "author": "Steiner, Jakob (1832).",
+        "year": "1832",
+        "year_sort": 1832,
+        "year_display": "1832"
+      },
+      "bib": {
+        "citation_key": "steiner_1832"
+      },
+      "labels": [
+        "cite-steiner-1832"
+      ]
+    },
+    "bibliography/steiner-1833": {
+      "id": "bibliography/steiner-1833",
+      "docname": "bibliography/steiner-1833",
+      "type": "reference",
+      "title": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises",
+      "url": "https://geometor.github.io/pasch/bibliography/steiner-1833.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Steiner, Jakob (1833). Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises. Berlin: Ferdinand Dümmler, 1833.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises",
+      "facets": {
+        "author": "Steiner, Jakob (1833).",
+        "year": "1833",
+        "year_sort": 1833,
+        "year_display": "1833"
+      },
+      "bib": {
+        "citation_key": "steiner_1833"
+      },
+      "labels": [
+        "cite-steiner-1833"
+      ]
+    },
+    "bibliography/vailati-1895": {
+      "id": "bibliography/vailati-1895",
+      "docname": "bibliography/vailati-1895",
+      "type": "reference",
+      "title": "Rivista di Matematica",
+      "url": "https://geometor.github.io/pasch/bibliography/vailati-1895.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Vailati, Giovanni (1895). « Sulle relazioni di posizione tra punti d’una linea chiusa. » Rivista di Matematica 5 (1895): 75–78, 183–185.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Rivista di Matematica",
+      "facets": {
+        "author": "Vailati, Giovanni (1895).",
+        "year": "1895",
+        "year_sort": 1895,
+        "year_display": "1895"
+      },
+      "bib": {
+        "citation_key": "vailati_1895"
+      },
+      "labels": [
+        "cite-vailati-1895"
+      ]
+    },
+    "bibliography/veblen-1910": {
+      "id": "bibliography/veblen-1910",
+      "docname": "bibliography/veblen-1910",
+      "type": "reference",
+      "title": "Projective Geometry",
+      "url": "https://geometor.github.io/pasch/bibliography/veblen-1910.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Veblen, Oswald, and John Wesley Young (1910). Projective Geometry, Vol. I. Boston: Ginn and Company, 1910.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Projective Geometry",
+      "facets": {
+        "author": "Veblen, Oswald, and John Wesley Young (1910).",
+        "year": "1910",
+        "year_sort": 1910,
+        "year_display": "1910"
+      },
+      "bib": {
+        "citation_key": "veblen_1910"
+      },
+      "labels": [
+        "cite-veblen-1910"
       ]
     },
     "changelog": {
@@ -73,6 +467,23 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "changelog"
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/pasch/concordance.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following pasch.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "pasch-concordance",
+        "cite-hoenen-1954",
+        "cite-tarski-1959"
+      ]
     },
     "connect": {
       "id": "connect",
@@ -958,26 +1369,27 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-pasch": "about/index",
-    "bibliography": "bibliography",
-    "cite-pasch-1882": "bibliography",
-    "cite-euclid-elements": "bibliography",
-    "cite-staudt-1847": "bibliography",
-    "cite-staudt-1857": "bibliography",
-    "cite-pappus-synagoge": "bibliography",
-    "cite-mobius-1827": "bibliography",
-    "cite-steiner-1832": "bibliography",
-    "cite-steiner-1833": "bibliography",
-    "cite-klein-1871": "bibliography",
-    "cite-klein-1873": "bibliography",
-    "cite-darboux-1880": "bibliography",
-    "cite-vailati-1895": "bibliography",
-    "cite-russell-1897": "bibliography",
-    "cite-hilbert-1899": "bibliography",
-    "cite-russell-1903": "bibliography",
-    "cite-hessenberg-1905": "bibliography",
-    "cite-veblen-1910": "bibliography",
-    "cite-hoenen-1954": "bibliography",
-    "cite-tarski-1959": "bibliography",
+    "cite-darboux-1880": "bibliography/darboux-1880",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-hessenberg-1905": "bibliography/hessenberg-1905",
+    "cite-hilbert-1899": "bibliography/hilbert-1899",
+    "bibliography": "bibliography/index",
+    "cite-klein-1871": "bibliography/klein-1871",
+    "cite-klein-1873": "bibliography/klein-1873",
+    "cite-mobius-1827": "bibliography/mobius-1827",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-pasch-1882": "bibliography/pasch-1882",
+    "cite-russell-1897": "bibliography/russell-1897",
+    "cite-russell-1903": "bibliography/russell-1903",
+    "cite-staudt-1847": "bibliography/staudt-1847",
+    "cite-staudt-1857": "bibliography/staudt-1857",
+    "cite-steiner-1832": "bibliography/steiner-1832",
+    "cite-steiner-1833": "bibliography/steiner-1833",
+    "cite-vailati-1895": "bibliography/vailati-1895",
+    "cite-veblen-1910": "bibliography/veblen-1910",
+    "pasch-concordance": "concordance",
+    "cite-hoenen-1954": "concordance",
+    "cite-tarski-1959": "concordance",
     "connect": "connect",
     "glossary": "glossary",
     "term-zwischen": "glossary",
