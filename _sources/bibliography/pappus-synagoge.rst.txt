@@ -5,7 +5,7 @@
 :edition_year: 1986
 :card_ref: pappus:synagoge/index
 :citation_key: pappus_synagoge
-:description: * Pappus of Alexandria (c. 340 CE). Synagoge (Mathematical Collection), Book VII. Ed. Friedrich Hultsch (Berlin: Weidmann, 1876–1878); ed. and trans. Alexander Jones (New York: Springer, 1986). Cross-referenced…
+:description: Pappus of Alexandria (c. 340 CE). Synagoge (Mathematical Collection), Book VII. Ed. Friedrich Hultsch (Berlin: Weidmann, 1876–1878); ed. and trans. Alexander Jones (New York: Springer, 1986). Cross-referenced…
 
 .. _cite-pappus-synagoge:
 

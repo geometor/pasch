@@ -468,20 +468,70 @@
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/hoenen-1954": {
+      "id": "concordance/hoenen-1954",
+      "docname": "concordance/hoenen-1954",
+      "type": "reference",
+      "title": "Hoenen 1954",
+      "url": "https://geometor.github.io/pasch/concordance/hoenen-1954.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Hoenen, Peter Hubert Jacob, S.J. (1954). (1954) — De Noetica Geometriae: Origine Theoriae Cognitionis Hoenen, Peter Hubert Jacob, S.J. (1954). De Noetica Geometriae: Origine Theoriae Cognitionis. Analecta…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Hoenen 1954",
+      "facets": {
+        "year": "1954",
+        "year_sort": 1954,
+        "year_display": "1954",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hoenen_1954"
+      },
+      "labels": [
+        "cite-hoenen-1954"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/pasch/concordance.html",
+      "url": "https://geometor.github.io/pasch/concordance/",
       "kicker": "GEOMETOR • pasch",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following pasch.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "pasch-concordance",
-        "cite-hoenen-1954",
+        "pasch-concordance"
+      ]
+    },
+    "concordance/tarski-1959": {
+      "id": "concordance/tarski-1959",
+      "docname": "concordance/tarski-1959",
+      "type": "reference",
+      "title": "Tarski 1959",
+      "url": "https://geometor.github.io/pasch/concordance/tarski-1959.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Tarski, Alfred (1959). (1959) — The Axiomatic Method Tarski, Alfred (1959). “What is Elementary Geometry?” In The Axiomatic Method, ed. L. Henkin, P. Suppes, and A. Tarski, pp. 16–29. Amsterdam…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Tarski 1959",
+      "facets": {
+        "year": "1959",
+        "year_sort": 1959,
+        "year_display": "1959",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "tarski_1959"
+      },
+      "labels": [
         "cite-tarski-1959"
       ]
     },
@@ -1387,9 +1437,9 @@
     "cite-steiner-1833": "bibliography/steiner-1833",
     "cite-vailati-1895": "bibliography/vailati-1895",
     "cite-veblen-1910": "bibliography/veblen-1910",
-    "pasch-concordance": "concordance",
-    "cite-hoenen-1954": "concordance",
-    "cite-tarski-1959": "concordance",
+    "cite-hoenen-1954": "concordance/hoenen-1954",
+    "pasch-concordance": "concordance/index",
+    "cite-tarski-1959": "concordance/tarski-1959",
     "connect": "connect",
     "glossary": "glossary",
     "term-zwischen": "glossary",
