@@ -70,6 +70,7 @@ Reference & Project
 
    vorlesungen_1882/index
    people/index
+   sources/index
    bibliography/index
    glossary
    about/index
