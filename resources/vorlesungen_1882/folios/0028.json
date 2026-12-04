@@ -17,8 +17,8 @@
       "bbox": [
         138,
         452,
-        614,
-        538
+        476,
+        86
       ],
       "figure_number": null,
       "label": "Inline diagram: line with points A, C_2, C_1, C, B",
@@ -33,8 +33,8 @@
       "bbox": [
         142,
         1126,
-        640,
-        1210
+        498,
+        84
       ],
       "figure_number": null,
       "label": "Inline diagram: line with points A, B, B_1, B_2, B_3",

@@ -17,8 +17,8 @@
       "bbox": [
         140,
         1226,
-        573,
-        1310
+        433,
+        84
       ],
       "figure_number": null,
       "label": "Inline diagram: collinear points A, B, C, D (Axiom VII)",
@@ -33,8 +33,8 @@
       "bbox": [
         140,
         1439,
-        576,
-        1524
+        436,
+        85
       ],
       "figure_number": null,
       "label": "Inline diagram: collinear points D, A, B, C (Axiom VIII)",
@@ -49,8 +49,8 @@
       "bbox": [
         142,
         2185,
-        576,
-        2269
+        434,
+        84
       ],
       "figure_number": null,
       "label": "Inline diagram: collinear points A, C, D, B (Theorem 3)",

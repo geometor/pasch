@@ -17,8 +17,8 @@
       "bbox": [
         144,
         286,
-        572,
-        367
+        428,
+        81
       ],
       "figure_number": null,
       "label": "Inline diagram: collinear points A, C, B, D (Theorem 3)",
@@ -33,8 +33,8 @@
       "bbox": [
         144,
         440,
-        575,
-        520
+        431,
+        80
       ],
       "figure_number": null,
       "label": "Inline diagram: collinear points D, A, B, C (Theorem 3)",
@@ -49,8 +49,8 @@
       "bbox": [
         144,
         542,
-        575,
-        622
+        431,
+        80
       ],
       "figure_number": null,
       "label": "Inline diagram: collinear points A, B, C, D (Theorem 3)",
@@ -65,8 +65,8 @@
       "bbox": [
         144,
         696,
-        573,
-        777
+        429,
+        81
       ],
       "figure_number": null,
       "label": "Inline diagram: collinear points A, D, B, C (Theorem 3)",
@@ -81,8 +81,8 @@
       "bbox": [
         145,
         1409,
-        573,
-        1489
+        428,
+        80
       ],
       "figure_number": null,
       "label": "Inline diagram: collinear points C, B, A, D (Definition 3)",
@@ -97,8 +97,8 @@
       "bbox": [
         143,
         1612,
-        569,
-        1693
+        426,
+        81
       ],
       "figure_number": null,
       "label": "Inline diagram: collinear points A, C, D, B (Definition 3)",

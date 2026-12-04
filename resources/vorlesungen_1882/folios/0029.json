@@ -18,8 +18,8 @@
       "bbox": [
         150,
         1222,
-        478,
-        1538
+        328,
+        316
       ],
       "figure_number": 3,
       "label": "Fig. 3: Closed curve with nearby points A, B and distant point M",
@@ -34,8 +34,8 @@
       "bbox": [
         185,
         1606,
-        628,
-        1868
+        443,
+        262
       ],
       "figure_number": 4,
       "label": "Fig. 4: Quadrilateral ABCD with diagonal AC (congruent triangles ABC and CDA)",
