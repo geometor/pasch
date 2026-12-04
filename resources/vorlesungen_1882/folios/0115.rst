@@ -1,0 +1,17 @@
+Die Figur :math:`abc` kann aus drei Punkten einer Geraden bestehen. Nehmen wir an, dass :math:`c` in der Geraden :math:`ab` zwischen :math:`a` und :math:`b` liegt, dass die Figuren :math:`ab` und :math:`a'b'` mit :math:`\alpha\beta` zum Decken gebracht werden können, und dass :math:`a` mit :math:`b`, :math:`a'` mit :math:`b'`, :math:`\alpha` mit :math:`\beta` durch gerade Strecken verbunden sind. Bringe ich :math:`ab` und :math:`\alpha\beta` zum Decken, so nehme ich wahr, dass die Punkte der Strecke :math:`ab` an die Punkte der Strecke :math:`\alpha\beta` stossen und umgekehrt, und man sagt daher, dass die Strecken :math:`ab` und :math:`\alpha\beta` zum Decken gebracht seien; zugleich ergiebt sich ein bestimmter Punkt :math:`\gamma` der Strecke :math:`\alpha\beta`, welcher an den Punkt :math:`c` stösst. Auch die Strecken :math:`\alpha\beta` und :math:`a'b'` werden sich decken können, und man nennt deshalb die Strecken :math:`ab` und :math:`a'b'` congruent. Bringt man nun die Strecken :math:`\alpha\beta` und :math:`a'b'` zum Decken, so ergiebt sich ein bestimmter Punkt :math:`c'` der Strecke :math:`a'b'`, welcher vom Punkte :math:`\gamma` gedeckt wird, so dass :math:`abc` und :math:`a'b'c'` congruente Figuren sind.
+
+.. figure:: 0115.g1.png
+   :alt: Congruente Strecken ab und a'b' mit inneren Punkten c und c'
+   :class: archival-plate
+
+**III. Grundsatz.** — Liegt der Punkt :math:`c` innerhalb der geraden Strecke :math:`ab` und sind die Figuren :math:`abc` und :math:`a'b'c'` congruent, so liegt der Punkt :math:`c'` innerhalb der geraden Strecke :math:`a'b'`.
+
+Congruente Strecken kommen in Betracht, wenn eine Strecke :math:`ab` mit einer anderen :math:`uv` gemessen werden soll. Nach den Vorbemerkungen zum zweiten Grundsatze kann ich auf dem Schenkel :math:`ab` den Punkt :math:`c_1` so angeben, dass :math:`ac_1` und :math:`uv` congruente Figuren werden; es handelt sich hier nur um den Fall, wo :math:`c_1` zwischen :math:`a` und :math:`b` zu liegen kommt. Ich kann (II.) die Strecke :math:`ac_1` bis :math:`c_2` — und zwar nur auf eine Art — so verlängern, dass die Strecken :math:`c_1a` und :math:`c_1c_2` congruent werden, folglich auch :math:`ac_1` und :math:`c_1c_2`. Ebenso kann ich die Strecke :math:`c_1c_2` um die congruente Strecke :math:`c_2c_3` verlängern, diese um die congruente Strecke :math:`c_3c_4` u. s. f. Beim Messen
+
+.. figure:: 0115.g2.png
+   :alt: Abtragung congruenter Strecken a, c1, c2, c3, c4, ..., cn, b, cn+1
+   :class: archival-plate
+
+wird jedoch ein bestimmtes Ziel erstrebt und auch erreicht. Man verfolgt nämlich die Reihe der Punkte :math:`c_1c_2c_3\ldots` nur bis zum Punkte :math:`c_n`, wenn :math:`b` entweder mit :math:`c_n` zusammenfällt oder von den Punkten :math:`c_n` und :math:`c_{n+1}` eingeschlossen werden würde, und zu einem solchen Punkte :math:`c_n` kann man allemal durch eine endliche Anzahl von Constructionen gelangen.
+
+**IV. Grundsatz.** — Liegt der Punkt :math:`c_1` innerhalb der geraden Strecke :math:`ab`, und verlängert man die Strecke :math:`ac_1` um die congruente Strecke :math:`c_1c_2`, diese um die congruente Strecke :math:`c_2c_3` u. s. f., so gelangt man stets zu einer Strecke :math:`c_nc_{n+1}`, welche den Punkt :math:`b` enthält.

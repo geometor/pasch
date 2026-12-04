@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 77.
+- **Section:** ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Print condition:** Crisp scan; faded periods after ``Projection`` (end of paragraph 1), ``geändert``, ``projicirt``, and running-header ``10`` restored; tiny ink speck above ``eine`` in paragraph 4; faint umlauts on ``Strahlenbüschel``, ``Fälle``, ``Fällen``, ``können``, ``Büschel``, ``Ebenenbüschel`` restored.
+- **Orthography preserved:** ``projicirt``, ``Projection``, ``projicirende``, ``projicirenden``, ``specielle``, ``perspectiv``, ``perspectiven``, ``Projectionscentrum``, ``Projectionsebene``, ``Axe``, ``thun``, ``projicirendes``, ``centrische``.
+- **Figures:** None.

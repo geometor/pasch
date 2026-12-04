@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 88, running header ``§ 11. Harmonische Gebilde.``.
+- **Section:** ``sec_11`` (§ 11. Harmonische Gebilde), continuing sentence from p. 87 (folio 0097) and breaking mid-sentence to p. 89 (folio 0099).
+- **Typography & Scan Notes:** Clean 1-bit print; faint periods after ``besitzt``, ``folgendermassen``, ``werden``, ``resp``, ``müssen`` and faint umlaut dots on ``können``, ``für``, ``Strahlenbüscheln``, ``Büschels`` restored. Preserves ``Ueberhaupt:``.
+- **Figures:** None.

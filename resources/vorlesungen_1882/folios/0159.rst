@@ -1,0 +1,23 @@
+art, dass die Strecken :math:`AC` und :math:`AD` congruent sind, ebenso :math:`BC` und :math:`BD`, so sind die Figuren :math:`ABCD` und :math:`ABDC` congruent.
+
+Beweis. Sollten :math:`ACD` in eine Gerade fallen und zugleich auch :math:`BCD`, so kann :math:`A` sich nicht von :math:`B` unterscheiden. Ich nehme daher an, dass etwa :math:`ACD` nicht in gerader Linie liegen; dann sind die Figuren :math:`ACD` und :math:`ADC` congruent, und ich kann in der Ebene :math:`ACD` den Punkt :math:`B_1` so wählen, dass die Figuren :math:`ABCD` und :math:`AB_1DC` congruent ausfallen. Liegen :math:`A` und :math:`B` auf derselben Seite von :math:`CD`, so gilt dies auch von :math:`A` und :math:`B_1`, und umgekehrt, folglich liegen :math:`B` und :math:`B_1` nicht auf verschiedenen Seiten von :math:`CD`. Da nun :math:`BCD` und :math:`BDC`, :math:`BCD` und :math:`B_1DC`, folglich :math:`BDC` und :math:`B_1DC` congruent sind, so ist :math:`B_1` mit :math:`B` identisch.
+
+.. figure:: 0159.g1.png
+   :class: archival-plate
+   :alt: Fig. 52
+
+   Fig. 52.
+
+**3.** Liegen die eigentlichen Punkte :math:`ABC` beliebig und die eigentlichen Punkte :math:`A'B'C'` derart, dass die Strecken :math:`AB, AC, BC` resp. den Strecken :math:`A'B', A'C', B'C'` congruent sind, so sind die Figuren :math:`ABC` und :math:`A'B'C'` congruent.
+
+Beweis: In einer durch :math:`ABC` gelegten Ebene kann ich den Punkt :math:`D` so wählen, dass :math:`ABD` und :math:`A'B'C'` congruent werden. Es sind dann :math:`AC` und :math:`AD`, :math:`BC` und :math:`BD` congruent, folglich nach dem vorigen Satze :math:`ABC` und :math:`ABD`.
+
+**4.** Wenn in einer eigentlichen Ebene :math:`E` zwei congruente Figuren derart liegen, dass zwei eigentliche Punkte :math:`PP'` einander in beiderlei Sinn entsprechen, und dass sich zwei auf verschiedenen Seiten der Geraden :math:`PP'` gelegene homologe eigentliche Punkte :math:`QQ'` vorfinden, so ist die Mitte :math:`S` der Strecke :math:`PP'` und jeder in der Ebene :math:`E` durch :math:`S` gezogene Strahl sich selbst zugeordnet, und je zwei homologe eigentliche Punkte liegen auf verschiedenen Seiten von :math:`S`.
+
+Beweis. Zunächst entspricht der Strahl :math:`PP'` sich selbst, auf ihm liegen zwei invers congruente Punktreihen mit dem Doppelpunkte :math:`S`, die Strecken :math:`SP` und :math:`SP'` sind congruent. Auf irgend einem andern Strahle des Büschels :math:`S` in der Ebene :math:`E` mache man von :math:`S` aus die Strecken :math:`SR` und :math:`SR'` mit :math:`SP` und :math:`SP'` congruent, indem man etwa :math:`R` mit :math:`Q`, also :math:`R'` mit :math:`Q'` auf einerlei Seite von :math:`PP'` annimmt, und nenne :math:`R_1` den homologen Punkt zu :math:`R`. Nach Satz 1. sind :math:`P'SR` und :math:`R'SP` congruent, folglich sind es auch :math:`P'SR` und :math:`PSR'`, :math:`PSR_1` und :math:`PSR'`, überdies liegen :math:`Q'` und :math:`R_1`, also auch :math:`R'` und
+
+.. figure:: 0159.g2.png
+   :class: archival-plate
+   :alt: Fig. 53
+
+   Fig. 53.

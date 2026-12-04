@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Role:** Institutional library bookplate (Carnegie Institute of Technology Library, grant by The Buhl Foundation, Pittsburgh; 1912 seal); skipped in book assembly.
+- **Print condition:** Crisp high-contrast black-and-white scan with double-ruled border and faint horizontal edge line below the bookplate.
+- **Figures:** None (library ex-libris plate only).

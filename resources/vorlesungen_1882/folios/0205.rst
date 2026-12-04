@@ -1,0 +1,53 @@
+der jetzigen Definition der ganzzahligen Indices wird der :math:`(n - 1)^{\text{te}}`
+Punkt des Netzes vom :math:`(n + 1)^{\text{ten}}` durch den :math:`n^{\text{ten}}` und den Nullpunkt
+harmonisch getrennt, die Definition fällt also mit der früheren zusammen.
+Werden nun in einer Geraden die Punkte :math:`AB_1` durch
+:math:`B_0 P` getrennt, ist also das Doppelverhältniss der Punkte :math:`AB_1 B_0 P`
+negativ, folglich das der Punkte :math:`AB_0 B_1 P` grösser als Eins, ist
+ferner :math:`n` die grösste positive ganze Zahl, welche den Index von :math:`P`
+im Netze :math:`AB_0 B_1` nicht übersteigt, :math:`B_n` der :math:`n^{\text{te}}` und :math:`B_{n+1}` der :math:`(n + 1)^{\text{te}}`
+Punkt des Netzes :math:`AB_0 B_1`, so fällt entweder :math:`B_n` mit :math:`P` zusammen
+oder (der Index von :math:`P` fällt zwischen :math:`n` und :math:`n + 1` und) es werden
+:math:`B_n B_{n+1}` durch :math:`AP` getrennt. Damit ist jenes graphische Theorem
+des § 15 (Seite 120) erwiesen, welches auf dem damaligen Standpunkte
+nicht aus graphischen Sätzen deducirt werden konnte, und
+es schliessen sich daran ohne Weiteres alle übrigen graphischen
+Sätze an, welche wir in den §§ 15—18 abgeleitet haben. — Die
+Paare :math:`pq` und :math:`rs` sind für :math:`a` äquivalent unter der Bedingung
+
+.. math::
+
+   \frac{1}{\lambda} + \frac{1}{\mu} = \frac{1}{\varkappa} + \frac{1}{\nu}, \qquad \text{oder } \frac{1}{\varkappa} - \frac{1}{\lambda} = \frac{1}{\mu} - \frac{1}{\nu}
+
+Um alle Sätze des § 21 auf irrationale Indices ausdehnen zu
+können, bemerken wir, dass
+
+.. math::
+
+   \overset{apq}{\operatorname{ind}}\, r = \overset{rqp}{\operatorname{ind}}\, a = \frac{(\varkappa - \mu)\lambda}{(\varkappa - \lambda)\mu} = \frac{\frac{1}{\varkappa} - \frac{1}{\mu}}{\frac{1}{\varkappa} - \frac{1}{\lambda}},
+
+und definiren für beliebige Lage der fünf Punkte
+
+.. math::
+
+   \overset{a}{\operatorname{ind}} \binom{rs}{pq} = \frac{\frac{1}{\mu} - \frac{1}{\nu}}{\frac{1}{\varkappa} - \frac{1}{\lambda}},
+
+so dass
+
+.. math::
+
+   \overset{a}{\operatorname{ind}} \binom{pr}{pq} = \overset{apq}{\operatorname{ind}}\, r
+
+und mithin, wenn für :math:`a` die Paare :math:`pq` und :math:`rt` äquivalent sind:
+
+.. math::
+
+   \overset{a}{\operatorname{ind}} \binom{rs}{pq} = \overset{a}{\operatorname{ind}} \binom{rs}{rt} = \overset{art}{\operatorname{ind}}\, s,
+
+eine Erklärung, welche man für die in § 21 betrachteten Punktreihen
+leicht mit der dort gegebenen in Uebereinstimmung bringt.
+Die in § 21 gegebenen Sätze werden jetzt auch für nicht durchweg
+rationale Indices als gültig erkannt, zunächst in der Punktreihe,
+in Folge dessen aber auch im Strahlen- und Ebenenbüschel.
+Dadurch kommen schliesslich auch in § 22 die Beschränkungen in
+Wegfall, wonach die Coordinatenverhältnisse rationale Zahlen sein

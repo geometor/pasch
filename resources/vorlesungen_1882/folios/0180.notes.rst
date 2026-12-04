@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 170 (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Continues sentence from p. 169 (folio 0179); final italic line continues into display equation on p. 171 (folio 0181).
+- **Typography & orthography:** Preserves 1882 orthography (``ausserdem``, ``existiren``, ``Verhältniss``, ``gerathen``, ``That``). Extends integer indices to arbitrary finite rational indices.
+- **Figures:** None.

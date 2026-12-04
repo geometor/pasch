@@ -1,0 +1,45 @@
+welche die Existenz von Indices der Elemente :math:`p` und :math:`r` im Netze voraussetzt, folgt:
+
+.. math::
+
+   \overset{abc}{\operatorname{ind}} p - \overset{abc}{\operatorname{ind}} r = \overset{a}{\operatorname{ind}} \binom{rp}{bc}
+
+Wird diese Voraussetzung noch auf ein Element :math:`q` ausgedehnt, so hat man:
+
+.. math::
+
+   \overset{abc}{\operatorname{ind}} q - \overset{abc}{\operatorname{ind}} r = \overset{a}{\operatorname{ind}} \binom{rq}{bc}
+
+und daraus, falls :math:`pqr` von einander verschieden sind:
+
+.. math::
+
+   \frac{\overset{abc}{\operatorname{ind}} p - \overset{abc}{\operatorname{ind}} r}{\overset{abc}{\operatorname{ind}} q - \overset{abc}{\operatorname{ind}} r} = \overset{a}{\operatorname{ind}} \binom{rp}{rq} = \overset{arq}{\operatorname{ind}} p = \overset{pqr}{\operatorname{ind}} a = \overset{p}{\operatorname{ind}} \binom{qa}{qr}
+
+Tritt endlich ein von :math:`p` verschiedenes Element :math:`s` hinzu, welches im Netze :math:`abc` einen Index besitzt, so hat man noch:
+
+.. math::
+
+   \frac{\overset{abc}{\operatorname{ind}} q - \overset{abc}{\operatorname{ind}} s}{\overset{abc}{\operatorname{ind}} p - \overset{abc}{\operatorname{ind}} s} = \overset{a}{\operatorname{ind}} \binom{sq}{sp} = \overset{asp}{\operatorname{ind}} q = \overset{pqa}{\operatorname{ind}} s = \overset{p}{\operatorname{ind}} \binom{qs}{qa}
+
+und gelangt also, da das Product
+
+.. math::
+
+   \overset{p}{\operatorname{ind}} \binom{qs}{qa} \cdot \overset{p}{\operatorname{ind}} \binom{qa}{qr} = \overset{p}{\operatorname{ind}} \binom{qs}{qr}
+
+sich als Index von :math:`s` im Netze :math:`pqr` erweist, zu der wichtigen Formel:
+
+.. math::
+
+   \overset{pqr}{\operatorname{ind}} s = \frac{\overset{abc}{\operatorname{ind}} p - \overset{abc}{\operatorname{ind}} r}{\overset{abc}{\operatorname{ind}} q - \overset{abc}{\operatorname{ind}} r} \frac{\overset{abc}{\operatorname{ind}} q - \overset{abc}{\operatorname{ind}} s}{\overset{abc}{\operatorname{ind}} p - \overset{abc}{\operatorname{ind}} s}.
+
+Wir können auch schreiben:
+
+.. math::
+
+   \overset{pqr}{\operatorname{ind}} s = \overset{a}{\operatorname{ind}} \binom{rp}{rq} \overset{a}{\operatorname{ind}} \binom{sq}{sp} = \frac{\overset{a}{\operatorname{ind}} \binom{pr}{rq}}{\overset{a}{\operatorname{ind}} \binom{ps}{sq}}.
+
+In der Euklidischen Geometrie wird, wenn :math:`pqrs` eigentliche Punkte sind und :math:`a` in den absoluten Punkt ihrer Geraden gelegt wird, im Anschluss an die auf Seite 165 gemachte Bemerkung, der Zähler des vorstehenden Bruches, also das Verhältniss der Strecken :math:`pr` und :math:`rq`, das Theilungsverhältniss der Strecke :math:`pq` im Punkte :math:`r` und der Nenner entsprechend das Theilungsverhältniss der Strecke :math:`pq` im Punkte :math:`s` genannt. Die Zahl, welche wir als den Index von :math:`s` im Netze :math:`pqr` eingeführt haben, erscheint hier als Verhältniss zweier Verhältnisse. Daher kommt es, dass ihr der Name Doppelverhältniss beigelegt worden ist.
+
+Ist :math:`d` irgend ein Element, welches in dem beliebigen Netze

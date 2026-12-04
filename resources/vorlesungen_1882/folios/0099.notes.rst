@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 89, running header ``§ 11. Harmonische Gebilde``.
+- **Section:** ``sec_11`` (§ 11. Harmonische Gebilde), continuing sentence from p. 88 (folio 0098) and breaking mid-sentence to p. 90 (folio 0100).
+- **Typography & Scan Notes:**
+  - Paragraph 2 (line 8 of scan) prints a typographical dittography ``perspectiv liegt und und zugleich`` (emended to ``perspectiv liegt und zugleich``).
+  - Faint umlaut dots on ``Strahlenbüschel``, ``fällt``, ``Möglichkeit``, ``Büschels``, ``Ebenenbüschel`` and faint periods after ``perspectiv``, ``gelegt``, ``u. s. w.``, ``werden`` restored. Preserves 1882 ``andern``, ``ergiebt``, ``Axe``.
+- **Figures:** None.

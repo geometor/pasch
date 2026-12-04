@@ -1,0 +1,16 @@
+:math:`AF` und endlich der Schenkel :math:`AE`; ebenso liegt der Schenkel :math:`AE'` zwischen den Schenkeln :math:`Aa` und :math:`AD'`. „Die Summe der Winkel des Dreiecks ist kleiner als ein gestreckter.“
+
+In der Riemann'schen Geometrie liegen auf der Geraden :math:`BC` die Punkte :math:`ad` und :math:`Bf` getrennt, folglich der Schenkel :math:`AF` nicht zwischen den Schenkeln :math:`Aa` und :math:`AD`, sondern zwischen den Schenkeln :math:`AD` und :math:`Aa'`, ebenso der Schenkel :math:`AE`; zugleich wird der Schenkel :math:`AE'` zwischen die Schenkel :math:`Aa'` und :math:`AD'` fallen. „Die Summe der Winkel des Dreiecks ist grösser als ein gestreckter\ [#f0174_1]_.“
+
+§ 21. Doppelverhältnisse.
+-------------------------
+
+Unter den Begriffen, welche zur Beschreibung der Erscheinungen dienen, bilden die mathematischen Begriffe eine selbstständige Gruppe. Sie lassen sich mit einander durch eine Reihe von Beziehungen verknüpfen, ohne dass man andere Begriffe hinzuzunehmen braucht.
+
+In derselben Weise lässt sich innerhalb der Mathematik die Gruppe derjenigen Begriffe loslösen, mit welchen sich die Zahlenlehre (Arithmetik, Algebra, Analysis) befasst. Die Geometrie nimmt andere, ihr eigenthümliche Begriffe hinzu; diese machen jedoch keine selbstständige Gruppe aus, indem sie nicht unter sich allein, sondern unter Zuziehung der Zahlenbegriffe, in Verbindung gesetzt werden, wodurch die Anwendung der Zahlenlehre auf die Geometrie bedingt wird.
+
+Die Zahl wird in der Geometrie am häufigsten bei der Messung gebraucht. Alle Messungen sind auf den einfachsten Fall zurückzuführen, wo man eine Figur, z. B. eine gerade Strecke, aus mehreren congruenten zusammensetzt und die letzteren zählt. Die Aneinanderreihung von congruenten Strecken auf einer Geraden ist eine Construction, durch welche man, auf Grundsatz IV in § 13 gestützt, Zahlen für die Punkte der Geraden einführen kann. Aber die in § 15 eingeführten Begriffe des Netzes und der äquivalenten Paare bieten uns ein anderes Mittel zur Einführung von Zahlen zunächst für die Elemente einförmiger Gebilde dar, indem eine gewisse projective Construction wiederholt ausgeführt und die Anzahl der Constructionen gezählt wird.
+
+Es seien :math:`ua_0a_1` beliebige Elemente eines einförmigen Gebildes. Macht man die Paare :math:`a_0a_1, a_1a_2, a_2a_3, \ldots` für das Grenzelement :math:`u` äquivalent, so entsteht ein Netz. Diesen Begriff wollen wir zu-
+
+.. [#f0174_1] S. noch § 23 Schluss.

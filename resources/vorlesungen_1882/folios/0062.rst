@@ -1,0 +1,58 @@
+**1.** Durch zwei Punkte kann man stets eine Gerade legen.
+
+Denn legt man die Ebenen :math:`P` und :math:`Q` durch die Punkte
+:math:`A` und :math:`B`, so sind :math:`A` und :math:`B` Punkte des
+Ebenenbüschels :math:`PQ`, also „Punkte einer Geraden“.
+
+**2.** Jede Gerade ist durch zwei beliebige von ihren Punkten bestimmt.
+
+Sind nämlich :math:`A` und :math:`B` Punkte der Geraden :math:`g`, d. i.
+Punkte des Ebenenbüschels :math:`g`, so ist dieses Büschel durch die
+Punkte :math:`A` und :math:`B` bestimmt.
+
+**3.** Durch zwei beliebige und einen eigentlichen Punkt kann man stets
+eine Ebene legen.
+
+**4.** Jede Ebene ist durch drei beliebige von ihren Punkten, welche
+nicht in gerader Linie liegen, bestimmt.
+
+M. a. W.: Wenn drei Punkte in zwei Ebenen liegen, so liegen sie in einer
+Geraden.
+
+**5.** Eine Gerade, welche mit einer Ebene zwei Punkte gemein hat, liegt
+ganz in ihr.
+
+M. a. W.: Eine Ebene, welche zwei Punkte eines Büschels enthält, geht
+durch alle Punkte des Büschels.
+
+**6.** Durch eine eigentliche Gerade und einen beliebigen Punkt, sowie
+durch eine beliebige Gerade und einen eigentlichen Punkt kann man
+allemal eine Ebene legen.
+
+**7.** Jede Ebene ist bestimmt, wenn man von ihr eine Gerade und einen
+Punkt ausserhalb der Geraden kennt.
+
+**8.** Durch eine beliebige und eine eigentliche Gerade, welche einen
+Punkt gemein haben, kann man immer eine Ebene legen.
+
+**9.** Jede Ebene ist durch zwei beliebige von ihren Geraden bestimmt.
+
+**10.** Jede Gerade, welche einen eigentlichen Punkt enthält, ist eine
+eigentliche Gerade.
+
+**11.** Zwei Geraden in einer Ebene haben stets einen Punkt gemein.
+
+**Beweis:** In der Ebene :math:`P` seien die Geraden :math:`e` und
+:math:`f` gelegen; durch irgend einen eigentlichen Punkt :math:`M`
+ausserhalb der Ebene :math:`P` lege ich die Ebenen :math:`eM` und
+:math:`fM`. Da die Ebenen :math:`eM` und :math:`fM` sich in einer
+eigentlichen Geraden schneiden, so haben die Ebenen :math:`eM`,
+:math:`fM` und :math:`P` einen Punkt :math:`N` gemein. Der Punkt
+:math:`N` liegt in der Geraden :math:`e` (nämlich in den Ebenen
+:math:`eM` und :math:`P`) und in der Geraden :math:`f` (nämlich in den
+Ebenen :math:`fM` und :math:`P`).
+
+**12.** Eine Gerade und eine Ebene haben stets einen Punkt gemein.
+
+**Beweis:** Ist die Gerade :math:`h` und die Ebene :math:`P` gegeben
+(:math:`h` nicht

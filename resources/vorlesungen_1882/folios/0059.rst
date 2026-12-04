@@ -1,0 +1,49 @@
+der Ebene :math:`P` mit den Geraden :math:`M\alpha`, :math:`M\beta`,
+:math:`M\gamma` aufsuche. Da nämlich :math:`K` und :math:`M` auf
+derselben Seite der Ebene :math:`P` liegen, aber :math:`K` und
+:math:`\alpha` auf verschiedenen Seiten, so finden sich weder :math:`M`
+und :math:`\alpha` noch :math:`M` und :math:`\beta` auf derselben Seite
+vor. Folglich wird die Ebene :math:`P` nicht bloss von der Geraden
+:math:`M\alpha` im eigentlichen Punkte :math:`a'`, sondern auch von der
+Geraden :math:`M\beta` in einem eigentlichen Punkte :math:`b'` getroffen,
+und zwar liegt :math:`a'` in der Geraden :math:`aL` zwischen :math:`a`
+und :math:`L`, :math:`b'` in der Geraden :math:`bL` (nämlich :math:`bLb'`
+in den Ebenen :math:`P` und :math:`\beta KM`) zwischen :math:`b` und
+:math:`L` (da in der Ebene :math:`bKL` die Gerade :math:`M\beta` zwischen
+:math:`K` und :math:`L`, aber nicht zwischen :math:`K` und :math:`b`
+hindurchgeht). Endlich wird die Ebene :math:`P` von der Geraden
+:math:`M\gamma` in einem Punkte :math:`c'` getroffen, welcher zur Geraden
+:math:`cL` gehört (nämlich :math:`cLc'` zu den Ebenen :math:`P` und
+:math:`\gamma KM`). Sowohl :math:`Ab'c'` als :math:`Bc'a'` und
+:math:`Ca'b'` liegen demnach in geraden Linien, und die Strahlen
+:math:`aa'`, :math:`bb'`, :math:`cc'` laufen im Punkte :math:`L`
+zusammen. Die in der Ebene :math:`P` jetzt zu Stande gebrachte Figur
+enthält die Punkte :math:`A`, :math:`B`, :math:`C` als Durchschnittspunkte
+der Geraden :math:`bc`, :math:`ca`, :math:`ab` mit resp. :math:`b'c'`,
+:math:`c'a'`, :math:`a'b'` und liefert mit Zuziehung der Punkte :math:`K`
+und :math:`M` die in der Ebene :math:`Q` angenommenen Punkte
+:math:`\alpha`, :math:`\beta`, :math:`\gamma` als Durchschnittspunkte der
+Strahlen :math:`Ka`, :math:`Kb`, :math:`Kc` mit resp. :math:`Ma'`,
+:math:`Mb'`, :math:`Mc'`.
+
+.. figure:: 0059.g1.png
+   :class: archival-plate
+   :alt: Fig. 15. Raumkonstruktion vom Zentrum M aus zu den Ebenen P und Q, den Dreiecken a'b'c' und alpha beta gamma sowie den Punkten A, B, C
+
+   Fig. 15.
+
+Der eigentliche Punkt :math:`F` wird ausserhalb der Ebene :math:`P`
+vorausgesetzt. In der Verlängerung der Strecke :math:`a'F` über :math:`F`
+hinaus nehme ich den eigentlichen Punkt :math:`N` (Fig. 16); dann ist in
+der Ebene :math:`a'LN` die Gerade :math:`aF` gelegen und begegnet der
+Geraden :math:`LN` in einem eigentlichen Punkte :math:`O` zwischen
+:math:`L` und :math:`N`; die Strahlen :math:`Oa` und :math:`Na'`
+schneiden sich im eigentlichen Punkte :math:`F`. In der Ebene
+:math:`b'LN` befindet sich der Strahl :math:`Ob` und trifft den Strahl
+:math:`Nb'` in einem eigentlichen Punkte :math:`G` zwischen :math:`b'`
+und :math:`N`. Die in der Ebene :math:`c'LN` verlaufenden Strahlen
+:math:`Oc` und :math:`Nc'` endlich liefern einen Durchschnittspunkt
+:math:`H`. Die Punkte :math:`F`, :math:`G`, :math:`H` lassen sich durch
+die Geraden :math:`GH`, :math:`HF`, :math:`FG` verbinden. Da die Ebenen
+:math:`Obc` und :math:`Nb'c'` die Punkte :math:`AGH`, also auch die
+Gerade :math:`GH` gemein haben, so

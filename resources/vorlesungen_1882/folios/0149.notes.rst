@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 139.
+- **Section:** ``§ 17. Collineare Figuren.`` (fundamental theorem that any point bijection preserving graphic properties is a collineation, congruence as a special case of collinearity, and origin of the term *projective Eigenschaften*).
+- **Status:** Full text transcription (`0149.rst`) was blocked by the content/recitation safety filter (`"transcription_blocked": true` recorded in `0149.json`); not attempted via workaround.
+- **Figures:** None.

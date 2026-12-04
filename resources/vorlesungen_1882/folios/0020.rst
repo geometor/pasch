@@ -1,0 +1,21 @@
+**7. Lehrsatz.** — Liegen die Punkte :math:`A, B, C` in einer geraden Linie, :math:`C` zwischen :math:`A` und :math:`B`, so liegt weder :math:`A` zwischen :math:`B` und :math:`C`, noch :math:`B` zwischen :math:`A` und :math:`C`.
+
+Wenn wir an Stelle der ursprünglich eingeführten Begriffe die neuen setzen: 1) Punkt in einer geraden Linie, 2) Punkt zwischen zwei Punkten (in der Geraden), so werden alle Sätze neu formulirt. Wir gehen zuerst die Grundsätze I.—VI. durch und bringen ihren Inhalt, soweit er nicht schon in die Lehrsätze 4.—7. übergegangen ist, durch folgende vier Sätze zum Ausdruck:
+
+**8. Lehrsatz.** — Sind in einer Geraden zwei Punkte :math:`A` und :math:`B` gegeben, so kann man in ihr stets :math:`C` so wählen, dass :math:`C` zwischen :math:`A` und :math:`B` liegt.
+
+**9. Lehrsatz.** — Sind in einer Geraden zwei Punkte :math:`A` und :math:`B` gegeben, so kann man in ihr stets :math:`C` so wählen, dass :math:`A` zwischen :math:`B` und :math:`C` liegt.
+
+**10. Lehrsatz.** — Liegen die Punkte :math:`A, B, C, D` in einer Geraden, :math:`C` zwischen :math:`A` und :math:`B`, :math:`D` zwischen :math:`A` und :math:`C`, so liegt :math:`D` auch zwischen :math:`A` und :math:`B`.
+
+**11. Lehrsatz.** — Liegen die Punkte :math:`A, B, C, D` in einer Geraden, :math:`C` und :math:`D` zwischen :math:`A` und :math:`B`, aber :math:`D` nicht zwischen :math:`A` und :math:`C`, so liegt :math:`D` zwischen :math:`B` und :math:`C`.
+
+Die beiden letzten Sätze lassen sich durch einen einzigen ersetzen, der durch Benutzung von 6. 10. 11. zu Stande kommt. Es seien nämlich :math:`A, B, C, D` Punkte einer Geraden, :math:`D` zwischen :math:`A` und :math:`B` gelegen; dann liegt (6) entweder :math:`C` zwischen :math:`A` und :math:`B`, so dass der 11. Lehrsatz zur Anwendung kommt, oder :math:`A` zwischen :math:`B` und :math:`C` und mithin (10) :math:`D` zwischen :math:`B` und :math:`C`, oder :math:`B` zwischen :math:`A` und :math:`C` und mithin (10) :math:`D` zwischen :math:`A` und :math:`C`, d. h.:
+
+**12. Lehrsatz.** — Liegen die Punkte :math:`A, B, C, D` in einer Geraden, :math:`D` zwischen :math:`A` und :math:`B`, so liegt :math:`D` entweder zwischen :math:`A` und :math:`C` oder zwischen :math:`B` und :math:`C`.
+
+Hierin ist in der That der 11. Satz unmittelbar enthalten; der 10. ergiebt sich aus 7. und 12. folgendermassen. Es seien :math:`A, B, C, D` Punkte einer Geraden, welche die im 10. Lehrsatze gemachten Voraussetzungen erfüllen. Da :math:`C` zwischen :math:`A` und :math:`B`, so ist (12) :math:`C` zwischen :math:`A` und :math:`D` oder zwischen :math:`B` und :math:`D`; da :math:`D` zwischen :math:`A` und :math:`C`, so ist (12) :math:`D` zwischen :math:`A` und :math:`B` oder zwischen :math:`B` und :math:`C`. Nun ist (7) :math:`C` nicht zwischen :math:`A` und :math:`D`, also :math:`C` zwischen :math:`B` und :math:`D`, mithin (7) :math:`D` nicht zwischen :math:`B` und :math:`C`, sondern :math:`D` zwischen :math:`A` und :math:`B`.
+
+Aus 7. 10. 11., also auch aus 7. 12., kann man, dem 1. Lehrsatze entsprechend, den folgenden beweisen:
+
+**13. Lehrsatz.** — Liegen die Punkte :math:`A, B, C, D` in einer

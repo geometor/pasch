@@ -1,0 +1,21 @@
+:math:`R_1` auf einerlei Seite von :math:`PP'`. Hiernach fällt :math:`R_1` mit :math:`R'` zusammen, :math:`R` und :math:`R'` sind homolog.
+
+**5.** Wenn in einer eigentlichen Ebene :math:`E` zwei congruente Figuren derart liegen, dass zwei eigentliche Punkte :math:`PP'` einander in beiderlei Sinn entsprechen, und dass sich zwei auf derselben Seite der Geraden :math:`PP'` gelegene zugeordnete eigentliche Punkte :math:`QQ'` vorfinden, so sind alle Punkte der Geraden :math:`f`, welche in der Ebene :math:`E` auf der Geraden :math:`PP'` im Mittelpunkte :math:`S` der Strecke :math:`PP'` senkrecht steht, sich selbst homolog.
+
+Beweis: Da der Strahl :math:`PP'` und der Punkt :math:`S` sich selbst entsprechen, so fällt auch der Strahl :math:`f` mit dem homologen zusammen. Auf :math:`f` nehme ich den eigentlichen Punkt :math:`R`, mit :math:`Q` und :math:`Q'` auf einerlei Seite von :math:`PP'`, und nenne :math:`R'` den homologen Punkt; da :math:`R'` mit :math:`Q'`, also :math:`R` mit :math:`R'` auf einer Seite von :math:`PP'` liegen muss, so fällt :math:`R'` mit :math:`R` zusammen.
+
+.. figure:: 0160.g1.png
+   :class: archival-plate
+   :alt: Fig. 54
+
+   Fig. 54.
+
+**6.** Werden durch einen eigentlichen Punkt :math:`S` zwei Strahlen :math:`b` und :math:`c`, nicht senkrecht zu einander, gezogen, so liegt im Büschel :math:`bc` ein und nur ein von :math:`c` verschiedener Strahl :math:`c'`, welcher congruente Figuren :math:`bc` und :math:`bc'` ergiebt.
+
+Beweis: Ich nehme auf :math:`c` den eigentlichen Punkt :math:`Q` beliebig (von :math:`S` verschieden). Sollen bei einer Congruenz in der Ebene :math:`bc` die Elemente :math:`b` und :math:`S` sich selbst entsprechen, aber nicht :math:`c`, so müssen auf :math:`b` entweder alle Punkte sich selbst zugeordnet oder eine inverse Congruenz mit dem Doppelpunkte :math:`S` angenommen werden. Ist im ersteren Falle :math:`Q_1` der homologe Punkt zu :math:`Q`, so geht die Gerade :math:`QQ_1` durch den absoluten Pol der :math:`b` in der Ebene :math:`bc`, d. h. sie steht auf :math:`b` senkrecht und ist also von :math:`c` verschieden, :math:`Q_1` nicht in :math:`c` gelegen; die hiernach von :math:`c` verschiedene Verbindungslinie :math:`c'` der Punkte :math:`S` und :math:`Q_1` ist mit :math:`c` homolog. Im zweiten Falle seien :math:`Q` und :math:`Q_2` zugeordnete Punkte; aus Satz 4. wird man folgern, dass sie auf einerlei Seite von :math:`b` liegen müssen, also :math:`Q_1` und :math:`Q_2` auf verschiedenen Seiten. Macht man auf :math:`b` die Strecken :math:`SP` und :math:`SP'` congruent, so sind :math:`SPQ` und :math:`SP'Q_2` congruent, zugleich :math:`SPQ` und :math:`SPQ_1`, folglich :math:`SPQ_1` und :math:`SP'Q_2`, :math:`SPP'Q_1` und
+
+.. figure:: 0160.g2.png
+   :class: archival-plate
+   :alt: Fig. 55
+
+   Fig. 55.

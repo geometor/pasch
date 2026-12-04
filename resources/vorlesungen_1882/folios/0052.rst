@@ -1,0 +1,43 @@
+**13.** Zwei Ebenen haben stets Punkte gemein.
+
+**14.** Drei Ebenen, von denen zwei sich in einer Geraden schneiden,
+haben stets einen Punkt gemein. —
+
+Eine beliebige Gruppe von Punkten, Geraden und Ebenen werde eine Figur
+genannt; dabei werden nicht bloss eigentliche Punkte zugelassen, sondern
+beliebige. Jede Figur kann erweitert werden. Es können entweder andere
+Punkte, Geraden, Ebenen nach Willkür hinzutreten oder aus der Figur
+weitere Punkte als Schnittpunkte ihrer Geraden und Ebenen, weitere
+Geraden und Ebenen durch Verbindung ihrer Punkte und Geraden abgeleitet
+(construirt) werden. Das Gebiet der Construction ist aber allemal ein
+begrenztes, in welchem man ebene Flächen, gerade Strecken und eigentliche
+Punkte theils gegeben vorfindet, theils nach irgend welchen Vorschriften
+mit Benutzung der gegebenen Stücke verzeichnet. Wird nun im Verlaufe der
+Construction ein Punkt :math:`E` als Durchschnittspunkt zweier Geraden
+:math:`l` und :math:`m` definirt, zu denen Strecken jenes Gebietes
+gehören, so braucht ein solcher Durchschnittspunkt innerhalb des Gebietes
+nicht zu existiren, und wenn er sich dort nicht vorfindet, so sind statt
+seiner bei der Fortsetzung der Construction die ihn darstellenden Geraden
+:math:`l` und :math:`m` zu verwenden. Aber man muss beachten, dass die
+Möglichkeit, zwei Punkte durch eine Gerade oder drei Punkte durch eine
+Ebene zu verbinden, nur feststeht, wenn wenigstens einer von ihnen ein
+eigentlicher Punkt ist.
+
+Ob ein Punkt im Verlaufe der Construction als eigentlicher Punkt
+resultirt oder nicht, hängt von der gegebenen Figur ab. Bis jetzt
+verfügen wir nur über ein einziges Mittel, eine solche Frage zu
+entscheiden; dies ist der 10. Lehrsatz des § 2, der im dritten und
+vierten Paragraphen noch andere Fassungen erhalten hat. —
+
+Die Figuren, an denen wir bisher die Ableitung der Lehrsätze verfolgen
+konnten, bestehen aus eigentlichen Punkten, geraden Strecken und ebenen
+Flächen, welche die Punkte, Geraden und Ebenen, um die es sich handelt,
+zur Darstellung bringen. Ist von drei eigentlichen Punkten :math:`A`,
+:math:`B`, :math:`C` die Rede, welche in gerader Linie liegen, so nimmt
+man in die Figur eine Strecke auf, zu welcher :math:`A`, :math:`B`,
+:math:`C` gehören; soll der Punkt :math:`C` zwischen den beiden andern
+liegen, so bringt man ihn sogleich in entsprechender Weise an, u. s. w.
+Während des Beweises wird in der Regel eine Erweiterung der Figur nöthig.
+Wenn nun beispielsweise ursprünglich eine Gerade :math:`g` und zwei
+eigentliche Punkte :math:`D` und :math:`E`, in einer Ebene mit :math:`g`,
+aber auf verschiedenen Seiten von :math:`g`, vorkommen

@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 82.
+- **Section:** ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Print condition:** Crisp scan; faded periods after ``Fig``, ``32``, and running-header ``10`` / ``Figuren`` restored; stray ink speck in margin beside ``gebene``; faint umlauts on ``fünf``, ``Hülfslinien`` restored.
+- **Orthography preserved:** ``construiren``, ``Construction``, ``Hülfslinien``, ``gemäss``, ``Thatsächlich``, ``Hülfsmitteln``.
+- **Figures:** ``0092.g1.png`` (Fig. 32, ``bbox`` ``[215, 332, 868, 1563]``), showing complete quadrangles :math:`abcd` and :math:`a'b'c'd'` determining the six collinear points :math:`f_1, f, h_1, g, g_1, h` (quadrangular involution / sixth-point construction).

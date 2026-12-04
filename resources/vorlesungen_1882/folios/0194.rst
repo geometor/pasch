@@ -1,0 +1,46 @@
+nach :math:`a`, man nimmt :math:`x_2 = 0, x_3 = 0, x_4 = 0` und für :math:`x_1` irgend eine
+endliche, von Null verschiedene Zahl.
+
+Die Zahlen :math:`x_1 x_2 x_3 x_4` bestimmen den Punkt :math:`p` als Durchschnittspunkt
+der Ebenen :math:`abp_{12}`, :math:`acp_{13}` u. s. w. und heissen Coordinaten
+von :math:`p` im Netze :math:`abcde`; man kann statt ihrer auch :math:`\varrho x_1`, :math:`\varrho x_2`,
+:math:`\varrho x_3`, :math:`\varrho x_4` nehmen, wenn :math:`\varrho` weder :math:`0` noch :math:`\infty` ist. Diese Coordinaten
+sind wieder als homogene zu bezeichnen; sie können nicht gleichzeitig
+Null werden, ihre Verhältnisse sind rationale Zahlen, andere
+Beschränkungen bestehen nicht. Für alle Punkte des Netzes :math:`bcde_1`
+ist :math:`x_1 = 0`, für alle Punkte des Netzes :math:`cde_{12}` ist :math:`x_1 = x_2 = 0`, u. s. w.
+Die Punkte :math:`a, b, c, d, e` haben der Reihe nach die Repräsentanten
+:math:`(1, 0, 0, 0)`, :math:`(0, 1, 0, 0)`, :math:`(0, 0, 1, 0)`, :math:`(0, 0, 0, 1)`, :math:`(1, 1, 1, 1)` und
+heissen der erste, zweite, dritte, vierte Fundamentalpunkt,
+beziehungsweise der Einheitspunkt. Die vier Fundamentalpunkte
+(in fester Reihenfolge) bestimmen mit dem Einheitspunkte das
+Coordinatensystem.
+
+Analog werden nach dem Gesetze von der Reciprocität zwischen
+Punkt und Ebene, wenn von den fünf festen Ebenen :math:`ABCDE`
+keine vier in einem Bündel liegen, die Ebenen des Netzes
+:math:`ABCDE` und ihre Coordinaten definirt; :math:`ABCD` werden die Fundamentalebenen,
+:math:`E` die Einheitsebene des Coordinatensystemes.
+Ist :math:`P` eine Ebene des Netzes :math:`ABCDE` mit den Coordinaten
+:math:`u_1 u_2 u_3 u_4`, so hat man im Allgemeinen:
+
+.. math::
+
+   \frac{u_1}{u_2} &= (CDA, CDB, CDE, CDP), \\
+   \frac{u_1}{u_3} &= (BDA, BDC, BDE, BDP), \quad \text{u. s. w.}
+
+Man pflegt Punkt- und Ebenencoordinaten gleichzeitig einzuführen,
+indem man vier feste Punkte :math:`a, b, c, d`, welche durch vier
+Ebenen :math:`A, B, C, D` (nämlich :math:`bcd, cda, dab, abc`) verbunden werden,
+und ausserhalb dieser Ebenen einen Punkt :math:`e` nebst seiner Polarebene
+:math:`E` für :math:`abcd` (§ 11 Schluss) annimmt, so dass :math:`abcde\, ABCDE`
+und :math:`ABCDE\, abcde` polarreciprok werden. Der Punkt :math:`e_1`, in welchem
+die Gerade :math:`ae` der Ebene :math:`A` begegnet, ist dann der Pol der
+Geraden :math:`AE` für :math:`bcd`. Es sei :math:`p(x_1, x_2, x_3, x_4)` ein Punkt im Netze
+:math:`abcde`, :math:`P(u_1, u_2, u_3, u_4)` eine Ebene im Netze :math:`ABCDE`; von den
+Ebenen :math:`A, B, C, D` werde :math:`P` in den Geraden :math:`g_1, g_2, g_3, g_4`, von
+den Strahlen :math:`ap, bp, cp, dp` in den Punkten :math:`p_1, p_2, p_3, p_4` getroffen.
+Im Netze :math:`bcde_1` hat die Gerade :math:`g_1` die Coordinaten :math:`u_2 u_3 u_4`,
+die Projection :math:`p'` des Punktes :math:`p` aus :math:`a` auf :math:`A` die Coordinaten
+:math:`x_2 x_3 x_4`. Bezeichnet man den Punkt :math:`g_1 g_2` d. i. :math:`ABP` (also den
+Durchschnittspunkt der Geraden :math:`cd` mit der Ebene :math:`P`) mit :math:`\gamma_{12}` u. s. w.,

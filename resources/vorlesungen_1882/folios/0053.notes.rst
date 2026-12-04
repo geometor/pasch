@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 43.
+- **Section:** ``sec_06`` (§ 6. Ausgedehntere Anwendung des Wortes „Punkt“); Pasch's celebrated methodological statement on the role of diagrams (*Figuren*) versus deductive proof (*„der Lehrsatz ist eben nur dann wirklich bewiesen, wenn der Beweis von der Figur vollkommen unabhängig ist“*). Final hyphenated word ``ab-`` continues onto p. 44 / folio ``0054``.
+- **Running header:** ``§ 6. Ausgedehntere Anwendung des Wortes „Punkt“.`` (center; periods faint), ``43`` (right).
+- **Print condition & orthography:** Clean scan with light bitonal erosion on several periods (after ``erläutern``, ``Zweck``) and umlauts (``zurückkehren``, ``Lehrsätze``, ``Rücksicht``, ``Fälle``, ``geführt``, ``erfüllt``, ``überhaupt``, ``Mühe``). Stray specks above ``erleichtert`` (para. 1) and ``auch`` (para. 3). Preserved 1882 forms: ``Construction``, ``Uebersicht``, ``Gedächtniss``, ``bloss``, ``Demgemäss``, ``in Bezug auf``, ``nothwendig``, ``irgend einen``, ``Nothwendiges``, ``Constructionen``, ``Schluss``, ``muss``, ``Anfangs``, ``im Geringsten``.
+- **Figures:** None.

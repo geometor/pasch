@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 153 (``§ 19. Congruente Figuren in der eigentlichen Ebene.``).
+- **Continuity:** Continues ``zu-`` / ``geordnet`` from p. 152 (folio 0162); completes Theorem **13.** cleanly at page end.
+- **Typography & textual notes:** Preserves 1882 orthography (``aufeinander``, ``resp.``, ``d. i.``). In Theorem **13.**, line 26 prints capital ``C`` (``oder C zwischen A und B``) where lowercase ``c`` is intended; preserved verbatim.
+- **Figures:** ``0163.g1.png`` — Fig. 59 (orthogonal rays :math:`a, \alpha` and :math:`b, \beta` at :math:`S` with points :math:`A, B, C`); ``0163.g2.png`` — Fig. 60 (right triangle :math:`ABC` with foot :math:`a` and perpendiculars :math:`C\beta, C\gamma`); ``0163.g3.png`` — Fig. 61 (triangle :math:`ABC` with altitude feet :math:`a, b, c` and :math:`\beta`).

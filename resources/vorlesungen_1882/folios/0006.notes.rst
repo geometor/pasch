@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Role:** Blank leaf (front flyleaf preceding title page); skipped in book assembly.
+- **Print condition:** Completely blank white scan.
+- **Figures:** None.

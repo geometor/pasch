@@ -1,0 +1,30 @@
+{
+  "folio": "0089",
+  "printed_page": "79",
+  "section": "sec_10",
+  "sections_present": [
+    "sec_10"
+  ],
+  "running_header": "§ 10. Perspective Figuren.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0089.g1",
+      "file": "0089.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        147,
+        528,
+        818,
+        1018
+      ],
+      "figure_number": 31,
+      "label": "Fig. 31.",
+      "caption": "Fig. 31.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

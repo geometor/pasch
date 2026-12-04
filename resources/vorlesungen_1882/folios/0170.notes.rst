@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 160 (``§ 20. Die absoluten Polarsysteme.``).
+- **Continuity:** Continues sentence from p. 159 (folio 0169); final sentence continues onto p. 161 (folio 0171).
+- **Typography & orthography:** Preserves 1882 orthography (``Axe``, ``projective``, ``perspective``, ``Reciprocität``, ``Polarreciprocität``, ``sämmtlichen``).
+- **Figures:** None.

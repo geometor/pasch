@@ -1,0 +1,10 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 197 (running header ``§ 23. Die stetige Zahlenreihe in der Geometrie.``).
+- **Section:** ``sec_23`` (§ 23. Die stetige Zahlenreihe in der Geometrie).
+- **Textual notes:**
+  - Continues mid-sentence from p. 196; ends mid-sentence at displayed equation continuing on p. 198.
+  - Cross-references to ``§ 16 Seite 131`` (three times) and ``§ 16``.
+  - Contains one printed footnote (``*)``), encoded as folio-scoped RST footnote ``[#f0207_1]_`` citing *Zeitschrift f. Math. u. Phys.*, Jahrg. 27 S. 124.
+  - Preserves 1882 apostrophe spelling ``in's Auge``.
+- **Figures:**
+  - ``0207.g1.png`` — Unnumbered inline diagram (line ``h`` with 7 collinear points ``a, b, c, f, \gamma, \beta, \alpha``), raw crop bbox ``[308, 915, 1299, 1008]``.

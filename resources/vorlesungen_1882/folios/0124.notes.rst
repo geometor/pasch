@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 114, running header ``§ 14. Ausdehnung der Congruenz auf beliebige Elemente``.
+- **Section:** ``sec_14`` (§ 14. Ausdehnung der Congruenz auf beliebige Elemente.), continuing sentence from p. 113 (folio 0123) and opening the numbered properties list (1–2, continued by 3–7 on p. 115 / folio 0125).
+- **Footnotes:** None.
+- **Typography & Scan Notes:** Corrects compositor misprint ``ensprechen`` (missing ``t``, line 29) to ``entsprechen``. Faint/dropped periods restored after ``Congruenz.``, ``genügend.``, ``gehört.``, ``andere.``, and ``gerechnet.``; faint umlaut dots restored on ``beschränkt``, ``Sätze``. Preserves 1882 orthography (``Theile``, ``völlig``, ``ebensolche``).
+- **Figures:** None.

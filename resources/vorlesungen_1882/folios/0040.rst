@@ -1,0 +1,18 @@
+*weder* :math:`fg` *durch* :math:`ek` *getrennt, oder* :math:`ge` *durch* :math:`fk`, *oder* :math:`ef` *durch* :math:`gk`, *und zwar schliesst jede dieser Lagen die beiden andern aus.*
+
+*Liegen die Strahlen* :math:`e`, :math:`f`, :math:`k` *in einem Büschel, so kann man in ihm den Strahl* :math:`g` *so wählen, dass* :math:`ef` *durch* :math:`gk` *getrennt werden.*
+
+*Sind in einem Strahlenbüschel die Strahlen* :math:`ef` *durch eines der Paare* :math:`gk` *und* :math:`hk` *getrennt, durch das andere aber nicht, so sind* :math:`ef` *durch* :math:`gh` *getrennt. In den anderen Fällen werden* :math:`ef` *durch* :math:`gh` *nicht getrennt.*
+
+*Werden in einem Strahlenbüschel die Strahlen* :math:`ef` *durch* :math:`gk` *getrennt, so werden auch* :math:`gk` *durch* :math:`ef` *getrennt.*
+
+§ 4. Vom Ebenenbüschel.
+-----------------------
+
+Wenn die Punkte :math:`A` und :math:`B` ausserhalb der Ebene :math:`P` liegen, so sind zwei Fälle zu unterscheiden: die Ebene :math:`P` schneidet entweder die Gerade :math:`AB` zwischen :math:`A` und :math:`B`, oder nicht. Im ersten Falle sagt man: die Ebene :math:`P` geht zwischen :math:`A` und :math:`B` hindurch, oder: die Punkte :math:`A` und :math:`B` liegen auf verschiedenen Seiten der Ebene :math:`P`; im zweiten Falle sagt man: die Punkte :math:`A` und :math:`B` liegen auf derselben Seite der Ebene :math:`P`. Für drei Punkte :math:`A`, :math:`B`, :math:`C` ausserhalb der Ebene :math:`P` gelten folgende drei Sätze.
+
+*Liegen* :math:`A` *und* :math:`B` *auf derselben,* :math:`A` *und* :math:`C` *auf verschiedenen Seiten der Ebene* :math:`P`, *so liegen* :math:`B` *und* :math:`C` *auf verschiedenen Seiten.* Sind nämlich :math:`A`, :math:`B`, :math:`C` in einer Geraden :math:`g` gelegen, so trifft :math:`P` die Gerade :math:`g` zwischen :math:`A` und :math:`C`, aber nicht zwischen :math:`A` und :math:`B`; folglich geht :math:`P` zwischen :math:`B` und :math:`C` hindurch. Sind dagegen die drei Punkte :math:`A`, :math:`B`, :math:`C` zur Bestimmung einer Ebene :math:`ABC` geeignet, so haben die Ebenen :math:`P` und :math:`ABC` einen in der Geraden :math:`AC` zwischen :math:`A` und :math:`C` gelegenen Punkt gemein, mithin eine Gerade :math:`m`; diese geht zwischen :math:`A` und :math:`C` hindurch, nicht aber zwischen :math:`A` und :math:`B`; folglich geht :math:`m` zwischen :math:`B` und :math:`C` hindurch.
+
+Daraus folgt ohne Weiteres: *Liegen* :math:`A` *und* :math:`B`, *ebenso* :math:`A` *und* :math:`C` *auf derselben Seite der Ebene* :math:`P`, *so liegen auch* :math:`B` *und* :math:`C` *auf derselben Seite.*
+
+*Liegen* :math:`A` *und* :math:`B`, *ebenso* :math:`A` *und* :math:`C` *auf verschiedenen Seiten der Ebene* :math:`P`, *so liegen* :math:`B` *und* :math:`C` *auf derselben Seite.* — Beweis: Wenn :math:`A`, :math:`B`, :math:`C` in einer Geraden :math:`g` liegen, so wird :math:`g` von der Ebene :math:`P` zwischen :math:`A` und :math:`B` getroffen, zugleich auch zwischen :math:`A` und :math:`C`, also nicht zwischen :math:`B` und :math:`C`. Wird dagegen durch :math:`A`, :math:`B`, :math:`C` eine Ebene bestimmt, so haben die Ebenen :math:`P` und :math:`ABC` einen zwischen :math:`A` und :math:`B` gelegenen Punkt der Geraden :math:`AB` und einen zwischen :math:`A` und :math:`C` gelegenen Punkt der Geraden :math:`AC` gemein, folglich eine

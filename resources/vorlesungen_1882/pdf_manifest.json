@@ -1,0 +1,1530 @@
+{
+  "edition": "vorlesungen_1882",
+  "source": "Internet Archive: vorlesungenubern028832mbp (primary, Carnegie Institute of Technology Library) + GDZ SUB Goettingen: PPN577825054 (supplemental pp. 4-5, folios 0014-0015)",
+  "title": "Vorlesungen über neuere Geometrie (Leipzig: B. G. Teubner, 1882)",
+  "total_scans": 217,
+  "total_mb": 68.5,
+  "scans": [
+    {
+      "folio": "0001",
+      "leaf": 1,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$1/full/1600,/0/default.jpg",
+      "bytes": 7165,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0002",
+      "leaf": 2,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$2/full/1600,/0/default.jpg",
+      "bytes": 185069,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0003",
+      "leaf": 3,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$3/full/1600,/0/default.jpg",
+      "bytes": 7165,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0004",
+      "leaf": 4,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$4/full/1600,/0/default.jpg",
+      "bytes": 7165,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0005",
+      "leaf": 5,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$5/full/1600,/0/default.jpg",
+      "bytes": 7165,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0006",
+      "leaf": 6,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$6/full/1600,/0/default.jpg",
+      "bytes": 7165,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0007",
+      "leaf": 7,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$7/full/1600,/0/default.jpg",
+      "bytes": 104673,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0008",
+      "leaf": 8,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$8/full/1600,/0/default.jpg",
+      "bytes": 2099,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0009",
+      "leaf": 9,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$9/full/1600,/0/default.jpg",
+      "bytes": 291084,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0010",
+      "leaf": 10,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$10/full/1600,/0/default.jpg",
+      "bytes": 190899,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0011",
+      "leaf": 11,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$11/full/1600,/0/default.jpg",
+      "bytes": 321288,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0012",
+      "leaf": 12,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$12/full/1600,/0/default.jpg",
+      "bytes": 403178,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0013",
+      "leaf": 13,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$13/full/1600,/0/default.jpg",
+      "bytes": 378453,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0014",
+      "leaf": 7,
+      "witness": "gdz:PPN577825054",
+      "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN577825054:00000008/full/1600,/0/default.jpg",
+      "bytes": 1139425,
+      "note": "Supplemental scan for printed page 4 (leaf pp. 4-5 absent from IA vorlesungenubern028832mbp)"
+    },
+    {
+      "folio": "0015",
+      "leaf": 8,
+      "witness": "gdz:PPN577825054",
+      "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN577825054:00000009/full/1600,/0/default.jpg",
+      "bytes": 1072008,
+      "note": "Supplemental scan for printed page 5 (leaf pp. 4-5 absent from IA vorlesungenubern028832mbp)"
+    },
+    {
+      "folio": "0016",
+      "leaf": 14,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$14/full/1600,/0/default.jpg",
+      "bytes": 357416,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0017",
+      "leaf": 15,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$15/full/1600,/0/default.jpg",
+      "bytes": 360388,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0018",
+      "leaf": 16,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$16/full/1600,/0/default.jpg",
+      "bytes": 364007,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0019",
+      "leaf": 17,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$17/full/1600,/0/default.jpg",
+      "bytes": 347966,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0020",
+      "leaf": 18,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$18/full/1600,/0/default.jpg",
+      "bytes": 353524,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0021",
+      "leaf": 19,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$19/full/1600,/0/default.jpg",
+      "bytes": 346792,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0022",
+      "leaf": 20,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$20/full/1600,/0/default.jpg",
+      "bytes": 353781,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0023",
+      "leaf": 21,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$21/full/1600,/0/default.jpg",
+      "bytes": 345460,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0024",
+      "leaf": 22,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$22/full/1600,/0/default.jpg",
+      "bytes": 362826,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0025",
+      "leaf": 23,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$23/full/1600,/0/default.jpg",
+      "bytes": 375253,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0026",
+      "leaf": 24,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$24/full/1600,/0/default.jpg",
+      "bytes": 384039,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0027",
+      "leaf": 25,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$25/full/1600,/0/default.jpg",
+      "bytes": 403528,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0028",
+      "leaf": 26,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$26/full/1600,/0/default.jpg",
+      "bytes": 370332,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0029",
+      "leaf": 27,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$27/full/1600,/0/default.jpg",
+      "bytes": 363892,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0030",
+      "leaf": 28,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$28/full/1600,/0/default.jpg",
+      "bytes": 327103,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0031",
+      "leaf": 29,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$29/full/1600,/0/default.jpg",
+      "bytes": 325320,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0032",
+      "leaf": 30,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$30/full/1600,/0/default.jpg",
+      "bytes": 369350,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0033",
+      "leaf": 31,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$31/full/1600,/0/default.jpg",
+      "bytes": 369838,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0034",
+      "leaf": 32,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$32/full/1600,/0/default.jpg",
+      "bytes": 362128,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0035",
+      "leaf": 33,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$33/full/1600,/0/default.jpg",
+      "bytes": 333435,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0036",
+      "leaf": 34,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$34/full/1600,/0/default.jpg",
+      "bytes": 348565,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0037",
+      "leaf": 35,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$35/full/1600,/0/default.jpg",
+      "bytes": 385495,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0038",
+      "leaf": 36,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$36/full/1600,/0/default.jpg",
+      "bytes": 371608,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0039",
+      "leaf": 37,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$37/full/1600,/0/default.jpg",
+      "bytes": 370875,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0040",
+      "leaf": 38,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$38/full/1600,/0/default.jpg",
+      "bytes": 350515,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0041",
+      "leaf": 39,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$39/full/1600,/0/default.jpg",
+      "bytes": 397666,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0042",
+      "leaf": 40,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$40/full/1600,/0/default.jpg",
+      "bytes": 367452,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0043",
+      "leaf": 41,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$41/full/1600,/0/default.jpg",
+      "bytes": 288952,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0044",
+      "leaf": 42,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$42/full/1600,/0/default.jpg",
+      "bytes": 353947,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0045",
+      "leaf": 43,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$43/full/1600,/0/default.jpg",
+      "bytes": 360166,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0046",
+      "leaf": 44,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$44/full/1600,/0/default.jpg",
+      "bytes": 359515,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0047",
+      "leaf": 45,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$45/full/1600,/0/default.jpg",
+      "bytes": 370575,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0048",
+      "leaf": 46,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$46/full/1600,/0/default.jpg",
+      "bytes": 374941,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0049",
+      "leaf": 47,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$47/full/1600,/0/default.jpg",
+      "bytes": 374686,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0050",
+      "leaf": 48,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$48/full/1600,/0/default.jpg",
+      "bytes": 342837,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0051",
+      "leaf": 49,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$49/full/1600,/0/default.jpg",
+      "bytes": 293600,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0052",
+      "leaf": 50,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$50/full/1600,/0/default.jpg",
+      "bytes": 364812,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0053",
+      "leaf": 51,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$51/full/1600,/0/default.jpg",
+      "bytes": 380199,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0054",
+      "leaf": 52,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$52/full/1600,/0/default.jpg",
+      "bytes": 372062,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0055",
+      "leaf": 53,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$53/full/1600,/0/default.jpg",
+      "bytes": 351960,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0056",
+      "leaf": 54,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$54/full/1600,/0/default.jpg",
+      "bytes": 274606,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0057",
+      "leaf": 55,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$55/full/1600,/0/default.jpg",
+      "bytes": 249701,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0058",
+      "leaf": 56,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$56/full/1600,/0/default.jpg",
+      "bytes": 299650,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0059",
+      "leaf": 57,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$57/full/1600,/0/default.jpg",
+      "bytes": 325142,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0060",
+      "leaf": 58,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$58/full/1600,/0/default.jpg",
+      "bytes": 279915,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0061",
+      "leaf": 59,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$59/full/1600,/0/default.jpg",
+      "bytes": 393474,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0062",
+      "leaf": 60,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$60/full/1600,/0/default.jpg",
+      "bytes": 290000,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0063",
+      "leaf": 61,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$61/full/1600,/0/default.jpg",
+      "bytes": 363958,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0064",
+      "leaf": 62,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$62/full/1600,/0/default.jpg",
+      "bytes": 356214,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0065",
+      "leaf": 63,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$63/full/1600,/0/default.jpg",
+      "bytes": 361203,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0066",
+      "leaf": 64,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$64/full/1600,/0/default.jpg",
+      "bytes": 308686,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0067",
+      "leaf": 65,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$65/full/1600,/0/default.jpg",
+      "bytes": 283969,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0068",
+      "leaf": 66,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$66/full/1600,/0/default.jpg",
+      "bytes": 351081,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0069",
+      "leaf": 67,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$67/full/1600,/0/default.jpg",
+      "bytes": 341577,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0070",
+      "leaf": 68,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$68/full/1600,/0/default.jpg",
+      "bytes": 306907,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0071",
+      "leaf": 69,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$69/full/1600,/0/default.jpg",
+      "bytes": 357236,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0072",
+      "leaf": 70,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$70/full/1600,/0/default.jpg",
+      "bytes": 346196,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0073",
+      "leaf": 71,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$71/full/1600,/0/default.jpg",
+      "bytes": 390974,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0074",
+      "leaf": 72,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$72/full/1600,/0/default.jpg",
+      "bytes": 372147,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0075",
+      "leaf": 73,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$73/full/1600,/0/default.jpg",
+      "bytes": 333433,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0076",
+      "leaf": 74,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$74/full/1600,/0/default.jpg",
+      "bytes": 362562,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0077",
+      "leaf": 75,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$75/full/1600,/0/default.jpg",
+      "bytes": 333468,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0078",
+      "leaf": 76,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$76/full/1600,/0/default.jpg",
+      "bytes": 371957,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0079",
+      "leaf": 77,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$77/full/1600,/0/default.jpg",
+      "bytes": 352363,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0080",
+      "leaf": 78,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$78/full/1600,/0/default.jpg",
+      "bytes": 369856,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0081",
+      "leaf": 79,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$79/full/1600,/0/default.jpg",
+      "bytes": 380997,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0082",
+      "leaf": 80,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$80/full/1600,/0/default.jpg",
+      "bytes": 360099,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0083",
+      "leaf": 81,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$81/full/1600,/0/default.jpg",
+      "bytes": 369562,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0084",
+      "leaf": 82,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$82/full/1600,/0/default.jpg",
+      "bytes": 382969,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0085",
+      "leaf": 83,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$83/full/1600,/0/default.jpg",
+      "bytes": 368534,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0086",
+      "leaf": 84,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$84/full/1600,/0/default.jpg",
+      "bytes": 381635,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0087",
+      "leaf": 85,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$85/full/1600,/0/default.jpg",
+      "bytes": 390002,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0088",
+      "leaf": 86,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$86/full/1600,/0/default.jpg",
+      "bytes": 376791,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0089",
+      "leaf": 87,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$87/full/1600,/0/default.jpg",
+      "bytes": 336132,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0090",
+      "leaf": 88,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$88/full/1600,/0/default.jpg",
+      "bytes": 387092,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0091",
+      "leaf": 89,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$89/full/1600,/0/default.jpg",
+      "bytes": 374376,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0092",
+      "leaf": 90,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$90/full/1600,/0/default.jpg",
+      "bytes": 286112,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0093",
+      "leaf": 91,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$91/full/1600,/0/default.jpg",
+      "bytes": 310086,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0094",
+      "leaf": 92,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$92/full/1600,/0/default.jpg",
+      "bytes": 314777,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0095",
+      "leaf": 93,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$93/full/1600,/0/default.jpg",
+      "bytes": 391289,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0096",
+      "leaf": 94,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$94/full/1600,/0/default.jpg",
+      "bytes": 383934,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0097",
+      "leaf": 95,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$95/full/1600,/0/default.jpg",
+      "bytes": 401171,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0098",
+      "leaf": 96,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$96/full/1600,/0/default.jpg",
+      "bytes": 385349,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0099",
+      "leaf": 97,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$97/full/1600,/0/default.jpg",
+      "bytes": 379789,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0100",
+      "leaf": 98,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$98/full/1600,/0/default.jpg",
+      "bytes": 318787,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0101",
+      "leaf": 99,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$99/full/1600,/0/default.jpg",
+      "bytes": 327231,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0102",
+      "leaf": 100,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$100/full/1600,/0/default.jpg",
+      "bytes": 372108,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0103",
+      "leaf": 101,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$101/full/1600,/0/default.jpg",
+      "bytes": 365915,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0104",
+      "leaf": 102,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$102/full/1600,/0/default.jpg",
+      "bytes": 385380,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0105",
+      "leaf": 103,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$103/full/1600,/0/default.jpg",
+      "bytes": 370941,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0106",
+      "leaf": 104,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$104/full/1600,/0/default.jpg",
+      "bytes": 378231,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0107",
+      "leaf": 105,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$105/full/1600,/0/default.jpg",
+      "bytes": 359016,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0108",
+      "leaf": 106,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$106/full/1600,/0/default.jpg",
+      "bytes": 396887,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0109",
+      "leaf": 107,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$107/full/1600,/0/default.jpg",
+      "bytes": 382986,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0110",
+      "leaf": 108,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$108/full/1600,/0/default.jpg",
+      "bytes": 393621,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0111",
+      "leaf": 109,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$109/full/1600,/0/default.jpg",
+      "bytes": 354064,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0112",
+      "leaf": 110,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$110/full/1600,/0/default.jpg",
+      "bytes": 375869,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0113",
+      "leaf": 111,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$111/full/1600,/0/default.jpg",
+      "bytes": 379555,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0114",
+      "leaf": 112,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$112/full/1600,/0/default.jpg",
+      "bytes": 347886,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0115",
+      "leaf": 113,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$113/full/1600,/0/default.jpg",
+      "bytes": 345303,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0116",
+      "leaf": 114,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$114/full/1600,/0/default.jpg",
+      "bytes": 325278,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0117",
+      "leaf": 115,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$115/full/1600,/0/default.jpg",
+      "bytes": 359828,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0118",
+      "leaf": 116,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$116/full/1600,/0/default.jpg",
+      "bytes": 354463,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0119",
+      "leaf": 117,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$117/full/1600,/0/default.jpg",
+      "bytes": 336127,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0120",
+      "leaf": 118,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$118/full/1600,/0/default.jpg",
+      "bytes": 374115,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0121",
+      "leaf": 119,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$119/full/1600,/0/default.jpg",
+      "bytes": 365439,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0122",
+      "leaf": 120,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$120/full/1600,/0/default.jpg",
+      "bytes": 377136,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0123",
+      "leaf": 121,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$121/full/1600,/0/default.jpg",
+      "bytes": 386845,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0124",
+      "leaf": 122,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$122/full/1600,/0/default.jpg",
+      "bytes": 366003,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0125",
+      "leaf": 123,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$123/full/1600,/0/default.jpg",
+      "bytes": 332520,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0126",
+      "leaf": 124,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$124/full/1600,/0/default.jpg",
+      "bytes": 365942,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0127",
+      "leaf": 125,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$125/full/1600,/0/default.jpg",
+      "bytes": 356111,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0128",
+      "leaf": 126,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$126/full/1600,/0/default.jpg",
+      "bytes": 311774,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0129",
+      "leaf": 127,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$127/full/1600,/0/default.jpg",
+      "bytes": 300362,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0130",
+      "leaf": 128,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$128/full/1600,/0/default.jpg",
+      "bytes": 246446,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0131",
+      "leaf": 129,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$129/full/1600,/0/default.jpg",
+      "bytes": 369811,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0132",
+      "leaf": 130,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$130/full/1600,/0/default.jpg",
+      "bytes": 262568,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0133",
+      "leaf": 131,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$131/full/1600,/0/default.jpg",
+      "bytes": 340914,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0134",
+      "leaf": 132,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$132/full/1600,/0/default.jpg",
+      "bytes": 397149,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0135",
+      "leaf": 133,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$133/full/1600,/0/default.jpg",
+      "bytes": 326237,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0136",
+      "leaf": 134,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$134/full/1600,/0/default.jpg",
+      "bytes": 365786,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0137",
+      "leaf": 135,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$135/full/1600,/0/default.jpg",
+      "bytes": 351545,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0138",
+      "leaf": 136,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$136/full/1600,/0/default.jpg",
+      "bytes": 328435,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0139",
+      "leaf": 137,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$137/full/1600,/0/default.jpg",
+      "bytes": 399749,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0140",
+      "leaf": 138,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$138/full/1600,/0/default.jpg",
+      "bytes": 387434,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0141",
+      "leaf": 139,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$139/full/1600,/0/default.jpg",
+      "bytes": 377654,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0142",
+      "leaf": 140,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$140/full/1600,/0/default.jpg",
+      "bytes": 365816,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0143",
+      "leaf": 141,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$141/full/1600,/0/default.jpg",
+      "bytes": 212472,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0144",
+      "leaf": 142,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$142/full/1600,/0/default.jpg",
+      "bytes": 384152,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0145",
+      "leaf": 143,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$143/full/1600,/0/default.jpg",
+      "bytes": 371527,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0146",
+      "leaf": 144,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$144/full/1600,/0/default.jpg",
+      "bytes": 375247,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0147",
+      "leaf": 145,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$145/full/1600,/0/default.jpg",
+      "bytes": 385036,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0148",
+      "leaf": 146,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$146/full/1600,/0/default.jpg",
+      "bytes": 394631,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0149",
+      "leaf": 147,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$147/full/1600,/0/default.jpg",
+      "bytes": 377550,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0150",
+      "leaf": 148,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$148/full/1600,/0/default.jpg",
+      "bytes": 344430,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0151",
+      "leaf": 149,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$149/full/1600,/0/default.jpg",
+      "bytes": 374198,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0152",
+      "leaf": 150,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$150/full/1600,/0/default.jpg",
+      "bytes": 360289,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0153",
+      "leaf": 151,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$151/full/1600,/0/default.jpg",
+      "bytes": 392419,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0154",
+      "leaf": 152,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$152/full/1600,/0/default.jpg",
+      "bytes": 397405,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0155",
+      "leaf": 153,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$153/full/1600,/0/default.jpg",
+      "bytes": 355738,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0156",
+      "leaf": 154,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$154/full/1600,/0/default.jpg",
+      "bytes": 352561,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0157",
+      "leaf": 155,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$155/full/1600,/0/default.jpg",
+      "bytes": 363883,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0158",
+      "leaf": 156,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$156/full/1600,/0/default.jpg",
+      "bytes": 335437,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0159",
+      "leaf": 157,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$157/full/1600,/0/default.jpg",
+      "bytes": 334735,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0160",
+      "leaf": 158,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$158/full/1600,/0/default.jpg",
+      "bytes": 308446,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0161",
+      "leaf": 159,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$159/full/1600,/0/default.jpg",
+      "bytes": 362957,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0162",
+      "leaf": 160,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$160/full/1600,/0/default.jpg",
+      "bytes": 337804,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0163",
+      "leaf": 161,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$161/full/1600,/0/default.jpg",
+      "bytes": 327083,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0164",
+      "leaf": 162,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$162/full/1600,/0/default.jpg",
+      "bytes": 324666,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0165",
+      "leaf": 163,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$163/full/1600,/0/default.jpg",
+      "bytes": 321462,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0166",
+      "leaf": 164,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$164/full/1600,/0/default.jpg",
+      "bytes": 353992,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0167",
+      "leaf": 165,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$165/full/1600,/0/default.jpg",
+      "bytes": 374805,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0168",
+      "leaf": 166,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$166/full/1600,/0/default.jpg",
+      "bytes": 358379,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0169",
+      "leaf": 167,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$167/full/1600,/0/default.jpg",
+      "bytes": 351039,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0170",
+      "leaf": 168,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$168/full/1600,/0/default.jpg",
+      "bytes": 374439,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0171",
+      "leaf": 169,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$169/full/1600,/0/default.jpg",
+      "bytes": 372884,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0172",
+      "leaf": 170,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$170/full/1600,/0/default.jpg",
+      "bytes": 354684,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0173",
+      "leaf": 171,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$171/full/1600,/0/default.jpg",
+      "bytes": 367702,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0174",
+      "leaf": 172,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$172/full/1600,/0/default.jpg",
+      "bytes": 327207,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0175",
+      "leaf": 173,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$173/full/1600,/0/default.jpg",
+      "bytes": 323927,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0176",
+      "leaf": 174,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$174/full/1600,/0/default.jpg",
+      "bytes": 252018,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0177",
+      "leaf": 175,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$175/full/1600,/0/default.jpg",
+      "bytes": 249599,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0178",
+      "leaf": 176,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$176/full/1600,/0/default.jpg",
+      "bytes": 227882,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0179",
+      "leaf": 177,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$177/full/1600,/0/default.jpg",
+      "bytes": 232092,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0180",
+      "leaf": 178,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$178/full/1600,/0/default.jpg",
+      "bytes": 306166,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0181",
+      "leaf": 179,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$179/full/1600,/0/default.jpg",
+      "bytes": 240188,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0182",
+      "leaf": 180,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$180/full/1600,/0/default.jpg",
+      "bytes": 232406,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0183",
+      "leaf": 181,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$181/full/1600,/0/default.jpg",
+      "bytes": 299637,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0184",
+      "leaf": 182,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$182/full/1600,/0/default.jpg",
+      "bytes": 310168,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0185",
+      "leaf": 183,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$183/full/1600,/0/default.jpg",
+      "bytes": 365118,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0186",
+      "leaf": 184,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$184/full/1600,/0/default.jpg",
+      "bytes": 317739,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0187",
+      "leaf": 185,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$185/full/1600,/0/default.jpg",
+      "bytes": 315114,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0188",
+      "leaf": 186,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$186/full/1600,/0/default.jpg",
+      "bytes": 263583,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0189",
+      "leaf": 187,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$187/full/1600,/0/default.jpg",
+      "bytes": 354037,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0190",
+      "leaf": 188,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$188/full/1600,/0/default.jpg",
+      "bytes": 296690,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0191",
+      "leaf": 189,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$189/full/1600,/0/default.jpg",
+      "bytes": 316308,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0192",
+      "leaf": 190,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$190/full/1600,/0/default.jpg",
+      "bytes": 309322,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0193",
+      "leaf": 191,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$191/full/1600,/0/default.jpg",
+      "bytes": 324090,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0194",
+      "leaf": 192,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$192/full/1600,/0/default.jpg",
+      "bytes": 349065,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0195",
+      "leaf": 193,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$193/full/1600,/0/default.jpg",
+      "bytes": 250445,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0196",
+      "leaf": 194,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$194/full/1600,/0/default.jpg",
+      "bytes": 294321,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0197",
+      "leaf": 195,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$195/full/1600,/0/default.jpg",
+      "bytes": 280249,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0198",
+      "leaf": 196,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$196/full/1600,/0/default.jpg",
+      "bytes": 336704,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0199",
+      "leaf": 197,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$197/full/1600,/0/default.jpg",
+      "bytes": 329278,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0200",
+      "leaf": 198,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$198/full/1600,/0/default.jpg",
+      "bytes": 371820,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0201",
+      "leaf": 199,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$199/full/1600,/0/default.jpg",
+      "bytes": 303184,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0202",
+      "leaf": 200,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$200/full/1600,/0/default.jpg",
+      "bytes": 300478,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0203",
+      "leaf": 201,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$201/full/1600,/0/default.jpg",
+      "bytes": 294079,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0204",
+      "leaf": 202,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$202/full/1600,/0/default.jpg",
+      "bytes": 308056,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0205",
+      "leaf": 203,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$203/full/1600,/0/default.jpg",
+      "bytes": 276720,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0206",
+      "leaf": 204,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$204/full/1600,/0/default.jpg",
+      "bytes": 360933,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0207",
+      "leaf": 205,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$205/full/1600,/0/default.jpg",
+      "bytes": 346645,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0208",
+      "leaf": 206,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$206/full/1600,/0/default.jpg",
+      "bytes": 284193,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0209",
+      "leaf": 207,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$207/full/1600,/0/default.jpg",
+      "bytes": 373916,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0210",
+      "leaf": 208,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$208/full/1600,/0/default.jpg",
+      "bytes": 361359,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0211",
+      "leaf": 209,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$209/full/1600,/0/default.jpg",
+      "bytes": 161224,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0212",
+      "leaf": 210,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$210/full/1600,/0/default.jpg",
+      "bytes": 117962,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0213",
+      "leaf": 211,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$211/full/1600,/0/default.jpg",
+      "bytes": 2099,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0214",
+      "leaf": 212,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$212/full/1600,/0/default.jpg",
+      "bytes": 7165,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0215",
+      "leaf": 213,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$213/full/1600,/0/default.jpg",
+      "bytes": 7165,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0216",
+      "leaf": 214,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$214/full/1600,/0/default.jpg",
+      "bytes": 7165,
+      "witness": "ia:vorlesungenubern028832mbp"
+    },
+    {
+      "folio": "0217",
+      "leaf": 215,
+      "url": "https://iiif.archive.org/iiif/vorlesungenubern028832mbp$215/full/1600,/0/default.jpg",
+      "bytes": 114580,
+      "witness": "ia:vorlesungenubern028832mbp"
+    }
+  ]
+}

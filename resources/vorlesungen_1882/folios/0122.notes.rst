@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 112, running header ``§ 14. Ausdehnung der Congruenz auf beliebige Elemente``.
+- **Section:** ``sec_14`` (§ 14. Ausdehnung der Congruenz auf beliebige Elemente.), continuing sentence from p. 111 (folio 0121) and breaking mid-sentence to p. 113 (folio 0123).
+- **Footnotes:** None.
+- **Typography & Scan Notes:** Letter-spaced emphasis (*Sperrschrift*) in paragraph 3 (``Ueberhaupt kommt ... Figur zu.``) encoded with RST italics (``*...*``). Faint/dropped periods restored after ``werden.``, ``Geraden.``, ``zu.``. Faint umlaut dots restored on ``können``, ``Büschels``, ``für``. Preserves 1882 orthography (``heissen``, ``Theil``, ``andern``, ``Ueberhaupt``, ``in Folge dessen``, ``resp.``).
+- **Figures:** None.

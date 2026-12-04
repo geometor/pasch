@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 44.
+- **Section:** ``sec_06`` (§ 6. Ausgedehntere Anwendung des Wortes „Punkt“); completes hyphenated ``ab-`` / ``weicht`` from p. 43 and gives Pasch's celebrated critique of the logical gap in Euclid *Elements* I.1 (unproved existence of circle-circle intersection ``C``). Final sentence continues onto p. 45 / folio ``0055``.
+- **Running header:** ``44`` (left), ``§ 6. Ausgedehntere Anwendung des Wortes „Punkt“.`` (center; period after ``6`` faint).
+- **Print condition & orthography:** Clean scan with minor bitonal erosion on several periods (after ``vollzogen``, ``Unterscheidung``, ``betrachten``, ``beschreiben``, ``ziehen``, ``erreicht``) and umlauts (``überhaupt``, ``angeführt``, ``Sätze``, ``können``, ``Für``, ``frühere``, ``bezügliche``, ``ergänzt``, ``Lehrsätzen``). Small stray flecks near ``verliert``, ``Zu``, and ``müssen``. Preserved 1882 forms: ``äusserlich``, ``Verzeichniss``, ``Alles``, ``construirt``, ``Construction``, ``muss``, ``existiren``, ``in der That``, ``Postulat`` / ``Postulate``, ``andern``, ``im Stande``, ``existirt``, ``Euklid's``.
+- **Figures:** None.

@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 168 (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Continues ``oder`` from p. 167 (folio 0177); final display equation continues into ``und ebenso:`` on p. 169 (folio 0179).
+- **Typography & textual notes:** Preserves 1882 orthography (``existiren``, ``cyklisch``, ``permutirt``, ``Vertheilung``, ``d. h.``). Two 1882 formula misprints preserved verbatim: (1) in the fourth displayed line, the middle term prints :math:`-\overset{u}{\operatorname{ind}}\binom{pq}{\alpha\beta}` (for :math:`\binom{pq}{\beta\alpha}`); (2) in the final displayed equation, the left-hand side prints :math:`\overset{u}{\operatorname{ind}}\binom{pr}{\alpha\beta}` (for :math:`\binom{pq}{\alpha\beta}`).
+- **Figures:** None.

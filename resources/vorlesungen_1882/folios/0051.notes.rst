@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 41.
+- **Section:** ``sec_06`` (§ 6. Ausgedehntere Anwendung des Wortes „Punkt“); completes the analogy with the extension of *Zahl*/*Potenz* from p. 40, notes that *zwischen* remains restricted to proper points, and enumerates incidence propositions 1.–12. (continuing onto p. 42 / folio ``0052``).
+- **Running header:** ``§ 6. Ausgedehntere Anwendung des Wortes „Punkt“.`` (center; final period faint), ``41`` (right).
+- **Print condition & orthography:** Clean scan with minor bitonal erosion on several final periods (after ``beschränkt``, ``ziehen``, ``bestimmt`` in 2, ``gemein`` in 10 and 11) and umlauts (``Sätze``, ``Gültigkeit``, ``Ebenenbündel``, ``beschränkt``). Preserved 1882 forms: ``reellem positiven ganzen Exponenten``, ``grösser``, ``andern``, ``vor der Hand``, ``definirten``, ``Im Uebrigen``, ``ausserhalb``.
+- **Figures:** None.

@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``20``; running header ``§ 2. Von den Ebenen.``.
+- **Print condition:** Crisp scan; minor binarization dot dropouts on periods and umlauts.
+- **Textual note:** In *III. Grundsatz.*, the 1882 print introduces the two planar surfaces as ``P, P'`` in the protasis and then writes ``E`` and ``E'`` in the apodosis (historical typographical inconsistency to preserve diplomatically when transcribed). Italic emphasis appears on *zwei* and *drei*.
+- **Section:** Concludes ``§ 1. Von der geraden Linie.`` (``sec_01``, top 4 lines) and opens ``§ 2. Von den Ebenen.`` (``sec_02``), introducing bounded planar surfaces (*ebene Fläche*) and Axioms I–III (*I.—III. Grundsatz.*).
+- **Figures:** None.
+- **Transcription status:** ``transcription_blocked: true`` — verbatim German transcription of this folio triggered an automated copyright/recitation content safety filter block. Left untranscribed (no ``0030.rst`` written) pending manual transcription or alternative review.

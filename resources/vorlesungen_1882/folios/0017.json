@@ -1,0 +1,62 @@
+{
+  "folio": "0017",
+  "printed_page": "7",
+  "section": "sec_01",
+  "sections_present": [
+    "sec_01"
+  ],
+  "running_header": "§ 1. Von der geraden Linie.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0017.g1",
+      "file": "0017.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        140,
+        1226,
+        573,
+        1310
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: collinear points A, B, C, D (Axiom VII)",
+      "caption": "Inline diagram: collinear points A, B, C, D (p. 7, Axiom VII).",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0017.g2",
+      "file": "0017.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        140,
+        1439,
+        576,
+        1524
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: collinear points D, A, B, C (Axiom VIII)",
+      "caption": "Inline diagram: collinear points D, A, B, C (p. 7, Axiom VIII).",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0017.g3",
+      "file": "0017.g3.png",
+      "kind": "diagram",
+      "bbox": [
+        142,
+        2185,
+        576,
+        2269
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: collinear points A, C, D, B (Theorem 3)",
+      "caption": "Inline diagram: collinear points A, C, D, B (p. 7, Theorem 3).",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

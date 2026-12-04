@@ -1,0 +1,44 @@
+liche Punkte für zwei im Büschel :math:`PQ` beliebig angenommene
+Ebenen, und indem wir die Benennung „Ebenen des Büschels :math:`PQ`“ auf
+:math:`P` und :math:`Q` selbst ausdehnen, dürfen wir schliessen, dass
+*durch zwei beliebige Ebenen stets ein Ebenenbüschel gelegt werden kann,*
+und dass *das Ebenenbüschel durch irgend zwei ihm angehörige Ebenen
+bestimmt wird.*
+
+Zur Bezeichnung eines Ebenenbüschels wird auch ein besonderer Buchstabe
+benutzt; beim eigentlichen Ebenenbüschel halten wir daran fest, dass jede
+Bezeichnung des Büschels zugleich für die Axe gilt. Irgend ein
+Ebenenbüschel werde mit :math:`g` bezeichnet. Ein Punkt, der zu zwei
+Ebenen des Büschels :math:`g` gehört, ist gemeinschaftlicher Punkt aller
+Ebenen dieses Büschels, wir nennen ihn einen Punkt des Ebenenbüschels
+:math:`g`. Jede Ebene, welche durch zwei Punkte des Büschels :math:`g`
+gelegt wird, ist eine Ebene des Büschels :math:`g` und enthält somit alle
+Punkte dieses Büschels. — Wenn :math:`g` ein eigentliches Ebenenbüschel
+bedeutet, d. h. wenn :math:`g` die Benennung einer Geraden ist, so
+erkennt man die Ausdrücke „Punkt der Geraden :math:`g`“ und „Punkt des
+eigentlichen Ebenenbüschels :math:`g`“ als identisch, ebenso die
+Ausdrücke „Ebene durch die Gerade :math:`g`“ und „Ebene des eigentlichen
+Ebenenbüschels :math:`g`“.
+
+Demnach könnten wir von jetzt an auf das Wort „Gerade“ gänzlich
+verzichten und statt dessen bloss von Ebenenbüscheln (beliebigen und
+eigentlichen) sprechen. Weit zweckmässiger ist es jedoch, den Gebrauch
+des Wortes „Gerade“ in derselben Weise auszudehnen, wie es bei dem Worte
+„Ebenenbüschel“ bereits geschehen ist. Wir werden also das Wort „Gerade“
+nicht mehr in seiner bisherigen Bedeutung anwenden, sondern wir definiren
+die Ausdrucksweise „:math:`A` ist ein Punkt der Geraden :math:`g`“ als
+gleichbedeutend mit „:math:`A` ist ein Punkt des Ebenenbüschels
+:math:`g`“. Wenn zugleich festgesetzt wird, dass die Gerade :math:`g`
+eine eigentliche Gerade genannt werden soll, sobald :math:`g` ein
+eigentliches Ebenenbüschel ist, so tritt fortan der Ausdruck „eigentliche
+Gerade“ an Stelle des Wortes „Gerade“ ohne Zusatz, welches eine andere
+Verwendung gefunden hat. Dadurch sollen aber, von der schon beim
+Strahlenbündel besprochenen Ausnahme abgesehen, die bisherigen
+Definitionen und Bezeichnungen ihre Gültigkeit nicht verlieren.
+Beispielsweise nennen wir beliebige Geraden (Strahlen) durch einen Punkt
+ein Strahlenbündel; wenn alle Punkte der Geraden :math:`g` in der Ebene
+:math:`R` liegen, so sagen wir: die Gerade :math:`g` liegt in der Ebene
+:math:`R`, u. s. w.
+
+Die im vorigen Paragraphen aufgestellten Sätze sind jetzt der Erweiterung
+fähig; nur der dritte bleibt davon unberührt.

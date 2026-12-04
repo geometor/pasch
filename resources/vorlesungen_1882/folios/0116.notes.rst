@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 106, running header ``§ 13. Von den congruenten Figuren.``.
+- **Section:** ``sec_13`` (§ 13. Von den congruenten Figuren.), beginning a new paragraph at page top and breaking mid-sentence to p. 107 (folio 0117).
+- **Axioms:** Introduces **V. Grundsatz** (symmetry of an isosceles triple :math:`abc` with :math:`ac \cong bc`).
+- **Footnotes:** One printed asterisk footnote ``*) Eine Definition des Winkels wird hier nicht beabsichtigt.`` encoded as ``[#f0116_1]_``.
+- **Typography & Scan Notes:** Clean 1-bit print; preserves 1882 ``Thatsache``, ``nothwendig``, ``Transporteur``.
+- **Figures:**
+  - ``0116.g1.png`` — **Fig. 38.** Isosceles triangle :math:`acb` illustrating **V. Grundsatz**, cropped tightly excluding the printed ``Fig 38`` caption.
+  - ``0116.g2.png`` — **Fig. 39.** Two congruent angles :math:`acb` and :math:`\alpha\gamma\beta` (with distinct leg lengths), cropped tightly excluding the printed ``Fig 39`` caption.

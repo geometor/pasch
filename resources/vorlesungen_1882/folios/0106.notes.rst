@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 96, running header ``§ 12. Von der Reciprocität``.
+- **Section:** ``sec_12`` (§ 12. Von der Reciprocität.), continuing sentence from p. 95 (folio 0105) and breaking mid-sentence to p. 97 (folio 0107).
+- **Typography & Scan Notes:**
+  - Lines 10–14 of paragraph 1 have faint/clipped initial letters along the left margin in the 1-bit scan (``die``, ``Wenn``, ``durch``, ``Sätze``, ``ändert``); contextually unambiguous and silently restored.
+  - Paragraph 2 is printed entirely in letterspaced emphasis (*Sperrdruck*) and rendered in italics.
+  - Faint umlaut dots (``Sätzen``, ``Zulässigkeit``, ``Reciprocität``, ``Strahlenbüschel``) and faint periods (``gehört.``, ``finden.``, ``gegenüber.``) restored. Preserves 1882 ``Ergebniss``, ``Dem entsprechend``, ``Uebertragungsgesetzen``.
+- **Figures:** None.

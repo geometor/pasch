@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 48.
+- **Section:** ``sec_07`` (§ 7. Ausgedehntere Anwendung des Wortes „Gerade“); constructs ``\alpha, \beta, \gamma`` in ``Q``, projects from ``K`` to ``a, b, c`` in ``P``, chooses ``L`` in ``P`` and ``a'`` between ``a`` and ``L``, obtaining ``M`` on ``KL`` via Pasch's axiom in triangle ``aKL``. Final sentence continues onto p. 49 / folio ``0059``.
+- **Running header:** ``48`` (left), ``§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.`` (center; periods faint).
+- **Print condition & orthography:** Clean scan with minor bitonal erosion on several periods (after ``Bedeutung``, ``(nicht in Q)``, ``getroffen``, ``resp.``, ``liegen``, ``d. h.``) and umlauts (``nebensächliche``, ``überschritten``). Preserved 1882 forms: ``so dass``, ``von einander``, ``interessirt``, ``in Hinblick auf``, ``andern``, ``resp.``, ``ausserhalb``.
+- **Figures:**
+  - ``0058.g1.png`` (**Fig. 14**, printed label ``Fig 14`` without period, bbox ``[149, 1427, 1010, 2193]``): left-aligned diagram with right-wrapped text showing plane ``P``, triangles ``abc`` and ``a'b'c'`` perspective from ``L`` in ``P`` and from ``K, M`` out of ``P``, with common points ``A, B, C``. Placed after paragraph 3 in RST.

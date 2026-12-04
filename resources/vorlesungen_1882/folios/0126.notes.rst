@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 116.
+- **Section:** ``§ 14. Ausdehnung der Congruenz auf beliebige Elemente`` (continuation from folio 0125: ``con-`` / ``gruent``; existence and construction of the midpoint of any segment).
+- **Editorial notes:**
+  - The closing sentence of the first paragraph (``Sucht man zu den beiden Endpunkten ... geführt.``) is printed in letter-spaced emphasis (*Sperrdruck*), rendered as italic emphasis in RST.
+  - Line 20 prints ``uud`` (turned ``n``); emended to ``und``.
+  - Line 21 prints ``fgc und fgd`` (retained verbatim; note that the congruence mapping ``f -> g, g -> f, c -> d`` discussed in lines 23–26 writes ``fgc, gfd, fgd'``).
+  - Final clause ``Bisher sind nur`` continues on folio 0127.
+- **Figures:** ``0126.g1.png`` — ``Fig. 41`` showing triangle/complete-quadrangle construction ``b, c, d, a`` on baseline ``u, f, v, h, v', g``.

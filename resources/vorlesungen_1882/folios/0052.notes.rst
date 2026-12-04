@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 42.
+- **Section:** ``sec_06`` (§ 6. Ausgedehntere Anwendung des Wortes „Punkt“); completes the numbered list with propositions 13.–14., defines *Figur* and construction within a bounded domain, notes the role of § 2 Satz 10 (Pasch's axiom) for proving existence of proper points, and begins discussing diagrams (*Figuren*) in proofs (continues onto p. 43 / folio ``0053``).
+- **Running header:** ``42`` (left), ``§ 6. Ausgedehntere Anwendung des Wortes „Punkt“.`` (center; periods faint).
+- **Print condition & orthography:** Clean scan with light bitonal erosion on several periods (after ``14``, ``werden``, ``w.``) and umlauts (``können``, ``Stücke``, ``gehören``, ``hängt``, ``verfügen``, ``über``, ``Während``). Preserved 1882 forms: ``bloss``, ``construirt``, ``Construction``, ``theils``, ``irgend welchen``, ``definirt``, ``existiren``, ``muss``, ``resultirt``, ``andern``, ``nöthig``.
+- **Figures:** None.

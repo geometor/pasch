@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 179 (running header ``§ 22. Coordinaten.``; gathering signature ``12*`` at foot).
+- **Section:** ``sec_22`` (§ 22. Coordinaten).
+- **Textual notes:**
+  - In paragraph 2, line 1, the colon in ``x_1 : x_2`` has its lower dot uninked in the scan (appearing like a centered dot); restored as ``x_1 : x_2`` matching the two preceding ratios.
+  - Several faint periods (after ``z. B.``, ``resp.``, ``werden.``, ``Einheitspunkt.``) are lightly inked in the scan; preserved per standard punctuation.
+  - Ends mid-sentence continuing on p. 180.
+- **Figures:** None.

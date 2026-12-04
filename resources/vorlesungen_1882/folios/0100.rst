@@ -1,0 +1,17 @@
+endlich eine Punktreihe mit einem Ebenenbüschel in perspectiver Lage und ist das eine Gebilde harmonisch, so ist es auch das andere.
+
+Diese Bemerkungen und die dazu gehörigen früheren lassen sich jetzt zu einem Satze vereinigen: *Wenn von zwei perspectiven Gebilden das eine harmonisch ist, so ist es auch das andere.* Aber die Aufstellung eines Satzes, welcher bei aller Kürze des Ausdrucks so viele einzelne und verschiedenartige Erscheinungen umfasst, setzt bezüglich der Begriffsbildung die entsprechende Zweckmässigkeit und Allgemeinheit voraus. Es wäre schwerlich gelungen, diese Eigenschaften bei den Begriffen der Perspectivität und der harmonischen Lage zu erzielen, wenn man sich auf diejenige Terminologie beschränkt hätte, bei welcher zweien Geraden in einer Ebene nicht nothwendig ein Durchschnittspunkt, zweien Ebenen nicht nothwendig eine Durchschnittslinie zukommt. —
+
+Zu späterer Anwendung werden hier noch folgende Sätze abgeleitet.
+
+*Wenn die Punkte* :math:`fg` *sowohl durch* :math:`hk` *als durch* :math:`uv` *harmonisch getrennt werden, so kann man von den Punkten* :math:`fgku` *durch wiederholte Projection zu den Punkten* :math:`fghv` *gelangen.* Beweis: Man kann ein vollständiges Viereck :math:`abcd` derart construiren, dass :math:`ad` und :math:`bc` in :math:`f`, :math:`bd` und :math:`ac` in :math:`g` sich schneiden, :math:`ab` durch :math:`h`, :math:`cd` durch :math:`k` hindurchgeht. Wird :math:`bv` von :math:`df` in :math:`a'`, :math:`ga'` von :math:`bf` in :math:`c'` getroffen, so geht :math:`dc'` durch :math:`u`. Also werden :math:`fgku` aus :math:`d` auf :math:`bc` nach :math:`fbcc'`, diese aus :math:`g` auf :math:`ad` nach :math:`fdaa'`, diese aus :math:`b` auf :math:`fg` nach :math:`fghv` projicirt.
+
+.. figure:: 0100.g1.png
+   :alt: Fig. 35 — Vollständiges Viereck abcd zur wiederholten Projection von fgku nach fghv
+   :class: archival-plate
+
+   Fig. 35.
+
+*Sind demnach* :math:`fghk` *und* :math:`fguv` *harmonische Gebilde,* :math:`fk` *durch* :math:`gu` *getrennt, so sind* :math:`fh` *durch* :math:`gv` *getrennt.*
+
+*Sind* :math:`fghk` *und* :math:`fguv` *harmonische Gebilde, so werden* :math:`hk` *durch* :math:`uv` *nicht getrennt.* Beweis: Da :math:`fg` durch :math:`uv` getrennt werden, so werden :math:`fg` auch durch eines der Paare :math:`ku` oder :math:`kv` getrennt, etwa durch :math:`kv`; es sind dann :math:`fg` durch :math:`ku` nicht getrennt, sondern etwa :math:`fk` durch :math:`gu`. Also sind nach dem vorigen Satze :math:`gv` auch durch :math:`fh` getrennt, aber nicht durch :math:`fu`, folglich :math:`gv` durch :math:`hu`. Hiernach

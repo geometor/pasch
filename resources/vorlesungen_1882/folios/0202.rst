@@ -1,0 +1,59 @@
+durchlaufen, aber nicht zu gleicher Zeit Null werden dürfen; die
+Werthe :math:`\varrho\varkappa\, \varrho\lambda\, \varrho\mu`, wo :math:`\varrho` beliebig, aber weder Null noch unendlich,
+— und nur diese — stellen denselben Punkt dar, wie :math:`\varkappa\lambda\mu`. Nimmt
+man in einer Geraden zwei Punkte :math:`(a_1 a_2 a_3 a_4)`, :math:`(b_1 b_2 b_3 b_4)` an, so
+werden alle Punkte der Geraden durch die Zahlensysteme
+
+.. math::
+
+   \varkappa a_1 + \lambda b_1, \qquad \varkappa a_2 + \lambda b_2, \qquad \varkappa a_3 + \lambda b_3, \qquad \varkappa a_4 + \lambda b_4
+
+repräsentirt, wo :math:`\varkappa\lambda` unabhängig von einander alle reellen Werthe
+durchlaufen, aber nicht zu gleicher Zeit Null werden dürfen; behält
+:math:`\varrho` die obige Bedeutung, so stellen die Werthe :math:`\varrho\varkappa\, \varrho\lambda` — und nur
+diese — denselben Punkt dar, wie :math:`\varkappa\lambda`. — Werden die auf das Aneinanderliegen
+der „Elemente“: Punkt, gerade Linie, Ebene bezüglichen
+Ausdrücke und Bezeichnungsweisen in dem früher erklärten
+Sinne weiter beibehalten, so erkennt man, dass in den vorstehenden
+Bemerkungen die Worte „Punkt“ und „Ebene“ mit einander vertauscht
+werden dürfen, und dass die Sätze 1. 2. 4. 5. 7.—15 des
+achten Paragraphen gültig bleiben. Das Element :math:`(x_1 x_2 x_3 x_4)` werde
+mit :math:`x` bezeichnet u. s. w. Sind dann vier Ebenen eines Büschels
+gegeben, und nimmt man auf der Axe des Büschels zwei Punkte
+:math:`x, y` und in jenen Ebenen, aber ausserhalb der Axe, vier Punkte
+resp. :math:`p, q, r, s`, so stellt der Quotient
+
+.. math::
+
+   \frac{(xypr)(xyqs)}{(xyqr)(xyps)},
+
+wo z. B. :math:`(xypr)` die Determinante :math:`\Sigma \pm x_1 y_2 p_3 r_4` bedeuten soll, eine
+nur von den gegebenen Ebenen abhängige Zahl vor. In Rücksicht
+hierauf schreibt man
+
+4. in dem Büschel, dessen Axe die Punkte :math:`x` und :math:`y` enthält,
+   den vier Ebenen, welche nach den Punkten :math:`p, q, r, s` (in dieser
+   Reihenfolge) hingehen, ein bestimmtes Doppelverhältniss zu,
+   welches durch den Ausdruck
+
+   .. math::
+
+      \frac{(xypr)(xyqs)}{(xyqr)(xyps)}
+
+   definirt wird.
+
+Ebenso wird
+
+5. auf der Geraden, in welcher die Ebenen :math:`u` und :math:`v` sich
+   durchschneiden, für die vier Punkte, durch welche die Ebenen
+   :math:`\alpha, \beta, \gamma, \delta` (in dieser Reihenfolge) hindurchgehen, der nur von
+   diesen vier Punkten abhängige Ausdruck
+
+   .. math::
+
+      \frac{(uv\alpha\gamma)(uv\beta\delta)}{(uv\beta\gamma)(uv\alpha\delta)}
+
+   als Doppelverhältniss eingeführt.
+
+Sind :math:`\alpha, \beta, \gamma, \delta` die Ebenen :math:`xyp, xyq, xyr, xys`, so kann
+man wählen:

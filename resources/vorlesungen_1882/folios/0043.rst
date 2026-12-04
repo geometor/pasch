@@ -1,0 +1,14 @@
+§ 5. Vom Strahlenbündel.
+-------------------------
+
+Zwei Geraden :math:`l`, :math:`m` in einer Ebene bestimmen, sobald sie einen Punkt gemein haben, ein Strahlenbündel :math:`lm`. Nimmt man einen Punkt :math:`A` ausserhalb der Ebene :math:`lm`, so entsteht die Forderung, :math:`A` mit dem Scheitel des Bündels :math:`lm` durch eine Gerade zu verbinden, d. h. durch :math:`A` den Strahl des Bündels :math:`lm` zu legen. Diese Forderung kann ohne Benutzung des Scheitels erfüllt werden; die Ebenen :math:`Al` und :math:`Am` haben nämlich eine Gerade :math:`\lambda` gemein, und :math:`\lambda` ist der durch :math:`A` gehende Strahl des Bündels :math:`lm`.
+
+Wenn die Geraden :math:`l` und :math:`m` in einer Ebene verlaufen, so ist diese Construction immer ausführbar, gleichviel ob die Existenz eines Durchschnittspunktes von :math:`l` und :math:`m` bekannt ist oder nicht. Wird aber noch ein Punkt :math:`B` ausserhalb der Ebenen :math:`lm`, :math:`Al` und :math:`Am` angenommen und die Durchschnittslinie der Ebenen :math:`Bl` und :math:`Bm` mit :math:`\mu` bezeichnet, so werden Ebenen :math:`\lambda B` und :math:`\mu A` bestimmt; wenn :math:`l` und :math:`m` sich in :math:`S` schneiden, so fallen die Ebenen :math:`\lambda B` und :math:`\mu A` mit der Ebene :math:`ABC` zusammen, d. h. die Strahlen :math:`\lambda` und :math:`\mu` in eine Ebene; man kann nun zeigen, dass :math:`\lambda` und :math:`\mu` auch dann in einer Ebene liegen, wenn an den Geraden :math:`l` und :math:`m` keine Durchschneidung nachweisbar ist.
+
+Wir haben zunächst in einer Ebene die Geraden :math:`l` und :math:`m`. Auf :math:`l` wählen wir die Punkte :math:`A` und :math:`B` beliebig und nehmen an, dass :math:`m` durch keinen Punkt der Strecke :math:`AB` hindurchgeht; wählt man dann in der Ebene :math:`lm` den Punkt :math:`C`, ausserhalb :math:`l` und :math:`m`, nicht mit :math:`A` und :math:`B` auf derselben Seite von :math:`m`, so wird die Gerade :math:`AC` zwischen :math:`A` und :math:`C`, etwa in :math:`D`, und die Gerade :math:`BC` zwischen :math:`B` und :math:`C`, etwa in :math:`E`, von :math:`m` getroffen. Es liegen :math:`C` und :math:`D` auf derselben Seite der Geraden :math:`AE`, aber :math:`B` und :math:`C` auf verschiedenen, folglich :math:`B` und :math:`D` auf verschiedenen, d. h. die Geraden :math:`AE` und :math:`BD` begegnen sich in einem Punkte :math:`F` zwischen :math:`B` und :math:`D`, der zugleich zwischen :math:`A` und :math:`E` liegen muss. Da :math:`A` und :math:`D` auf derselben Seite der Geraden :math:`CF` liegen, :math:`B` und :math:`D` auf verschiedenen, folglich :math:`A` und :math:`B` auf ver-
+
+.. figure:: 0043.g1.png
+   :class: archival-plate
+   :alt: Fig. 11. Desargues-artige Raumkonstruktion zu den Geraden l, m, lambda
+
+   Fig. 11.

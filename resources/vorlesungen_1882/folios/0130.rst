@@ -1,0 +1,19 @@
+kann sie stets aus einem eigentlichen Punkte :math:`S` nach eigentlichen Punkten :math:`ab_0b_1p` derart projiciren, dass :math:`b_1` zwischen :math:`a` und :math:`p`, :math:`b_0` zwischen :math:`a` und :math:`b_1` zu liegen kommt, und alsdann die positive ganze Zahl :math:`n` so angeben, dass der :math:`n^{\text{te}}` Punkt :math:`b_n` des Netzes :math:`ab_0b_1` entweder mit :math:`p` zusammenfällt oder vom :math:`(n+1)^{\text{ten}}` :math:`b_{n+1}` durch :math:`a` und :math:`p` getrennt wird. Werden :math:`b_n` und :math:`b_{n+1}` aus :math:`S` auf die Gerade :math:`AP` nach :math:`B_n` und :math:`B_{n+1}` projicirt, so ist :math:`B_n` der :math:`n^{\text{te}}`, :math:`B_{n+1}` der :math:`(n+1)^{\text{te}}` Punkt des Netzes :math:`AB_0B_1`.
+
+.. figure:: 0130.g1.png
+   :class: archival-plate
+   :alt: Fig. 43 — Central projection from S of points A, B_0, B_1, B_n, P, B_{n+1} on line f onto proper points a, b_0, b_1, b_n, p, b_{n+1}
+
+   Fig. 43.
+
+*Werden in einer Geraden die Punkte* :math:`AB_1` *durch* :math:`B_0P` *getrennt, so kann man die positive ganze Zahl* :math:`n` *so angeben, dass der* :math:`n^{\text{te}}` *Punkt des Netzes* :math:`AB_0B_1` *entweder mit* :math:`P` *zusammenfällt oder vom* :math:`(n+1)^{\text{ten}}` *durch* :math:`A` *und* :math:`P` *getrennt wird. Es werden dann auch* :math:`B_0B_{n+1}` *durch* :math:`AP` *getrennt.*
+
+Dies ist ein graphisches Theorem, bei dessen Beweise der Begriff der Congruenz benutzt worden ist. Indem wir es mit anderen und zwar nur mit graphischen Theoremen verbinden, gelangen wir zu den graphischen Sätzen, um die es sich jetzt noch handelt.
+
+.. figure:: 0130.g2.png
+   :class: archival-plate
+   :alt: Fig. 44 — Construction of the net AB_0B_1 on line f using auxiliary line g and centers P, Q, R
+
+   Fig. 44.
+
+Zuerst werde die Construction des Netzes :math:`AB_0B_1` in der Geraden :math:`f` näher erörtert. Durch :math:`A` ziehen wir eine Gerade :math:`g` und nehmen den Punkt :math:`P` in der Ebene :math:`fg` beliebig, ausserhalb :math:`f` und :math:`g`. Aus :math:`P` mögen :math:`B_0B_1` auf :math:`g` nach :math:`C_0C_1` projicirt werden, die Geraden :math:`AP` und :math:`B_1C_0` mögen sich in :math:`Q` begegnen, und aus :math:`Q` werde :math:`C_1` auf :math:`f`

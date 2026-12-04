@@ -1,0 +1,46 @@
+{
+  "folio": "0116",
+  "printed_page": "106",
+  "section": "sec_13",
+  "sections_present": [
+    "sec_13"
+  ],
+  "running_header": "§ 13. Von den congruenten Figuren.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0116.g1",
+      "file": "0116.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        155,
+        829,
+        630,
+        972
+      ],
+      "figure_number": 38,
+      "label": "Fig. 38",
+      "caption": "Fig. 38.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0116.g2",
+      "file": "0116.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        158,
+        1554,
+        769,
+        1831
+      ],
+      "figure_number": 39,
+      "label": "Fig. 39",
+      "caption": "Fig. 39.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

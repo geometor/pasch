@@ -1,0 +1,21 @@
+Betrachten wir wieder die Figur :math:`abc`, aus drei Punkten einer Geraden bestehend, und nehmen wir jetzt an, dass die Strecken :math:`ac` und :math:`bc` congruent, also :math:`c` zwischen :math:`a` und :math:`b` gelegen ist. Eine Figur :math:`\alpha\beta\gamma` werde hergestellt, welche :math:`abc` zu decken vermag. Werden die Strecken :math:`ba` und :math:`\alpha\beta` zum Decken gebracht, so deckt :math:`\gamma` einen bestimmten Punkt der Strecke :math:`ba`, der von :math:`c` nicht verschieden sein kann; die Figuren :math:`abc` und :math:`bac` sind demnach congruent. Aber auch wenn :math:`abc` nicht in gerader Linie liegen, wird dieselbe Beobachtung gemacht.
+
+**V. Grundsatz.** — Wenn in der Figur :math:`abc` die Strecken :math:`ac` und :math:`bc` congruent sind, so sind die Figuren :math:`abc` und :math:`bac` congruent.
+
+.. figure:: 0116.g1.png
+   :alt: Fig. 38 — Gleichschenkliges Dreieck abc mit congruenten Strecken ac und bc
+   :class: archival-plate
+
+   Fig. 38.
+
+Diese Thatsache kann noch in anderer Form ausgesprochen werden. Wenn :math:`ca` und :math:`\gamma\alpha` beliebige Strecken, aber nicht fest verbunden sind, so kann man sie gegen einander bewegen, bis die Punkte :math:`c` und :math:`\gamma` aneinanderstossen und zugleich entweder :math:`a` an einen Punkt der Strecke :math:`\gamma\alpha` oder :math:`\alpha` an einen Punkt der Strecke :math:`ca`. Es wird dann jeder Punkt des Schenkels :math:`ca` von einem Punkte des Schenkels :math:`\gamma\alpha` gedeckt und umgekehrt, und man wird daher sagen, es seien die Schenkel :math:`ca` und :math:`\gamma\alpha` zum Decken gebracht. Wenn in der Figur :math:`abc` die Strecken :math:`ca` und :math:`cb` zu verschiedenen Geraden gehören, ebenso in der Figur :math:`\alpha\beta\gamma` die Strecken :math:`\gamma\alpha` und :math:`\gamma\beta`, und die Figuren nicht fest verbunden sind, so kann man sie bewegen, bis die Schenkel :math:`ca` und :math:`\gamma\alpha` sich decken oder die Schenkel :math:`cb` und :math:`\gamma\beta`. Gelingt es nun, beides gleichzeitig zu bewirken, so sagt man, es seien die Winkel :math:`acb` und :math:`\alpha\gamma\beta` zum Decken gebracht\ [#f0116_1]_. Wenn die Winkel :math:`acb` und :math:`\alpha\gamma\beta` sich decken können, so braucht dies von den Figuren :math:`acb` und :math:`\alpha\gamma\beta` nicht zu gelten; dazu ist vielmehr noch nothwendig und hinreichend, dass die Strecken :math:`ca` und :math:`\gamma\alpha`, :math:`cb` und :math:`\gamma\beta` congruent sind.
+
+.. figure:: 0116.g2.png
+   :alt: Fig. 39 — Congruente Winkel acb und αγβ
+   :class: archival-plate
+
+   Fig. 39.
+
+Es seien jetzt zwei Figuren :math:`abc` und :math:`a'b'c'` gegeben; die Strecken :math:`ca` und :math:`cb` sollen zu verschiedenen Geraden gehören, ebenso die Strecken :math:`c'a'` und :math:`c'b'`. Immer lässt sich eine gegen :math:`abc` und :math:`a'b'c'` bewegliche Figur :math:`\alpha\beta\gamma` so herstellen, dass die Winkel :math:`acb` und :math:`\alpha\gamma\beta` sich decken können (Transporteur), und zwar ist es
+
+.. [#f0116_1] Eine Definition des Winkels wird hier nicht beabsichtigt.

@@ -1,0 +1,45 @@
+*so ist auch*
+
+.. math::
+
+   \lambda = \overset{u}{\operatorname{ind}} \binom{p'q'}{\alpha\beta}.
+
+Denn macht man die Paare :math:`pr` und :math:`p'r'` für :math:`u` mit :math:`\alpha\beta` (also auch unter sich) äquivalent, so wird zunächst
+
+.. math::
+
+   \lambda = \overset{u}{\operatorname{ind}} \binom{pq}{pr}.
+
+Diese Gleichung stellt eine projective Eigenschaft der Figur :math:`upqr` dar und muss daher auch für jede projective Figur bestehen. Nun werden aber :math:`pp', qq', rr'` Paare homologer Elemente einer Aequivalenz mit dem Grenzelement :math:`u` (§ 16 Seite 132), folglich die Gebilde :math:`upqr` und :math:`up'q'r'` projectiv; mithin ist
+
+.. math::
+
+   \lambda = \overset{u}{\operatorname{ind}} \binom{p'q'}{p'r'} = \overset{u}{\operatorname{ind}} \binom{p'q'}{\alpha\beta}.
+
+Umgekehrt: *Wenn die Paare* :math:`pq` *und* :math:`p'q'`, *auf ein gewisses Einheitspaar bezogen, einen und denselben Index für* :math:`u` *ergeben, so sind die Paare* :math:`pq` *und* :math:`p'q'` *für* :math:`u` *äquivalent.* Dann macht man das Paar :math:`pr` mit dem Einheitspaare, das Paar :math:`ps` mit :math:`p'q'` für :math:`u` äquivalent, so kommt:
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{pr} = \overset{u}{\operatorname{ind}} \binom{p'q'}{pr} = \overset{u}{\operatorname{ind}} \binom{ps}{pr},
+
+d. h. die Elemente :math:`q` und :math:`s` haben im Netze :math:`upr` gleichen Index, sie können also nicht von einander verschieden sein.
+
+Man darf hiernach im Index der beiden Paare :math:`pq` und :math:`\alpha\beta` für :math:`u` nicht bloss :math:`\alpha\beta`, sondern auch :math:`pq` mit jedem für :math:`u` äquivalenten Paare vertauschen, aber mit keinem andern. Vertauscht man also :math:`\alpha\beta` mit :math:`\beta\alpha` oder :math:`pq` mit :math:`qp`, so wird der Index, wenn er nicht Null ist, eine Aenderung erleiden. Es sei etwa
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = \lambda
+
+positiv. Macht man alsdann die Paare :math:`a_1a_0, a_0b_1, b_1b_2, \ldots, b_{\lambda+1}b_\lambda` mit :math:`\alpha\beta` für :math:`u` äquivalent, so dass
+
+.. math::
+
+   \lambda = \overset{u}{\operatorname{ind}} \binom{a_0 b_\lambda}{a_0 b_1} = \overset{u}{\operatorname{ind}} \binom{a_0 b_\lambda}{\alpha\beta},
+
+also :math:`a_0b_\lambda` mit :math:`pq` für :math:`u` äquivalent wird, überdies :math:`b_\lambda b_{\lambda-1}, b_{\lambda-1}b_{\lambda-2}, \ldots, b_1a_0, a_0a_1` mit :math:`\beta\alpha`, :math:`b_\lambda a_0` mit :math:`qp`, so ist :math:`b_\lambda` der :math:`(-\lambda)^{\mathrm{te}}` Punkt des Netzes :math:`ua_0a_1`, :math:`a_0` der :math:`\lambda^{\mathrm{te}}` Punkt des Netzes :math:`ub_\lambda b_{\lambda-1}`, d. h.
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{a_0 b_\lambda}{a_0 a_1} = -\lambda, \quad \overset{u}{\operatorname{ind}} \binom{b_\lambda a_0}{b_\lambda b_{\lambda-1}} = \lambda,
+
+oder

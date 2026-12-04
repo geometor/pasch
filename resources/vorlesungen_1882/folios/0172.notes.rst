@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 162 (``§ 20. Die absoluten Polarsysteme.``).
+- **Continuity:** Continues ``wer-`` / ``den`` from p. 161 (folio 0171); final sentence continues onto p. 163 (folio 0173).
+- **Typography & orthography:** Preserves 1882 orthography (``projectiv``, ``perspectiv``, ``Reciprocität``, ``Polarreciprocität``, ``Hülfe``, ``Polarsystemes``, ``Uebergange``, ``Schluss``, ``Vertheilung``). Sperrdruck on *Beim Uebergange von einer Figur zu einer congruenten entspricht das absolute Polarsystem sich selbst.*
+- **Print condition:** Small dark ink blotch in upper left above label :math:`a'` in Fig. 67; raw scan crop preserves diagram cleanly without prose lines.
+- **Figures:** ``0172.g1.png`` — Fig. 67 (triangle :math:`ABC` with altitude :math:`Aa`, perpendicular :math:`DAD'`, midpoint :math:`M`, rays :math:`AE, AF, AE'`).

@@ -1,0 +1,12 @@
+Wortes „Punkt“ eine weitere als die bisherige Ausdehnung zu geben und uns mithin von seiner ursprünglichen Bedeutung noch mehr zu entfernen. Eine solche Ausdehnung wird erforderlich, wenn man die Punkte der Geraden in vollständige Analogie mit den Gliedern der aus den rationalen und irrationalen reellen Zahlen bestehenden Reihe bringen will; sie erfolgt dann durch eine geeignete Definition, an welche sich jener Satz als Theorem anschliesst\ [#f0137_1]_.
+
+§ 16. Projective einförmige Gebilde.
+------------------------------------
+
+In § 12 haben wir gesehen, dass alle graphischen Sätze, welche auf dem damaligen Standpunkte überhaupt erreichbar waren, sich aus den graphischen Sätzen der §§ 7–9 deduciren lassen. Für den dadurch abgegrenzten Theil der graphischen Geometrie konnten wir die drei Reciprocitätsgesetze aus dem Umstande folgern, dass die Worte „Punkt“ und „Ebene“ in den Stammsätzen vertauscht werden dürfen.
+
+Ueber dieses Gebiet hat der vorige Paragraph hinausgeführt und gestattet uns, zwei weitere Sätze zu jener Gruppe hinzuzufügen, nämlich: Werden in einer Geraden die Punkte :math:`AB_1` durch :math:`B_0P` getrennt, so kann man die positive ganze Zahl :math:`n` so angeben, dass der :math:`n^{\text{te}}` Punkt des Netzes :math:`AB_0B_1` entweder mit :math:`P` zusammenfällt oder vom :math:`(n+1)^{\text{ten}}` durch :math:`A` und :math:`P` getrennt wird; und: Werden in einem Ebenenbüschel die Ebenen :math:`AB_1` durch :math:`B_0P` getrennt, so kann man die positive ganze Zahl :math:`n` so angeben, dass die :math:`n^{\text{te}}` Ebene des Netzes :math:`AB_0B_1` entweder mit :math:`P` zusammenfällt oder von der :math:`(n+1)^{\text{ten}}` durch :math:`A` und :math:`P` getrennt wird. Die erweiterte Gruppe behält die Eigenschaft, dass „Punkt“ und „Ebene“ vertauschbar sind, und da wir im Folgenden die graphische Geometrie nicht weiter führen werden, als dies mit Hülfe der so vermehrten Stammsätze geschehen kann, so ist für unsere Zwecke die Reciprocität zwischen den Punkten und Ebenen schon jetzt genügend erwiesen, mithin auch die Reciprocität zwischen den Punkten und Geraden an einer Ebene und zwischen den Geraden und Ebenen an einem Punkte. Die drei Dualitätsgesetze lassen sich also ohne Weiteres auf alle graphischen Sätze des vorigen Paragraphen anwenden; doch ist es überflüssig, die sich ergebenden reciproken Sätze noch besonders anzuführen. —
+
+Wir haben zuletzt gerade Punktreihen betrachtet, welche durch Projectionen in einander übergehen. Wenn man von einer Punkt-
+
+.. [#f0137_1] Siehe unten § 23.

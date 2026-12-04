@@ -1,0 +1,15 @@
+Beweis. — Hebt man die Punkte :math:`A, B` beliebig heraus, so werden im Allgemeinen die übrigen Punkte theils zwischen :math:`A` und :math:`B` liegen, theils nicht. Zur letzteren Gattung mag etwa :math:`C` gehören, und zwar mag :math:`B` zwischen :math:`A` und :math:`C` liegen (6). Dann befinden sich (10) die zwischen :math:`A` und :math:`B` gelegenen Punkte auch zwischen :math:`A` und :math:`C`, und überdies der Punkt :math:`B`, vielleicht noch andere von den gegebenen Punkten. Wenn ein Theil derselben nicht zwischen :math:`A` und :math:`C` liegt, so wird :math:`A` oder :math:`C` durch einen neuen Punkt ersetzt. U. s. w.
+
+**18. Lehrsatz.** — Hat man in einer Geraden eine beliebige Menge von Punkten, so kann man in ihr zwei Punkte so angeben, dass zwischen ihnen alle gegebenen liegen.
+
+Beweis. — Unter den gegebenen Punkten kann man (17) zwei herausheben, zwischen denen alle übrigen liegen, etwa :math:`E` und :math:`F`. Man wähle jetzt (9) in der gegebenen Geraden den Punkt :math:`M` so, dass :math:`E` zwischen :math:`F` und :math:`M` liegt, und dann (9) den Punkt :math:`N` so, dass :math:`F` zwischen :math:`M` und :math:`N` liegt. Nach (10) befinden sich alle zwischen :math:`E` und :math:`F` gelegenen Punkte auch zwischen :math:`M` und :math:`F`, mithin auch (10) zwischen :math:`M` und :math:`N`. Dasselbe gilt von :math:`E` (10) und :math:`F`, also von allen gegebenen Punkten.
+
+Die Lehrsätze 4. 5. drücken die Eigenthümlichkeit der geraden Linie aus. Die Sätze 6.—11. dagegen passen auf jede begrenzte (sich selbst nirgends schneidende oder berührende) Linie. Wenn man innerhalb einer solchen drei Punkte :math:`A, B, C` annimmt, so liegt einer von ihnen zwischen den beiden andern; liegt :math:`C` zwischen :math:`A` und :math:`B`, so liegt :math:`A` nicht zwischen :math:`B` und :math:`C`, u. s. w. Es werden also sämmtliche Sätze passen, welche aus 6.—11. allein entspringen.
+
+.. figure:: 0022.g1.png
+   :alt: Fig. 2: Closed oval curve with points A, C, B, and excluded point E
+   :class: archival-plate
+
+   Fig. 2.
+
+Wenn man dagegen drei Punkte :math:`A, B, C` auf einer geschlossenen (sich selbst nirgends schneidenden oder berührenden) Linie wählt, so hat es keinen Sinn zu sagen, etwa dass :math:`C` zwischen :math:`A` und :math:`B` liege, weil von :math:`A` nach :math:`B` auf jener Linie zwei Wege führen, von denen einer über :math:`C` geht, der andere nicht. Indess lässt sich doch ein ähnlicher Begriff erzeugen. Ich nehme in der gegebenen Linie einen beliebigen Punkt :math:`E` und bestimme, dass nur solche Wege zugelassen werden, welche den Punkt :math:`E` ausschliessen. Dann giebt es von :math:`A` nach :math:`B` nur noch einen Weg; führt dieser über :math:`C`, so liegt :math:`C` zwischen :math:`A` und :math:`B` unter Beachtung der getroffenen Bestimmung, und ich sage: *bei ausgeschlossenem* :math:`E` *liegt* :math:`C` *zwischen* :math:`A` *und* :math:`B` (oder :math:`B`

@@ -1,0 +1,25 @@
+ändert; :math:`A'` jedoch setzen wir von :math:`A` und :math:`B` verschieden voraus.) Hiernach liegen alle Punkte der Geraden :math:`AB` in der Geraden :math:`A'B`, ebenso alle Punkte der Geraden :math:`A'B` in der Geraden :math:`AB`; die Aussage „:math:`C` liegt in der Geraden :math:`AB`“ ist mit der Aussage „:math:`C` liegt in der Geraden :math:`A'B`“ identisch, und man sagt daher: Die Geraden :math:`AB` und :math:`A'B` fallen mit einander zusammen. Nimmt man jetzt zwei Punkte :math:`A'` und :math:`B'` in der Geraden :math:`AB` beliebig, so fallen die Geraden :math:`AB` und :math:`A'B'` mit einander zusammen, und schliesslich auch die Geraden :math:`AB` und :math:`CD`, wenn beide durch :math:`A'` und :math:`B'` gelegt sind. Dies ist in folgendem Satze ausgesprochen:
+
+**5. Lehrsatz.** — Jede Gerade ist durch zwei beliebige von ihren Punkten bestimmt, d. h.: Alle Geraden, welche zwei Punkte gemein haben, fallen mit einander zusammen.
+
+Häufig wird zur Bezeichnung einer Geraden statt der Nebeneinanderstellung zweier Punkte ein besonderer Buchstabe benutzt. Sind :math:`A` und :math:`B` Punkte der Geraden :math:`g`, so bedeutet :math:`g` die Gerade :math:`AB` (5); man sagt: Die Gerade :math:`g` verbindet :math:`A` mit :math:`B`. Alle Punkte der Strecke :math:`AB` gehören zur Geraden :math:`g` (Def. 3); man nennt diese Strecke eine Strecke der Geraden :math:`g`. In den Figuren wird die Gerade durch eine ihrer Strecken repräsentirt.
+
+.. figure:: 0019.g1.png
+   :alt: Fig. 1: Two intersecting lines g (through A and B) and h meeting at point A
+   :class: archival-plate
+
+   Fig. 1.
+
+Wenn zwei Geraden :math:`g` und :math:`h` einen Punkt :math:`A` gemein haben, so haben sie ausserdem keinen Punkt gemein (5). Man sagt: Die Geraden :math:`g` und :math:`h` treffen (schneiden) sich im Punkte :math:`A`; diesen nennt man den Durchschnittspunkt der beiden Geraden und bezeichnet ihn mit :math:`gh`.
+
+Wir ziehen zunächst nur eine einzige Gerade in Betracht. Sind :math:`A, B, C` Punkte einer Geraden :math:`g`, also :math:`C` in der Geraden :math:`AB` gelegen (5), so bilden (Def. 3) die drei Punkte eine gerade Reihe, d. h. (Def. 2) es liegt entweder :math:`A` innerhalb der Strecke :math:`BC`, oder :math:`B` innerhalb der Strecke :math:`AC`, oder :math:`C` innerhalb der Strecke :math:`AB`.
+
+.. figure:: 0019.g2.png
+   :alt: Inline diagram: line g with points A, C, B in order
+   :class: archival-plate
+
+   Inline diagram: line :math:`g` with points :math:`A, C, B` (p. 9).
+
+Liegt etwa :math:`C` innerhalb der Strecke :math:`AB`, so sagt man: Der Punkt :math:`C` liegt in der Geraden :math:`g` zwischen :math:`A` und :math:`B`, :math:`A` und :math:`C` auf derselben Seite von :math:`B`, :math:`B` und :math:`C` auf derselben Seite von :math:`A`, :math:`A` und :math:`B` auf verschiedenen Seiten von :math:`C`. Aber :math:`A` liegt alsdann nicht zwischen :math:`B` und :math:`C`, ebenso :math:`B` nicht zwischen :math:`A` und :math:`C` (II). Daher der
+
+**6. Lehrsatz.** — Liegen drei Punkte in einer geraden Linie, so liegt einer von ihnen zwischen den beiden andern. — Und:

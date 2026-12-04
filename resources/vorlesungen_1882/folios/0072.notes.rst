@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 62.
+- **Section:** ``sec_08`` (*§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.*), extending separated ray-pairs to arbitrary pencils; sentence continues from p. 61 and onto p. 63 (folio ``0073``).
+- **Print condition:** Crisp scan with an isolated dark ink speck at top-left above Fig. 27 (excluded from crop).
+- **Orthography preserved:** ``Ueberlegungen``, ``ausserhalb``, ``ergiebt``, ``Uebereinstimmung``, ``besondern``.
+- **Figures:** ``0072.g1.png`` — Fig. 27, cropped cleanly at ``[147, 359, 832, 912]`` (excluding dust speck above and ``Fig 27`` label below).

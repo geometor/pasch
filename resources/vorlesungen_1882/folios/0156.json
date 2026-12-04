@@ -1,0 +1,30 @@
+{
+  "folio": "0156",
+  "printed_page": "146",
+  "section": "sec_19",
+  "sections_present": [
+    "sec_19"
+  ],
+  "running_header": "§ 19. Congruente Figuren in der eigentlichen Ebene.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0156.g1",
+      "file": "0156.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        149,
+        608,
+        657,
+        696
+      ],
+      "figure_number": null,
+      "label": "Unnumbered figure (p. 146)",
+      "caption": "Unnumbered diagram (p. 146): points a, b, c on the line f.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "folio": "0115",
+  "printed_page": "105",
+  "section": "sec_13",
+  "sections_present": [
+    "sec_13"
+  ],
+  "running_header": "§ 13. Von den congruenten Figuren",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0115.g1",
+      "file": "0115.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        142,
+        657,
+        428,
+        822
+      ],
+      "figure_number": null,
+      "label": "Unnumbered diagram (congruent segments ab, a'b' with interior points c, c')",
+      "caption": "Congruente Strecken ab und a'b' mit inneren Punkten c und c'.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0115.g2",
+      "file": "0115.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        243,
+        1698,
+        1348,
+        1798
+      ],
+      "figure_number": null,
+      "label": "Unnumbered diagram (Archimedean subdivision a, c1, c2, c3, c4, ..., cn, b, cn+1)",
+      "caption": "Abtragung congruenter Strecken a, c1, c2, c3, c4, ..., cn, b, cn+1.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 128.
+- **Section:** ``§ 16. Projective einförmige Gebilde`` (definition of projective ranges, permutations of four points via Fig. 47, harmonic permutations, and homologous points).
+- **Editorial notes:**
+  - Continues ``Punkt-`` / ``reihe`` from folio 0137.
+  - ``projectiv`` in line 2 is printed in letter-spaced emphasis (*Sperrdruck*), rendered in italics.
+  - ``Fig. 47`` is wrapped on the left beside ``halb beider Geraden ... mögen etwa ab durch cd getrennt``; in RST it is placed immediately above that paragraph.
+  - Faintly thinned periods/umlauts from scan thresholding (periods after ``ordnet`` and ``projectiv``; umlauts on ``höchstens``, ``überhaupt``, ``übrig``) are restored.
+- **Figures:** ``0138.g1.png`` — ``Fig. 47`` (lines ``f``, ``g``, points ``a, c, b, d, \alpha'`` and ``\alpha, \gamma, \beta``, vertices ``A, B``).

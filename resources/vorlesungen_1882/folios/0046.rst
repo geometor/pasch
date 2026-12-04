@@ -1,0 +1,48 @@
+*das Strahlenbündel* :math:`ef` *mit* :math:`e'f` *zusammen.* Beweis:
+Bedeutet :math:`g` einen Strahl des Bündels :math:`ef`, so ist :math:`g`
+entweder von :math:`e'` verschieden oder nicht; im ersten Falle liegt
+:math:`f` im Bündel :math:`ge'`, d. h. :math:`g` im Bündel :math:`e'f`,
+im zweiten Falle wird :math:`g` ebenfalls ein Strahl des Bündels
+:math:`e'f` genannt. Jeder Strahl des Bündels :math:`ef` gehört also zum
+Bündel :math:`e'f`. Ebenso gehört umgekehrt jeder Strahl des Bündels
+:math:`e'f` zum Bündel :math:`ef`, da :math:`e` ein von :math:`f`
+verschiedener Strahl des Bündels :math:`e'f` ist.
+
+*Sind* :math:`e'` *und* :math:`f'` *beliebige Strahlen des Bündels*
+:math:`ef`, *so sind die Bündel* :math:`ef` *und* :math:`e'f'`
+*identisch.* Beweis: Der Strahl :math:`e'` ist mindestens von einem der
+Strahlen :math:`e` und :math:`f` verschieden, etwa von :math:`f`, die
+Bündel :math:`ef` und :math:`e'f` fallen dann mit einander zusammen,
+weiter auch die Bündel :math:`e'f` und :math:`e'f'`.
+
+Bei der Angabe des Bündels :math:`ef` darf ich hiernach :math:`e` und
+:math:`f` durch beliebige Strahlen des Bündels :math:`ef` ersetzen. Wir
+werden zur Bezeichnung eines Strahlenbündels bisweilen einen besonderen
+Buchstaben benutzen; wenn das Bündel einen Scheitel besitzt (eigentliches
+Strahlenbündel), so wählen wir für Bündel und Scheitel denselben
+Buchstaben, so dass jede Bezeichnung des Bündels auch Bezeichnung des
+Scheitels ist. *Durch zwei beliebige Strahlen* :math:`e` *und* :math:`f`
+*in einer Ebene kann man ein Bündel legen.* Ein solches Bündel kann mit
+:math:`ef` bezeichnet werden. *Jedes Bündel ist durch zwei beliebige ihm
+angehörige Strahlen bestimmt.* — Auch beliebig viele Strahlen eines
+Bündels werden ein Strahlenbündel genannt. Solche Strahlen werden
+paarweise durch Ebenen verbunden; umgekehrt jedoch ist diese Eigenschaft
+nur dann entscheidend, wenn die Strahlen nicht durch eine einzige Ebene
+verbunden werden können. Liegen die Strahlen in einer Ebene, so muss es
+möglich sein, jeden von ihnen mit einer und derselben ausserhalb ihrer
+Ebene befindlichen Geraden durch eine Ebene zu verbinden. Demnach sind
+Strahlen, welche paarweise durch eine Ebene verbunden werden, aber nicht
+in einem Bündel liegen, allemal in einer Ebene enthalten.
+
+Strahlen, welche in einer Ebene und zugleich in einem Bündel liegen,
+werden ein Strahlenbüschel genannt, und insbesondere ein eigentliches
+Strahlenbüschel, wenn sie einen Punkt gemein haben. Liegen :math:`efg`
+in einem Büschel, so sagen wir: :math:`g` liegt im Büschel :math:`ef`,
+u. s. w. Zur Bezeichnung des Büschels in diesem Sinne darf man zwei
+beliebige von seinen Strahlen benutzen, einen einzelnen Buchstaben,
+nämlich den für das Bündel eingeführten, nur dann, wenn die Ebene
+besonders angegeben ist.
+
+Ziehen wir jetzt zwei Strahlenbündel :math:`S` und :math:`T` in Betracht.
+Es wird vorkommen, dass beide Bündel einen Strahl :math:`g` enthalten;
+denn

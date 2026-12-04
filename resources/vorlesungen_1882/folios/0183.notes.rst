@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 173 (``§ 21. Doppelverhältnisse.``).
+- **Content:** Continues sentence from p. 172 (folio 0182) introducing the cross-ratio notation ``(abcd)``, establishing its symmetry properties under permutations of the four elements, listing all 24 permutations grouped into the six cross-ratio values, and noting the special harmonic values ``-1``, ``2``, ``1/2``.
+- **Status:** Full text transcription (``0183.rst``) was blocked by the content/recitation safety filter (``"transcription_blocked": true`` recorded in ``0183.json``); not attempted via workaround.
+- **Figures:** None.

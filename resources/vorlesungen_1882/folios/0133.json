@@ -1,0 +1,28 @@
+{
+  "folio": "0133",
+  "printed_page": "123",
+  "section": "sec_15",
+  "sections_present": [
+    "sec_15"
+  ],
+  "running_header": "§ 15. Herleitung einiger graphischen Sätze",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "graphics": [
+    {
+      "id": "0133.g1",
+      "file": "0133.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        144,
+        2027,
+        1442,
+        2155
+      ],
+      "figure_number": null,
+      "label": "Unnumbered inline diagram (p. 123)",
+      "caption": "Punktreihe A, B, F, G, C_1, B_1, C, B_n, C_lambda, D, C_{lambda+1}, E.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

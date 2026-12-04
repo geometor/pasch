@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``9``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Crisp scan; minor binarization dot dropouts on ``sind.``, ``ausgesprochen:``, and ``Fig. 1.``.
+- **Textual note:** Near the foot of the page (line 30), the 1882 print literally reads ``(II).`` (``ebenso B nicht zwischen A und C (II).``), a historical typographical slip for Axiom ``(III)``; preserved verbatim diplomatically.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); contains Theorem 5 (*5. Lehrsatz.*), Fig. 1, intersection of two lines, betweenness (*zwischen*), and Theorem 6 (*6. Lehrsatz.*).
+- **Figures:**
+  - ``0019.g1.png`` — **Fig. 1**: intersecting lines ``g`` (with points ``A, B``) and ``h`` meeting at ``A`` (``[147, 1012, 632, 1332]``, 485 × 320 px; printed ``Fig 1`` label below cropped out so caption is not duplicated).
+  - ``0019.g2.png`` — unnumbered inline diagram of line ``g`` with collinear points ``A, C, B`` (``[141, 1927, 601, 2008]``, 460 × 81 px).

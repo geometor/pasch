@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 73.
+- **Section:** ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Footnote:** Printed ``*) Solche Elemente werden von einigen Geometern incident genannt nach Grassmann, vgl. Sturm, Mathem. Ann. Bd. 12 S. 258, Schubert, ebendas. S. 181.`` encoded as ``[#f0083_1]_``.
+- **Print condition:** Crisp scan; faded periods after ``Lage``, ``ist`` (before em-dash), ``Mathem``, ``Ann``, and running-header ``10`` / ``Figuren`` restored; faint umlauts on ``Büschel``, ``Strahlenbüschel``, ``Strahlenbüschels`` restored.
+- **Orthography preserved:** ``mässigere``, ``perspectiven``, ``centrischen``, ``Ueberhaupt``, ``Theile``, ``Theil``, ``perspectiver``, ``perspectiv``, ``Axe``, ``incident``.
+- **Figures:** None.

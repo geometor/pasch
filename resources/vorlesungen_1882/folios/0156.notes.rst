@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 146 (``§ 19. Congruente Figuren in der eigentlichen Ebene.``).
+- **Continuity:** Continues sentence from p. 145 (folio 0155); closes with em-dash before p. 147 (folio 0157).
+- **Typography & orthography:** Preserves 1882 orthography (``Theile``, ``andern``, ``existirt``, ``heissen``, ``ausser``, ``vergl.``, ``Schluss``, ``Prädicat``). Sperrdruck on *mit b verknüpften*, *absoluten*, and *absolute Involution*; italics on theorem statements. Faint periods at several sentence ends in the bilevel scan (``115).``, ``identisch.``, ``congruent.``, ``nennen.``, ``getrennt.``, footnotes) restored according to standard sentence structure.
+- **Footnotes:** Two printed footnotes (``*)`` citing Reye, *Crelle's Journal* Bd. 82 S. 174; ``**)`` citing Cayley, *Phil. Trans.* Vol. 149, 1859).
+- **Figures:** ``0156.g1.png`` — unnumbered inline diagram embedded in the left margin of paragraph 2 showing points :math:`a, b, c` on line :math:`f`.

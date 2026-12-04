@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 129 (signature ``PASCH, Vorlesungen. 9`` at bottom).
+- **Section:** ``§ 16. Projective einförmige Gebilde`` (uniqueness of projective correspondence from three homologous pairs, definition of one-dimensional primitive forms — range, flat pencil, axial pencil — and harmonic/projective permutation properties).
+- **Status:** Full text transcription (`0139.rst`) was blocked by the content/recitation safety filter (`"transcription_blocked": true` recorded in `0139.json`); not attempted via workaround.
+- **Figures:** None.

@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 157 (``§ 20. Die absoluten Polarsysteme.``).
+- **Continuity:** Continues ``schnei-`` / ``den`` from p. 156 (folio 0166); final paragraph opens sentence continuing onto p. 158 (folio 0168).
+- **Typography & emendations:** Preserves 1882 orthography (``andern``, ``heissen``, ``d. h.``, ``u. s. w.``, ``[Eukl. XI. 6]``). Line 24 prints ``Fbenen`` (broken bottom bar on ``E``); emended to ``Ebenen``.
+- **Figures:** None.

@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 105, running header ``§ 13. Von den congruenten Figuren``.
+- **Section:** ``sec_13`` (§ 13. Von den congruenten Figuren.), beginning and ending paragraphs cleanly at page top and bottom.
+- **Axioms:** Introduces **III. Grundsatz** (order preservation under congruence) and **IV. Grundsatz** (Archimedean axiom for segment measurement).
+- **Typography & Scan Notes:** Clean 1-bit print; faint periods (``bestehen.``, ``sind.``, ``a'b'.``, ``soll.``, ``u. s. f.``, ``erreicht.``) and faint umlaut dots (``können``, ``stösst``, ``verlängern``) restored. Preserves 1882 ``ergiebt``, ``u. s. f.``, ``Constructionen``.
+- **Figures:**
+  - ``0115.g1.png`` — Unnumbered left-wrap inline diagram showing congruent segments :math:`acb` and :math:`a'c'b'`.
+  - ``0115.g2.png`` — Unnumbered full-width inline diagram showing repeated congruent segment measurement :math:`a, c_1, c_2, c_3, c_4, \ldots, c_n, b, c_{n+1}`.

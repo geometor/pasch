@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``21``; running header ``§ 2. Von den Ebenen.``.
+- **Print condition:** Crisp prose text; however, in **Fig. 5** the thin diagonal segments ``AC``, ``BC``, and transversal ``DFEG`` suffer severe IA binarization dropout (only sparse dashes/dots remain while base ``AB`` and vertex/point labels ``A, B, C, D, E, F, G`` are intact; minor ink smudge above-left of ``C``). Good candidate for GDZ grayscale witness check during SVG calibration.
+- **Section:** Continues ``§ 2. Von den Ebenen.`` (``sec_02``); introduces Pasch's Axiom (*IV. Grundsatz.*) with **Fig. 5**, its reformulation, and *1. Lehrsatz.* with proof.
+- **Figures:**
+  - ``0031.g1.png`` — **Fig. 5**: triangle ``ABC`` with point ``F`` on ``AB``, interior point ``E``, exterior point ``D``, and point ``G`` on ``AC`` illustrating Pasch's Axiom (``[188, 368, 764, 896]``, 576 × 528 px; printed ``Fig 5`` label below cropped out).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim German transcription of this folio triggered an automated copyright/recitation content safety filter block. Figure cropped and verified; ``0031.rst`` left unwritten pending manual transcription or alternative review.

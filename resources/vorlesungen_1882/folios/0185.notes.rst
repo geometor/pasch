@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 175 (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Continues sentence from p. 174 (folio 0184); final line breaks mid-clause onto p. 176 (folio 0186).
+- **Typography & orthography:** Preserves 1882 orthography (``ergiebt``, ``Doppelverhältniss``, ``giebt``, ``Aequivalenz``, ``projectiv``). Proves invariance of a harmonic net under change of triple ``p_1p_2p_3`` and density of any net ``abc`` in every interval. Period after ``getrennt`` before ``Ist e`` is dropped by 1-bit scan binarization and restored.
+- **Figures:** None.

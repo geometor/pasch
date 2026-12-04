@@ -1,0 +1,49 @@
+wenn eine Gerade :math:`g` gegeben ist, so kann man verschiedene Bündel
+mit ihr construiren, aber ein zweiter Strahl :math:`h` des Bündels
+:math:`S` ist niemals in :math:`T` gelegen. Der Strahl :math:`g` ist
+durch die Angabe, dass er zu den Bündeln :math:`S` und :math:`T` gehört,
+eindeutig bestimmt; ich will ihn daher mit :math:`ST` oder :math:`TS`
+bezeichnen, gleichviel ob :math:`S` und :math:`T` auch Punkte vorstellen
+oder nicht. Um die Ausdrucksweise möglichst ebenso einzurichten, wie wenn
+:math:`S` und :math:`T` Punkte wären, will ich sagen: :math:`S` ist ein
+Strahlenbündel der Geraden :math:`g`, das Bündel :math:`S` gehört zur
+Geraden :math:`g`, u. s. w. *Dann ist jede Gerade durch zwei beliebige
+von ihren Strahlenbündeln bestimmt.* Kann man aber in zwei beliebige
+Strahlenbündel allemal eine Gerade legen? Diese Frage können wir schon
+jetzt beantworten, wenn bei einem der gegebenen Bündel ein Scheitel
+bekannt ist, etwa bei :math:`T`, im Bündel :math:`S` nimmt man zwei
+Strahlen an, :math:`l` und :math:`m`, nicht mit dem Punkte :math:`T` in
+einer Ebene, und erhält den Strahl :math:`ST` als Durchschnittslinie der
+Ebenen :math:`lT` und :math:`mT`. *In ein beliebiges und ein eigentliches
+Strahlenbündel kann man stets eine Gerade legen.* Aber in dem andern
+Falle können wir hier keine Antwort ertheilen.
+
+Indem wir dazu übergehen, drei Strahlenbündel :math:`S`, :math:`T`,
+:math:`U` zu betrachten, müssen wir uns von vornherein auf den Fall
+beschränken, wo wenigstens für eines derselben ein Scheitel bekannt ist,
+etwa für :math:`U`. Die Strahlen :math:`SU` und :math:`TU`, welche
+alsdann immer existiren und bestimmt sind, haben einen Punkt gemein, und
+man kann durch sie eine Ebene legen. Damit diese Ebene nicht unbestimmt
+bleibe, müssen wir voraussetzen, dass die Strahlen :math:`SU` und
+:math:`TU` von einander verschieden, d. h. dass :math:`S`, :math:`T`,
+:math:`U` nicht Bündel einer Geraden sind. Ich will die Strahlen
+:math:`SU`, :math:`TU` resp. mit :math:`e`, :math:`f` und die Ebene
+:math:`ef` mit :math:`P` bezeichnen. Die Beziehung der Ebene :math:`P`
+zum Bündel :math:`U` ist folgende: :math:`P` geht durch den Scheitel des
+Bündels :math:`U`; wenn ich einen beliebigen Punkt :math:`A` der Ebene
+:math:`P` mit :math:`U` verbinde, so ist der Strahl :math:`AU` in der
+Ebene :math:`P` enthalten. In ähnlicher Beziehung steht die Ebene
+:math:`P` zum Bündel :math:`S`. Sie ist durch einen Strahl :math:`e` des
+Bündels gelegt; nehme ich nun in :math:`P` den Punkt :math:`B` beliebig
+(nicht in :math:`e`) und bezeichne den Strahl :math:`BS` mit :math:`g`,
+so existirt eine Ebene :math:`eg` und fällt mit :math:`eB` zusammen,
+d. h. :math:`g` ist eine Gerade von :math:`P`; für jeden Punkt :math:`B`
+der Ebene :math:`P` (der nicht Scheitel von :math:`S` ist) fällt also der
+Strahl :math:`BS` ganz in :math:`P`.
+
+Sobald die Ebene :math:`P` einen Strahl des Strahlenbündels :math:`S`
+enthält, wollen wir sagen: :math:`S` ist ein Strahlenbündel der Ebene
+:math:`P`. Dann ist die soeben gemachte Bemerkung folgendermassen
+auszudrücken: Wenn :math:`B` ein Punkt und :math:`S` ein Strahlenbündel
+der Ebene :math:`P` ist, so liegt die Gerade :math:`BS` in der Ebene
+:math:`P`. Und wir

@@ -1,0 +1,15 @@
+reihe durch eine oder mehrere Projectionen zu einer andern gelangt, so heissen die beiden Punktreihen *projectiv*. Folgende Sätze können wir jetzt unmittelbar aussprechen.
+
+*Sind die Punktreihen* :math:`abcd` *und* :math:`a'b'c'd'` *projectiv,* :math:`ab` *durch* :math:`cd` *getrennt, so sind* :math:`a'b'` *durch* :math:`c'd'` *getrennt.*
+
+*Sind die Punktreihen* :math:`abcd` *und* :math:`abce` *projectiv, so fallen* :math:`d` *und* :math:`e` *zusammen.*
+
+.. figure:: 0138.g1.png
+   :class: archival-plate
+   :alt: Fig. 47 — Projective equivalence of abcd and badc, and harmonic criterion via lines f, g and points A, B, alpha, beta, gamma, alpha'
+
+   Fig. 47.
+
+Die Elemente der einen von zwei projectiven Reihen darf man beliebig anordnen; aber durch die Anordnung, welche man in der einen Reihe trifft, wird im Allgemeinen die in der andern zu treffende bestimmt. *Wenn zwei Punktreihen aus gleichvielen, aber höchstens je drei Elementen bestehen, so sind sie stets projectiv, gleichviel wie man sie ordnet.* Nehmen wir aber vier Punkte :math:`abcd` in einer Geraden :math:`f`. Durch :math:`d` ziehe man eine Gerade :math:`g`, wähle ausserhalb beider Geraden in ihrer Ebene einen Punkt :math:`A`, projicire :math:`abc` aus :math:`A` auf :math:`g` nach :math:`\alpha\beta\gamma` und bezeichne den Durchschnittspunkt von :math:`a\beta`, :math:`c\gamma` mit :math:`B`; dann werden :math:`abcd` aus :math:`A` auf :math:`g` nach :math:`\alpha\beta\gamma d`, diese aus :math:`a` auf :math:`c\gamma` nach :math:`AB\gamma c`, diese endlich aus :math:`\beta` auf :math:`f` zurück nach :math:`badc` projicirt. *Folglich sind* :math:`abcd` *und* :math:`badc` *projectiv, überhaupt* :math:`abcd, badc, cdab, dcba`. Nun mögen etwa :math:`ab` durch :math:`cd` getrennt werden. *Liegen* :math:`abcd` *harmonisch, so sind auch* :math:`abcd` *und* :math:`bacd, abdc, cdba, dcab` *projectiv.* Umgekehrt: Sind :math:`abcd` und :math:`bacd` projectiv, so sind es zugleich :math:`\alpha\beta\gamma d` und :math:`bacd`, also, wenn :math:`g` und :math:`bB` in :math:`\alpha'` sich schneiden, :math:`\alpha\beta\gamma d` und :math:`\alpha'\beta\gamma d` projectiv, d. h. :math:`\alpha` mit :math:`\alpha'` identisch, :math:`abcd` harmonisch. *Wenn* :math:`abcd` *nicht harmonisch liegen, so ist* :math:`abcd` *keiner der Reihen* :math:`bacd, abdc, cdba, dcab` *projectiv.* Es bleiben noch 16 Permutationen übrig, welche sich mit den Punkten :math:`abcd` vornehmen lassen; aber da weder :math:`ac` durch :math:`bd` noch :math:`ad` durch :math:`bc` getrennt werden, so ist die Reihe :math:`abcd` niemals einer von diesen 16 Permutationen projectiv.
+
+Hat man zwei projective Punktreihen :math:`abc\ldots` und :math:`a'b'c'\ldots`, so heissen :math:`aa'`, :math:`bb'`, :math:`cc',\ldots` homologe Punkte; fällt ein Punkt mit dem homologen zusammen, so sagen wir, die beiden Reihen haben den Punkt entsprechend gemein. Je zwei homologe Theile der beiden Reihen sind projectiv. Sind drei Punkte entsprechend gemein, so sind es alle.

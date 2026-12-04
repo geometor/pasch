@@ -1,0 +1,31 @@
+{
+  "folio": "0056",
+  "printed_page": "46",
+  "section": "sec_06",
+  "sections_present": [
+    "sec_06",
+    "sec_07"
+  ],
+  "running_header": "§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0056.g1",
+      "file": "0056.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        427,
+        1703,
+        1170,
+        2154
+      ],
+      "figure_number": 12,
+      "label": "Fig. 12.",
+      "caption": "Fig. 12. Zwei sich schneidende Ebenen P und Q mit gemeinsamen Punkten A, B, C sowie den Punkten D in P, E in Q und F ausserhalb beider.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 76.
+- **Section:** ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim transcription of ``0086.rst`` triggered a model recitation/copyright content filter block (1882 edition is public domain, likely due to verbatim overlap with later editions); left untranscribed without attempting to bypass.
+- **Print condition:** Crisp scan; faded periods after ``gültig``, ``projicirt``, and running-header ``10`` / ``Figuren``; faint umlauts on ``nämlich``, ``für``, ``über``, ``Sätze``, ``Strahlenbüschel``, ``Ebenenbüschel``, ``gültig``.
+- **Figures:** None.

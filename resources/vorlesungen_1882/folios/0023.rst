@@ -1,0 +1,23 @@
+und :math:`A`). Den Punkt :math:`E` will ich dabei als „*Grenzpunkt*“ bezeichnen.
+
+Mit dem neuen Begriffe kann man operiren, wie mit dem auf die begrenzte Linie bezüglichen, und es gelten wieder die Sätze 6.—11., wenn :math:`E` eingeführt und der Zusatz „bei ausgeschlossenem :math:`E`“ oder „für den Grenzpunkt :math:`E`“ überall angebracht wird. Der neue Begriff bezieht sich auf vier Punkte :math:`A, B, C, E` in einer geschlossenen Linie. Er ist anzuwenden, wenn von den Wegen, welche von :math:`A` nach :math:`B` gehen, der eine über :math:`C` führt und nicht zugleich über :math:`E`; dann führt aber der andere Weg über :math:`E` und nicht zugleich über :math:`C`, d. h. für den Grenzpunkt :math:`C` liegt :math:`E` zwischen :math:`A` und :math:`B`. Die Punkte :math:`C` und :math:`E` können daher ihre Rollen vertauschen, und da man von :math:`A` nach :math:`B` nicht gelangen kann, ohne einem von ihnen zu begegnen, so sagt man: :math:`A` *und* :math:`B` *werden durch* :math:`C` *und* :math:`E` (oder :math:`E` und :math:`C`) *getrennt*.
+
+Indem wir jetzt die Sätze 6.—11. auf die geschlossene Linie übertragen, entstehen die nachstehend unter b—f aufgeführten Sätze, denen wir einen nur für die geschlossene Linie gültigen vorausschicken, nämlich
+
+a\) Liegt :math:`C` zwischen :math:`A` und :math:`B` bei ausgeschlossenem :math:`E`, so liegt :math:`E` zwischen :math:`A` und :math:`B` bei ausgeschlossenem :math:`C`.
+
+Hier, wie in den folgenden Sätzen, ist nur von Punkten einer und derselben geschlossenen Linie und von ihrer Lage in dieser Linie die Rede.
+
+b\) Bei ausgeschlossenem :math:`E` liegt entweder :math:`A` zwischen :math:`B` und :math:`C`, oder :math:`B` zwischen :math:`A` und :math:`C`, oder :math:`C` zwischen :math:`A` und :math:`B`, und zwar schliesst jede dieser Lagen die beiden andern aus.
+
+c\) Liegt für den Grenzpunkt :math:`E` der Punkt :math:`C` zwischen :math:`A` und :math:`B`, der Punkt :math:`D` zwischen :math:`A` und :math:`C`, so liegt :math:`D` auch zwischen :math:`A` und :math:`B` für den Grenzpunkt :math:`E`.
+
+d\) Liegen für den Grenzpunkt :math:`E` die Punkte :math:`C` und :math:`D` zwischen :math:`A` und :math:`B`, so liegt für denselben Grenzpunkt der Punkt :math:`D` entweder zwischen :math:`A` und :math:`C` oder zwischen :math:`B` und :math:`C`.
+
+e\) Wenn drei Punkte :math:`A, B, E` gegeben sind, so kann man :math:`C` so wählen, dass :math:`C` zwischen :math:`A` und :math:`B` für den Grenzpunkt :math:`E`.
+
+f\) Wenn drei Punkte :math:`A, B, E` gegeben sind, so kann man :math:`D` so wählen, dass :math:`B` zwischen :math:`A` und :math:`D` für den Grenzpunkt :math:`E`.
+
+Jetzt ist aber der letzte Satz von vorhergehenden abhängig; er kann aus a, b, e hergeleitet werden. Zuerst nämlich zieht man aus a und b eine Folgerung.
+
+g\) Werden :math:`AB` durch :math:`CE` getrennt, so werden auch :math:`CE` durch :math:`AB` getrennt.

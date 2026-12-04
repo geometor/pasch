@@ -1,0 +1,49 @@
+schliessen aus der Definition: Ist :math:`g` eine Gerade der Ebene
+:math:`P`, so ist jedes Bündel von :math:`g` ein Bündel von :math:`P`.
+
+Wir müssen jetzt die Bündel :math:`S`, :math:`T`, :math:`U` Bündel der
+Ebene :math:`P` nennen, welche durch die Strahlen :math:`e` und :math:`f`
+gelegt worden ist. *In zwei beliebige und ein eigentliches Strahlenbündel
+kann man stets eine Ebene legen.* Eine solche Ebene muss (bei der vorigen
+Bezeichnung) die Strahlen :math:`SU` und :math:`TU` enthalten, welche von
+einander verschieden sind, wenn die Bündel :math:`S`, :math:`T`, :math:`U`
+nicht zu einer Geraden gehören. *Eine Ebene ist bestimmt, wenn man von ihr
+zwei beliebige und ein eigentliches Strahlenbündel kennt und die drei
+Bündel nicht zu einer Geraden gehören.* Sind :math:`S`, :math:`T`,
+:math:`U` solche Bündel, so bezeichne ich die durch sie bestimmte Ebene
+mit :math:`STU`. Wenn bei keinem der drei Bündel ein Scheitel bekannt
+ist, so können wir hier nicht entscheiden, ob sie Bündel einer einzigen
+Ebene, überhaupt Bündel einer Ebene sind.
+
+Es hat sich vorhin ergeben, dass eine Gerade, welche mit einer Ebene einen
+Punkt und ein Bündel gemein hat, ganz in der Ebene liegt. Dieser Satz
+lässt sich dahin erweitern, dass *jede Gerade* :math:`g`, *welche mit
+einer Ebene* :math:`P` *zwei Bündel* :math:`S` *und* :math:`T` *gemein
+hat, zur Ebene* :math:`P` *gehört.* Nehme ich in der That den Punkt
+:math:`A` in der Ebene :math:`P` beliebig (ausserhalb :math:`g`), so ist
+der Strahl :math:`AS` von :math:`g` verschieden und bestimmt mit
+:math:`g`, da beide im Bündel :math:`S` liegen, eine Ebene, zu welcher die
+Bündel :math:`A`, :math:`S` und :math:`T` gehören, d. i. die Ebene
+:math:`AST`, welche mit :math:`P` identisch ist; folglich ist :math:`g`
+eine Gerade von :math:`P`.
+
+*In ein Strahlenbündel* :math:`S` *und durch eine Gerade* :math:`g` *kann
+man stets eine Ebene legen.* Denn sind :math:`A` und :math:`B` Punkte von
+:math:`g`, so kann man in die Bündel :math:`A`, :math:`B` und :math:`S`
+eine Ebene legen. *Eine Ebene ist bestimmt, wenn man von ihr eine Gerade*
+:math:`g` *und ein nicht zu der Geraden gehöriges Bündel* :math:`S`
+*kennt.* Denn sie enthält (bei der vorigen Bezeichnung) die Bündel
+:math:`A`, :math:`B` und :math:`S`.
+
+*Zwei Geraden, welche ein Bündel gemein haben, lassen sich stets durch
+eine Ebene verbinden.*
+
+Fügen wir noch hinzu: *Jede Ebene ist durch zwei beliebige von ihren
+Geraden bestimmt,* und: *Wenn zwei Ebenen ein eigentliches Bündel gemein
+haben, so haben sie eine Gerade gemein,* so sind jetzt die Beziehungen
+zwischen Punkten, Geraden und Ebenen, welche die Sätze 4. 5. des ersten,
+und 2—9. des zweiten Paragraphen enthalten, in Beziehungen zwischen
+Strahlenbündeln, Geraden und Ebenen verwandelt. Man sieht, dass nicht
+überall den Punkten beliebige Strahlenbündel substituirt werden können; wo
+ein Punkt gegeben ist, hat man nicht bloss ein Strahlenbündel, sondern an
+diesem auch einen Scheitel; mit dem eigentlichen Strahlenbündel

@@ -1,0 +1,30 @@
+{
+  "folio": "0060",
+  "printed_page": "50",
+  "section": "sec_07",
+  "sections_present": [
+    "sec_07"
+  ],
+  "running_header": "§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0060.g1",
+      "file": "0060.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        159,
+        364,
+        1016,
+        1425
+      ],
+      "figure_number": 16,
+      "label": "Fig. 16.",
+      "caption": "Fig. 16. Raumkonstruktion der Zentren N und O sowie des Dreiecks F, G, H über der Ebene P mit den Dreiecken a, b, c und a', b', c' und dem Zentrum L.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

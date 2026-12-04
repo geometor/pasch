@@ -1,0 +1,58 @@
+auf die erstere beziehen, und ihre Resultate werden an der letzteren
+sich *nur annähernd* bestätigen. In jedem Falle aber gelten für
+die analytische Untersuchung folgende Bestimmungen:
+
+1. Jedes System von vier reellen, rationalen oder irrationalen,
+   aber nicht gleichzeitig verschwindenden Zahlen :math:`x_1 x_2 x_3 x_4` wird
+   ein in dem zu Grunde gelegten Coordinatensysteme mit den homogenen
+   Coordinaten :math:`x_1 x_2 x_3 x_4` behafteter mathematischer Punkt
+   genannt. Dabei sollen alle Systeme :math:`\varrho x_1\, \varrho x_2\, \varrho x_3\, \varrho x_4`, wo :math:`\varrho` eine
+   beliebige, endliche und von Null verschiedene Zahl bedeutet, —
+   aber nur solche — Repräsentanten eines und desselben Punktes
+   sein.
+
+2. Von den mathematischen Punkten, welche einer linearen
+   Gleichung
+
+   .. math::
+
+      u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4 = 0
+
+   genügen, sagen wir, dass sie in einer mathematischen Ebene
+   liegen, und nennen :math:`u_1 u_2 u_3 u_4` die homogenen Coordinaten dieser
+   Ebene.
+
+3. Von den mathematischen Punkten, welche gleichzeitig in
+   zwei Ebenen enthalten sind, welche also zwei lineare Gleichungen
+   :math:`u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4 = 0`, :math:`v_1 x_1 + v_2 x_2 + v_3 x_3 + v_4 x_4 = 0`
+   erfüllen, sagen wir, dass sie in einer mathematischen geraden
+   Linie liegen.
+
+Ziehen wir hieraus, ehe wir weitere Bestimmungen treffen,
+einige Folgerungen. Vier mathematische Punkte :math:`(x_1 x_2 x_3 x_4)`,
+:math:`(y_1 y_2 y_3 y_4)`, :math:`(z_1 z_2 z_3 z_4)`, :math:`(t_1 t_2 t_3 t_4)` liegen dann und nur dann in
+einer Ebene\ [#f0201_1]_, wenn die Determinante :math:`\Sigma \pm x_1 y_2 z_3 t_4` verschwindet.
+Drei Punkte :math:`(x_1 x_2 x_3 x_4)`, :math:`(y_1 y_2 y_3 y_4)`, :math:`(z_1 z_2 z_3 z_4)` liegen dann und nur
+dann in einer Geraden, wenn alle Determinanten aus je drei Colonnen
+des Systemes
+
+.. math::
+
+   \begin{matrix}
+   x_1 & x_2 & x_3 & x_4 \\
+   y_1 & y_2 & y_3 & y_4 \\
+   z_1 & z_2 & z_3 & z_4
+   \end{matrix}
+
+verschwinden. Nimmt man in einer Ebene drei Punkte :math:`(a_1 a_2 a_3 a_4)`,
+:math:`(b_1 b_2 b_3 b_4)`, :math:`(c_1 c_2 c_3 c_4)` an, welche nicht in gerader Linie liegen, so
+werden alle Punkte der Ebene durch die Zahlensysteme
+
+.. math::
+
+   \varkappa a_1 + \lambda b_1 + \mu c_1, \qquad \varkappa a_2 + \lambda b_2 + \mu c_2, \qquad \varkappa a_3 + \lambda b_3 + \mu c_3, \\
+   \varkappa a_4 + \lambda b_4 + \mu c_4
+
+repräsentirt, wo :math:`\varkappa\lambda\mu` unabhängig von einander alle reellen Werthe
+
+.. [#f0201_1] Das Beiwort „mathematisch“ wird bei den Punkten, Geraden und Ebenen im Folgenden weggelassen, dagegen werden die eigentlichen oder durch eigentliche Elemente definirten Elemente besonders kenntlich gemacht.

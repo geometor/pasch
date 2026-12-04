@@ -1,0 +1,13 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 185 (running header ``§ 22. Coordinaten.``).
+- **Section:** ``sec_22`` (§ 22. Coordinaten).
+- **Textual notes:**
+  - Continues mid-sentence from p. 184; ends mid-sentence before the displayed determinant definitions on p. 186.
+  - Cross-reference to ``Seite 180``.
+  - **1882 print errata preserved diplomatically:**
+
+    1. In paragraph 2, the labels ``p_2`` and ``p_1`` after the two coordinate triples are swapped in the 1882 print (``x_2 u_2, x_3 u_3, x_4 u_4`` are the coordinates of ``p_1``, while ``-x_1 u_1 - x_3 u_3 - x_4 u_4, x_3 u_3, x_4 u_4`` are the coordinates of ``p_2``, as verified by the subsequent cross-ratios and confirmed in *Berichtigungen* on p. 201).
+    2. In the second displayed triple, the third term is printed ``- x_4 x_4`` (misprint for ``- x_4 u_4``).
+
+  - Subscript ``4`` in ``\gamma_{24}``, ``\gamma_{34}``, and ``u_4`` is lightly inked on the left crossbar in several places; verified by high-magnification inspection.
+- **Figures:** None.

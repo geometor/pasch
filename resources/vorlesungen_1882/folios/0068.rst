@@ -1,0 +1,21 @@
+gemeinschaftliche Punkt dieser beiden Strahlen kann aber jetzt in der That angegeben werden.
+
+In der Ebene :math:`Q` befinden sich nämlich die Geraden :math:`\beta\gamma` und :math:`\delta\eta`; sie haben daher einen Punkt :math:`\varphi` gemein (:math:`LM\varphi` liegen nicht in gerader Linie). Die Punkte :math:`Lf\varphi` liegen in einer Geraden (in den Ebenen :math:`bcL` und :math:`deL`), ebenso die Punkte :math:`Mf'\varphi` (in den Ebenen :math:`b'c'M` und :math:`d'e'M`); folglich begegnen sich die Geraden :math:`Lf` und :math:`Mf'` in :math:`\varphi`, und in der Ebene :math:`LM\varphi` werden die Geraden :math:`Kf` und :math:`Mf'` sich in einem Punkte :math:`F` begegnen. Die Punkte :math:`BCF` liegen in einer Geraden (in den Ebenen :math:`bcK` und :math:`b'c'M`), ebenso die Punkte :math:`DEF` (in den Ebenen :math:`deK` und :math:`d'e'M`); folglich haben die Geraden :math:`BC` und :math:`DE` den Punkt :math:`F` gemein, und damit ist der in Aussicht gestellte Beweis geliefert.
+
+Die Punkte :math:`BCDE` waren der Bedingung unterworfen, dass keine drei in einer Geraden liegen, dass aber die Geraden :math:`BD` und :math:`CE` sich in einem Punkte :math:`A` begegnen.
+
+.. figure:: 0068.g1.png
+   :alt: Fig. 23
+   :class: archival-plate
+
+   Fig. 23.
+
+Da nun diese Bedingung die Durchschneidung der Geraden :math:`BC` und :math:`DE` nach sich zieht, so hat sie in gleicher Weise auch die Durchschneidung der Geraden :math:`CD` und :math:`BE` zur Folge. Von der Forderung, dass von den Punkten :math:`BCDE` keine drei in gerader Linie liegen sollen, kann man aber absehen und daher folgenden Satz aussprechen: *Sind die Punkte* :math:`ABCD` *so gewählt, dass die Geraden* :math:`BC` *und* :math:`AD` *einander treffen, so schneiden sich auch die Geraden* :math:`CA` *und* :math:`BD`, *ebenso die Geraden* :math:`AB` *und* :math:`CD`.
+
+.. figure:: 0068.g2.png
+   :alt: Fig. 24
+   :class: archival-plate
+
+   Fig. 24.
+
+Solche Punkte haben an der gegenwärtigen Stelle ein wesentliches Interesse nur dann, wenn keine drei in einer Geraden liegen, wenn also der Schnittpunkt :math:`E` der Geraden :math:`BC` und :math:`AD` in keinen jener vier Punkte fällt. Wenn durch die Punkte :math:`ABC` eine Ebene hindurchgeht, so ist :math:`E` ein Punkt, :math:`AE` eine Gerade dieser Ebene, folglich :math:`D` in der Ebene :math:`ABC` gelegen. Aber auch wenn eine durch :math:`ABC` gehende Ebene sich nicht ermitteln lässt, werden wir sagen, dass der Punkt :math:`D` in der Ebene :math:`ABC` liegt, indem wir das Wort „Ebene“ nicht auf seine bisherige Bedeutung beschränken. Wir drücken von jetzt an mit den Worten „:math:`D` liegt in der Ebene :math:`ABC`“, wobei zunächst von den Punkten :math:`ABCD` keine drei in gerader Linie vorausgesetzt werden, nichts weiter als die Eigenschaft aus, dass die Geraden :math:`BC` und :math:`AD`, mithin auch

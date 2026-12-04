@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``12``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Crisp scan; minor binarization dot dropouts on periods after ``Beweis`` (lines 1, 13), ``(6)``, ``ersetzt``, ``4.`` (in ``4. 5.``), ``Fig 2``, and in running header ``§ 1. ... Linie.``.
+- **Typography:** Letterspaced emphasis (*Sperrdruck*) on ``bei ausgeschlossenem E liegt C zwischen A und B`` encoded as italics.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); completes proof of Theorem 17, presents Theorem 18 (*18. Lehrsatz.*) with proof, remarks on bounded vs. closed simple curves, and introduces cyclic betweenness with an excluded point ``E``.
+- **Figures:**
+  - ``0022.g1.png`` — **Fig. 2**: closed oval curve with points ``A, C, B, E`` (``[166, 1935, 620, 2282]``, 454 × 347 px; printed ``Fig 2`` label below cropped out so caption is not duplicated; placed before the closing paragraph so the sentence running onto p. 13 is not split).

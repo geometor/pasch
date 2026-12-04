@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 158 (``§ 20. Die absoluten Polarsysteme.``).
+- **Continuity:** Continues sentence from p. 157 (folio 0167); final italic theorem continues onto p. 159 (folio 0169).
+- **Typography & orthography:** Preserves 1882 orthography (``directe``, ``lässt``, ``concentrischen``, ``u. s. w.``, ``resp.``). Italics for theorem statements.
+- **Figures:** ``0168.g1.png`` — Fig. 66 (perpendicular plane sections :math:`p, q` at :math:`A` and :math:`p', q'` at :math:`A'` along axis :math:`g`, with midplane :math:`MNO`).

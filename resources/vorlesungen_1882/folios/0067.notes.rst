@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 57.
+- **Section:** ``sec_08`` (*§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.*), continuing the December 1873 spatial perspectivity proof from p. 56; sentence continues onto p. 58 (folio ``0068``).
+- **Print condition:** Crisp scan; small speck above ``Ebene`` near bottom right and faint period after ``fortzusetzen`` handled cleanly.
+- **Orthography preserved:** ``nöthig``, ``Constructionen``, ``von einander``, ``mit einander``.
+- **Figures:** Two tall diagrams along the left column — ``0067.g1.png`` (Fig. 21, ``[136, 216, 747, 1438]``) and ``0067.g2.png`` (Fig. 22, ``[181, 1509, 705, 2336]``).

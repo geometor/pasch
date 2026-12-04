@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 22.
+- **Section:** ``sec_02`` (§ 2. Von den Ebenen); contains 2. Lehrsatz and the start of 3. Lehrsatz (completed on p. 23 / folio ``0033``).
+- **Running header:** ``22`` (left), ``§ 2. Von den Ebenen.`` (center; periods faintly eroded in the bitonal scan).
+- **Print condition & orthography:** Clean 1882 Teubner setting; several fine dots (umlaut dots in ``gehörigen``, ``Fläche``, ``nöthigenfalls`` and full stops after ``Fläche``, ``Ebene ABC``, ``Ebene legen``, ``in einer Geraden``) are faintly eroded by bitonal thresholding and restored per German grammar and surrounding typography. Preserved 1882 forms: ``nöthigenfalls``, ``In Folge dessen``, ``ausserhalb``, ``dass``, ``mit einander``, ``u. s. w.``, ``d. h.``.
+- **Figures:** None.

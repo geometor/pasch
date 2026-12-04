@@ -1,0 +1,46 @@
+.. math::
+
+   \begin{vmatrix} y_2 & y_3 & y_4 \\ z_2 & z_3 & z_4 \\ t_2 & t_3 & t_4 \end{vmatrix} = v_1, \qquad
+   \begin{vmatrix} y_3 & y_1 & y_4 \\ z_3 & z_1 & z_4 \\ t_3 & t_1 & t_4 \end{vmatrix} = v_2, \\
+   \begin{vmatrix} y_1 & y_2 & y_4 \\ z_1 & z_2 & z_4 \\ t_1 & t_2 & t_4 \end{vmatrix} = v_3, \qquad
+   -\begin{vmatrix} y_1 & y_2 & y_3 \\ z_1 & z_2 & z_3 \\ t_1 & t_2 & t_3 \end{vmatrix} = v_4,
+
+so verschwinden die Summen
+
+.. math::
+
+   y_1 v_1 + y_2 v_2 + y_3 v_3 + y_4 v_4, \qquad z_1 v_1 + z_2 v_2 + z_3 v_3 + z_4 v_4, \\
+   t_1 v_1 + t_2 v_2 + t_3 v_3 + t_4 v_4,
+
+und es stellen :math:`v_1 v_2 v_3 v_4` eine Ebene dar, welche zum Netze :math:`ABCDE`
+gehört und die Punkte :math:`q, r, s` enthält, d. h.: *Verbindet man drei
+Punkte des Netzes* :math:`abcde`, *so erhält man eine Ebene des Netzes*
+:math:`ABCDE`; *sucht man den Durchschnittspunkt dreier Ebenen des
+Netzes* :math:`ABCDE`, *so erhält man einen Punkt des Netzes* :math:`abcde`.
+Demnach fallen die Geraden, welche je zwei Punkte des Netzes
+:math:`abcde` verbinden, mit den Geraden, in welchen je zwei Ebenen
+des Netzes :math:`ABCDE` sich schneiden, zusammen. Diese Geraden
+sollen „Geraden des Netzes :math:`abcde`“ oder „Geraden des
+Netzes :math:`ABCDE`“, die Ebenen des Netzes :math:`ABCDE` auch „Ebenen
+des Netzes :math:`abcde`“, ihre Coordinaten auch „Coordinaten
+im Netze :math:`abcde`“, die Punkte des Netzes :math:`abcde` auch „Punkte
+des Netzes :math:`ABCDE`“, ihre Coordinaten auch „Coordinaten im
+Netze :math:`ABCDE`“ heissen. *Alle Punkte, Geraden und Ebenen,
+welche aus den Punkten* :math:`abcde` *oder aus den Ebenen* :math:`ABCDE`
+*durch graphische Constructionen hervorgehen, sind Elemente des Netzes*
+:math:`abcde` *(oder des Netzes* :math:`ABCDE`). *Und alle Elemente des Netzes
+werden aus den Punkten* :math:`abcde` *oder aus den Ebenen* :math:`ABCDE`
+*durch graphische Constructionen hergestellt.*
+
+Die Gleichung :math:`x_1 u_1 + x_2 u_2 + x_3 u_3 + x_4 u_4 = 0` ist die
+nothwendige und hinreichende Bedingung für das Aneinanderliegen
+der Elemente :math:`(x_1 x_2 x_3 x_4)` und :math:`(u_1 u_2 u_3 u_4)`,
+von denen das eine ein Punkt, das andere eine Ebene
+des Netzes :math:`abcde` ist.
+
+Das Element :math:`(x_1 x_2 x_3 x_4)` werde mit :math:`x` bezeichnet, das Element
+:math:`(y_1 y_2 y_3 y_4)` mit :math:`y` u. s. w. Durch die Punkte :math:`x` und :math:`y` des Netzes
+:math:`abcde` kann man vier zum Netze gehörige Ebenen legen, indem
+man die Gerade :math:`xy` mit vier Punkten :math:`pqrs` des Netzes verbindet.
+Die Ebene :math:`xyp` hat die Coordinaten :math:`\Sigma \pm x_2 y_3 p_4`, :math:`\Sigma \pm x_3 y_1 p_4`
+u. s. w., so dass

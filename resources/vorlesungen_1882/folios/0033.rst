@@ -1,0 +1,19 @@
+Oder: Drei Punkte, welche zugleich verschiedenen Ebenen angehören, liegen in einer Geraden.
+
+Häufig wird zur Bezeichnung einer Ebene ein besonderer Buchstabe benutzt. Sind :math:`A`, :math:`B`, :math:`C` Punkte der Ebene :math:`P`, welche nicht in gerader Linie liegen, so bedeutet :math:`P` die Ebene :math:`ABC`. —
+
+Nehmen wir jetzt in einer Geraden :math:`g` die Punkte :math:`A`, :math:`B` beliebig, ebenso in einer durch :math:`A` und :math:`B` gehenden Ebene :math:`P` den Punkt :math:`C` ausserhalb der Geraden :math:`g`. Ist :math:`D` irgend ein dritter Punkt der Geraden :math:`g`, so kann man durch die Punkte :math:`A`, :math:`B`, :math:`C` eine ebene Fläche legen, weiter auch durch die Punkte :math:`A`, :math:`B`, :math:`C`, :math:`D`; der Punkt :math:`D` liegt also in der Ebene :math:`ABC`, d. i. in der Ebene :math:`P`. Da dies von allen Punkten der Geraden :math:`g` gilt, so sagt man: :math:`g` liegt in der Ebene :math:`P`, :math:`g` ist eine Gerade der Ebene :math:`P`, u. s. w.
+
+**4. Lehrsatz.** — Eine Gerade, welche mit einer Ebene zwei Punkte gemein hat, liegt ganz in ihr. Oder: Alle Ebenen, welche zwei Punkte gemein haben, enthalten die Gerade der beiden Punkte.
+
+Wenn die Gerade :math:`g` in einer Ebene :math:`P` nicht ganz enthalten ist, so kann sie mit ihr nicht mehr als einen Punkt gemein haben. Besitzen :math:`g` und :math:`P` einen gemeinschaftlichen Punkt :math:`A`, aber nur einen, so sagt man, sie schneiden sich in :math:`A`; :math:`A` wird der Durchschnittspunkt von :math:`g` und :math:`P` genannt und mit :math:`gP` oder :math:`Pg` bezeichnet.
+
+Bei der Bestimmung einer Ebene kann eine Gerade benutzt werden. Ist eine Gerade :math:`g` und ein Punkt :math:`C` gegeben, so nehme man die Punkte :math:`A` und :math:`B` in der Geraden :math:`g` beliebig (von :math:`C` verschieden); durch :math:`A`, :math:`B`, :math:`C` kann ich eine Ebene legen, und diese enthält :math:`g`.
+
+**5. Lehrsatz.** — Durch eine Gerade und einen Punkt kann man immer eine Ebene legen.
+
+Ist nun :math:`P` eine Ebene, welche die Gerade :math:`g` und den Punkt :math:`C`, folglich :math:`A`, :math:`B`, :math:`C` enthält, so geht keine andere Ebene durch :math:`g` und :math:`C`, wenn :math:`C` ausserhalb der Geraden :math:`AB` liegt; die Ebene :math:`P` ist alsdann durch :math:`g` und :math:`C` bestimmt und kann mit :math:`gC` oder :math:`Cg` bezeichnet werden.
+
+**6. Lehrsatz.** — Jede Ebene ist durch eine beliebige ihr angehörige Gerade im Verein mit einem beliebigen ihr angehörigen Punkte, welcher nicht in der Geraden liegt, bestimmt. Oder: Zwei Ebenen, welche eine Gerade gemein haben, haben ausserdem keinen Punkt gemein. Oder: Wenn ein Punkt und eine Gerade sich in zwei Ebenen vorfinden, so geht die Gerade durch den Punkt.
+
+Zwei Geraden :math:`g`, :math:`h` sind stets in einer Ebene enthalten, wenn sie sich schneiden. Ist in der That ein Schnittpunkt :math:`gh` vorhanden, so nehme ich in der Geraden :math:`h` den Punkt :math:`C` beliebig (von

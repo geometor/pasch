@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 85, running header ``§ 11. Harmonische Gebilde``.
+- **Section:** ``sec_11`` (§ 11. Harmonische Gebilde), continuing sentence from p. 84 (folio 0094) and breaking before the display table of eight harmonic permutations on p. 86 (folio 0096).
+- **Typography & Scan Notes:** Clear 1-bit print; faint umlaut on ``Rücksicht`` and faint period after ``getrennt werden`` restored. Heavy emphasis on ``nicht`` inside the final italicized clause of the first paragraph is rendered as ``**nicht**``.
+- **Figures:** None.

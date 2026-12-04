@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 152 (``§ 19. Congruente Figuren in der eigentlichen Ebene.``).
+- **Continuity:** Continues proof of Theorem **8.** from p. 151 (folio 0161); proof of Theorem **11.** breaks mid-word (``zu-``) onto p. 153 (folio 0163).
+- **Typography & textual notes:** Preserves 1882 orthography (``heisse``, ``variirt``, ``d. h.``, ``u. s. w.``, ``§ 16 extr.``). In the proof of Theorem **10.**, line 27 prints ``Zu acβ ist β der vierte harmonische Strahl`` (verbatim preserved; mathematically a printer slip for ``acb``).
+- **Figures:** ``0162.g1.png`` — Fig. 57 (rays :math:`c, b, c'` through :math:`S` with points :math:`C, C_1, C'`); ``0162.g2.png`` — Fig. 58 (pencil of rays :math:`a, b, c, \beta` with :math:`b \perp \beta`).

@@ -1,0 +1,37 @@
+Sobald man der Figur keine andere, als die eben beschriebene Rolle
+zugesteht, genügt überall, wo in Lehrsätzen und Beweisen nicht mehrere
+Fälle unterschieden werden, eine einzige nach Belieben entworfene Figur.
+Demgemäss wird man unbedenklich, wo beliebige Punkte vorkommen, diese in
+den Figuren nach Möglichkeit durch eigentliche Punkte wiedergeben, selbst
+dann, wenn es sich gerade um den Fall der eigentlichen Punkte nicht
+handelt. Dass z. B. drei Geraden den beliebigen Punkt :math:`G` gemein
+haben sollen, kann ich wirksam in der Figur nur anbringen, indem ich
+:math:`G` als eigentlichen Punkt annehme, und es ist mir allemal nur
+darum zu thun, die wirksamste Figur zu benutzen. Freilich muss dann mit
+um so grösserer Vorsicht geprüft werden, ob die einzelnen Punkte sich
+durch Zufall oder mit Nothwendigkeit als eigentliche ergeben haben.
+
+§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.
+-------------------------------------------------
+
+Die bisherigen Erörterungen haben nicht entschieden, ob man durch zwei
+beliebige Punkte eine Gerade ziehen kann, ob gemeinschaftliche Punkte
+zweier Ebenen in einer Geraden liegen, ob eine Ebene durch drei beliebige
+ihr angehörige und nicht in einer Geraden enthaltene Punkte bestimmt ist,
+ob man durch drei beliebige Punkte eine Ebene legen kann. Die drei ersten
+Fragen hängen mit einander eng zusammen und sollen jetzt in Erörterung
+gezogen werden; die vierte bleibt dabei zu besonderer Untersuchung
+vorbehalten.
+
+Es seien :math:`A` und :math:`B` beliebige Punkte. Wenn ich einen
+eigentlichen Punkt :math:`D` zuziehe, so dass :math:`ABD` nicht in
+gerader Linie liegen, so kann ich durch :math:`ABD` eine bestimmte Ebene
+:math:`P` legen; wenn ich einen eigentlichen Punkt :math:`E` ausserhalb
+der Ebene :math:`P` annehme, so geht auch durch :math:`ABE` keine Gerade,
+folglich eine bestimmte Ebene :math:`Q` hindurch.
+
+.. figure:: 0056.g1.png
+   :class: archival-plate
+   :alt: Fig. 12. Schematische Darstellung der Ebenen P und Q mit den Punkten A, B, C, D, E, F
+
+   Fig. 12.

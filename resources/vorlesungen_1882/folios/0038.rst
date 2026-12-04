@@ -1,0 +1,15 @@
+dels anwenden, und zwar wird alsdann der für den Punkt :math:`ef` eingeführte (hier :math:`S`) benutzt. Dieser Punkt heisst der Scheitel oder Mittelpunkt des Bündels.
+
+Auch ohne Beziehung auf ein Bündel wird häufig das Wort „Strahl“ für „Gerade“ gebraucht.
+
+Gerade Linien, welche in einer Ebene enthalten sind und durch einen Punkt hindurchgehen, werden ein (ebenes) Strahlenbüschel genannt; der gemeinschaftliche Punkt heisst der Scheitel oder Mittelpunkt des Büschels. Gehen in einer Ebene die Strahlen :math:`e`, :math:`f`, :math:`g` durch einen Punkt :math:`S`, so sagt man: der Strahl :math:`g` liegt im Büschel :math:`ef` u. s. w. Man darf zur Bezeichnung des Büschels im letzteren Sinne zwei beliebige in ihm gelegene Strahlen benutzen, den einen Buchstaben :math:`S` aber nur dann, wenn die Ebene des Büschels anderweitig gegeben ist.
+
+Es seien nun :math:`e`, :math:`f`, :math:`g` Strahlen eines Büschels :math:`S` in der Ebene :math:`P`, ferner :math:`SA` und :math:`SB` Schenkel resp. von :math:`e` und :math:`f`, und zwar auf verschiedenen Seiten der Geraden :math:`g`. Ist der Durchschnittspunkt :math:`M` der Strecke :math:`AB` mit dem Strahl :math:`g` im Schenkel :math:`SC` des letzteren enthalten (also :math:`BCM` auf derselben Seite von :math:`e`), so behält der Schenkel :math:`SC` diese Eigenschaft, wenn man :math:`A` im Schenkel :math:`SA`, :math:`B` im Schenkel :math:`SB` beliebig verlegt, und man sagt: der Schenkel :math:`SC` liegt zwischen den Schenkeln :math:`SA` und :math:`SB`.
+
+.. figure:: 0038.g1.png
+   :class: archival-plate
+   :alt: Fig. 9. Strahlenbüschel S mit Schenkeln SA, SB, SC und Schnittpunkt M auf AB
+
+   Fig. 9.
+
+Wir begegnen hier einer vollkommenen Analogie mit dem in den Sätzen 7.–11. des ersten Paragraphen dargestellten Verhalten der Punkte einer Geraden. Wenn nämlich :math:`SA`, :math:`SB`, :math:`SC`, :math:`SD` Schenkel auf verschiedenen Strahlen eines Büschels bedeuten, so gelten die Sätze: *Liegt* :math:`SC` *zwischen* :math:`SA` *und* :math:`SB`, *so liegt weder* :math:`SA` *zwischen* :math:`SB` *und* :math:`SC`, *noch* :math:`SB` *zwischen* :math:`SA` *und* :math:`SC`. *Sind* :math:`SA` *und* :math:`SB` *gegeben, so kann man* :math:`SC` *so wählen, dass* :math:`SC` *zwischen* :math:`SA` *und* :math:`SB` *liegt. Sind* :math:`SA` *und* :math:`SB` *gegeben, so kann man* :math:`SC` *so wählen, dass* :math:`SA` *zwischen* :math:`SB` *und* :math:`SC` *liegt. Liegt* :math:`SC` *zwischen* :math:`SA` *und* :math:`SB`, :math:`SD` *zwischen* :math:`SA` *und* :math:`SC`, *so liegt* :math:`SD` *auch zwischen* :math:`SA` *und* :math:`SB`. *Liegen* :math:`SC` *und* :math:`SD` *zwischen* :math:`SA` *und* :math:`SB`, *aber* :math:`SD` *nicht zwischen* :math:`SA` *und* :math:`SC`, *so liegt* :math:`SD` *zwischen* :math:`SB` *und* :math:`SC`. Aber zu Satz 6. des ersten Paragraphen fehlt der analoge. Sollen die in einer Ebene angenommenen Schenkel :math:`SA`, :math:`SB`, :math:`SC`, ... in jeder Hinsicht analoge Eigenschaften besitzen, wie die Punkte einer Geraden, so wird unter Anderem, dem Satze § 1, 18. entsprechend, dadurch die Existenz zweier Schenkel :math:`SM` und

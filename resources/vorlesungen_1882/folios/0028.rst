@@ -1,0 +1,21 @@
+von dem Vorbehalt berührt wird — immer zutreffen. Aber bei wiederholter Anwendung dieses Satzes verliert die Figur ihre ursprüngliche Beschaffenheit. Sind :math:`A` und :math:`B` Punkte der ursprünglichen Figur und wird in der Geraden :math:`AB` ein Punkt :math:`C` zwischen :math:`A` und :math:`B` eingeschaltet, hierauf :math:`C_1` zwischen :math:`A` und :math:`C`, :math:`C_2` zwischen :math:`A` und :math:`C_1` u. s. w., so kann man immer mehr in die Nähe des Punktes :math:`A` gerathen und muss dann schliesslich auf weitere Einschaltungen verzichten\ [#f0028_1]_. Der achte Lehrsatz kann also nicht beliebig oft auf eine Gerade angewendet werden. Eine vollkommen scharfe Grenze lässt sich freilich nicht angeben; man muss sich aber hüten, aus dem Mangel einer scharf angebbaren Grenze das Nichtvorhandensein jeder Grenze zu schliessen.
+
+.. figure:: 0028.g1.png
+   :alt: Inline diagram: line with successively interpolated points A, C_2, C_1, C, B
+   :class: archival-plate
+
+   Inline diagram: line with points :math:`A, C_2, C_1, C, B` (p. 18).
+
+Die geometrischen Grundbegriffe und Grundsätze erlernt man an Objecten, von denen man verhältnissmässig nur wenig entfernt ist; über ein solches Gebiet hinaus ist also ihre Anwendung nicht ohne Weiteres berechtigt. Geht man z. B. von einer geraden Strecke :math:`AB` aus und (VI) verlängert sie über :math:`B` bis :math:`B_1`, dann :math:`BB_1` über :math:`B_1` bis :math:`B_2`, :math:`B_1B_2` über :math:`B_2` bis :math:`B_3` u. s. f., so kann man wohl eine Zeit lang noch gerade Strecken :math:`AB_1`, :math:`AB_2` u. s. w. einführen, aber früher oder später kommt ein Punkt :math:`B_n`, von dessen Verbindung mit dem Punkte :math:`A` durch eine gerade Strecke nicht die Rede sein kann, ohne dass dieser Begriff seinen Charakter als Grundbegriff verliert. Man sagt zwar auch (indem man jede Aufeinanderfolge von geraden Strecken, bei der je zwei benachbarte sich zu einer geraden Strecke vereinigen, wieder eine gerade Strecke nennt), es sei die Strecke :math:`AB` bis :math:`B_1` verlängert, die Strecke :math:`AB_1` bis :math:`B_2`, die Strecke :math:`AB_2` bis :math:`B_3` u. s. f. Das ändert jedoch nichts an der Art, wie die Punkte :math:`B_1 B_2 \ldots` wirklich erlangt werden; denn wenn :math:`B_n` sich von :math:`A` zu weit entfernt hat, so kann man bei der Herstellung von :math:`B_{n+1}` nicht mehr :math:`A` benutzen, wohl aber :math:`B_{n-1}`. Man wird also auch vom sechsten Grundsatz (oder vom neunten\ [#f0028_2]_ Lehrsatz) nicht beliebig oft in einer und derselben Figur Gebrauch machen, wobei wieder eine scharfe Grenze nicht existirt.
+
+.. figure:: 0028.g2.png
+   :alt: Inline diagram: line with successively extended points A, B, B_1, B_2, B_3
+   :class: archival-plate
+
+   Inline diagram: line with points :math:`A, B, B_1, B_2, B_3` (p. 18).
+
+Die folgenden Entwickelungen setzen, wie die bisherigen, allemal Figuren voraus\ [#f0028_3]_, deren Theile nahe genug bei einander
+
+.. [#f0028_1] Vergl. die nähere Ausführung in § 23.
+.. [#f0028_2] Auf den achten und neunten stützt sich der zwanzigste.
+.. [#f0028_3] Vergl. Riemann, Gesammelte Werke S. 266, F. Klein, Mathem. Ann. Bd. 4 S. 576 und 624, Bd. 6 S. 134.

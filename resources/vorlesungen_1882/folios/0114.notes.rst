@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 104, running header ``§ 13. Von den congruenten Figuren``.
+- **Section:** ``sec_13`` (§ 13. Von den congruenten Figuren.), continuing sentence from p. 103 (folio 0113) and ending a paragraph cleanly at page bottom.
+- **Axioms:** Introduces **II. Grundsatz** of congruence.
+- **Typography & Scan Notes:** Letterspaced emphasis (*Sperrdruck*) on ``homologe`` (in both paragraphs 4 and 5) is rendered in italics. Faint periods (``bestimmen.``, ``aneinanderstossen.``, ``decken.``, ``kann.``) and faint umlaut dots (``über``, ``Fälle``, ``berücksichtigen``, ``können``) restored. Preserves 1882 ``ausserhalb``, ``giebt``, ``Hülfe``, ``im Stande``, ``Theil``, ``Theile``.
+- **Figures:** ``0114.g1.png`` — **Fig. 37.** Segment :math:`ab` transferred onto line :math:`g = ac` yielding the two congruent segments :math:`ab'` and :math:`ab''` on opposite rays :math:`ac` and :math:`ac'`, cropped tightly excluding the printed ``Fig 37`` caption.

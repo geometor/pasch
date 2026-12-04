@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 176 (``§ 22. Coordinaten.``).
+- **Continuity:** Finishes sentence from p. 175 (folio 0185), concludes ``§ 21. Doppelverhältnisse.``, opens ``§ 22. Coordinaten.``, and breaks mid-clause onto p. 177 (folio 0187).
+- **Typography & orthography:** Preserves 1882 orthography (``giebt``, ``Doppelverhältniss``, ``Coordinaten``, ``Werthe``, ``Einschluss``, ``Werth``, ``Coordinate``, ``Capitel``, ``barycentrische Calcul``). In ``§ 22`` the reference net triple changes from ``abc`` to ``abe`` (``e`` = Einheitselement). Contains two footnotes (``*`` attached to section heading citing Möbius, Staudt, Lüroth, Sturm, Fiedler and the Winter 1873/74 lectures; ``**`` cross-referencing ``§ 23``). Faintly binarized umlaut dots (``Zähler``, ``gehört``, ``Möbius``, ``Beiträge``, ``Lüroth``, ``Einschränkung``) and abbreviation/sentence periods restored.
+- **Figures:** None.

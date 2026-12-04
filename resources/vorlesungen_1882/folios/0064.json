@@ -1,0 +1,30 @@
+{
+  "folio": "0064",
+  "printed_page": "54",
+  "section": "sec_07",
+  "sections_present": [
+    "sec_07"
+  ],
+  "running_header": "§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0064.g1",
+      "file": "0064.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        153,
+        1177,
+        803,
+        1583
+      ],
+      "figure_number": 17,
+      "label": "Fig. 17.",
+      "caption": "Fig. 17.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

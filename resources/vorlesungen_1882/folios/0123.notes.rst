@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 113, running header ``§ 14. Ausdehnung der Congruenz auf beliebige Elemente``.
+- **Section:** ``sec_14`` (§ 14. Ausdehnung der Congruenz auf beliebige Elemente.), continuing sentence from p. 112 (folio 0122) and breaking mid-sentence to p. 114 (folio 0124).
+- **Footnotes:** None. Bottom margin carries printer's gathering signature ``PASCH, Vorlesungen.`` / ``8`` (omitted from body text).
+- **Typography & Scan Notes:** Three italicized theorem/corollary statements encoded with RST italics around inline ``:math:`` roles. Faint umlaut dots restored on ``Wären``, ``wären``, ``gehören``; faint period restored after ``§ 14.`` in running header. Preserves 1882 orthography (``beurtheilen``, ``ausserhalb``, ``wieweit``, ``unter einander``).
+- **Figures:** None.

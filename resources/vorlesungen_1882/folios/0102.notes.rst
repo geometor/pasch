@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 92, running header ``§ 11. Harmonische Gebilde.``.
+- **Section:** ``sec_11`` (§ 11. Harmonische Gebilde), continuing ``Ebe-nen`` from p. 91 (folio 0101) and concluding the paragraph cleanly at page bottom.
+- **Typography & Scan Notes:** Clean 1-bit print; faint umlaut dots on ``für``, ``enthält``, ``Bündel`` and faint periods after ``heisst``, ``Polarebene``, ``E_4``, ``wird`` restored. Note ``Harmonikalebene`` (rejoined without hyphen; appears in full in paragraph 2).
+- **Figures:** None.

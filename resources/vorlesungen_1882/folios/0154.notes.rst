@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 144.
+- **Section:** ``§ 18. Reciproke Figuren.`` (dual/reciprocal correspondences between second-stage primitive forms — centric vs. planar, planar vs. planar, centric vs. centric — determined by four general pairs, and reciprocal figures as projective figures).
+- **Status:** Full text transcription (`0154.rst`) was blocked by the content/recitation safety filter (`"transcription_blocked": true` recorded in `0154.json`); not attempted via workaround.
+- **Figures:** None.

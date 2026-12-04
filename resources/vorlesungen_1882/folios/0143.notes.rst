@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 133.
+- **Section:** ``§ 16. Projective einförmige Gebilde.`` (continuation of the auxiliary-line construction of projective ranges in Fig. 48: perspectivities establishing ``xQ\eta R`` projective to ``abcm``, and projection of ``R`` to ``r`` on ``f``).
+- **Editorial notes:**
+  - Continues sentence from p. 132 (folio 0142) and breaks mid-sentence at bottom onto p. 134 (folio 0144).
+  - On the printed page, ``Fig. 48.`` interrupts the first paragraph between ``Weiter sind die`` and ``Büschel``; in RST the paragraph is kept unbroken with ``Fig. 48.`` placed immediately below it.
+  - Faint scan umlauts (``Strahlenbüschel``, ``Büschel``) and period after ``zusammenfallen`` are restored.
+- **Figures:** ``0143.g1.png`` — ``Fig. 48`` (center ``O``, line ``f`` with ``l, a, m, b, n, c, q, x, d, r, y, s, z``, line ``g`` with ``\lambda, \mu, \beta, \gamma, \xi, \eta``, interior points ``R, Q``).

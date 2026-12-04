@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 36.
+- **Section:** ``sec_05`` (§ 5. Vom Strahlenbündel); completes the bundle-replacement theorem from p. 35, establishes that any two rays determine a bundle, extends the definition of *Strahlenbüschel* (and *eigentliches Strahlenbüschel*), and begins comparing two bundles ``S`` and ``T`` (continues onto p. 37 / folio ``0047``).
+- **Running header:** ``36`` (left), ``§ 5. Vom Strahlenbündel.`` (center; periods and umlaut faint).
+- **Print condition & orthography:** Clean scan with light bitonal erosion on several full stops (after ``zusammen``, ``e'f``, ``identisch``, ``legen``, ``bestimmt``, ``genannt``, ``enthalten``, ``haben``) and umlauts (``Bündel``, ``Büschel``, ``möglich``). Minor stray flecks above ``sind`` (para. 3) and ``Strahlenbüschel`` (para. 4). Preserved 1882 forms: ``mit einander``, ``so dass``, ``muss``, ``ausserhalb``, ``dass``.
+- **Figures:** None.

@@ -1,0 +1,21 @@
+Punktreihen :math:`\alpha B'C'` und :math:`\alpha\beta\gamma` sind alsdann perspectiv. Fallen die Geraden :math:`AB` und :math:`\alpha\beta` zusammen, und ist :math:`abc` irgend eine Projection von :math:`ABC`, so kann man von :math:`abc` zu :math:`\alpha\beta\gamma` durch eine oder zwei Projectionen gelangen.
+
+.. figure:: 0135.g1.png
+   :class: archival-plate
+   :alt: Fig. 46 — Projection of three collinear points A, B, C onto alpha, B', C' and then onto alpha, beta, gamma
+
+   Fig. 46.
+
+*Wenn* :math:`ABCD` *vier verschiedene Punkte in einer Geraden sind, ebenso* :math:`\alpha\beta\gamma\delta`, *und die Gebilde* :math:`ABCD` *und* :math:`\alpha\beta\gamma\delta` *haben alle graphischen Eigenschaften gemein, so kann man von einem zum andern durch eine oder mehrere Projectionen gelangen.* Denn die Punkte :math:`\alpha\beta\gamma` kann man durch ein- oder mehrmalige Projection nach :math:`ABC` überführen. Wendet man dieselben Projectionen zugleich auf :math:`\delta` an, so mag sich :math:`E` ergeben. Wäre nun :math:`D` von :math:`E` verschieden, so könnte man :math:`C_1` und :math:`C_{\lambda+1}` wie vorhin construiren; es wäre :math:`C` der :math:`n^{\text{te}}`, :math:`C_{\lambda+1}` der :math:`(\lambda+1)^{\text{te}}` Punkt des Netzes :math:`ABC_1`, :math:`BC_{\lambda+1}` durch :math:`AD`, :math:`AC_{\lambda+1}` durch :math:`BE` getrennt. Man führe noch :math:`\gamma_1` und :math:`\gamma_{\lambda+1}` derart ein, dass :math:`\gamma` der :math:`n^{\text{te}}` und :math:`\gamma_{\lambda+1}` der :math:`(\lambda+1)^{\text{te}}` Punkt des Netzes :math:`\alpha\beta\gamma_1` wird; es wären dann :math:`\beta\gamma_{\lambda+1}` durch :math:`\alpha\delta` getrennt, folglich auch :math:`BC_{\lambda+1}` durch :math:`AE`, zugleich nach Obigem :math:`AC_{\lambda+1}` durch :math:`BE`, was unmöglich ist.
+
+Die Umkehrung dieses Satzes wird im :math:`17^{\text{ten}}` Paragraphen bewiesen werden. —
+
+Ueber die Frage, ob die neu erlangten graphischen Sätze auch ohne den Begriff der Congruenz bewiesen werden können, sei Folgendes bemerkt. Wir haben die Eigenschaften der congruenten Figuren benutzt, um den Satz zu beweisen: Sind in einer Geraden die eigentlichen Punkte :math:`AB_0B_1P` gegeben, :math:`B_1` zwischen :math:`A` und :math:`P`, :math:`B_0` zwischen :math:`A` und :math:`B_1`, so kann man die positive ganze Zahl :math:`\lambda` so angeben, dass dem :math:`(\lambda+1)^{\text{ten}}` Punkte des Netzes :math:`AB_0B_1` nur Punkte der Strecke :math:`AP` vorangehen, während er selbst zur Strecke :math:`AP` nicht gehört. Man könnte diesen Satz unabhängig vom Begriff der Congruenz herstellen, wenn man sich auf einen Grundsatz von folgendem Inhalte stützen wollte:
+
+.. figure:: 0135.g2.png
+   :class: archival-plate
+   :alt: Unnumbered inline diagram showing a bounded monotone sequence A, A_1, A_2, A_3, ..., C, B on a segment
+
+   Unbegrenzte Punktreihe :math:`A_1, A_2, A_3, \ldots` mit Grenzpunkt :math:`C` in der Strecke :math:`AB`.
+
+„Kann man in einer geraden Strecke :math:`AB` Punkte :math:`A_1A_2A_3\ldots` in unbegrenzter Anzahl so herstellen, dass :math:`A_1` zwischen :math:`A` und :math:`B`, :math:`A_2` zwischen :math:`A_1` und :math:`B`, :math:`A_3` zwischen :math:`A_2` und :math:`B` liegt u. s. w., so existirt in jener Strecke ein Punkt :math:`C` (welcher mit :math:`B` zusammen-

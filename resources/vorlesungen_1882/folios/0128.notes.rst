@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 118.
+- **Section transition:** Concludes ``§ 14. Ausdehnung der Congruenz auf beliebige Elemente`` (lines 1–3, continuing from folio 0127) and opens ``§ 15. Herleitung einiger graphischen Sätze.``
+- **Editorial notes:**
+  - The unnumbered full-width line diagram sits on the scan between ``grösser als B_0B_1,`` and ``d. i. grösser als B_1C_2``; in RST it is placed immediately after the paragraph to preserve sentence continuity.
+  - Umlauts and terminal periods faintly lost in bitonal scan thresholding (``grösser``, ``gehört``, ``für``, ``möglich``, period after ``AC_2`` and ``wird``, ellipsis after ``B_2B_3B_4``) are restored.
+  - Final clause ``harmonische Gebilde`` continues on folio 0129.
+- **Figures:** ``0128.g1.png`` — unnumbered full-width inline diagram of points ``A, B_0, B_1, B_2, B_3, B_4, ..., B_lambda, P, B_{lambda+1}`` with ``C_2, C_3, C_4, C_5, C_6`` above the line.

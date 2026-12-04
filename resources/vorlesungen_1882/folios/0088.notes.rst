@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 78.
+- **Section:** ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Print condition:** Crisp scan; faded periods after ``liegen`` (in paragraph 2), ``durchschneiden``, and running-header ``10`` / ``Figuren`` restored; faint umlauts on ``Fälle``, ``Strahlenbüschel``, ``Ebenenbüschel`` restored.
+- **Orthography preserved:** ``perspectiv``, ``heissen``, ``centrischen``, ``Theile``, ``giebt``, ``perspectiver``, ``Axen``, ``grossen``.
+- **Figures:** None.

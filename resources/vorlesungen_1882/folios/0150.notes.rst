@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 140.
+- **Section:** Closing lines of ``§ 17. Collineare Figuren.`` and opening of ``§ 18. Reciproke Figuren.`` (regulus / three skew lines ``e, f, g`` and transversal lines ``i, k, l, m``, projective ranges on skew carriers, and construction of a null-polarity mapping points ``N`` to planes ``N'`` and planes ``P`` to points ``P'``).
+- **Editorial notes:**
+  - Continues sentence from p. 139 (folio 0149) and breaks mid-sentence at bottom onto p. 141 (folio 0151).
+  - Faint scan punctuation (colon after ``Umgekehrt``, periods after ``angewendet``, ``getroffen``, ``Ebene``, ``geschnitten``) and umlauts (``einführte``, ``erwähnt``, ``übrigen``, ``vermöge``, ``zusammengehören``, ``Projectivität``) are restored.
+- **Figures:** None.

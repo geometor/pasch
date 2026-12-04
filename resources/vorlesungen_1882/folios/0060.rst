@@ -1,0 +1,37 @@
+liegt :math:`A` in der Geraden :math:`GH`; ebenso liegt :math:`B` in der
+Geraden :math:`HF`, :math:`C` in der Geraden :math:`FG`, und die drei
+Geraden sind von einander verschieden. Die durch die Punkte :math:`FGH`
+bestimmte Ebene umfasst also die gegebenen Punkte :math:`ABC`, und es
+sind daher die Ebenen :math:`ABF`, :math:`ACF`, :math:`BCF` mit einander
+identisch, was zu beweisen war.
+
+.. figure:: 0060.g1.png
+   :class: archival-plate
+   :alt: Fig. 16. Raumkonstruktion der Zentren N und O und des Dreiecks FGH über der Ebene P mit den Dreiecken abc und a'b'c' und dem Zentrum L
+
+   Fig. 16.
+
+Man kann dem Ergebniss folgende Fassung ertheilen. Wenn drei Ebenen
+:math:`P`, :math:`Q`, :math:`R` zwei Punkte :math:`A`, :math:`B` gemein
+haben, so ist jeder gemeinschaftliche Punkt von zweien auch in der
+dritten Ebene enthalten. Ist nämlich der Punkt :math:`C` den Ebenen
+:math:`P` und :math:`Q` gemein, :math:`F` ein eigentlicher Punkt der
+Ebene :math:`R` (nicht in :math:`P` oder :math:`Q`), so fallen die Ebenen
+:math:`ABF` und :math:`ACF` zusammen, d. h. :math:`C` in die Ebene
+:math:`R`. Ueberhaupt: Wenn drei oder mehr Ebenen durch zwei Punkte
+gelegt sind, so gehen durch jeden Punkt, welcher zu zweien gehört, auch
+die übrigen Ebenen hindurch.
+
+In Erweiterung der bisherigen Definition werden wir jetzt, wenn drei
+Ebenen :math:`P`, :math:`Q`, :math:`R` zwei Punkte gemein haben, immer
+sagen: die Ebene :math:`R` liegt im Ebenenbüschel :math:`PQ`; gleichviel
+ob über die Durchschneidung dieser Ebenen in einer Geraden etwas
+feststeht oder nicht. Haben die Ebenen :math:`P` und :math:`Q` eine
+Gerade gemein, so sagen wir: :math:`R` liegt im eigentlichen
+Ebenenbüschel :math:`PQ`. Aber auch wenn die Durchschneidung von
+:math:`P` und :math:`Q` in einer Geraden nicht feststeht, kann man durch
+jeden eigentlichen Punkt :math:`F` eine und zwar nur eine Ebene
+hindurchführen, welche „im Büschel :math:`PQ` liegt“; sind nämlich
+:math:`A` und :math:`B` gemeinschaftliche Punkte von :math:`P` und
+:math:`Q`, so fällt die Ebene :math:`ABF` mit :math:`R` zusammen. Die
+Punkte :math:`A` und :math:`B` sind gemeinschaft-

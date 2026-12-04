@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 83.
+- **Section:** Transition folio — concludes ``sec_10`` (*§ 10. Perspective Figuren.*) and opens ``sec_11`` (*§ 11. Harmonische Gebilde.*).
+- **Print condition:** Crisp scan; faded periods after ``fgh`` (end of § 10), ``u. s. w``, ``Fig``, ``33``, and running-header ``11`` / ``Gebilde`` restored; faint crossbar on ``e`` in ``beh`` (in ``beh in einer Geraden liegen``, parallel to ``aeh``); faint umlauts on ``Hülfslinien``, ``müssen``, ``wählt``, ``Perspectivität`` restored; tiny ink specks below last line (``ist es``).
+- **Orthography preserved:** ``Construction``, ``Hülfslinien``, ``Erforderniss``, ``Perspectivität``, ``projicirt``, ``nothwendig``, ``perspectiv``, ``Centrum``.
+- **Figures:** ``0093.g1.png`` (Fig. 33, ``bbox`` ``[159, 362, 906, 860]``), showing complete quadrangle :math:`abcd` constructing the fourth harmonic point :math:`h_1` from collinear points :math:`f, g, h`.

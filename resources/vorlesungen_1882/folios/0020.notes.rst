@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``10``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Crisp scan; minor binarization dot dropouts on period after ``7. Lehrsatz.``, ``4.—7.``, and ``11.``.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); contains Theorems 7–13 (*7.—13. Lehrsatz.*). Theorem 13 continues onto folio ``0021`` (p. 11).
+- **Figures:** None.

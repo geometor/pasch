@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 183 (running header ``§ 22. Coordinaten.``).
+- **Section:** ``sec_22`` (§ 22. Coordinaten).
+- **Textual notes:**
+  - Continues mid-sentence from p. 182 (``Ebene liegen, und projiciren e ...``); ends mid-sentence continuing on p. 184.
+  - Lightly inked periods after ``e_4``, ``gehören``, ``Null`` supplied per sentence boundaries.
+- **Figures:** None.

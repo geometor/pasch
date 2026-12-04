@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 69.
+- **Section:** ``sec_09`` (*§ 9. Ausgedehntere Anwendung des Wortes „zwischen“.*).
+- **Print condition:** Crisp scan; faded periods after ``Fig``, ``30``, and running-header ``9``; faint umlauts on ``Bündel``, ``Strahlenbüschel``.
+- **Orthography preserved:** ``Ergebniss``, ``ergiebt``, ``ausserhalb``.
+- **Figures:** ``0079.g1.png`` (Fig. 30, ``bbox`` ``[148, 737, 1000, 1122]``), illustrating triangle :math:`ABC` with sides :math:`J, K, L`, internal point :math:`m`, rays :math:`i, k, l`, :math:`i', k', l'`, and intersection :math:`x`.

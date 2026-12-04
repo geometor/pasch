@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 38.
+- **Section:** ``sec_05`` (§ 5. Vom Strahlenbündel); states the incidence theorems for bundles, lines, and planes analogous to § 1 (4–5) and § 2 (2–9), noting where proper bundles (*eigentliche Strahlenbündel*) with a vertex are still required. Final clause continues onto p. 39 / folio ``0049``.
+- **Running header:** ``38`` (left), ``§ 5. Vom Strahlenbündel.`` (center; periods and umlaut faint; corrected back from the p. 37 misprint).
+- **Print condition & orthography:** Clean scan with minor bitonal erosion on several periods (after ``liegt``, ``legen``, ``S``), the colon after ``Definition``, and umlauts (``müssen``, ``Bündel``, ``überall``). Preserved 1882 forms: ``schliessen``, ``muss``, ``von einander``, ``in der That``, ``ausserhalb``, ``d. i.``, ``substituirt``, ``bloss``.
+- **Figures:** None.

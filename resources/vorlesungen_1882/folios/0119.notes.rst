@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 109, running header ``§ 13. Von den congruenten Figuren``.
+- **Section:** ``sec_13`` (§ 13. Von den congruenten Figuren.), continuing sentence from p. 108 (folio 0118, ``bis A B C .. K`` / ``und a'b'c' ... k' sich decken.``) and breaking mid-sentence to p. 110 (folio 0120).
+- **Axioms:** Introduces **VIII. Grundsatz** (extension of congruent figures by an additional proper point) and **IX. Grundsatz** (uniqueness of two congruent triangles ``abc``, ``abd`` on opposite sides of ``ab`` in a given plane).
+- **Footnotes:** None.
+- **Typography & Scan Notes:** Faint periods restored after ``VIII. Grundsatz.``, ``hinausgehen.``, ``geschehen.``, ``gemein.``, and ``Fig. 40``. Faint umlaut dots restored on ``zulässt``, ``über``, ``fällt``, ``nämlich``, ``überdies``, ``Fläche``. Preserves 1882 orthography (``Thatsachen``, ``Aehnliches``, ``bloss``, ``anderen``).
+- **Figures:** ``0119.g1.png`` — **Fig. 40** (bbox ``[148, 1062, 901, 1308]``; pre-cropped by worker P4 and verified exact against ``0119.png``): triangle ``fgh`` on the left and two triangles ``abc``, ``abd`` sharing side ``ab`` on the right; printed ``Fig. 40`` caption excluded from raster crop and placed in RST figure caption.

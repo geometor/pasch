@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 127.
+- **Section transition:** Concludes ``§ 15. Herleitung einiger graphischen Sätze`` (lines 1–7, continuing ``ohne dem Sinne des`` / ``Wortes „Punkt“`` from folio 0136, with footnote pointing to § 23) and opens ``§ 16. Projective einförmige Gebilde.``
+- **Editorial notes:**
+  - Faintly lost periods/umlauts from bitonal thresholding (periods after ``lassen`` and ``getrennt wird``; umlauts on ``dürfen``, ``Reciprocität``, ``anzuführen``) are restored.
+  - Preserves exact 1882 orthography ``Hülfe``, ``Ueber``, ``deduciren``, ``Reciprocität``, ``anschliesst``.
+  - Final hyphenated word ``Punkt-`` continues as ``reihe`` on folio 0138.
+- **Figures:** None.

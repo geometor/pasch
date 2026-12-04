@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 149 (``§ 19. Congruente Figuren in der eigentlichen Ebene.``).
+- **Continuity:** Continues ``der-`` / ``art`` from p. 148 (folio 0158); proof of Theorem **4.** continues onto p. 150 (folio 0160).
+- **Typography & orthography:** Preserves 1882 orthography (``andern``, ``resp.``). Faint final periods at several sentence ends in the bilevel scan restored.
+- **Figures:** ``0159.g1.png`` — Fig. 52 (kite :math:`ACBD`); ``0159.g2.png`` — Fig. 53 (point reflection about midpoint :math:`S` of :math:`PP'` with :math:`Q, Q', R, R'`).

@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Role:** Blank leaf (front flyleaf / endpaper); skipped in book assembly.
+- **Print condition:** Completely blank white scan.
+- **Figures:** None.

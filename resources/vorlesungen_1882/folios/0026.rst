@@ -1,0 +1,15 @@
+:math:`C` zwischen :math:`A` und :math:`B` (8). Liegt :math:`E` zwischen :math:`A` und :math:`B`, so wähle man :math:`C` so, dass :math:`B` zwischen :math:`A` und :math:`C` oder :math:`A` zwischen :math:`B` und :math:`C` (9), also :math:`C` nicht zwischen :math:`A` und :math:`B` (7). Beidemal werden :math:`AB` durch :math:`CE` getrennt (Def. 4).
+
+**21. Lehrsatz.** — Sind in einer Geraden die Punkte :math:`AB` durch eines der Paare :math:`CE` und :math:`DE` getrennt, durch das andere aber nicht, so sind :math:`AB` durch :math:`CD` getrennt.
+
+Beweis. — Es seien :math:`AB` etwa durch :math:`CE` getrennt, durch :math:`DE` nicht getrennt. Liegt nun :math:`C` zwischen :math:`A` und :math:`B`, also (Def. 4) :math:`E` nicht, so ist (Def. 4) auch :math:`D` nicht zwischen :math:`A` und :math:`B` gelegen. Liegt aber :math:`C` nicht zwischen :math:`A` und :math:`B`, so befindet sich (Def. 4) :math:`E` zwischen diesen beiden Punkten, mithin (Def. 4) auch :math:`D`. Beidemal werden :math:`AB` durch :math:`CD` getrennt (Def. 4).
+
+Hiermit ist die Uebertragung der Sätze a, b, e, k in solche, welche sich auf Punkte in einer geraden Linie beziehen, ausgeführt. An die drei erhaltenen Sätze schliessen sich ohne Weiteres die Folgerungen an, welche den übrigen Sätzen der vorigen Gruppe entsprechen. Die Sätze g und l gehen in die beiden folgenden über:
+
+**22. Lehrsatz (Umkehrung des vorigen).** — Sind :math:`A, B, C, D, E` Punkte in einer Geraden und werden :math:`AB` durch :math:`CD` getrennt, so werden :math:`AB` durch eines der Paare :math:`CE` und :math:`DE` getrennt, durch das andere aber nicht.
+
+**23. Lehrsatz.** — Werden in einer Geraden die Punkte :math:`AB` durch :math:`CE` getrennt, so werden auch :math:`CE` durch :math:`AB` getrennt.
+
+Durch diese Ergebnisse wird es möglich, die gerade Linie ähnlich wie eine geschlossene zu behandeln. —
+
+Im Laufe der Entwickelung traten zu den ursprünglich eingeführten geometrischen Begriffen neue hinzu, welche jedoch auf jene zurückzuführen sind. Wir wollen dieselben *abgeleitete Begriffe* nennen, die anderen *Grundbegriffe*. Die abgeleiteten Begriffe wurden definirt, wobei allemal die vorhergehenden benutzt wurden, keine anderen; und so oft ein abgeleiteter Begriff zur Anwendung kam, wurde unmittelbar oder mittelbar auf seine Definition Bezug genommen; ohne eine solche Berufung war die betreffende Beweisführung nicht möglich. Die Grundbegriffe sind nicht definirt worden; keine Erklärung ist im Stande, dasjenige Mittel zu ersetzen, welches allein das Verständniss jener einfachen, auf andere nicht zurückführbaren Begriffe erschliesst, nämlich den Hinweis auf geeignete Naturobjecte. Wenn Euklid sagt: „Ein Punkt ist, was keine Theile hat; eine Linie ist Länge ohne Breite; eine gerade Linie (Strecke) ist diejenige, welche den auf ihr befindlichen Punkten gleichförmig liegt“, so erklärt er die angeführten Begriffe

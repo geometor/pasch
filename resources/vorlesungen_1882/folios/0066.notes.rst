@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 56.
+- **Section:** ``sec_08`` (*§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.*), completing the opening sentence from p. 55 (``hindurch-`` / ``geht``) and beginning Pasch's December 1873 proof that :math:`BC` and :math:`DE` always intersect; sentence continues onto p. 57 (folio ``0067``).
+- **Footnote:** Printed ``*) Zuerst in einer Vorlesung December 1873 gegeben.`` encoded as ``[#f0066_1]_``.
+- **Orthography preserved:** ``Hülfe``, ``ausser``, ``unter einander``, ``December``. Note ``a`` vs. Greek ``\alpha`` verified directly from scan and Fig. 19.
+- **Figures:** Three diagrams on left margin — ``0066.g1.png`` (Fig. 18, ``[144, 356, 683, 650]``), ``0066.g2.png`` (Fig. 19, ``[168, 1047, 631, 1419]``), ``0066.g3.png`` (Fig. 20, ``[160, 1692, 638, 2222]``).

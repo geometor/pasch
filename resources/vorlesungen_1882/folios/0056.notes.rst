@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 46.
+- **Sections:** ``sec_06`` (closing paragraph of § 6 on using proper points to represent arbitrary points in figures) and ``sec_07`` (§ 7. Ausgedehntere Anwendung des Wortes „Gerade“), opening the investigation of lines/plane-pencils through arbitrary points ``A, B``.
+- **Running header:** ``46`` (left), ``§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.`` (center; periods faint).
+- **Print condition & orthography:** Clean scan with light bitonal erosion on several periods (after ``Figur``, ``handelt``, ``haben``, ``kann``) and umlauts (``überall``, ``Lehrsätzen``, ``Möglichkeit``, ``grösserer``). Stray ink dot in left margin beside ``Es seien`` (para. 3). Preserved 1882 forms: ``Demgemäss``, ``thun``, ``muss``, ``grösserer``, ``Nothwendigkeit``, ``mit einander``, ``so dass``, ``ausserhalb``.
+- **Figures:**
+  - ``0056.g1.png`` (**Fig. 12**, printed label ``Fig. 12`` with faint period, bbox ``[427, 1703, 1170, 2154]``): schematic Euler-style diagram of overlapping planes ``P`` (containing ``D``) and ``Q`` (containing ``E``), with common points ``A, B, C`` in their overlap and external point ``F``. On the printed page the figure interrupts the final paragraph mid-sentence (``so kann / [Fig. 12] / ich durch ABD ...``); placed immediately after the paragraph in RST.

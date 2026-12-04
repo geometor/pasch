@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 147 (``§ 19. Congruente Figuren in der eigentlichen Ebene.``).
+- **Signature:** Quire signature ``10*`` printed at bottom right.
+- **Continuity:** Final sentence continues onto p. 148 (folio 0158).
+- **Typography & emendations:** Preserves 1882 orthography (``Uebergange``, ``andern``, ``Aequivalenz``, ``giebt``, ``Entwickelung``, ``Thatsachen``, ``ausserhalb``). Line 28 prints ``Punk c`` with a dropped final ``t`` (emended to ``Punkt c``).
+- **Figures:** ``0157.g1.png`` — Fig. 49 (reflection across proper line :math:`f` with points :math:`\delta, a, b, c, \gamma, d`).

@@ -1,0 +1,57 @@
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\beta\alpha} = \overset{u}{\operatorname{ind}} \binom{qp}{\alpha\beta} = -\overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta}.
+
+Daran schliessen sich die Gleichungen:
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{pr}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{rq}{\alpha\beta},
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{pr_1}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{r_1r_2}{\alpha\beta} + \cdots + \overset{u}{\operatorname{ind}} \binom{r_{n-1}q}{\alpha\beta},
+
+welche das Vorhandensein der rechts stehenden Indices zur Voraussetzung haben.
+
+*Sind Indices von* :math:`rs, pq` *und von* :math:`pq, ab` *für* :math:`u` *vorhanden, so ist*
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{rs}{pq} \cdot \overset{u}{\operatorname{ind}} \binom{pq}{ab} = \overset{u}{\operatorname{ind}} \binom{rs}{ab}.
+
+*Sind* :math:`p, q` *verschieden und Indices von* :math:`rs, ab` *und von* :math:`pq, ab` *für* :math:`u` *vorhanden, so ist das Verhältniss*
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{rs}{ab} : \overset{u}{\operatorname{ind}} \binom{pq}{ab}
+
+*von* :math:`ab` *unabhängig und gleich dem Index der Paare* :math:`rs, pq` *für* :math:`u`. —
+
+Wenn die Paare :math:`bp, bc` einen Index für :math:`a` besitzen, so wollen wir denselben auch den Index des Elementes :math:`p` im Netze :math:`abc` nennen und schreiben:
+
+.. math::
+
+   \overset{a}{\operatorname{ind}} \binom{bp}{bc} = \overset{abc}{\operatorname{ind}} p.
+
+Bei Festhaltung von :math:`a, b, c` durchläuft dieser Index alle endlichen rationalen Werthe\ [#f0181_1]_, nimmt aber jeden Werth nur einmal an. Er bleibt ungeändert, wenn man die Figur :math:`abcp` durch irgend eine projective Figur :math:`a'b'c'p'` aus demselben oder aus einem andern einförmigen Gebilde ersetzt. Nun sind, so lange :math:`abcp` vier verschiedene Elemente vorstellen, die Figuren :math:`abcp, pcba, cpab, bapc` projectiv (§ 16 Seite 128); folglich ist alsdann
+
+.. math::
+
+   \overset{abc}{\operatorname{ind}} p = \overset{pcb}{\operatorname{ind}} a = \overset{cpa}{\operatorname{ind}} b = \overset{bap}{\operatorname{ind}} c.
+
+Nur bei harmonischer Lage können die vier Elemente noch auf andere Arten permutirt werden, ohne dass der Index sich ändert; *die harmonische Lage wird jetzt durch die Gleichung*
+
+.. math::
+
+   \overset{abc}{\operatorname{ind}} p = -1
+
+*ausgedrückt.*
+
+Aus der Formel
+
+.. math::
+
+   \overset{a}{\operatorname{ind}} \binom{rp}{bc} = \overset{a}{\operatorname{ind}} \binom{rb}{bc} + \overset{a}{\operatorname{ind}} \binom{bp}{bc} = \overset{a}{\operatorname{ind}} \binom{bp}{bc} - \overset{a}{\operatorname{ind}} \binom{br}{bc},
+
+.. [#f0181_1] Mit der Einschränkung, welche in § 23 zur Sprache kommt.

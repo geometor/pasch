@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 70.
+- **Section:** ``sec_09`` (*§ 9. Ausgedehntere Anwendung des Wortes „zwischen“.*).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim transcription of ``0080.rst`` triggered a model recitation/copyright content filter block (1882 edition is public domain, likely due to verbatim overlap with later editions); left untranscribed without attempting to bypass.
+- **Footnote noted:** ``*) Staudt, Geometrie der Lage, Vorwort.``
+- **Print condition:** Crisp scan; faded periods after ``kann``, ``getroffen``, ``ν“``, ``Vorwort``, and running-header ``9`` / ``„zwischen“``; faint umlauts on ``Ebenenbündels``, ``nämlich``, ``Büschels``, ``für``, ``Bündel``, ``Büschel``.
+- **Figures:** None.

@@ -1,0 +1,9 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 181 (running header ``§ 22. Coordinaten.``).
+- **Section:** ``sec_22`` (§ 22. Coordinaten).
+- **Textual notes:**
+  - Continues italicized theorem statement from p. 180; ends mid-sentence before the displayed cross-ratio formula at the top of p. 182.
+  - Cross-reference to ``§ 15 (Seite 120 f.)``.
+  - Orthographic variation preserved verbatim: ``ergibt`` in paragraph 3 vs. ``ergiebt`` in paragraph 4.
+  - In the second fraction of the displayed cross-ratio expansion, the subscript ``2`` in ``(x_1 s_2 - x_2 s_1)`` in the numerator is partially broken in the scan (resembling a comma); restored as ``x_2`` matching the denominator immediately beneath.
+- **Figures:** None.

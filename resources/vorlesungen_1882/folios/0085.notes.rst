@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 75.
+- **Section:** ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Footnote:** Printed ``*) Manche graphische Eigenschaften werden unter Zuziehung von Hülfselementen definirt, z. B. die in § 11 zu besprechende harmonische Lage. Auf solche Eigenschaften kann der obige Satz (und die aus ihm gefolgerten Sätze) nur bezogen werden, insofern die Hülfselemente an der Ebene der Planfigur, beziehungsweise am Scheitel der centrischen Figur liegen.`` encoded as ``[#f0085_1]_``.
+- **Print condition:** Crisp scan; faded periods after ``5``, ``werden``, ``genannt``, ``z`` (twice), ``Theoremen``, ``wiederholen``, ``zu``, and running-header ``10`` / ``Figuren`` restored; faint umlauts on ``bezügliche``, ``Sätze``, ``übertragen``, ``Hülfselementen``, ``Hülfselemente`` restored.
+- **Orthography preserved:** ``ausser``, ``descriptive``, ``schliessen``, ``citirten``, ``grossentheils``, ``Systemes``, ``perspectiver``, ``Bestandtheilen``, ``centrischen``, ``Hülfselementen``, ``definirt``.
+- **Figures:** None.

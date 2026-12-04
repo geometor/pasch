@@ -1,0 +1,56 @@
+*erhält man eine Gerade des Netzes* :math:`ABCE`; *sucht man den Durchschnittspunkt
+zweier Geraden des Netzes* :math:`ABCE`, *so erhält man einen
+Punkt des Netzes* :math:`abce`. Nennen wir daher solche Geraden auch
+„Geraden des Netzes :math:`abce`“, ihre Coordinaten auch „Coordinaten
+im Netze :math:`abce`“, jene Punkte auch „Punkte des Netzes
+:math:`ABCE`“ u. s. w., *so sind alle Punkte und Geraden, welche aus den
+Punkten* :math:`abce` *oder aus den Geraden* :math:`ABCE` *dadurch hervorgehen,
+dass man in der Ebene* :math:`abc` *nur Punkte durch Geraden verbindet
+und Durchschnittspunkte von Geraden aufsucht, Elemente des Netzes*
+:math:`abce` *oder nach Belieben* :math:`ABCE` *zu nennen. Und nach § 15
+(Seite 120 f.) lassen sich alle Elemente des Netzes aus den Punkten*
+:math:`abce` *oder aus den Geraden* :math:`ABCE` *durch jene Constructionen allein
+herstellen.*
+
+Die Gleichung :math:`x_1 u_1 + x_2 u_2 + x_3 u_3 = 0` ist die nothwendige
+und hinreichende Bedingung für das Aneinanderliegen
+der Elemente :math:`(x_1, x_2, x_3)` und :math:`(u_1, u_2, u_3)`, von denen
+das eine ein Punkt, das andere eine Gerade des Netzes
+:math:`abce` ist.
+
+Das Element :math:`(x_1, x_2, x_3)` werde mit :math:`x` bezeichnet, das Element
+:math:`(p_1, p_2, p_3)` mit :math:`p` u. s. w. Durch den Punkt :math:`x` des Netzes :math:`abce`
+kann man vier zum Netze gehörige Strahlen ziehen, indem man :math:`x`
+mit vier Punkten :math:`pqrs` des Netzes verbindet. Der Strahl :math:`xp` hat
+die Coordinaten
+
+.. math::
+
+   x_2 p_3 - x_3 p_2, \qquad x_3 p_1 - x_1 p_3, \qquad x_1 p_2 - x_2 p_1.
+
+Folglich ist das Doppelverhältniss
+
+.. math::
+
+   A(B, C, E, xp) = \frac{x_3 p_1 - x_1 p_3}{x_1 p_2 - x_2 p_1}, \qquad \text{ebenso } A(B, C, E, xq) = \frac{x_3 q_1 - x_1 q_3}{x_1 q_2 - x_2 q_1} \text{ u. s. w.}
+
+Daraus ergibt sich aber auch für die Strahlen :math:`xp`, :math:`xq`, :math:`xr`, :math:`xs` ein
+Doppelverhältniss
+
+.. math::
+
+   \frac{(x_3 p_1 - x_1 p_3)(x_1 r_2 - x_2 r_1) - (x_1 p_2 - x_2 p_1)(x_3 r_1 - x_1 r_3)}{(x_3 q_1 - x_1 q_3)(x_1 r_2 - x_2 r_1) - (x_1 q_2 - x_2 q_1)(x_3 r_1 - x_1 r_3)} \times \\
+   \frac{(x_3 q_1 - x_1 q_3)(x_1 s_2 - x_2 s_1) - (x_1 q_2 - x_2 q_1)(x_3 s_1 - x_1 s_3)}{(x_3 p_1 - x_1 p_3)(x_1 s_2 - x_2 s_1) - (x_1 p_2 - x_2 p_1)(x_3 s_1 - x_1 s_3)},
+
+und wenn z. B. :math:`(xpr)` die Determinante :math:`\Sigma \pm x_1 p_2 r_3` bedeutet, so ist
+
+.. math::
+
+   x(pqrs) = \frac{(xpr)(xqs)}{(xqr)(xps)}.
+
+War :math:`x_1 = 0`, so musste man :math:`ABC` durch :math:`BCA` oder :math:`CAB` ersetzen.
+
+Auf der Geraden :math:`u` des Netzes :math:`abce` kann man vier Punkte
+des Netzes bestimmen, indem man :math:`u` mit vier Strahlen :math:`\alpha\beta\gamma\delta` des
+Netzes zum Schneiden bringt. Für diese Punkte ergiebt sich das
+Doppelverhältniss

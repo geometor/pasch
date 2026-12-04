@@ -1,0 +1,29 @@
+falls den drei Ebenen gemein. Wenn zwei Durchschnittslinien zusammenfallen, so sind sie von der dritten nicht verschieden.
+
+Eine beliebige Gruppe von Punkten oder von Geraden oder von Punkten und Geraden in einer Ebene heisst eine ebene Figur. Man kann eine ebene Figur erweitern theils durch Hinzunehmen beliebiger anderer Punkte und Geraden derselben Ebene, theils durch Construction, d. h. hier: durch Verbinden von Punkten der Figur und durch Aufsuchen der Durchschnittspunkte in ihren Geraden. Solche Constructionen führen aus der Ebene nicht heraus.
+
+Um in zwei Geraden einen Schnittpunkt nachzuweisen, wird oft der folgende Lehrsatz angewendet werden, der sich aus dem vierten Grundsatze sofort ergiebt.
+
+**10. Lehrsatz.** — Sind :math:`A`, :math:`B`, :math:`C` drei nicht in gerader Linie gelegene Punkte, :math:`D` ein Punkt der Geraden :math:`AB` zwischen :math:`A` und :math:`B`, :math:`g` eine Gerade in der Ebene :math:`ABC`, welche durch :math:`D`, aber durch keinen der Punkte :math:`A`, :math:`B`, :math:`C` hindurchgeht, so begegnet :math:`g` entweder der Geraden :math:`AC` zwischen :math:`A` und :math:`C` oder der Geraden :math:`BC` zwischen :math:`B` und :math:`C`.
+
+.. figure:: 0035.g1.png
+   :class: archival-plate
+   :alt: Fig. 6. Dreieck ABC mit Punkt D auf AB und schneidender Geraden g
+
+   Fig. 6.
+
+Wir werden uns künftig weder auf die Grundsätze noch auf den ersten Lehrsatz dieses Paragraphen berufen. Von den neun übrigen Lehrsätzen sind 5.–8. Folgerungen aus 2.–4. Bezüglich des zehnten ist derselbe Vorbehalt zu machen, wie bezüglich des achten Lehrsatzes in § 1.
+
+Noch mögen hier einige Folgerungen Platz finden, die sich an den 10. Lehrsatz anschliessen.
+
+**11. Lehrsatz.** — Sind :math:`A`, :math:`B`, :math:`C` drei nicht in gerader Linie gelegene Punkte, :math:`a` ein Punkt der Geraden :math:`BC` zwischen :math:`B` und :math:`C`, :math:`b` ein Punkt der Geraden :math:`AC` zwischen :math:`A` und :math:`C`, :math:`c` ein Punkt der Geraden :math:`AB` zwischen :math:`A` und :math:`B`, so liegen die Punkte :math:`a`, :math:`b`, :math:`c` nicht in gerader Linie.
+
+.. figure:: 0035.g2.png
+   :class: archival-plate
+   :alt: Fig. 7. Dreieck ABC mit inneren Seitenpunkten a, b, c
+
+   Fig. 7.
+
+**Beweis.** — Der Punkt :math:`a` liegt nicht innerhalb der Strecke :math:`bc`, da sonst (10) die Gerade :math:`BC` entweder der Geraden :math:`Ab` zwischen :math:`A` und :math:`b` oder der Geraden :math:`Ac` zwischen :math:`A` und :math:`c` begegnen müsste. Ebensowenig liegt :math:`b` innerhalb der Strecke :math:`ac` oder :math:`c` innerhalb der Strecke :math:`ab`.
+
+**12. Lehrsatz.** — Liegen vier Punkte :math:`A`, :math:`B`, :math:`C`, :math:`D` in einer Ebene, so haben entweder die Geraden :math:`AD` und :math:`BC`, oder

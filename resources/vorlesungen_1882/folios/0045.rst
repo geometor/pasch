@@ -1,0 +1,52 @@
+so gehen auch die Geraden :math:`CF` und :math:`C''F''` durch :math:`G`.
+Da hiernach die Geraden :math:`C'F'` und :math:`C''F''` sich schneiden,
+so existirt eine Ebene :math:`\lambda\mu`.
+
+In Folge dieses Satzes hat es sich als vortheilhaft bewährt, den Begriff
+des Strahlenbündels entsprechend zu erweitern. Wenn die Strahlen
+:math:`efg` paarweise durch eine Ebene verbunden werden, aber nicht alle
+drei durch eine Ebene, oder wenn die Strahlen :math:`efg` in einer Ebene
+enthalten sind und mit einer von ihrer Ebene ausgeschlossenen Geraden
+durch Ebenen verbunden werden können, so sagt man ohne Rücksicht darauf,
+wie es sich mit den Durchschneidungen verhalten mag: :math:`g` liegt im
+Bündel :math:`ef`, :math:`g` ist ein Strahl des Bündels :math:`ef`
+u. s. w.; auch :math:`e` und :math:`f` heissen wieder „Strahlen des
+Bündels :math:`ef`“. Schneiden sich :math:`e` und :math:`f`, so geht
+:math:`g` durch den Punkt :math:`ef` und ist ein Strahl des Bündels
+:math:`ef` in dem bisherigen, dem „eigentlichen“ Sinne, oder kürzer: ein
+Strahl des eigentlichen Strahlenbündels :math:`ef`, welches nothwendig
+einen Scheitel besitzt.
+
+*Liegen die Strahlen* :math:`g` *und* :math:`h` *im Bündel* :math:`ef`,
+*so liegen sie in einer Ebene.* Beweis: Vorausgesetzt ist die Existenz
+der Ebenen :math:`ef`, :math:`eg`, :math:`fg`, :math:`eh`, :math:`fh`.
+Der Fall, wo sowohl :math:`efg` als :math:`efh` je in einer Ebene liegen,
+erledigt sich von selbst; der Fall, wo weder :math:`efg` noch :math:`efh`
+in einer Ebene liegen, erledigt sich sofort durch den letzten Lehrsatz.
+Nehmen wir also an, dass etwa :math:`efg` in einer Ebene liegen, aber
+nicht :math:`efh`; ein gewisser Strahl :math:`k` ausserhalb der Ebene
+:math:`ef` lässt sich dann mit jedem der Strahlen :math:`efg` durch eine
+Ebene verbinden; nach dem letzten Satze giebt es eine Ebene :math:`hk`,
+welche mindestens eine der Geraden :math:`ef` ausschliesst, etwa
+:math:`e`; da die Strahlen :math:`g` und :math:`h` jetzt im Bündel
+:math:`ek` liegen, ohne in die Ebene :math:`ek` zu fallen, so findet der
+erwähnte Satz auf sie wieder Anwendung.
+
+*Liegen die Strahlen* :math:`g` *und* :math:`h` *im Bündel* :math:`ef`,
+*so liegen* :math:`e` *und* :math:`f` *im Bündel* :math:`gh`. Beweis: Die
+Strahlen :math:`efgh` liegen paarweise in einer Ebene. Geht nun die Ebene
+:math:`ef` weder durch :math:`g` noch durch :math:`h`, so liegt entweder
+:math:`e` ausserhalb der Ebene :math:`gh`, oder :math:`egh` in einer
+Ebene, dann aber :math:`f` ausserhalb dieser Ebene; beidemal ist
+:math:`e` ein Strahl des Bündels :math:`gh`, ebenso :math:`f`. Sind
+:math:`efg` in einer Ebene, nicht aber :math:`efh`, so sind auch
+:math:`egh` nicht in einer Ebene, d. h. :math:`e` im Bündel :math:`gh`,
+ebenso :math:`f`. Sind endlich :math:`efgh` in einer Ebene, so lässt sich
+eine gewisse Gerade :math:`k` ausserhalb der Ebene :math:`ef` mit jedem
+der Strahlen :math:`e`, :math:`f`, :math:`g` durch eine Ebene verbinden;
+da :math:`k` im Bündel :math:`ef`, so lässt sich :math:`k` auch mit
+:math:`h` durch eine Ebene verbinden, und man erkennt wieder :math:`e` und
+:math:`f` als Strahlen des Bündels :math:`gh`.
+
+*Ist* :math:`e'` *ein von* :math:`f` *verschiedener Strahl des Bündels*
+:math:`ef`, *so fällt*

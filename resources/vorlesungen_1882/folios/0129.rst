@@ -1,0 +1,17 @@
+sein. Auf eine solche Figur mag der Ausdruck Netz\ [#f0129_1]_ angewendet werden, und zwar wollen wir :math:`B_1` den ersten Punkt des Netzes nennen, :math:`B_2` den zweiten u. s. w., :math:`A` den Grenzpunkt, :math:`B_0` den Nullpunkt. Das Netz ist durch seinen Grenzpunkt, Nullpunkt und ersten Punkt bestimmt, so dass es erlaubt sein wird, vom „Netze :math:`AB_0B_1`“ zu sprechen. — Da bei ausgeschlossenem :math:`A` der Punkt :math:`B_1` zwischen :math:`B_0` und :math:`B_2`, :math:`B_2` zwischen :math:`B_1` und :math:`B_3`, :math:`B_3` zwischen :math:`B_2` und :math:`B_4` u. s. w., folglich :math:`B_1` und :math:`B_2` zwischen :math:`B_0` und :math:`B_3`, :math:`B_2` und :math:`B_3` zwischen :math:`B_1` und :math:`B_4`, :math:`B_1B_2B_3` zwischen :math:`B_0` und :math:`B_4`, überhaupt :math:`B_1B_2\ldots B_{\lambda-1}` zwischen :math:`B_0` und :math:`B_\lambda` liegen, so kann :math:`B_\lambda` mit keinem der Punkte :math:`AB_0B_1\ldots B_{\lambda-1}` zusammenfallen. *Die Punkte des Netzes sind vom Grenzpunkte und von einander verschieden.*
+
+*Wird eine gerade Punktreihe* :math:`AB_0B_1B_\lambda` *nach* :math:`ab_0b_1b_\lambda` *projicirt, und ist* :math:`B_\lambda` *der* :math:`\lambda^{\text{te}}` *Punkt des Netzes* :math:`AB_0B_1`, *so ist auch* :math:`b_\lambda` *der* :math:`\lambda^{\text{te}}` *Punkt des Netzes* :math:`ab_0b_1`.
+
+.. figure:: 0129.g1.png
+   :class: archival-plate
+   :alt: Fig. 42 — Projective construction of B_1 and C_1 in a Möbius net from A, B_0, B_n, C_n
+
+   Fig. 42.
+
+Wir können dies anwenden, wenn in einer Geraden :math:`f` drei Punkte :math:`AB_0B_n` gegeben sind und :math:`B_1` so gesucht wird, dass :math:`B_n` sich als :math:`n^{\text{ter}}` Punkt des Netzes :math:`AB_0B_1` ergiebt. Durch :math:`A` wird die Gerade :math:`g` beliebig gezogen, in ihr der Punkt :math:`\alpha`, in der Geraden :math:`B_0\alpha` der Punkt :math:`P_1` angenommen; :math:`P_n` als :math:`n^{\text{ter}}` Punkt des Netzes :math:`AB_0P_1` construirt, :math:`B_n` aus :math:`P_n` auf :math:`g` nach :math:`\beta` und endlich :math:`\beta` aus :math:`P_1` auf :math:`f` nach :math:`B_1` projicirt; :math:`B_1` *ist eindeutig bestimmt.*
+
+Ist in der Geraden :math:`f` ausserdem noch :math:`C_n` gegeben und :math:`C_1` so gesucht, dass der :math:`n^{\text{te}}` Punkt des Netzes :math:`AB_0C_1` nach :math:`C_n` fällt, so projicire man :math:`C_n` aus :math:`P_n` auf :math:`g` nach :math:`\gamma`, und :math:`\gamma` aus :math:`P_1` auf :math:`f` nach :math:`C_1`. Man bemerkt dann noch, dass sich :math:`AB_0B_nC_n` aus :math:`P_n` nach :math:`A\alpha\beta\gamma`, diese aus :math:`P_1` nach :math:`AB_0B_1C_1` projiciren. *Werden also* :math:`AC_n` *durch* :math:`B_0B_n` *getrennt, so werden auch* :math:`AC_1` *durch* :math:`B_0B_1` *getrennt.*
+
+Es seien jetzt vier beliebige Punkte :math:`AB_0B_1P` in einer Geraden :math:`f` angenommen, und zwar :math:`AB_1` durch :math:`B_0P` getrennt. Man
+
+.. [#f0129_1] Im Anschluss an Möbius, der barycentrische Calcul, zweiter Abschnitt, sechstes Capitel.

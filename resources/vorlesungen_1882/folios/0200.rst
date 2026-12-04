@@ -1,0 +1,45 @@
+den Strahl :math:`\varrho` derart construiren, dass die Figuren :math:`\alpha\beta\varepsilon\varrho` und :math:`a'b'e'p'`
+projectiv werden, und darf dann die nach der obigen Vorschrift
+bestimmte Zahl :math:`x`, als Index im Netze :math:`a'b'e'` aufgefasst, für einen
+hinreichend genauen Repräsentanten des Elementes :math:`p'` erklären.
+
+Da hiermit die Möglichkeit gegeben ist, in jedem einförmigen
+Gebilde die Lage eines beliebigen Elementes gegen
+drei feste durch eine gewöhnliche Coordinate und
+folglich auch durch zwei homogene Coordinaten hinreichend
+genau zu bezeichnen, so wird die entsprechende Forderung
+zunächst für die Gebilde zweiter Stufe ebenfalls erfüllbar.
+Sind z. B. :math:`abce` vier Punkte einer Ebene, von denen keine drei
+in gerader Linie liegen, :math:`p` ein Punkt der Ebene :math:`abc` ausserhalb der
+Geraden :math:`bc\, ca\, ab`, so untersucht man, wie der Strahl :math:`ap` gegen
+die Strahlen :math:`ab\, ac\, ae` liegt, der Strahl :math:`bp` gegen :math:`bc\, ba\, be`, u. s. w.
+Hat man zwei dieser Strahlen möglichst genau durch Indices in den
+betreffenden Netzen dargestellt, so geben die drei homogenen Coordinaten,
+welche nach § 22 Seite 178 den beiden Indices entsprechen,
+die Lage des Punktes :math:`p` mit hinreichender Genauigkeit an. Versteht
+man endlich unter :math:`\mathrm{AB}\Gamma\Delta\mathrm{E}` fünf Punkte, von denen keine
+vier in einer Ebene liegen, unter :math:`p` einen Punkt ausserhalb der
+Ebenen :math:`\mathrm{B}\Gamma\Delta\ \Gamma\Delta\mathrm{A}\ \Delta\mathrm{AB}\ \mathrm{AB}\Gamma` oder eine Ebene ausserhalb der
+Bündel :math:`\mathrm{AB}\Gamma\Delta`, so ergeben sich aus drei Indices-Bestimmungen die
+vier homogenen Coordinaten eines mit :math:`p` genau oder annähernd zusammenfallenden
+Elementes, und wenn es sich darum handelt, die
+Lage einer Geraden zu bezeichnen, so werden zwei an ihr gelegene
+Punkte oder Ebenen benutzt.
+
+Uebrigens kann man als gegebene Elemente in letzter Linie
+stets eine Anzahl von eigentlichen Punkten ansehen, welche
+möglichst genau durch eigentliche Punkte des Netzes :math:`\mathrm{AB}\Gamma\Delta\mathrm{E}` darzustellen
+sind. Dabei wird man die zwischen den gegebenen Elementen
+stattfindenden Beziehungen berücksichtigen; sollen z. B. vier
+Punkte :math:`pqrs` in einer Ebene liegen, aber :math:`pqr` nicht in einer Geraden,
+so sucht man, nachdem die Punkte :math:`pqr` und also auch die
+Ebene :math:`pqr` dargestellt sind, von den drei für :math:`s` erforderlichen Indices
+nur zwei direct auf, während man den dritten aus der Bedingung
+für das Aneinanderliegen der Ebene :math:`pqr` und des Punktes :math:`s`
+berechnet, u. s. w.
+
+Der Einfachheit wegen wollen wir nur Punkte als gegeben
+betrachten. Wenn diese nicht durchweg mit Punkten des Netzes
+:math:`\mathrm{AB}\Gamma\Delta\mathrm{E}` genau zusammenfallen, wenn also die den ermittelten
+Coordinaten entsprechende Figur nicht genau mit der gegebenen
+übereinstimmt, so kann doch die analytische Untersuchung sich nur

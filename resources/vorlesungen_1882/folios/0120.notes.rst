@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 110, running header ``§ 13. Von den congruenten Figuren``.
+- **Section:** ``sec_13`` (§ 13. Von den congruenten Figuren.), continuing sentence from p. 109 (folio 0119) and breaking mid-sentence (``Daraus``) to p. 111 (folio 0121).
+- **Axioms:** Introduces **X. Grundsatz** (non-congruence of distinct non-coplanar figures ``abcd`` and ``abce``, encoding direct/orientation-preserving rigid congruence in 3D space) and the dihedral angle formulation (``Winkel`` ``cmd`` with ``Kante`` ``m``).
+- **Footnotes:** None.
+- **Typography & Scan Notes:** Faint/dropped periods restored after ``geführt.``, ``X. Grundsatz.``, ``Betrachtung.``, ``d. h.``, and ``gebracht.``. Faint umlaut dots restored on ``geführt``, ``Lässt``, ``können``, ``Grundsätzen``, ``stösst``. Preserves 1882 orthography (``bloss``, ``andern``, ``Thatsache``, ``ausserhalb``, ``heisse``, ``heissen``) and German quotation marks ``„Winkel“``, ``„Kante“``.
+- **Figures:** None.

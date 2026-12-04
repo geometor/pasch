@@ -1,0 +1,30 @@
+{
+  "folio": "0157",
+  "printed_page": "147",
+  "section": "sec_19",
+  "sections_present": [
+    "sec_19"
+  ],
+  "running_header": "§ 19. Congruente Figuren in der eigentlichen Ebene.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0157.g1",
+      "file": "0157.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        163,
+        1727,
+        595,
+        1970
+      ],
+      "figure_number": 49,
+      "label": "Fig. 49",
+      "caption": "Fig. 49.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

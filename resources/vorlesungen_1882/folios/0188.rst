@@ -1,0 +1,62 @@
+lich auch dann, wenn zwei Elemente identisch sind. — Diese
+Formel lässt nochmals erkennen, dass :math:`pqrs` in :math:`srqp`, :math:`rspq`, :math:`qpsr`
+permutirt werden dürfen. Sie ändert sich nicht, wenn man :math:`x_1` und
+:math:`x_2` durch :math:`\varrho x_1` und :math:`\varrho x_2` ersetzt, oder :math:`y_1` und :math:`y_2` durch :math:`\varrho y_1` und :math:`\varrho y_2`,
+u. s. w., — wie vorherzusehen war.
+
+.. figure:: 0188.g1.png
+   :class: archival-plate
+   :alt: Fig. 68
+
+   Fig. 68.
+
+Zu den Gebilden zweiter Stufe übergehend, nehmen wir zuerst
+auf einer Ebene vier feste Punkte :math:`abce` an, von denen keine drei
+in gerader Linie liegen, und projiciren :math:`e` aus den Punkten :math:`a, b, c` auf die
+Geraden resp. :math:`bc, ca, ab` nach :math:`e_1, e_2, e_3`. Ist :math:`p_1` ein Punkt des Netzes :math:`bce_1`,
+:math:`p_2` ein Punkt des Netzes :math:`cae_2`, :math:`p` der
+Durchschnittspunkt der Strahlen :math:`ap_1`
+und :math:`bp_2`, endlich :math:`p_3` die Projection
+von :math:`p` aus :math:`c` auf :math:`ab`, so sind die Büschel :math:`b(caep)` und :math:`p(e_1aeb)` perspectiv, folglich
+
+.. math::
+
+   (cae_2p_2) &= b(caep) = p(e_1aeb), \\
+   (bce_1p_1) &= p(bce_1a) = p(e_1abc);
+
+es existirt also auch ein Doppelverhältniss
+
+.. math::
+
+   p(e_1ace) = c(bape) = (bap_3e_3) = (abe_3p_3),
+
+d. h. :math:`p_3` ist ein Punkt des Netzes :math:`abe_3`. Jeder Punkt :math:`p` der Ebene
+:math:`abc`, welcher sich aus :math:`a, b, c` auf resp. :math:`bc, ca, ab` nach Punkten
+der Netze :math:`bce_1, cae_2, abe_3` projicirt, wird ein Punkt des Netzes
+:math:`abce` genannt; insbesondere sind alle Punkte der Netze :math:`bce_1, cae_2, abe_3`
+Punkte des Netzes :math:`abce`. Bezeichnet man mit :math:`v_1, v_2` die
+Coordinaten von :math:`p_1` im Netze :math:`bce_1`, mit :math:`w_1, w_2` die von :math:`p_2` im Netze
+:math:`cae_2`, mit :math:`x_1, x_2` die von :math:`p_3` im Netze :math:`abe_3`, so ist
+
+.. math::
+
+   \frac{v_1}{v_2}\frac{w_1}{w_2}\frac{x_1}{x_2} = (bce_1p_1)(cae_2p_2)(abe_3p_3) = p(e_1aeb)\, p(e_1abc)\, p(e_1ace) = 1.
+
+Bezeichnet man ferner den gemeinschaftlichen Werth der Quotienten
+
+.. math::
+
+   \frac{x_2 v_2}{v_1} = \frac{x_1 w_1}{w_2}
+
+mit :math:`x_3`, so ist
+
+.. math::
+
+   x_2 : x_3 = v_1 : v_2, \qquad x_3 : x_1 = w_1 : w_2.
+
+Es giebt also drei Zahlen :math:`x_1, x_2, x_3` von der Beschaffenheit, dass
+
+.. math::
+
+   \frac{x_2}{x_3} = (bce_1p_1) = a(bcep), \qquad \frac{x_3}{x_1} = (cae_2p_2) = b(caep), \\
+   \frac{x_1}{x_2} = (abe_3p_3) = c(abep).

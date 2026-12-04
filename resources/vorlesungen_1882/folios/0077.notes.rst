@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 67 (signature ``5*`` at foot).
+- **Section:** ``sec_09`` (*§ 9. Ausgedehntere Anwendung des Wortes „zwischen“.*).
+- **Print condition:** Crisp scan; faded periods after ``g'``, ``AB``, ``cc'``, ``Fig``, ``29``, and running-header ``9``; faint umlauts on ``für``, ``Bündels``.
+- **Original misprints preserved diplomatically:** In paragraph 3, the 1882 edition prints ``GHff'`` (for :math:`GEff'`), ``FG, GH, EF`` (for :math:`FG, GE, EF`), and ``Bündels EF`` (for :math:`Bündels\ EFG`); preserved as printed.
+- **Orthography preserved:** ``ausserhalb``.
+- **Figures:** ``0077.g1.png`` (Fig. 29, ``bbox`` ``[132, 585, 987, 1014]``), showing rays :math:`E, F, G`, :math:`e, f, g`, :math:`e', f', g'` from a vertex intersecting triangle :math:`ABC` at :math:`a, b, c` and :math:`a', b', c'`.

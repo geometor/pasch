@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 134.
+- **Section:** ``§ 16. Projective einförmige Gebilde.`` (self-homologous projectivity ``yr`` under ``PP'``, and Schröter's involution theorem for the fourth harmonic point ``r`` to ``xzy``).
+- **Editorial notes:**
+  - Continues sentence from p. 133 (folio 0143) and breaks mid-sentence at bottom onto p. 135 (folio 0145).
+  - ``Schröter`` in the footnote is printed in letter-spaced emphasis (*Sperrdruck*), rendered in italics; its umlaut (thinned in thresholding) is restored, along with faint umlauts on ``fällt``, ``Projectivität``, ``übertragen``, ``ausfällt``, ``Fällt``, ``können`` and faint periods after ``d. h.``, ``Projectivität``, ``resp.``.
+  - Footnote ``*)`` mapped to folio-scoped ``[#f0144_1]_``.
+- **Figures:** None.

@@ -1,0 +1,40 @@
+bestimmung wurde auf die Aufgabe zurückgeführt, in der Verbindungslinie
+zweier eigentlichen Punkte :math:`B, E` die Lage des zwischen
+:math:`B` und :math:`E` gelegenen eigentlichen Punktes :math:`p` durch einen Index
+im Netze :math:`ABE` darzustellen, wobei wir :math:`A` ausserhalb der Strecke
+:math:`BE` annahmen. Waren :math:`\frac{r}{v}` und :math:`\frac{s}{v}` die Indices zweier eigentlichen
+Punkte :math:`h'` und :math:`k'`, zwischen denen :math:`p` liegt, derart dass innerhalb
+der Strecke :math:`h'k'` einzelne Punkte nicht mehr von einander unterschieden
+werden können, und liess sich zu der zwischen :math:`\frac{r}{v}` und :math:`\frac{s}{v}`
+gelegenen rationalen Zahl :math:`\xi` ein eigentlicher Punkt construiren, so
+war derselbe von :math:`p` nicht merklich verschieden, und wir nahmen
+deshalb :math:`\xi` als Coordinate von :math:`p` im Netze :math:`ABE`. Diese Bestimmung
+müssen wir jetzt dahin erweitern, dass jede zwischen :math:`\frac{r}{v}` und
+:math:`\frac{s}{v}` gelegene — rationale oder irrationale — Zahl :math:`\xi'` mit gleichem
+Rechte als Coordinate von :math:`p` genommen werden kann; denn sucht
+man :math:`\xi'` auf die vorhin erörterte Weise innerhalb der Strecke :math:`BE`
+darzustellen, so gelangt man zu einem von :math:`p` nicht merklich verschiedenen
+Punkte. Dadurch ordnen wir dem Punkte :math:`p` eine stetige
+Folge von Zahlen zu, deren jede die Lage von :math:`p` mit hinreichender
+Genauigkeit wiedergiebt; und die Coordinatenverhältnisse
+überhaupt erhalten, indem jedes aus einer gewissen Zahlenfolge
+willkürlich entnommen werden darf, diejenige Unbestimmtheit,
+welche durch die am Schluss der Einleitung schon hervorgehobene
+Ungenauigkeit der geometrischen Begriffe bedingt wird. Die Rechnung
+folgert aus gegebenen Zahlenrelationen andere, welche mit
+jenen unbedingt zusammenbestehen, und bringt aus gegebenen
+Zahlen andere hervor, welche vorgeschriebenen Beziehungen zu den
+gegebenen Zahlen vollkommen genau entsprechen; aber die Uebertragung
+der Figur in Zahlen und die Rückkehr von den
+Rechnungsresultaten zur Figur kann nicht mit gleicher
+Genauigkeit erfolgen.
+
+Wir haben im Vorstehenden nur graphische Constructionen in
+Betracht gezogen, aber die mit dem Begriff der Congruenz zusammenhängenden
+sind nicht minder mit Ungenauigkeit behaftet. Bezeichnet
+man, wie in § 20 Seite 162, mit :math:`ABDEaa'` eigentliche Punkte
+einer Ebene, derart dass :math:`Aaa'` in einer Geraden, :math:`A` zwischen :math:`a` und
+:math:`a'`, :math:`B` und :math:`D` auf einerlei Seite der :math:`aa'`, :math:`a` und :math:`E` auf verschiedenen
+Seiten der :math:`AB` liegen, :math:`aB` und :math:`AD` auf :math:`aa'` senkrecht
+stehen und die Figuren :math:`ABa`, :math:`BAE` congruent sind, so fällt in
+der Euklidischen Geometrie der Schenkel :math:`AE` mit dem Schenkel

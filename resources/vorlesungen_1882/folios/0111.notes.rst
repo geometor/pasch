@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 101, running header ``§ 13. Von den congruenten Figuren``.
+- **Section:** ``sec_13`` (§ 13. Von den congruenten Figuren.), opening cleanly at the top of the page and breaking mid-sentence to p. 102 (folio 0112).
+- **Typography & Scan Notes:** Clean 1-bit print; faint umlaut dots (``störende``, ``Körpers``) and faint period after ``z.`` restored. Preserves 1882 ``Bestandtheile``, ``Entwickelungen``, ``Congruenz``, ``nothwendig``, ``im Stande``, ``Maasstab``.
+- **Figures:** None.

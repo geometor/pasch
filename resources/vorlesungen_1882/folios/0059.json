@@ -1,0 +1,30 @@
+{
+  "folio": "0059",
+  "printed_page": "49",
+  "section": "sec_07",
+  "sections_present": [
+    "sec_07"
+  ],
+  "running_header": "§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0059.g1",
+      "file": "0059.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        204,
+        350,
+        972,
+        1066
+      ],
+      "figure_number": 15,
+      "label": "Fig. 15.",
+      "caption": "Fig. 15. Raumprojektion vom Zentrum M aus auf die Ebenen P (a', b', c') und Q (alpha, beta, gamma) mit den gemeinsamen Punkten A, B, C.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

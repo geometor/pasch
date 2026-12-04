@@ -1,0 +1,50 @@
+sich ursprünglich bezog, späterhin eine „Potenz mit reellem positiven
+ganzen Exponenten“ nennen, u. s. w. Kürzer würde man von „eigentlichen“
+Zahlen, „eigentlichen“ Potenzen u. s. w. sprechen. Wie man aber nur bei
+reellen Zahlen die einen „grösser“ als die andern nennt, so kann in der
+Geraden nur bei drei eigentlichen Punkten davon die Rede sein, dass einer
+„zwischen den beiden andern“ liegt. Dieser Begriff und vor der Hand auch
+alle mit seiner Zuziehung definirten Begriffe bleiben mithin auf
+eigentliche Punkte beschränkt. Im Uebrigen jedoch behalten die bisherigen
+Definitionen und Bezeichnungen ihre Gültigkeit. Man sagt, dass die
+Geraden :math:`g` und :math:`h` sich schneiden, sobald ein (und zwar nur
+ein) Punkt in beiden liegt, ohne dass ein gemeinschaftlicher eigentlicher
+Punkt gefordert wird; man nennt Ebenen, welche einen beliebigen Punkt
+gemein haben, ein Ebenenbündel, diesen Punkt den Scheitel des
+Ebenenbündels u. s. w.
+
+An Stelle der Sätze 4. und 5. des ersten und 2.—9. des zweiten
+Paragraphen treten jetzt die folgenden.
+
+**1.** Durch einen beliebigen und einen eigentlichen Punkt kann man stets
+eine Gerade ziehen.
+
+**2.** Jede Gerade ist durch zwei beliebige von ihren Punkten bestimmt.
+
+**3.** Durch zwei beliebige und einen eigentlichen Punkt kann man stets
+eine Ebene legen.
+
+**4.** Jede Ebene ist bestimmt, wenn von ihr zwei beliebige und ein
+eigentlicher Punkt gegeben sind und diese drei Punkte nicht in gerader
+Linie liegen.
+
+**5.** Eine Gerade, welche mit einer Ebene zwei Punkte gemein hat, liegt
+ganz in ihr.
+
+**6.** Durch eine Gerade und einen Punkt kann man allemal eine Ebene
+legen.
+
+**7.** Eine Ebene ist bestimmt, wenn man von ihr eine Gerade und einen
+Punkt ausserhalb der Geraden kennt.
+
+**8.** Durch zwei Geraden, welche einen Punkt gemein haben, kann man
+immer eine Ebene legen.
+
+**9.** Jede Ebene ist durch zwei beliebige von ihren Geraden bestimmt.
+
+**10.** Wenn zwei Ebenen einen eigentlichen Punkt gemein haben, so haben
+sie eine Gerade gemein.
+
+**11.** Zwei Geraden in einer Ebene haben stets einen Punkt gemein.
+
+**12.** Eine Gerade und eine Ebene haben stets einen Punkt gemein.

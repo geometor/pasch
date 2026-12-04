@@ -1,0 +1,30 @@
+{
+  "folio": "0038",
+  "printed_page": "28",
+  "section": "sec_03",
+  "sections_present": [
+    "sec_03"
+  ],
+  "running_header": "§ 3. Vom Strahlenbüschel.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0038.g1",
+      "file": "0038.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        151,
+        1145,
+        559,
+        1420
+      ],
+      "figure_number": 9,
+      "label": "Fig. 9.",
+      "caption": "Fig. 9. Schenkel SC zwischen den Schenkeln SA und SB mit Schnittpunkt M.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 111, running header ``§ 14. Ausdehnung der Congruenz auf beliebige Elemente``.
+- **Sections:** Concludes ``sec_13`` (§ 13. Von den congruenten Figuren., finishing the left/right orientation explanation of X. Grundsatz) and opens ``sec_14`` (§ 14. Ausdehnung der Congruenz auf beliebige Elemente.), breaking mid-sentence to p. 112 (folio 0122).
+- **Footnotes:** None.
+- **Typography & Scan Notes:** Preserves original 1882 variant spelling ``Punct`` (line 7, ``der Punct c`` alongside ``Punktes``), ``Uebertragung``, ``Entwickelung``, ``Thatsachen``, ``andern``. Corrects mechanical turned-letter typo ``Pnnkte`` (inverted ``u``) in second-to-last line to ``Punkte``. Faint/dropped periods restored after ``liegen.``, ``werden.``, and ``bedingt.``; faint umlaut dots restored on ``nämlich``, ``zurücklegt``, ``für``, ``demgemäss``, ``Grundsätzen``.
+- **Figures:** None.

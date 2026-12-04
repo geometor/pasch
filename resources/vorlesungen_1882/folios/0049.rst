@@ -1,0 +1,46 @@
+wird daher in gewissen Fällen mehr erreicht. Anders verhält es sich da,
+wo die Existenz von Punkten ermittelt werden soll. Wenn man nicht nach
+einem Punkte, sondern nach einem Bündel fragt, und darauf verzichtet, über
+den Scheitel des Bündels etwas festzustellen, so erhält man eine Antwort
+in einigen Fällen, wo die Frage nach einem eigentlichen Bündel
+unbeantwortet blieb.
+
+Von zwei Geraden in einer Ebene, oder von einer Geraden und einer Ebene
+konnten wir nicht behaupten, dass sie sich immer in einem Punkte
+schneiden. Aber *ein Strahlenbündel haben zwei Geraden in einer Ebene
+stets gemein. Und: Ein Strahlenbündel hat die Gerade* :math:`g` *mit der
+Ebene* :math:`P` *allemal gemein,* denn ist :math:`A` ein Punkt der Ebene
+:math:`P` ausserhalb der Geraden :math:`g`, so geht durch :math:`A` eine
+Gerade :math:`h`, welche zu den Ebenen :math:`gA` und :math:`P` gehört,
+also durch :math:`g` und :math:`h` ein Strahlenbündel, welches zu
+:math:`g` und :math:`P` gehört.
+
+Wir konnten nicht behaupten, dass zwei Ebenen immer Punkte gemein haben,
+oder dass drei Ebenen stets durch einen Punkt gehen, selbst wenn sie sich
+paarweise durchschneiden. Aber *gemeinschaftliche Strahlenbündel lassen
+sich bei zwei Ebenen* :math:`P` *und* :math:`Q` *stets erzeugen;* denn ist
+:math:`g` eine Gerade von :math:`Q`, so giebt es ein Bündel, welches zu
+:math:`g` und :math:`P`, mithin zu :math:`P` und :math:`Q` gehört. Freilich
+bleibt es, so lange kein gemeinsames eigentliches Bündel bekannt ist,
+unentschieden, ob die Ebenen eine Gerade gemein haben, d. h. ob die
+gemeinsamen Bündel zu einer Geraden gehören. Und: *Drei Ebenen*
+:math:`P`, :math:`Q`, :math:`R` *haben ein Strahlenbündel gemein, wenn
+zwei von ihnen,* :math:`Q` *und* :math:`R`, *sich durchschneiden,* denn
+die Ebene :math:`P` hat mit der Geraden :math:`QR` ein Bündel gemein, und
+alle Bündel der Geraden :math:`QR` sind Bündel von :math:`Q` und
+:math:`R`.
+
+Von dem Versuche, Strahlenbündel für die Punkte einzuführen, werden die
+oben nicht genannten Sätze der beiden ersten Paragraphen nicht berührt.
+In diesen Sätzen tritt ein auf drei Punkte einer Geraden bezüglicher
+Begriff auf, der sich nicht auf beliebige Strahlenbündel einer Geraden
+überträgt; von drei Punkten in einer Geraden ist nämlich allemal einer
+„zwischen den beiden andern“ gelegen. Ich könnte bei drei eigentlichen
+Strahlenbündeln einer Geraden mich einer entsprechenden Ausdrucksweise
+bedienen, ich müsste sie jedoch gleich von vornherein auf eigentliche
+Bündel beschränken. Demgemäss wird die Verallgemeinerung, um die es sich
+handelt, sich nicht auf solche Sätze erstrecken, zu deren Formulirung
+jener Begriff oder aus ihm abgeleitete Begriffe erforderlich sind. Dagegen
+dürfen wir für alle anderen Sätze von jetzt an die Verallgemeinerungen
+nehmen, welche wir gewonnen haben, und zu denen noch einige neue Sätze
+hinzugetreten sind.

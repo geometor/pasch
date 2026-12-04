@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``18``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Crisp scan; minor binarization dot dropouts on umlauts in ``hüten``, ``später``, ``Ausführung``, periods in ``u. s. f.``, ``S. 266``, ``F. Klein``, ``Mathem. Ann. Bd. 4``, and on the outer dots of the ellipsis in ``B_1 B_2 ...`` (line 26, restored as ``\ldots``).
+- **Footnotes:** Three printed footnotes (``*)``, ``**)``, ``***)``) encoded as folio-scoped RST footnotes ``[#f0028_1]_``–``[#f0028_3]_``.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); empirical limits on repeated interpolation (Theorem 8) and repeated segment extension (Axiom VI / Theorem 9).
+- **Figures:**
+  - ``0028.g1.png`` — unnumbered inline diagram of a straight line with points ``A, C_2, C_1, C, B`` (``[138, 452, 614, 538]``, 476 × 86 px; placed after paragraph 1 to avoid splitting the continuation paragraph).
+  - ``0028.g2.png`` — unnumbered inline diagram of a straight line with points ``A, B, B_1, B_2, B_3`` (``[142, 1126, 640, 1210]``, 498 × 84 px; placed after paragraph 2 to avoid splitting the paragraph).

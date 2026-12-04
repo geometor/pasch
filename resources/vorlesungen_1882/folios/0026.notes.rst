@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``16``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Crisp scan; minor binarization dot dropouts on periods after ``getrennt.`` (line 7), ``Beweis.``, ``Def. 4``, ``über:`` (colon), ``23. Lehrsatz.``, umlauts in ``wähle``, ``ausgeführt``, ``Sätze``, ``ähnlich``, ``eingeführten``, ``angeführten``, and running header ``§ 1. ... Linie.``.
+- **Typography:** Letterspaced emphasis (*Sperrdruck*) on ``abgeleitete Begriffe`` and ``Grundbegriffe`` encoded as italics.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); completes proof of Theorem 20, proves Theorems 21–23 (*21.—23. Lehrsatz.*), and begins discussion of primitive vs. derived concepts (*Grundbegriffe* / *abgeleitete Begriffe*) with a critique of Euclid's definitions.
+- **Figures:** None.

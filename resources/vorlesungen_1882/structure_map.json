@@ -2,26 +2,1918 @@
   "edition": "vorlesungen_1882",
   "title": "Vorlesungen über neuere Geometrie",
   "author": "Moritz Pasch",
-  "tracks": [
-    "en",
-    "de",
-    "summary",
-    "notes"
+  "year": 1882,
+  "witnesses": [
+    "ia:vorlesungenubern028832mbp",
+    "gdz:PPN577825054"
   ],
+  "status": "transcription_in_progress_22_blocked_1_partial",
+  "folios": {
+    "0001": {
+      "status": "skipped",
+      "kind": "blank",
+      "printed_page": null,
+      "section": null,
+      "graphics_count": 0
+    },
+    "0002": {
+      "status": "skipped",
+      "kind": "cover",
+      "printed_page": null,
+      "section": null,
+      "graphics_count": 0
+    },
+    "0003": {
+      "status": "skipped",
+      "kind": "blank",
+      "printed_page": null,
+      "section": null,
+      "graphics_count": 0
+    },
+    "0004": {
+      "status": "skipped",
+      "kind": "blank",
+      "printed_page": null,
+      "section": null,
+      "graphics_count": 0
+    },
+    "0005": {
+      "status": "skipped",
+      "kind": "blank",
+      "printed_page": null,
+      "section": null,
+      "graphics_count": 0
+    },
+    "0006": {
+      "status": "skipped",
+      "kind": "blank",
+      "printed_page": null,
+      "section": null,
+      "graphics_count": 0
+    },
+    "0007": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "[I]",
+      "section": "vorwort",
+      "graphics_count": 1
+    },
+    "0008": {
+      "status": "skipped",
+      "kind": "blank",
+      "printed_page": "[II]",
+      "section": null,
+      "graphics_count": 0
+    },
+    "0009": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "[III]",
+      "section": "vorwort",
+      "graphics_count": 0
+    },
+    "0010": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "IV",
+      "section": "vorwort",
+      "graphics_count": 0
+    },
+    "0011": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "[1]",
+      "section": "einleitung",
+      "graphics_count": 0
+    },
+    "0012": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "2",
+      "section": "einleitung",
+      "graphics_count": 0
+    },
+    "0013": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "3",
+      "section": "einleitung",
+      "graphics_count": 0
+    },
+    "0014": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "4",
+      "section": "sec_01",
+      "graphics_count": 0
+    },
+    "0015": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "5",
+      "section": "sec_01",
+      "graphics_count": 1
+    },
+    "0016": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "6",
+      "section": "sec_01",
+      "graphics_count": 1
+    },
+    "0017": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "7",
+      "section": "sec_01",
+      "graphics_count": 3
+    },
+    "0018": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "8",
+      "section": "sec_01",
+      "graphics_count": 6
+    },
+    "0019": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "9",
+      "section": "sec_01",
+      "graphics_count": 2
+    },
+    "0020": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "10",
+      "section": "sec_01",
+      "graphics_count": 0
+    },
+    "0021": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "11",
+      "section": "sec_01",
+      "graphics_count": 0
+    },
+    "0022": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "12",
+      "section": "sec_01",
+      "graphics_count": 1
+    },
+    "0023": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "13",
+      "section": "sec_01",
+      "graphics_count": 0
+    },
+    "0024": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "14",
+      "section": "sec_01",
+      "graphics_count": 0
+    },
+    "0025": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "15",
+      "section": "sec_01",
+      "graphics_count": 0
+    },
+    "0026": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "16",
+      "section": "sec_01",
+      "graphics_count": 0
+    },
+    "0027": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "17",
+      "section": "sec_01",
+      "graphics_count": 0
+    },
+    "0028": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "18",
+      "section": "sec_01",
+      "graphics_count": 2
+    },
+    "0029": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "19",
+      "section": "sec_01",
+      "graphics_count": 2
+    },
+    "0030": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "20",
+      "section": "sec_02",
+      "graphics_count": 0
+    },
+    "0031": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "21",
+      "section": "sec_02",
+      "graphics_count": 1
+    },
+    "0032": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "22",
+      "section": "sec_02",
+      "graphics_count": 0
+    },
+    "0033": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "23",
+      "section": "sec_02",
+      "graphics_count": 0
+    },
+    "0034": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "24",
+      "section": "sec_02",
+      "graphics_count": 0
+    },
+    "0035": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "25",
+      "section": "sec_02",
+      "graphics_count": 2
+    },
+    "0036": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "26",
+      "section": "sec_02",
+      "graphics_count": 1
+    },
+    "0037": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "27",
+      "section": "sec_03",
+      "graphics_count": 0
+    },
+    "0038": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "28",
+      "section": "sec_03",
+      "graphics_count": 1
+    },
+    "0039": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "29",
+      "section": "sec_03",
+      "graphics_count": 1
+    },
+    "0040": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "30",
+      "section": "sec_03",
+      "graphics_count": 0
+    },
+    "0041": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "31",
+      "section": "sec_04",
+      "graphics_count": 0
+    },
+    "0042": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "32",
+      "section": "sec_04",
+      "graphics_count": 0
+    },
+    "0043": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "33",
+      "section": "sec_05",
+      "graphics_count": 1
+    },
+    "0044": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "34",
+      "section": "sec_05",
+      "graphics_count": 0
+    },
+    "0045": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "35",
+      "section": "sec_05",
+      "graphics_count": 0
+    },
+    "0046": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "36",
+      "section": "sec_05",
+      "graphics_count": 0
+    },
+    "0047": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "37",
+      "section": "sec_05",
+      "graphics_count": 0
+    },
+    "0048": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "38",
+      "section": "sec_05",
+      "graphics_count": 0
+    },
+    "0049": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "39",
+      "section": "sec_05",
+      "graphics_count": 0
+    },
+    "0050": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "40",
+      "section": "sec_06",
+      "graphics_count": 0
+    },
+    "0051": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "41",
+      "section": "sec_06",
+      "graphics_count": 0
+    },
+    "0052": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "42",
+      "section": "sec_06",
+      "graphics_count": 0
+    },
+    "0053": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "43",
+      "section": "sec_06",
+      "graphics_count": 0
+    },
+    "0054": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "44",
+      "section": "sec_06",
+      "graphics_count": 0
+    },
+    "0055": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "45",
+      "section": "sec_06",
+      "graphics_count": 0
+    },
+    "0056": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "46",
+      "section": "sec_06",
+      "graphics_count": 1
+    },
+    "0057": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "47",
+      "section": "sec_07",
+      "graphics_count": 1
+    },
+    "0058": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "48",
+      "section": "sec_07",
+      "graphics_count": 1
+    },
+    "0059": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "49",
+      "section": "sec_07",
+      "graphics_count": 1
+    },
+    "0060": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "50",
+      "section": "sec_07",
+      "graphics_count": 1
+    },
+    "0061": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "51",
+      "section": "sec_07",
+      "graphics_count": 0
+    },
+    "0062": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "52",
+      "section": "sec_07",
+      "graphics_count": 0
+    },
+    "0063": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "53",
+      "section": "sec_07",
+      "graphics_count": 0
+    },
+    "0064": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "54",
+      "section": "sec_07",
+      "graphics_count": 1
+    },
+    "0065": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "55",
+      "section": "sec_07",
+      "graphics_count": 0
+    },
+    "0066": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "56",
+      "section": "sec_08",
+      "graphics_count": 3
+    },
+    "0067": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "57",
+      "section": "sec_08",
+      "graphics_count": 2
+    },
+    "0068": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "58",
+      "section": "sec_08",
+      "graphics_count": 2
+    },
+    "0069": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "59",
+      "section": "sec_08",
+      "graphics_count": 2
+    },
+    "0070": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "60",
+      "section": "sec_08",
+      "graphics_count": 0
+    },
+    "0071": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "61",
+      "section": "sec_08",
+      "graphics_count": 0
+    },
+    "0072": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "62",
+      "section": "sec_08",
+      "graphics_count": 1
+    },
+    "0073": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "63",
+      "section": "sec_08",
+      "graphics_count": 0
+    },
+    "0074": {
+      "status": "partial",
+      "kind": "body",
+      "printed_page": "64",
+      "section": "sec_08",
+      "graphics_count": 0
+    },
+    "0075": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "65",
+      "section": "sec_09",
+      "graphics_count": 1
+    },
+    "0076": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "66",
+      "section": "sec_09",
+      "graphics_count": 0
+    },
+    "0077": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "67",
+      "section": "sec_09",
+      "graphics_count": 1
+    },
+    "0078": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "68",
+      "section": "sec_09",
+      "graphics_count": 0
+    },
+    "0079": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "69",
+      "section": "sec_09",
+      "graphics_count": 1
+    },
+    "0080": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "70",
+      "section": "sec_09",
+      "graphics_count": 0
+    },
+    "0081": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "71",
+      "section": "sec_09",
+      "graphics_count": 0
+    },
+    "0082": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "72",
+      "section": "sec_09",
+      "graphics_count": 0
+    },
+    "0083": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "73",
+      "section": "sec_10",
+      "graphics_count": 0
+    },
+    "0084": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "74",
+      "section": "sec_10",
+      "graphics_count": 0
+    },
+    "0085": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "75",
+      "section": "sec_10",
+      "graphics_count": 0
+    },
+    "0086": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "76",
+      "section": "sec_10",
+      "graphics_count": 0
+    },
+    "0087": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "77",
+      "section": "sec_10",
+      "graphics_count": 0
+    },
+    "0088": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "78",
+      "section": "sec_10",
+      "graphics_count": 0
+    },
+    "0089": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "79",
+      "section": "sec_10",
+      "graphics_count": 1
+    },
+    "0090": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "80",
+      "section": "sec_10",
+      "graphics_count": 0
+    },
+    "0091": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "81",
+      "section": "sec_10",
+      "graphics_count": 0
+    },
+    "0092": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "82",
+      "section": "sec_10",
+      "graphics_count": 1
+    },
+    "0093": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "83",
+      "section": "sec_10",
+      "graphics_count": 1
+    },
+    "0094": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "84",
+      "section": "sec_11",
+      "graphics_count": 1
+    },
+    "0095": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "85",
+      "section": "sec_11",
+      "graphics_count": 0
+    },
+    "0096": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "86",
+      "section": "sec_11",
+      "graphics_count": 0
+    },
+    "0097": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "87",
+      "section": "sec_11",
+      "graphics_count": 0
+    },
+    "0098": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "88",
+      "section": "sec_11",
+      "graphics_count": 0
+    },
+    "0099": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "89",
+      "section": "sec_11",
+      "graphics_count": 0
+    },
+    "0100": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "90",
+      "section": "sec_11",
+      "graphics_count": 1
+    },
+    "0101": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "91",
+      "section": "sec_11",
+      "graphics_count": 1
+    },
+    "0102": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "92",
+      "section": "sec_11",
+      "graphics_count": 0
+    },
+    "0103": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "93",
+      "section": "sec_12",
+      "graphics_count": 0
+    },
+    "0104": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "94",
+      "section": "sec_12",
+      "graphics_count": 0
+    },
+    "0105": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "95",
+      "section": "sec_12",
+      "graphics_count": 0
+    },
+    "0106": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "96",
+      "section": "sec_12",
+      "graphics_count": 0
+    },
+    "0107": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "97",
+      "section": "sec_12",
+      "graphics_count": 0
+    },
+    "0108": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "98",
+      "section": "sec_12",
+      "graphics_count": 0
+    },
+    "0109": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "99",
+      "section": "sec_12",
+      "graphics_count": 0
+    },
+    "0110": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "100",
+      "section": "sec_12",
+      "graphics_count": 0
+    },
+    "0111": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "101",
+      "section": "sec_13",
+      "graphics_count": 0
+    },
+    "0112": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "102",
+      "section": "sec_13",
+      "graphics_count": 0
+    },
+    "0113": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "103",
+      "section": "sec_13",
+      "graphics_count": 0
+    },
+    "0114": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "104",
+      "section": "sec_13",
+      "graphics_count": 1
+    },
+    "0115": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "105",
+      "section": "sec_13",
+      "graphics_count": 2
+    },
+    "0116": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "106",
+      "section": "sec_13",
+      "graphics_count": 2
+    },
+    "0117": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "107",
+      "section": "sec_13",
+      "graphics_count": 0
+    },
+    "0118": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "108",
+      "section": "sec_13",
+      "graphics_count": 0
+    },
+    "0119": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "109",
+      "section": "sec_13",
+      "graphics_count": 1
+    },
+    "0120": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "110",
+      "section": "sec_13",
+      "graphics_count": 0
+    },
+    "0121": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "111",
+      "section": "sec_14",
+      "graphics_count": 0
+    },
+    "0122": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "112",
+      "section": "sec_14",
+      "graphics_count": 0
+    },
+    "0123": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "113",
+      "section": "sec_14",
+      "graphics_count": 0
+    },
+    "0124": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "114",
+      "section": "sec_14",
+      "graphics_count": 0
+    },
+    "0125": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "115",
+      "section": "sec_14",
+      "graphics_count": 1
+    },
+    "0126": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "116",
+      "section": "sec_14",
+      "graphics_count": 1
+    },
+    "0127": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "117",
+      "section": "sec_14",
+      "graphics_count": 1
+    },
+    "0128": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "118",
+      "section": "sec_15",
+      "graphics_count": 1
+    },
+    "0129": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "119",
+      "section": "sec_15",
+      "graphics_count": 1
+    },
+    "0130": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "120",
+      "section": "sec_15",
+      "graphics_count": 2
+    },
+    "0131": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "121",
+      "section": "sec_15",
+      "graphics_count": 0
+    },
+    "0132": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "122",
+      "section": "sec_15",
+      "graphics_count": 1
+    },
+    "0133": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "123",
+      "section": "sec_15",
+      "graphics_count": 1
+    },
+    "0134": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "124",
+      "section": "sec_15",
+      "graphics_count": 0
+    },
+    "0135": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "125",
+      "section": "sec_15",
+      "graphics_count": 2
+    },
+    "0136": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "126",
+      "section": "sec_15",
+      "graphics_count": 1
+    },
+    "0137": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "127",
+      "section": "sec_16",
+      "graphics_count": 0
+    },
+    "0138": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "128",
+      "section": "sec_16",
+      "graphics_count": 1
+    },
+    "0139": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "129",
+      "section": "sec_16",
+      "graphics_count": 0
+    },
+    "0140": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "130",
+      "section": "sec_16",
+      "graphics_count": 0
+    },
+    "0141": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "131",
+      "section": "sec_16",
+      "graphics_count": 0
+    },
+    "0142": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "132",
+      "section": "sec_16",
+      "graphics_count": 0
+    },
+    "0143": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "133",
+      "section": "sec_16",
+      "graphics_count": 1
+    },
+    "0144": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "134",
+      "section": "sec_16",
+      "graphics_count": 0
+    },
+    "0145": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "135",
+      "section": "sec_17",
+      "graphics_count": 0
+    },
+    "0146": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "136",
+      "section": "sec_17",
+      "graphics_count": 0
+    },
+    "0147": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "137",
+      "section": "sec_17",
+      "graphics_count": 0
+    },
+    "0148": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "138",
+      "section": "sec_17",
+      "graphics_count": 0
+    },
+    "0149": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "139",
+      "section": "sec_17",
+      "graphics_count": 0
+    },
+    "0150": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "140",
+      "section": "sec_18",
+      "graphics_count": 0
+    },
+    "0151": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "141",
+      "section": "sec_18",
+      "graphics_count": 0
+    },
+    "0152": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "142",
+      "section": "sec_18",
+      "graphics_count": 0
+    },
+    "0153": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "143",
+      "section": "sec_18",
+      "graphics_count": 0
+    },
+    "0154": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "144",
+      "section": "sec_18",
+      "graphics_count": 0
+    },
+    "0155": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "145",
+      "section": "sec_19",
+      "graphics_count": 0
+    },
+    "0156": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "146",
+      "section": "sec_19",
+      "graphics_count": 1
+    },
+    "0157": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "147",
+      "section": "sec_19",
+      "graphics_count": 1
+    },
+    "0158": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "148",
+      "section": "sec_19",
+      "graphics_count": 2
+    },
+    "0159": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "149",
+      "section": "sec_19",
+      "graphics_count": 2
+    },
+    "0160": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "150",
+      "section": "sec_19",
+      "graphics_count": 2
+    },
+    "0161": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "151",
+      "section": "sec_19",
+      "graphics_count": 1
+    },
+    "0162": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "152",
+      "section": "sec_19",
+      "graphics_count": 2
+    },
+    "0163": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "153",
+      "section": "sec_19",
+      "graphics_count": 3
+    },
+    "0164": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "154",
+      "section": "sec_19",
+      "graphics_count": 2
+    },
+    "0165": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "155",
+      "section": "sec_20",
+      "graphics_count": 1
+    },
+    "0166": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "156",
+      "section": "sec_20",
+      "graphics_count": 1
+    },
+    "0167": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "157",
+      "section": "sec_20",
+      "graphics_count": 0
+    },
+    "0168": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "158",
+      "section": "sec_20",
+      "graphics_count": 1
+    },
+    "0169": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "159",
+      "section": "sec_20",
+      "graphics_count": 0
+    },
+    "0170": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "160",
+      "section": "sec_20",
+      "graphics_count": 0
+    },
+    "0171": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "161",
+      "section": "sec_20",
+      "graphics_count": 0
+    },
+    "0172": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "162",
+      "section": "sec_20",
+      "graphics_count": 1
+    },
+    "0173": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "163",
+      "section": "sec_20",
+      "graphics_count": 0
+    },
+    "0174": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "164",
+      "section": "sec_20",
+      "graphics_count": 0
+    },
+    "0175": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "165",
+      "section": "sec_21",
+      "graphics_count": 1
+    },
+    "0176": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "166",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0177": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "167",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0178": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "168",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0179": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "169",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0180": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "170",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0181": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "171",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0182": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "172",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0183": {
+      "status": "blocked",
+      "kind": "body",
+      "printed_page": "173",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0184": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "174",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0185": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "175",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0186": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "176",
+      "section": "sec_21",
+      "graphics_count": 0
+    },
+    "0187": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "177",
+      "section": "sec_22",
+      "graphics_count": 0
+    },
+    "0188": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "178",
+      "section": "sec_22",
+      "graphics_count": 1
+    },
+    "0189": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "179",
+      "section": "sec_22",
+      "graphics_count": 0
+    },
+    "0190": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "180",
+      "section": "sec_22",
+      "graphics_count": 0
+    },
+    "0191": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "181",
+      "section": "sec_22",
+      "graphics_count": 0
+    },
+    "0192": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "182",
+      "section": "sec_22",
+      "graphics_count": 0
+    },
+    "0193": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "183",
+      "section": "sec_22",
+      "graphics_count": 0
+    },
+    "0194": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "184",
+      "section": "sec_22",
+      "graphics_count": 0
+    },
+    "0195": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "185",
+      "section": "sec_22",
+      "graphics_count": 0
+    },
+    "0196": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "186",
+      "section": "sec_22",
+      "graphics_count": 0
+    },
+    "0197": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "187",
+      "section": "sec_22",
+      "graphics_count": 0
+    },
+    "0198": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "188",
+      "section": "sec_23",
+      "graphics_count": 1
+    },
+    "0199": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "189",
+      "section": "sec_23",
+      "graphics_count": 0
+    },
+    "0200": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "190",
+      "section": "sec_23",
+      "graphics_count": 0
+    },
+    "0201": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "191",
+      "section": "sec_23",
+      "graphics_count": 0
+    },
+    "0202": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "192",
+      "section": "sec_23",
+      "graphics_count": 0
+    },
+    "0203": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "193",
+      "section": "sec_23",
+      "graphics_count": 0
+    },
+    "0204": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "194",
+      "section": "sec_23",
+      "graphics_count": 0
+    },
+    "0205": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "195",
+      "section": "sec_23",
+      "graphics_count": 0
+    },
+    "0206": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "196",
+      "section": "sec_23",
+      "graphics_count": 0
+    },
+    "0207": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "197",
+      "section": "sec_23",
+      "graphics_count": 1
+    },
+    "0208": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "198",
+      "section": "sec_23",
+      "graphics_count": 1
+    },
+    "0209": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "199",
+      "section": "sec_23",
+      "graphics_count": 0
+    },
+    "0210": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "200",
+      "section": "sec_23",
+      "graphics_count": 0
+    },
+    "0211": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "201",
+      "section": "sec_23",
+      "graphics_count": 1
+    },
+    "0212": {
+      "status": "transcribed",
+      "kind": "body",
+      "printed_page": "[202]",
+      "section": "inhalt",
+      "graphics_count": 0
+    },
+    "0213": {
+      "status": "skipped",
+      "kind": "blank",
+      "printed_page": null,
+      "section": "backmatter",
+      "graphics_count": 0
+    },
+    "0214": {
+      "status": "skipped",
+      "kind": "blank",
+      "printed_page": null,
+      "section": "backmatter",
+      "graphics_count": 0
+    },
+    "0215": {
+      "status": "skipped",
+      "kind": "blank",
+      "printed_page": null,
+      "section": "backmatter",
+      "graphics_count": 0
+    },
+    "0216": {
+      "status": "skipped",
+      "kind": "blank",
+      "printed_page": null,
+      "section": "backmatter",
+      "graphics_count": 0
+    },
+    "0217": {
+      "status": "skipped",
+      "kind": "cover",
+      "printed_page": null,
+      "section": "backmatter",
+      "graphics_count": 0
+    }
+  },
   "sections": [
     {
-      "slug": "sec_01_betweenness",
-      "title": "§ 1: Grounding Geometry & Linear Betweenness",
-      "order": 1,
-      "locus": "Vorwort, Einleitung & § 1",
-      "pages": "1–19"
+      "slug": "vorwort",
+      "title": "Vorwort",
+      "folios": [
+        "0007",
+        "0008",
+        "0009",
+        "0010"
+      ]
     },
     {
-      "slug": "sec_02_planar_separation",
-      "title": "§ 2 & §§ 8–12: Planar Separation Axiom & Ideal Sheaves",
-      "order": 2,
-      "locus": "§ 2, §§ 8–11 & § 12",
-      "pages": "20–100"
+      "slug": "einleitung",
+      "title": "Einleitung",
+      "folios": [
+        "0011",
+        "0012",
+        "0013",
+        "0014"
+      ]
+    },
+    {
+      "slug": "sec_01",
+      "title": "§ 1. Von der geraden Linie",
+      "folios": [
+        "0014",
+        "0015",
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022",
+        "0023",
+        "0024",
+        "0025",
+        "0026",
+        "0027",
+        "0028",
+        "0029",
+        "0030"
+      ]
+    },
+    {
+      "slug": "sec_02",
+      "title": "§ 2. Von den Ebenen",
+      "folios": [
+        "0030",
+        "0031",
+        "0032",
+        "0033",
+        "0034",
+        "0035",
+        "0036"
+      ]
+    },
+    {
+      "slug": "sec_03",
+      "title": "§ 3. Vom Strahlenbüschel",
+      "folios": [
+        "0036",
+        "0037",
+        "0038",
+        "0039",
+        "0040"
+      ]
+    },
+    {
+      "slug": "sec_04",
+      "title": "§ 4. Vom Ebenenbüschel",
+      "folios": [
+        "0040",
+        "0041",
+        "0042",
+        "0043"
+      ]
+    },
+    {
+      "slug": "sec_05",
+      "title": "§ 5. Vom Strahlenbündel",
+      "folios": [
+        "0043",
+        "0044",
+        "0045",
+        "0046",
+        "0047",
+        "0048",
+        "0049",
+        "0050"
+      ]
+    },
+    {
+      "slug": "sec_06",
+      "title": "§ 6. Ausgedehntere Anwendung des Wortes „Punkt“",
+      "folios": [
+        "0050",
+        "0051",
+        "0052",
+        "0053",
+        "0054",
+        "0055",
+        "0056"
+      ]
+    },
+    {
+      "slug": "sec_07",
+      "title": "§ 7. Ausgedehntere Anwendung des Wortes „Gerade“",
+      "folios": [
+        "0056",
+        "0057",
+        "0058",
+        "0059",
+        "0060",
+        "0061",
+        "0062",
+        "0063",
+        "0064",
+        "0065"
+      ]
+    },
+    {
+      "slug": "sec_08",
+      "title": "§ 8. Ausgedehntere Anwendung des Wortes „Ebene“",
+      "folios": [
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0069",
+        "0070",
+        "0071",
+        "0072",
+        "0073",
+        "0074"
+      ]
+    },
+    {
+      "slug": "sec_09",
+      "title": "§ 9. Ausgedehntere Anwendung des Wortes „zwischen“",
+      "folios": [
+        "0074",
+        "0075",
+        "0076",
+        "0077",
+        "0078",
+        "0079",
+        "0080",
+        "0081",
+        "0082"
+      ]
+    },
+    {
+      "slug": "sec_10",
+      "title": "§ 10. Perspective Figuren",
+      "folios": [
+        "0082",
+        "0083",
+        "0084",
+        "0085",
+        "0086",
+        "0087",
+        "0088",
+        "0089",
+        "0090",
+        "0091",
+        "0092",
+        "0093"
+      ]
+    },
+    {
+      "slug": "sec_11",
+      "title": "§ 11. Harmonische Gebilde",
+      "folios": [
+        "0093",
+        "0094",
+        "0095",
+        "0096",
+        "0097",
+        "0098",
+        "0099",
+        "0100",
+        "0101",
+        "0102",
+        "0103"
+      ]
+    },
+    {
+      "slug": "sec_12",
+      "title": "§ 12. Von der Reciprocität",
+      "folios": [
+        "0103",
+        "0104",
+        "0105",
+        "0106",
+        "0107",
+        "0108",
+        "0109",
+        "0110",
+        "0111"
+      ]
+    },
+    {
+      "slug": "sec_13",
+      "title": "§ 13. Von den congruenten Figuren",
+      "folios": [
+        "0111",
+        "0112",
+        "0113",
+        "0114",
+        "0115",
+        "0116",
+        "0117",
+        "0118",
+        "0119",
+        "0120",
+        "0121"
+      ]
+    },
+    {
+      "slug": "sec_14",
+      "title": "§ 14. Ausdehnung der Congruenz auf beliebige Elemente",
+      "folios": [
+        "0121",
+        "0122",
+        "0123",
+        "0124",
+        "0125",
+        "0126",
+        "0127",
+        "0128"
+      ]
+    },
+    {
+      "slug": "sec_15",
+      "title": "§ 15. Herleitung einiger graphischen Sätze",
+      "folios": [
+        "0128",
+        "0129",
+        "0130",
+        "0131",
+        "0132",
+        "0133",
+        "0134",
+        "0135",
+        "0136",
+        "0137"
+      ]
+    },
+    {
+      "slug": "sec_16",
+      "title": "§ 16. Projective einförmige Gebilde",
+      "folios": [
+        "0137",
+        "0138",
+        "0139",
+        "0140",
+        "0141",
+        "0142",
+        "0143",
+        "0144",
+        "0145"
+      ]
+    },
+    {
+      "slug": "sec_17",
+      "title": "§ 17. Collineare Figuren",
+      "folios": [
+        "0145",
+        "0146",
+        "0147",
+        "0148",
+        "0149",
+        "0150"
+      ]
+    },
+    {
+      "slug": "sec_18",
+      "title": "§ 18. Reciproke Figuren",
+      "folios": [
+        "0150",
+        "0151",
+        "0152",
+        "0153",
+        "0154",
+        "0155"
+      ]
+    },
+    {
+      "slug": "sec_19",
+      "title": "§ 19. Congruente Figuren in der eigentlichen Ebene",
+      "folios": [
+        "0155",
+        "0156",
+        "0157",
+        "0158",
+        "0159",
+        "0160",
+        "0161",
+        "0162",
+        "0163",
+        "0164",
+        "0165"
+      ]
+    },
+    {
+      "slug": "sec_20",
+      "title": "§ 20. Die absoluten Polarsysteme",
+      "folios": [
+        "0165",
+        "0166",
+        "0167",
+        "0168",
+        "0169",
+        "0170",
+        "0171",
+        "0172",
+        "0173",
+        "0174"
+      ]
+    },
+    {
+      "slug": "sec_21",
+      "title": "§ 21. Doppelverhältnisse",
+      "folios": [
+        "0174",
+        "0175",
+        "0176",
+        "0177",
+        "0178",
+        "0179",
+        "0180",
+        "0181",
+        "0182",
+        "0183",
+        "0184",
+        "0185",
+        "0186"
+      ]
+    },
+    {
+      "slug": "sec_22",
+      "title": "§ 22. Coordinaten",
+      "folios": [
+        "0186",
+        "0187",
+        "0188",
+        "0189",
+        "0190",
+        "0191",
+        "0192",
+        "0193",
+        "0194",
+        "0195",
+        "0196",
+        "0197"
+      ]
+    },
+    {
+      "slug": "sec_23",
+      "title": "§ 23. Die stetige Zahlenreihe in der Geometrie",
+      "folios": [
+        "0197",
+        "0198",
+        "0199",
+        "0200",
+        "0201",
+        "0202",
+        "0203",
+        "0204",
+        "0205",
+        "0206",
+        "0207",
+        "0208",
+        "0209",
+        "0210",
+        "0211"
+      ]
+    },
+    {
+      "slug": "inhalt",
+      "title": "Inhaltsverzeichniss",
+      "folios": [
+        "0212"
+      ]
     }
   ]
 }

@@ -1,0 +1,17 @@
+:math:`gh` verschieden), die Ebene :math:`gC` geht alsdann durch die Punkte :math:`C` und :math:`gh`, mithin durch die Gerade :math:`h`.
+
+**7. Lehrsatz.** — Durch zwei Geraden, welche einen Punkt gemein haben, kann man immer eine Ebene legen. Oder: Zwei Geraden, welche nicht in einer Ebene liegen, haben keinen Punkt gemein.
+
+Ueberhaupt seien :math:`g` und :math:`h` Geraden einer Ebene :math:`P`. Nimmt man den Punkt :math:`C` in :math:`h` beliebig (ausserhalb :math:`g`), so ist :math:`P` die Ebene :math:`gC`, und es kann eine andere Ebene durch :math:`g` und :math:`h` zugleich nicht gehen. Die Ebene der Geraden :math:`g` und :math:`h` kann mit :math:`gh` bezeichnet werden; man darf jedoch nicht vergessen, dass im Falle einer Begegnung der Geraden :math:`g` und :math:`h` für den Durchschnittspunkt dieselbe Bezeichnung gilt.
+
+**8. Lehrsatz.** — Jede Ebene ist durch zwei beliebige von ihren Geraden bestimmt.
+
+Betrachten wir jetzt zwei Ebenen :math:`P` und :math:`Q`, welche einen gemeinschaftlichen Punkt :math:`A` besitzen. Man nehme in der Ebene :math:`P` die Punkte :math:`B` und :math:`C`, in der Ebene :math:`Q` die Punkte :math:`D` und :math:`E` beliebig, aber weder :math:`A`, :math:`B`, :math:`C` noch :math:`A`, :math:`D`, :math:`E` in einer Geraden. Nach dem dritten Grundsatze existirt ein Punkt :math:`F` derart, dass sowohl die Punkte :math:`A`, :math:`B`, :math:`C`, :math:`F` als auch die Punkte :math:`A`, :math:`D`, :math:`E`, :math:`F` ebene Figuren bilden. Es liegt also der Punkt :math:`F` sowohl in der Ebene :math:`ABC` als auch in der Ebene :math:`ADE`, d. h. in den Ebenen :math:`P` und :math:`Q`. Diese Ebenen haben somit die Gerade :math:`AF` gemein.
+
+**9. Lehrsatz.** — Wenn zwei Ebenen einen Punkt gemein haben, so haben sie eine Gerade gemein.
+
+Die Gerade enthält alle gemeinschaftlichen Punkte der beiden Ebenen; sie wird die Durchschnittslinie, ihre Punkte werden Durchschnittspunkte der Ebenen genannt. Die Durchschnittslinie der Ebenen :math:`P` und :math:`Q` wird mit :math:`PQ` bezeichnet.
+
+Drei Ebenen :math:`P`, :math:`Q`, :math:`R` können einen Punkt :math:`A` gemein haben. Wenn :math:`A` nicht der einzige gemeinschaftliche Punkt ist, so haben die drei Ebenen eine Gerade gemein. Wenn die Ebenen :math:`P`, :math:`Q`, :math:`R` sich nur im Punkte :math:`A` begegnen, so wird :math:`A` ihr Durchschnittspunkt genannt und mit :math:`PQR` bezeichnet; sie haben dann zu je zweien eine Gerade gemein; die Durchschnittslinien sind von einander verschieden, treffen sich jedoch im Punkte :math:`A`.
+
+Es seien überhaupt :math:`P`, :math:`Q`, :math:`R` drei Ebenen, welche sich paarweise durchschneiden. Haben von den Durchschnittslinien irgend zwei, etwa :math:`PQ` und :math:`PR`, einen Punkt :math:`A` gemein, so schneiden die drei Ebenen sich in :math:`A`. Wenn die Durchschnittslinie zweier Ebenen die dritte Ebene schneidet, so ist der Durchschnittspunkt eben-

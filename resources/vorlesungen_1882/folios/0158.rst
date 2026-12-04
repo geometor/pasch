@@ -1,0 +1,23 @@
+mit :math:`\gamma` verknüpften Punkt, aber sonst keinen ausserhalb der :math:`f` gelegenen Punkt (§ 17) entsprechend gemein. Der Punkt :math:`F` heisst der absolute Pol der Geraden :math:`f` in der Ebene :math:`E` und ist mit jedem eigentlichen Punkte :math:`\delta` der :math:`f` verknüpft; denn bei der vorhin betrachteten Congruenz entspricht die Gerade :math:`\delta F` sich selbst, und es liegen auf ihr congruente Punktreihen mit den Doppelpunkten :math:`\delta` und :math:`F`.
+
+Eine Congruenz dieser Art entsteht, wenn man auf zwei durch einen eigentlichen Punkt :math:`S` gezogenen Strahlen :math:`b, c` von :math:`S` aus congruente Strecken :math:`SP, SQ` aufträgt. Nach dem V. Grundsatze in § 13 sind die Figuren :math:`PSQ` und :math:`QSP` congruent; dabei entspricht die Gerade :math:`PQ` sich selbst, ebenso die Mitte der Strecke :math:`PQ`, überhaupt alle Punkte des Strahls :math:`f`, welcher diese Mitte mit :math:`S` verbindet. — Auch :math:`b` und :math:`c`, :math:`c` und :math:`b` sind homolog, folglich sind *die Figuren* :math:`bc` *und* :math:`cb` *congruent.* — Wenn insbesondere :math:`c` einen absoluten Pol :math:`B` von :math:`b` enthält, so kann man einen Punkt :math:`C` so angeben, dass die Figuren :math:`bcB` und :math:`cbC` congruent werden, es liegt dann :math:`C` in :math:`b` und ist der absolute Pol von :math:`c` in der Ebene :math:`bc`; die Beziehung zwischen den Strahlen :math:`b` und :math:`c` ist also gegenseitig, die Strahlen werden auf einander senkrecht genannt. In jedem Strahlenbüschel mit eigentlichem Scheitel steht jeder Strahl auf einem und nur einem Strahle des Büschels senkrecht, und diese beiden Strahlen sind von einander verschieden. Aus jedem eigentlichen Punkte kann man nach jeder nicht an ihm gelegenen eigentlichen Geraden eine und nur eine Senkrechte ziehen.
+
+.. figure:: 0158.g1.png
+   :class: archival-plate
+   :alt: Fig. 50
+
+   Fig. 50.
+
+.. figure:: 0158.g2.png
+   :class: archival-plate
+   :alt: Fig. 51
+
+   Fig. 51.
+
+Ausserdem bieten sich hier noch folgende Sätze dar.
+
+**1.** Trägt man auf zwei durch einen eigentlichen Punkt :math:`S` gezogenen Strahlen :math:`b, c` von :math:`S` aus congruente Strecken :math:`SP, SQ` und auf den anderen Schenkeln der Strahlen :math:`b, c` von :math:`S` aus congruente Strecken :math:`SP', SQ'` auf, so sind die Figuren :math:`P'SQ` und :math:`Q'SP` congruent.
+
+Beweis: Da die Figuren :math:`SPQ` und :math:`SQP` congruent sind, so giebt es einen Punkt :math:`Q_1` derart, dass die Figuren :math:`P'SPQ` und :math:`Q_1SQP` congruent ausfallen, :math:`Q_1` liegt in der Geraden :math:`SQ`, d. i. :math:`c`, aber nicht im Schenkel :math:`SQ`. Die Strecken :math:`SQ_1` und :math:`SP'` sind congruent, folglich auch :math:`SQ_1` und :math:`SQ'`, :math:`Q_1` mit :math:`Q'` identisch, :math:`P'SPQ` und :math:`Q'SQP` congruent.
+
+**2.** Liegen in einer Ebene die eigentlichen Punkte :math:`ABCD` der-

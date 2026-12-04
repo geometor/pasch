@@ -1,0 +1,65 @@
+und ebenso:
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{rp}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{rs}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{sp}{\alpha\beta}, \quad \overset{u}{\operatorname{ind}} \binom{rq}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{rs}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{sq}{\alpha\beta},
+
+folglich auch:
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{qr}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{rs}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{sp}{\alpha\beta} = 0
+
+oder
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{pr}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{rs}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{sq}{\alpha\beta},
+
+überhaupt
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{pr_1}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{r_1r_2}{\alpha\beta} + \cdots + \overset{u}{\operatorname{ind}} \binom{r_{n-1}q}{\alpha\beta},
+
+immer unter der Voraussetzung, dass die betreffenden Indices wirklich existiren. Es ist übrigens in dieser Hinsicht leicht einzusehen, dass durch das Vorhandensein von
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pr}{\alpha\beta} \quad \text{und} \quad \overset{u}{\operatorname{ind}} \binom{rq}{\alpha\beta}
+
+allemal das Vorhandensein eines Index der Paare :math:`pq, \alpha\beta` für :math:`u` bedingt wird, folglich auch durch die Existenz von
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pr_1}{\alpha\beta}, \quad \overset{u}{\operatorname{ind}} \binom{r_1r_2}{\alpha\beta}, \ldots, \overset{u}{\operatorname{ind}} \binom{r_{n-1}q}{\alpha\beta}.
+
+Sind die :math:`n` Paare :math:`pr_1, r_1r_2, \ldots, r_{n-1}q` für :math:`u` äquivalent, :math:`p` von :math:`r_1` verschieden, so erhält man:
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = n \overset{u}{\operatorname{ind}} \binom{pr_1}{\alpha\beta}, \quad \overset{u}{\operatorname{ind}} \binom{pq}{pr_1} = n, \quad \overset{u}{\operatorname{ind}} \binom{pq}{r_1p} = -n,
+
+folglich:
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{pq}{pr_1} \cdot \overset{u}{\operatorname{ind}} \binom{pr_1}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{pq}{r_1p} \cdot \overset{u}{\operatorname{ind}} \binom{r_1p}{\alpha\beta}.
+
+So oft daher Indices der Paare :math:`pq, ab` und :math:`ab, \alpha\beta` für :math:`u` existiren, besteht die Gleichung
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{ab} \cdot \overset{u}{\operatorname{ind}} \binom{ab}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta}.
+
+*Wenn überhaupt Indices der Paare* :math:`pq, ab` *und* :math:`pq, \alpha\beta` *für* :math:`u` *existiren, ohne dass* :math:`p` *und* :math:`q` *zusammenfallen, so bestimmen alle drei Paare mit einem geeigneten Einheitspaare Indices für* :math:`u`; denn bei geeigneter Wahl der Elemente :math:`a'b'\alpha'\beta'` ist
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{ab}{a'b'} = \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta}, \quad \overset{u}{\operatorname{ind}} \binom{\alpha\beta}{\alpha'\beta'} = \overset{u}{\operatorname{ind}} \binom{pq}{ab},
+
+folglich
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{a'b'} = \overset{u}{\operatorname{ind}} \binom{pq}{ab} \cdot \overset{u}{\operatorname{ind}} \binom{ab}{a'b'} = \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} \cdot \overset{u}{\operatorname{ind}} \binom{\alpha\beta}{\alpha'\beta'} = \overset{u}{\operatorname{ind}} \binom{pq}{\alpha'\beta'},

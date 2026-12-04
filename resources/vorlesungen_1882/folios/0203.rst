@@ -1,0 +1,73 @@
+.. math::
+
+   \alpha_1 = \Sigma \pm x_2 y_3 p_4, \qquad \alpha_2 = -\Sigma \pm x_1 y_3 p_4, \qquad \alpha_3 = \Sigma \pm x_1 y_2 p_4, \\
+   \alpha_4 = -\Sigma \pm x_1 y_2 p_3
+
+u. s. w. und erhält:
+
+.. math::
+
+   (uv\alpha\gamma) = -\begin{vmatrix}
+   u_1 & u_2 & u_3 & u_4 \\
+   v_1 & v_2 & v_3 & v_4 \\
+   \alpha_1 & \alpha_2 & \alpha_3 & \alpha_4
+   \end{vmatrix}
+   \begin{vmatrix}
+   x_1 & x_2 & x_3 & x_4 \\
+   y_1 & y_2 & y_3 & y_4 \\
+   r_1 & r_2 & r_3 & r_4
+   \end{vmatrix}
+   = -\begin{vmatrix}
+   u_x & u_y & u_r \\
+   v_x & v_y & v_r \\
+   \alpha_x & \alpha_y & \alpha_r
+   \end{vmatrix},
+
+wo z. B. :math:`u_x = u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4`. Da :math:`\alpha_x = \alpha_y = 0`,
+:math:`\alpha_r = -(xypr)`, so wird
+
+.. math::
+
+   (uv\alpha\gamma) = (xypr)(u_x v_y - u_y v_x),
+
+ebenso
+
+.. math::
+
+   (uv\beta\delta) = (xyqs)(u_x v_y - u_y v_x)
+
+u. s. w. Die Differenz :math:`u_x v_y - u_y v_x` ist nicht Null, folglich haben
+die Ebenen :math:`\alpha\beta\gamma\delta` dasselbe Doppelverhältniss, wie die perspective
+Punktreihe auf der Geraden :math:`uv`. Man schliesst hieraus: Je zwei
+perspective Punktreihen haben einerlei Doppelverhältniss, ebenso
+je zwei perspective Ebenenbüschel.
+
+6. Das feste Doppelverhältniss aller Punktreihen und Ebenenbüschel,
+   welche mit vier Strahlen eines Strahlenbüschels perspectiv
+   liegen, wird das Doppelverhältniss der vier Strahlen
+   genannt.
+
+Das Doppelverhältniss von vier Elementen :math:`abcd` eines einförmigen
+Gebildes ist also gleich dem Doppelverhältnisse jeder projectiven
+Figur. Dasselbe soll auch der Index von :math:`d` im Netze :math:`abc`
+genannt werden; ist sein Werth eine ganze Zahl :math:`n`, so soll :math:`d` das
+:math:`n^{\text{te}}` Element des Netzes :math:`abc` heissen.
+
+7. Sind :math:`abcd` vier Elemente in einem einförmigen Gebilde,
+   so sagt man von den Paaren :math:`ab` (oder :math:`ba`) und :math:`cd` (oder :math:`dc`),
+   dass sie getrennt oder nicht getrennt liegen, je nachdem das
+   Doppelverhältniss von :math:`abcd` negativ oder positiv ist.
+
+Die Worte „Punkt“ und „Ebene“ können auch jetzt überall
+mit einander vertauscht werden.
+
+Die so eingeführten Begriffe werden wieder graphische oder
+projective genannt. Aus ihnen werden alle Begriffe und Bezeichnungen,
+welche wir in der projectiven Geometrie eingeführt
+hatten, auch jetzt in gleicher Weise abgeleitet. Dies ist
+freilich nur deshalb zulässig, weil alle graphischen Sätze — *und
+zwar jetzt ohne jeden Vorbehalt* — gültig bleiben, wie zunächst in
+Kürze gezeigt werden soll.
+
+Das Doppelverhältniss von vier Punkten :math:`pqrs` einer Geraden
+lässt sich nämlich auf eine einfache Form bringen, wenn man zwei

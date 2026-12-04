@@ -1,0 +1,30 @@
+{
+  "folio": "0114",
+  "printed_page": "104",
+  "section": "sec_13",
+  "sections_present": [
+    "sec_13"
+  ],
+  "running_header": "§ 13. Von den congruenten Figuren",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0114.g1",
+      "file": "0114.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        155,
+        626,
+        639,
+        843
+      ],
+      "figure_number": 37,
+      "label": "Fig. 37",
+      "caption": "Fig. 37.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

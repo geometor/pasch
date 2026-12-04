@@ -1,0 +1,40 @@
+und weiterhin auch die Gerade :math:`DE` und ihr Schnittpunkt :math:`F`
+mit der Geraden :math:`g` in die Betrachtung aufgenommen werden, so
+vermerkt man eine Strecke der Geraden :math:`DE` und den eigentlichen
+Punkt :math:`F` in der Figur. So wird jede in dem betreffenden Satze
+gemachte Voraussetzung oder zum Beweise geforderte Construction in
+anschaulicher Form festgehalten und die Uebersicht über alle Beziehungen
+erleichtert, welche beim Anblick der Figur rascher in das Gedächtniss
+zurückkehren und die Erfindungskraft lebhafter anregen, als auf anderem
+Wege.
+
+Die Fortsetzung unserer Betrachtung bringt uns nun in die Lage,
+Lehrsätze, in denen beliebige Punkte vorkommen, durch Figuren zu
+erläutern. Jeder solche Punkt kann in der Figur als eigentlicher Punkt
+angenommen oder bloss durch zwei seiner Geraden angedeutet werden.
+Demgemäss kann man in Bezug auf jeden solchen Punkt zwei Fälle zur
+Darstellung bringen, und mit der Anzahl der Punkte wird die der
+darzustellenden Fälle sich sehr rasch vermehren. Aber es ist nicht immer
+nothwendig, auf die verschiedenen Fälle Rücksicht zu nehmen. Wo im
+Beweise selbst mehrere Fälle unterschieden werden, da mag man auch die
+einzelnen Fälle an besonderen Figuren erläutern. Wird der Beweis jedoch
+einheitlich geführt, so erfüllt eine Figur, welche irgend einen Fall
+veranschaulicht, vollkommen ihren Zweck. Denn die Zuziehung der Figur ist
+überhaupt nichts Nothwendiges. Sie erleichtert wesentlich die Auffassung
+der in dem Lehrsatze ausgesprochenen Beziehungen und der etwa zum Beweise
+angewandten Constructionen; sie ist überdies ein fruchtbares Mittel, um
+solche Beziehungen und Constructionen zu entdecken. Aber wenn man das
+Opfer an Mühe und Zeit nicht scheut, so kann man beim Beweise eines jeden
+Lehrsatzes die Figur fortlassen; der Lehrsatz ist eben nur dann wirklich
+bewiesen, wenn der Beweis von der Figur vollkommen unabhängig ist.
+
+Die Grundsätze kann man ohne entsprechende Figuren nicht einsehen; sie
+sagen aus, was an gewissen sehr einfachen Figuren beobachtet worden ist.
+Die Lehrsätze werden nicht durch Beobachtungen begründet, sondern
+bewiesen; jeder Schluss, der im Verlaufe des Beweises vorkommt, muss in
+der Figur seine Bestätigung finden, aber er wird nicht aus der Figur,
+sondern aus einem bestimmten vorhergegangenen Satze (oder aus einer
+Definition) gerechtfertigt. Ich habe die betreffenden Sätze Anfangs immer
+genau angegeben; aber auch da, wo die Angabe der Kürze wegen unterblieben
+ist, konnte ich mich allemal auf einen bestimmten Satz berufen. Wenn man
+von dieser Auffassung im Geringsten ab-

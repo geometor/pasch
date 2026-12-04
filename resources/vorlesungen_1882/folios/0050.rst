@@ -1,0 +1,40 @@
+§ 6. Ausgedehntere Anwendung des Wortes „Punkt“.
+------------------------------------------------
+
+Wir könnten auf dem Standpunkte, den wir jetzt einnehmen, das Wort „Punkt“
+gänzlich entbehren und statt dessen bloss von Strahlenbündeln (beliebigen
+und eigentlichen) sprechen. Wir könnten dann eine Reihe von Beziehungen,
+zu denen wir allmählich gelangt sind, in eine viel geringere Anzahl von
+Sätzen zusammenfassen. Aber wenn die Darstellung bei einer solchen
+Aenderung an Kürze gewinnt, so würde sie zugleich an Anschaulichkeit
+verlieren, da das Wort „Strahlenbündel“ weit complicirtere Vorstellungen
+veranlasst, als zur Auffassung der geometrischen Entwickelungen nöthig
+und förderlich ist.
+
+Dieser Nachtheil wird vermieden, wenn man, statt den Gebrauch des Wortes
+Punkt aufzugeben, ihn vielmehr in derselben Weise ausdehnt, wie es an dem
+Worte „Strahlenbündel“ gezeigt worden ist. Wir treffen in der That die
+Bestimmung, dass das Wort „Punkt“ nicht mehr in der bisherigen Bedeutung
+angewendet werden soll, dass vielmehr mit der Aussage „das Strahlenbündel
+:math:`S` gehört zur Geraden :math:`g`“ fortan gleichbedeutend sein soll
+die Aussage „der Punkt :math:`S` liegt in der Geraden :math:`g`“, und
+dass, wo das Strahlenbündel :math:`S` als ein eigentliches bezeichnet
+wird, auch der Punkt :math:`S` ein eigentlicher Punkt genannt werden
+soll\ [#f0050_1]_. Der Ausdruck „eigentlicher Punkt“ wird also von nun an
+genau dasjenige bedeuten, was bisher unter Punkt schlechtweg verstanden
+wurde; dadurch eben wird das mit keiner näheren Bestimmung versehene Wort
+„Punkt“ zu allgemeinerer Anwendung verfügbar.
+
+Liegt der Punkt :math:`S` in einer Geraden der Ebene :math:`P`, so sagt
+man: der Punkt :math:`S` liegt in der Ebene :math:`P`. Dies ist demnach
+gleichbedeutend mit der Aussage: das Strahlenbündel :math:`S` gehört zur
+Ebene :math:`P`.
+
+Derselbe Vorgang wiederholt sich in der Mathematik bei zahlreichen
+ähnlichen Gelegenheiten. So ist man nach der allmählichen Erweiterung des
+Begriffs, welcher mit dem Worte „Zahl“ verbunden wird, genöthigt, den
+Ausdruck „reelle positive ganze Zahl“ da anzuwenden, wo im Anfange das
+Wort „Zahl“ ohne Zusatz genügte; man muss die Function, auf welche das
+Wort „Potenz“
+
+.. [#f0050_1] Vergl. Staudt, Geometrie der Lage § 5, wo jedoch als uneigentliche Punkte nur die sog. unendlich fernen Punkte der Euklidischen Geometrie erscheinen. In umfassenderem Sinne hat zuerst Herr F. Klein „uneigentliche“ oder „ideale“ Punkte eingeführt, Math. Ann. Bd. 4 S. 624, Bd. 6 S. 131 u. 141.

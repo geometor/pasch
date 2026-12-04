@@ -1,0 +1,30 @@
+{
+  "folio": "0198",
+  "printed_page": "188",
+  "section": "sec_23",
+  "sections_present": [
+    "sec_23"
+  ],
+  "running_header": "§ 23. Die stetige Zahlenreihe in der Geometrie.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0198.g1",
+      "file": "0198.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        142,
+        817,
+        683,
+        994
+      ],
+      "figure_number": null,
+      "label": "Unnumbered inline diagram (p. 188)",
+      "caption": "Line segment BE with points h, p, k and approximating net points h', k'.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

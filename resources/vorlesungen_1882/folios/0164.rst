@@ -1,0 +1,23 @@
+**14.** Wird der eigentliche Punkt :math:`S` sich selbst, der Schenkel :math:`SF'` dem Schenkel :math:`SF` zugeordnet, so wird dadurch in der Ebene :math:`SFF'` eine und nur eine Congruenz bestimmt, bei welcher das Büschel :math:`S` in ein direct congruentes übergeht.
+
+Beweis: Dem eigentlichen Punkte :math:`A` im Schenkel :math:`SF` entspricht ein bestimmter Punkt :math:`A'` im Schenkel :math:`SF'`. Wird der eigentliche Punkt :math:`B` in der Ebene :math:`SFF'` ausserhalb des Strahles :math:`SF` und der in dem Büschel gelegenen Senkrechten gewählt, so giebt es in der Ebene :math:`SFF'` zwei Punkte :math:`B'` und :math:`B_1`, welche :math:`SA'B'` und :math:`SA'B_1` mit :math:`SAB` congruent machen. Die Strahlen :math:`SB'` und :math:`SB_1` fallen nicht zusammen; einer von ihnen, etwa :math:`SB'`, ist dem Strahle :math:`SB` zuzuordnen (10), und :math:`B'` ist dann der homologe Punkt zu :math:`B`.
+
+.. figure:: 0164.g1.png
+   :class: archival-plate
+   :alt: Fig. 62
+
+   Fig. 62.
+
+Wenn eine Figur durch eine solche Congruenz in eine andere übergeht, so sagt man, sie sei in der Ebene :math:`SFF'` um :math:`S` gedreht. Hierher gehört insbesondere diejenige Congruenz, bei der je zwei homologe Punkte mit :math:`S` auf einer Geraden liegen (vgl. Satz 4).
+
+**15.** Wird die eigentliche Gerade :math:`g` der Ebene :math:`E` sich selbst und auf :math:`g` dem eigentlichen Punkte :math:`A` der Punkt :math:`A'` zugeordnet, so wird dadurch in der Ebene :math:`E` eine und nur eine Congruenz bestimmt, bei welcher auf :math:`g` direct congruente Punktreihen entstehen und zwei homologe eigentliche Punkte (:math:`B, B'`) auf einerlei Seite der :math:`g` sich vorfinden.
+
+Beweis: Der Punkt :math:`A'` soll nicht in :math:`A`, sondern etwa in :math:`A''` übergehen. Ist nun :math:`M` die Mitte der Strecke :math:`AA'`, so drehe man zuerst um :math:`M` so, dass :math:`A` nach :math:`A'` gelangt; dabei geht :math:`A'` in :math:`A`, :math:`B` in :math:`B_1` über, :math:`B` und :math:`B_1` liegen in der Geraden :math:`MB` auf verschiedenen Seiten der :math:`g`. Hierauf drehe man um :math:`A'` so, dass :math:`A` nach :math:`A''` gelangt; dabei muss :math:`B_1` in :math:`B'` übergehen, und man erkennt also zugleich, dass die Strecke :math:`B_1B'` in :math:`A'` ihren Mittelpunkt besitzt.
+
+.. figure:: 0164.g2.png
+   :class: archival-plate
+   :alt: Fig. 63
+
+   Fig. 63.
+
+Wenn eine Figur durch eine solche Congruenz in eine andere übergeht, so sagt man, sie sei in der Ebene :math:`E` längs der Geraden :math:`g` verschoben. Die Verschiebung lässt sich auf zwei Drehungen zurückführen.

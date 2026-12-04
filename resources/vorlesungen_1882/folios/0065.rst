@@ -1,0 +1,16 @@
+werden, ist demnach von der Wahl des eigentlichen Punktes :math:`M` unabhängig und hat eine Spaltung der in der Geraden :math:`l` angenommenen Punkte :math:`ABCD` in zwei Paare :math:`AB` und :math:`CD` zur Folge.
+
+Diese Spaltung fällt mit einer schon betrachteten zusammen, sobald :math:`ABCD` eigentliche Punkte sind. Alsdann ist nämlich :math:`l` eine eigentliche Gerade; gehörten in ihr die Punkte :math:`C` und :math:`D` zur Strecke :math:`AB`, so lägen die Schenkel :math:`MC` und :math:`MD` zwischen den Schenkeln :math:`MA` und :math:`MB`, und es wären :math:`ef` nicht durch :math:`gh` getrennt. Also liegen :math:`C` und :math:`D` nicht beide innerhalb der Strecke :math:`AB`; ebensowenig können beide ausserhalb dieser Strecke liegen; es wird sich vielmehr der eine Punkt innerhalb, der andere ausserhalb der Strecke befinden, d. h. die Punkte :math:`AB` werden durch :math:`CD` getrennt. Dadurch wird es nahe gelegt, in einer beliebigen Geraden und für beliebige Punkte zu sagen, dass :math:`AB` durch :math:`CD` getrennt werden (oder dass :math:`C` zwischen :math:`A` und :math:`B` liegt bei ausgeschlossenem :math:`D`, für den Grenzpunkt :math:`D`), sobald unter Zuziehung eines eigentlichen Punktes :math:`M` ausserhalb jener Geraden die Strahlen :math:`MA`, :math:`MB` durch :math:`MC`, :math:`MD` getrennt sind. Indem wir diese Ausdrucksweise einführen, dürfen wir alle Sätze, welche von getrennten Punktepaaren in einer Geraden handeln und von nichts Anderem, auf beliebige Punkte in einer beliebigen Geraden in vollem Umfange übertragen.
+
+*Liegen die Punkte* :math:`ABCE` *in einer Geraden, so werden entweder* :math:`BC` *durch* :math:`AE` *getrennt, oder* :math:`CA` *durch* :math:`BE`, *oder* :math:`AB` *durch* :math:`CE`, *und zwar schliesst jede dieser Lagen die beiden andern aus.*
+
+*Liegen die Punkte* :math:`ABE` *in einer Geraden, so kann man in ihr den Punkt* :math:`C` *so wählen, dass* :math:`AB` *durch* :math:`CE` *getrennt werden.*
+
+*Sind in einer Geraden die Punkte* :math:`AB` *durch eines der Paare* :math:`CE` *und* :math:`DE` *getrennt, durch das andere aber nicht, so sind* :math:`AB` *durch* :math:`CD` *getrennt. In den andern Fällen werden* :math:`AB` *durch* :math:`CD` *nicht getrennt.*
+
+*Werden in einer Geraden die Punkte* :math:`AB` *durch* :math:`CE` *getrennt, so werden auch* :math:`CE` *durch* :math:`AB` *getrennt.*
+
+§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.
+------------------------------------------------
+
+Durch die Sätze 3. 6. 8. des vorigen Paragraphen wird die Frage veranlasst, ob man durch drei Punkte, durch eine Gerade und einen Punkt, durch zwei einander schneidende Geraden eine Ebene legen kann, ohne über einen eigentlichen Punkt oder eine eigentliche Gerade zu verfügen. Es seien :math:`ABC` beliebige Punkte, nicht in gerader Linie. Wenn durch :math:`ABC` eine Ebene hindurch-

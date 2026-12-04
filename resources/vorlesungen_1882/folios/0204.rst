@@ -1,0 +1,57 @@
+weitere Punkte :math:`ab` der Geraden einführt und dann für :math:`i = 1, 2, 3, 4` setzt
+
+.. math::
+
+   p_i = a_i + \varkappa b_i, \qquad q_i = a_i + \lambda b_i, \qquad r_i = a_i + \mu b_i, \qquad s_i = a_i + \nu b_i,
+
+wodurch unter vorübergehender Benutzung von zwei willkürlichen
+Punkten :math:`xy` auf einer die vorige nicht schneidenden Geraden jenes
+Doppelverhältniss
+
+.. math::
+
+   \frac{(xypr)(xyqs)}{(xyqr)(xyps)} = \frac{(\varkappa - \mu)(\lambda - \nu)}{(\lambda - \mu)(\varkappa - \nu)}
+
+sich ergiebt. Aus dieser Form leitet man sofort den Zusammenhang
+zwischen den durch Permutation der Punkte :math:`pqrs` sich ergebenden
+Doppelverhältnissen ab, wie er in § 21 Seite 173 angegeben
+ist, und überträgt ihn auf beliebige einförmige Gebilde.
+Man beweist ferner für fünf Elemente :math:`pqrst` eines einförmigen
+Gebildes, dass die Doppelverhältnisse der drei Figuren :math:`pqst, pqtr, pqrs`
+als Product die Einheit liefern. Daraus folgt die Richtigkeit
+der vier letzten Sätze des § 7. Von den graphischen Sätzen des
+neunten Paragraphen braucht nur einer hier bewiesen zu werden,
+etwa der dritte; behält man die dortigen Bezeichnungen bei, so
+liefern die Doppelverhältnisse der Figuren :math:`KLii'`, :math:`LJkk'`, :math:`JKll'`
+das Product Eins (vgl. die Betrachtung auf Seite 178); wenn also das
+erste Doppelverhältniss negativ und das zweite positiv ist, so ist
+das dritte negativ. Die graphischen Sätze der §§ 10—12 werden
+aus den vorhergehenden graphischen Sätzen gefolgert. — Figuren
+mit gleichem Doppelverhältniss sind projectiv. Das Doppelverhältniss
+von vier harmonischen Elementen ist negativ und gleich seinem
+reciproken Werthe, also :math:`= -1`. Je vier Elemente mit dem
+Doppelverhältniss :math:`-1` sind harmonisch.
+
+Unter Beibehaltung der vorigen Bezeichnungen findet man:
+
+.. math::
+
+   \overset{abs}{\operatorname{ind}}\, p = \frac{(xyas)(xybp)}{(xybs)(xyap)} = \frac{\nu}{\varkappa}, \qquad
+   \overset{abs}{\operatorname{ind}}\, q = \frac{\nu}{\lambda}, \qquad
+   \overset{abs}{\operatorname{ind}}\, r = \frac{\nu}{\mu},
+
+.. math::
+
+   \overset{pqr}{\operatorname{ind}}\, a = \frac{(xypr)(xyqa)}{(xyqr)(xypa)} = \frac{(\mu - \varkappa)\lambda}{(\mu - \lambda)\varkappa} = \frac{\frac{\nu}{\varkappa} - \frac{\nu}{\mu}}{\frac{\nu}{\lambda} - \frac{\nu}{\mu}};
+
+wenn also im Netze :math:`abs` der Index von :math:`r` zwischen den Indices
+von :math:`p` und :math:`q` liegt, so ist das Doppelverhältniss der Punkte :math:`pqra`
+negativ, die Paare :math:`pq` und :math:`ra` liegen getrennt. — Die Punkte :math:`pqra`
+liegen harmonisch unter der Bedingung
+
+.. math::
+
+   \frac{2}{\mu} = \frac{1}{\varkappa} + \frac{1}{\lambda}
+
+Diese ist u. A. erfüllt, wenn :math:`p, q, r` im Netze :math:`abs` die Indices :math:`n - 1`,
+:math:`n + 1`, :math:`n` besitzen, wo :math:`n` eine ganze Zahl bedeutet, d. h. auch bei

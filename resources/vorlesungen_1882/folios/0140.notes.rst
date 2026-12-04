@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 130.
+- **Section:** ``§ 16. Projective einförmige Gebilde.`` (perspectivity criteria for projective primitive forms, superposed / united position, definition of involution and conjugate pairs, Desargues's involution theorem for a complete quadrangle cut by a line).
+- **Status:** Full text transcription (`0140.rst`) was blocked by the content/recitation safety filter (`"transcription_blocked": true` recorded in `0140.json`); not attempted via workaround.
+- **Figures:** None.

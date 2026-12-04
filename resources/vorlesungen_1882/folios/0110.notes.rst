@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 100, running header ``§ 12. Von der Reciprocität``.
+- **Section:** ``sec_12`` (§ 12. Von der Reciprocität.), continuing sentence from p. 99 (folio 0109) and concluding § 12 cleanly at page bottom.
+- **Typography & Scan Notes:** Clean 1-bit print; faint periods (``könnten.``, ``erblicken.``, ``kann.``, ``pflegt.``, ``vgl.``) and faint umlaut dots (``gemeinfasslichen``, ``Willkür``, ``aufhört``, ``Grundsätze``, ``zurückgeführt``, ``höchster``, ``genöthigt``, ``nützlich``, ``gewohnheitsmässig``, ``überliefert``, ``überflüssigen``, ``für``) restored. Preserves 1882 ``Werth``, ``andern``, ``Beurtheilung``, ``giebt``, ``präcise``, ``Bestandtheile``, ``Theil``, ``formuliren``, ``Partieen``, ``Discussionen``, ``nothwendig``.
+- **Figures:** None.

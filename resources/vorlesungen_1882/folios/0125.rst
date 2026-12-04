@@ -1,0 +1,25 @@
+3. Wenn zwei Figuren einer dritten congruent sind, so sind sie einander congruent.
+
+Sobald also in der einen von zwei congruenten Figuren congruente Theile vorkommen, so sind auch die homologen Theile der andern Figur congruent.
+
+4. Bei congruenten Figuren ist jedem eigentlichen Punkte der einen ein eigentlicher Punkt der andern zugeordnet, mithin jedem eigentlichen Elemente der einen ein eigentliches der andern.
+
+5. Wird von zwei congruenten Figuren die eine um beliebige Elemente erweitert, so kann man die andere so erweitern, dass wieder congruente Figuren entstehen.
+
+Auch eine solche Erweiterung werden wir zu den „Constructionen“ rechnen.
+
+6. Haben zwei congruente Figuren drei eigentliche Punkte, welche nicht in einer Geraden liegen, entsprechend gemein, so haben sie alle Elemente entsprechend gemein.
+
+7. Haben zwei congruente gerade Punktreihen zwei eigentliche Punkte entsprechend gemein, so haben sie alle Punkte entsprechend gemein.
+
+**Beweis.** — Es seien :math:`cc'` zwei homologe beliebige Punkte in congruenten geraden Punktreihen, welche die eigentlichen Punkte :math:`ab` entsprechend gemein haben, ferner :math:`d` der vierte harmonische Punkt zu :math:`abc`, :math:`d'` der homologe Punkt, also auch :math:`abc'd'` harmonisch. Ist :math:`c` ein eigentlicher Punkt zwischen :math:`a` und :math:`b`, also im Schenkel :math:`ab`, so liegt auch :math:`c'` im Schenkel :math:`ab` und ist mithin von :math:`c` nicht verschieden. Bei anderer Lage von :math:`c` ist :math:`d` ein eigentlicher Punkt zwischen :math:`a` und :math:`b` und fällt demnach mit :math:`d'` zusammen, so dass wieder :math:`c` und :math:`c'` identisch sind.
+
+.. figure:: 0125.g1.png
+   :class: archival-plate
+   :alt: Unnumbered inline diagram showing collinear points A, B, C with B as midpoint of AC
+
+   Strecke :math:`AC` mit der Mitte :math:`B`.
+
+Der erste, vierte und fünfte\ [#f0125_1]_ Grundsatz des § 13 sind bisher noch nicht zur Anwendung gekommen. Nach dem ersten Grundsatze sind die Figuren :math:`AB` und :math:`BA`, wo :math:`A` und :math:`B` eigentliche Punkte bedeuten sollen, congruent. Die Strecke :math:`AB` kann also über :math:`B` hinaus bis zum eigentlichen Punkte :math:`C` derart verlängert werden, dass :math:`BA` und :math:`BC`, mithin :math:`AB`, :math:`BA`, :math:`BC` und :math:`CB` congruente Figuren sind. Alsdann wird :math:`B` die Mitte der Strecke :math:`AC` (oder :math:`CA`) genannt, und kein anderer eigentlicher Punkt :math:`b` der Geraden :math:`AC` besitzt die Eigenschaft, congruente Strecken :math:`bA` und :math:`bC` zu liefern. In der That sind die Figuren :math:`AC` und :math:`CA` congruent, und man kann :math:`B'` angeben, so dass :math:`ACB` und :math:`CAB'` con-
+
+.. [#f0125_1] Der vierte wird in § 15, der fünfte in § 19 gebraucht.
