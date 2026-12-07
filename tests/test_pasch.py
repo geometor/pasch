@@ -29,7 +29,7 @@ Point = spg.Point
 
 def test_version_and_cli() -> None:
     """Verify version and CLI execution."""
-    assert __version__ == "0.1.0"
+    assert __version__ == "0.2.0"
     assert run([]) == 0
 
 
