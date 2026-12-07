@@ -1,0 +1,503 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>§ 23. The Continuous Number Series in Geometry — Lectures on Modern Geometry • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/pasch/vorlesungen_1882/sec_23/" />
+  <meta name="description" content="Completes the treatise by analyzing the passage from rational harmonic nets to the real continuum via nested intervals, establishing analytic geometry over continuous coordinates, and assessing…" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="§ 23. The Continuous Number Series in Geometry — Lectures on Modern Geometry • GEOMETOR" />
+  <meta property="og:description" content="Completes the treatise by analyzing the passage from rational harmonic nets to the real continuum via nested intervals, establishing analytic geometry over continuous coordinates, and assessing…" />
+  <meta property="og:url" content="https://geometor.github.io/pasch/vorlesungen_1882/sec_23/" />
+  <meta property="og:image" content="https://geometor.github.io/pasch/_static/social/vorlesungen_1882.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Moritz Pasch — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="§ 23. The Continuous Number Series in Geometry — Lectures on Modern Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Completes the treatise by analyzing the passage from rational harmonic nets to the real continuum via nested intervals, establishing analytic geometry over continuous coordinates, and assessing…" />
+  <meta name="twitter:image" content="https://geometor.github.io/pasch/_static/social/vorlesungen_1882.png" />
+  <meta name="twitter:image:alt" content="Moritz Pasch — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif" data-folio="0197">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR pasch"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">pasch</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Lectures on Modern Geometry</a>
+        </li>
+        <li>
+          <a href="../../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="vorlesungen_1882/sec_23/index" data-folio="0197" data-canonical-id="§ 23" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Lectures on Modern Geometry</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">§ 23</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../sec_22/index.html" title="§ 22. Coordinates">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">English</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="de.html">German</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="notes.html">Notes</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../inhalt/index.html" title="Table of Contents"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="the-continuous-number-series-in-geometry">
+        <span id="id2"></span><span id="id1"></span><span id="pasch-sec-23"></span><span id="pasch-sec-23-en"></span><span id="vorlesungen-1882-sec-23-en"></span><h1>§ 23. The Continuous Number Series in Geometry<a class="headerlink" href="#the-continuous-number-series-in-geometry" title="Link to this heading">¶</a></h1>
+        <p class="rubric">Moritz Pasch — <em>Vorlesungen über neuere Geometrie</em> (Leipzig, 1882), § 23 (pp. 187–201)</p>
+        <p>When five points <span class="math notranslate nohighlight">\(a, b, c, d, e\)</span>, of which no four lie in one plane, were held fixed, we were able to represent every element of the net <span class="math notranslate nohighlight">\(abcde\)</span> by numbers. To every graphic relation among such elements there corresponded a certain connection among the numbers serving to represent the elements.</p>
+        <p>It could not yet be seen, however, whether the analytic treatment can be extended to all elements.</p>
+        <p>Numbers had first been introduced to distinguish the elements of nets in one-dimensional primitive forms; we shall accordingly now also take a one-dimensional primitive form into consideration first. Let <span class="math notranslate nohighlight">\(a, b, e\)</span> be arbitrary points of a straight line containing the proper point <span class="math notranslate nohighlight">\(p\)</span>, and in this straight line let the proper points <span class="math notranslate nohighlight">\(f\)</span> and <span class="math notranslate nohighlight">\(g\)</span> be taken on opposite sides of <span class="math notranslate nohighlight">\(p\)</span>. In the net <span class="math notranslate nohighlight">\(abe\)</span> I can (§ 21, p. 176) construct a proper point <span class="math notranslate nohighlight">\(B\)</span> between <span class="math notranslate nohighlight">\(f\)</span> and <span class="math notranslate nohighlight">\(p\)</span>, a proper point <span class="math notranslate nohighlight">\(E\)</span> between <span class="math notranslate nohighlight">\(p\)</span> and <span class="math notranslate nohighlight">\(g\)</span>, and finally a point <span class="math notranslate nohighlight">\(A\)</span> not belonging to the segment <span class="math notranslate nohighlight">\(BE\)</span>, so that <span class="math notranslate nohighlight">\(BE\)</span> are separated by <span class="math notranslate nohighlight">\(Ap\)</span>; and in order to determine whether <span class="math notranslate nohighlight">\(p\)</span> belongs to the net <span class="math notranslate nohighlight">\(abe\)</span>, I need only investigate the relation of that point to the net <span class="math notranslate nohighlight">\(ABE\)</span>.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0198.g1.png">
+        <picture>
+        <source srcset="0198.g1_800w_326746c6.webp" type="image/webp">
+            <img src="0198.g1.png" alt="Unnumbered diagram showing segment BE with points h, p, k and approximating net points h', k'">
+        </picture>
+        </a>
+        <figcaption>Unnumbered diagram (p. 188): bracketing a proper point <span class="math notranslate nohighlight">\(p\)</span> on segment <span class="math notranslate nohighlight">\(BE\)</span> by net points <span class="math notranslate nohighlight">\(h', k'\)</span> within the threshold segments <span class="math notranslate nohighlight">\(ph, pk\)</span>.</figcaption>
+        </figure>
+        <p>If now the point <span class="math notranslate nohighlight">\(p\)</span> possesses an index in the net <span class="math notranslate nohighlight">\(ABE\)</span>, then the latter is in any case situated between <span class="math notranslate nohighlight">\(0\)</span> and <span class="math notranslate nohighlight">\(1\)</span> (§ 21, p. 176); it will therefore suffice to construct in succession the points of the net <span class="math notranslate nohighlight">\(ABE\)</span> corresponding to the indices</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{2}; \quad \frac{1}{3}, \frac{2}{3}; \quad \frac{1}{4}, \frac{2}{4}, \frac{3}{4}; \quad \ldots\]</div>
+        <p>and to observe whether one encounters the point <span class="math notranslate nohighlight">\(p\)</span> among them.</p>
+        <p>Yet according to the remarks already made in the first two sections (pp. 18 and 25; cf. also the end of § 15), this construction cannot be extended arbitrarily far; rather, taking into account the circumstances of the individual case, one can always specify a bound which one is not to exceed. To ascertain such a bound, one proceeds from the consideration:</p>
+        <blockquote>
+        <div><p>that in every individual case one is able to specify a segment <span class="math notranslate nohighlight">\(MN\)</span> within which individual points are no longer distinguished from one another, and that the same holds of every congruent or smaller segment.</p>
+        </div></blockquote>
+        <p>(Cf. the Introduction, p. 3.) Now on the straight line <span class="math notranslate nohighlight">\(ab\)</span>, on both sides of <span class="math notranslate nohighlight">\(p\)</span>, make the segments <span class="math notranslate nohighlight">\(ph\)</span> and <span class="math notranslate nohighlight">\(pk\)</span> congruent to <span class="math notranslate nohighlight">\(MN\)</span>, and determine two points <span class="math notranslate nohighlight">\(h'\)</span> and <span class="math notranslate nohighlight">\(k'\)</span> of the net <span class="math notranslate nohighlight">\(ABE\)</span> which fall between <span class="math notranslate nohighlight">\(p\)</span> and <span class="math notranslate nohighlight">\(h\)</span>, and between <span class="math notranslate nohighlight">\(p\)</span> and <span class="math notranslate nohighlight">\(k\)</span> respectively; the indices of <span class="math notranslate nohighlight">\(h'\)</span> and <span class="math notranslate nohighlight">\(k'\)</span> in the net <span class="math notranslate nohighlight">\(ABE\)</span> are positive proper fractions, which—when brought to their least common denominator—may be represented by <span class="math notranslate nohighlight">\(\frac{r}{v}, \frac{s}{v}\)</span>. Since <span class="math notranslate nohighlight">\(p\)</span> lies between <span class="math notranslate nohighlight">\(h'\)</span> and <span class="math notranslate nohighlight">\(k'\)</span>, the only numbers that can come into consideration (§ 21, p. 176) as possible indices of <span class="math notranslate nohighlight">\(p\)</span> in the net <span class="math notranslate nohighlight">\(ABE\)</span> are those (positive proper fractional) numbers which lie between <span class="math notranslate nohighlight">\(\frac{r}{v}\)</span> and <span class="math notranslate nohighlight">\(\frac{s}{v}\)</span>. At least one such number occurs in the series</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{v+1}, \frac{2}{v+1}, \ldots, \frac{v}{v+1};\]</div>
+        <p>the corresponding point, if it does not coincide exactly with <span class="math notranslate nohighlight">\(p\)</span>, is still not noticeably distinct from <span class="math notranslate nohighlight">\(p\)</span>, since otherwise it would have to be capable of being interposed between <span class="math notranslate nohighlight">\(h'\)</span> and <span class="math notranslate nohighlight">\(p\)</span> or between <span class="math notranslate nohighlight">\(p\)</span> and <span class="math notranslate nohighlight">\(k'\)</span>. The same holds for the denominators <span class="math notranslate nohighlight">\(v+2, v+3, \ldots\)</span>; in general, the points corresponding to the numbers between <span class="math notranslate nohighlight">\(\frac{r}{v}\)</span> and <span class="math notranslate nohighlight">\(\frac{s}{v}\)</span>, insofar as their construction succeeds, will not differ noticeably from <span class="math notranslate nohighlight">\(p\)</span>.</p>
+        <p>If one has not already encountered among the positive proper fractions with smaller denominator a number that represents the point <span class="math notranslate nohighlight">\(p\)</span> exactly, it will accordingly be pointless to continue the trials beyond the denominator <span class="math notranslate nohighlight">\(v+1\)</span>; and thus a finite number of constructions always leads to a number <span class="math notranslate nohighlight">\(\xi\)</span> which, as index in the net <span class="math notranslate nohighlight">\(ABE\)</span>, represents the point <span class="math notranslate nohighlight">\(p\)</span> with sufficient accuracy. Finally, one computes a rational number <span class="math notranslate nohighlight">\(x\)</span>, which as index in the net <span class="math notranslate nohighlight">\(abe\)</span> specifies the point <span class="math notranslate nohighlight">\(p\)</span> with sufficient accuracy, from the equation</p>
+        <div class="math notranslate nohighlight">
+        \[\xi = \frac{(abeA) - (abeE)}{(abeB) - (abeE)} \frac{(abeB) - x}{(abeA) - x}.\]</div>
+        <p>Let a pencil of rays with a proper vertex now be assumed, and let three rays <span class="math notranslate nohighlight">\(\alpha\beta\varepsilon\)</span> be held fixed in it. If <span class="math notranslate nohighlight">\(\varrho\)</span> denotes an arbitrary ray of the pencil, the question arises whether <span class="math notranslate nohighlight">\(\varrho\)</span> can be represented by an index in the net <span class="math notranslate nohighlight">\(\alpha\beta\varepsilon\)</span>. Through a proper point <span class="math notranslate nohighlight">\(p\)</span> of the ray <span class="math notranslate nohighlight">\(\varrho\)</span> (as far removed as possible from the vertex of the pencil) lay a straight line cutting <span class="math notranslate nohighlight">\(\alpha, \beta, \varepsilon\)</span> in <span class="math notranslate nohighlight">\(a, b, e\)</span> respectively, and determine a rational number <span class="math notranslate nohighlight">\(x\)</span> which, as index in the net <span class="math notranslate nohighlight">\(abe\)</span>, reproduces the point <span class="math notranslate nohighlight">\(p\)</span> exactly or else with sufficient accuracy; the number <span class="math notranslate nohighlight">\(x\)</span>, conceived as index in the net <span class="math notranslate nohighlight">\(\alpha\beta\varepsilon\)</span>, may be declared a sufficiently accurate representative of the ray <span class="math notranslate nohighlight">\(\varrho\)</span>. One can always reduce to this determination whenever four elements <span class="math notranslate nohighlight">\(a'b'e'p'\)</span> are given in a one-dimensional primitive form and it is asked whether an index in the net <span class="math notranslate nohighlight">\(a'b'e'\)</span> belongs to <span class="math notranslate nohighlight">\(p'\)</span>; for in the pencil <span class="math notranslate nohighlight">\(\alpha\beta\)</span> one can construct the ray <span class="math notranslate nohighlight">\(\varrho\)</span> such that the figures <span class="math notranslate nohighlight">\(\alpha\beta\varepsilon\varrho\)</span> and <span class="math notranslate nohighlight">\(a'b'e'p'\)</span> become projective, and one may then declare the number <span class="math notranslate nohighlight">\(x\)</span> determined according to the above rule, conceived as index in the net <span class="math notranslate nohighlight">\(a'b'e'\)</span>, to be a sufficiently accurate representative of the element <span class="math notranslate nohighlight">\(p'\)</span>.</p>
+        <p>Since the possibility is hereby given of designating with sufficient accuracy, in every one-dimensional primitive form, the position of an arbitrary element relative to three fixed ones by an ordinary coordinate and consequently also by two homogeneous coordinates, the corresponding demand becomes fulfillable next for forms of the second stage as well. If, for instance, <span class="math notranslate nohighlight">\(abce\)</span> are four points of a plane, of which no three lie in a straight line, and <span class="math notranslate nohighlight">\(p\)</span> is a point of the plane <span class="math notranslate nohighlight">\(abc\)</span> outside the straight lines <span class="math notranslate nohighlight">\(bc, ca, ab\)</span>, one investigates how the ray <span class="math notranslate nohighlight">\(ap\)</span> is situated relative to the rays <span class="math notranslate nohighlight">\(ab, ac, ae\)</span>, the ray <span class="math notranslate nohighlight">\(bp\)</span> relative to <span class="math notranslate nohighlight">\(bc, ba, be\)</span>, and so forth. Once one has represented two of these rays as accurately as possible by indices in the respective nets, the three homogeneous coordinates corresponding to the two indices according to § 22 (p. 178) specify the position of the point <span class="math notranslate nohighlight">\(p\)</span> with sufficient accuracy. If, finally, <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\mathrm{E}\)</span> denote five points of which no four lie in one plane, and <span class="math notranslate nohighlight">\(p\)</span> a point outside the planes <span class="math notranslate nohighlight">\(\mathrm{B}\Gamma\Delta, \Gamma\Delta\mathrm{A}, \Delta\mathrm{AB}, \mathrm{AB}\Gamma\)</span> or a plane outside the sheaves <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\)</span>, then from three determinations of indices there result the four homogeneous coordinates of an element coinciding exactly or approximately with <span class="math notranslate nohighlight">\(p\)</span>; and when it is a question of designating the position of a straight line, two points or planes incident with it are used.</p>
+        <p>Moreover, as given elements one can in the last resort always regard a number of proper points which are to be represented as accurately as possible by proper points of the net <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\mathrm{E}\)</span>. In doing so one will take into account the relations holding among the given elements; if, for example, four points <span class="math notranslate nohighlight">\(pqrs\)</span> are to lie in one plane, while <span class="math notranslate nohighlight">\(pqr\)</span> do not lie in a straight line, then after the points <span class="math notranslate nohighlight">\(pqr\)</span> and hence also the plane <span class="math notranslate nohighlight">\(pqr\)</span> have been represented, one seeks directly only two of the three indices required for <span class="math notranslate nohighlight">\(s\)</span>, while computing the third from the condition for the incidence of the plane <span class="math notranslate nohighlight">\(pqr\)</span> and the point <span class="math notranslate nohighlight">\(s\)</span>, and so forth.</p>
+        <p>For the sake of simplicity we shall consider only points as given. When these do not throughout coincide exactly with points of the net <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\mathrm{E}\)</span>—when, therefore, the figure corresponding to the coordinates ascertained does not agree exactly with the given figure—still the analytic investigation can refer only to the former, and its results will be confirmed on the latter <em>only approximately</em>. In every case, however, the following stipulations hold for the analytic investigation:</p>
+        <ol class="arabic">
+        <li><p>Every system of four real numbers—rational or irrational, yet not vanishing simultaneously—<span class="math notranslate nohighlight">\(x_1 x_2 x_3 x_4\)</span> is called a mathematical point endowed with the homogeneous coordinates <span class="math notranslate nohighlight">\(x_1 x_2 x_3 x_4\)</span> in the underlying coordinate system. Here all systems <span class="math notranslate nohighlight">\(\varrho x_1, \varrho x_2, \varrho x_3, \varrho x_4\)</span>, where <span class="math notranslate nohighlight">\(\varrho\)</span> denotes any finite and non-zero number—and only such—shall be representatives of one and the same point.</p></li>
+        <li><p>Of the mathematical points which satisfy a linear equation</p>
+        <div class="math notranslate nohighlight">
+        \[u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4 = 0\]</div>
+        <p>we say that they lie in a mathematical plane, and we call <span class="math notranslate nohighlight">\(u_1 u_2 u_3 u_4\)</span> the homogeneous coordinates of this plane.</p>
+        </li>
+        <li><p>Of the mathematical points which are simultaneously contained in two planes—which thus satisfy two linear equations <span class="math notranslate nohighlight">\(u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4 = 0\)</span>, <span class="math notranslate nohighlight">\(v_1 x_1 + v_2 x_2 + v_3 x_3 + v_4 x_4 = 0\)</span>—we say that they lie in a mathematical straight line.</p></li>
+        </ol>
+        <p>Before making further stipulations, let us draw several consequences from these. Four mathematical points <span class="math notranslate nohighlight">\((x_1 x_2 x_3 x_4)\)</span>, <span class="math notranslate nohighlight">\((y_1 y_2 y_3 y_4)\)</span>, <span class="math notranslate nohighlight">\((z_1 z_2 z_3 z_4)\)</span>, <span class="math notranslate nohighlight">\((t_1 t_2 t_3 t_4)\)</span> lie in one plane<a class="footnote-reference brackets" href="#f0201-1" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a> if and only if the determinant <span class="math notranslate nohighlight">\(\Sigma \pm x_1 y_2 z_3 t_4\)</span> vanishes. Three points <span class="math notranslate nohighlight">\((x_1 x_2 x_3 x_4)\)</span>, <span class="math notranslate nohighlight">\((y_1 y_2 y_3 y_4)\)</span>, <span class="math notranslate nohighlight">\((z_1 z_2 z_3 z_4)\)</span> lie in one straight line if and only if all determinants formed from any three columns of the array</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\begin{matrix}
+        x_1 &amp; x_2 &amp; x_3 &amp; x_4 \\
+        y_1 &amp; y_2 &amp; y_3 &amp; y_4 \\
+        z_1 &amp; z_2 &amp; z_3 &amp; z_4
+        \end{matrix}\end{split}\]</div>
+        <p>vanish. If in a plane one takes three points <span class="math notranslate nohighlight">\((a_1 a_2 a_3 a_4)\)</span>, <span class="math notranslate nohighlight">\((b_1 b_2 b_3 b_4)\)</span>, <span class="math notranslate nohighlight">\((c_1 c_2 c_3 c_4)\)</span> which do not lie in a straight line, then all points of the plane are represented by the number systems</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\varkappa a_1 + \lambda b_1 + \mu c_1, \qquad \varkappa a_2 + \lambda b_2 + \mu c_2, \qquad \varkappa a_3 + \lambda b_3 + \mu c_3, \\
+        \varkappa a_4 + \lambda b_4 + \mu c_4\end{split}\]</div>
+        <p>where <span class="math notranslate nohighlight">\(\varkappa\lambda\mu\)</span> independently run through all real values, yet may not simultaneously become zero; the values <span class="math notranslate nohighlight">\(\varrho\varkappa, \varrho\lambda, \varrho\mu\)</span>, where <span class="math notranslate nohighlight">\(\varrho\)</span> is arbitrary but neither zero nor infinite—and only these—represent the same point as <span class="math notranslate nohighlight">\(\varkappa\lambda\mu\)</span>. If in a straight line one takes two points <span class="math notranslate nohighlight">\((a_1 a_2 a_3 a_4)\)</span>, <span class="math notranslate nohighlight">\((b_1 b_2 b_3 b_4)\)</span>, then all points of the straight line are represented by the number systems</p>
+        <div class="math notranslate nohighlight">
+        \[\varkappa a_1 + \lambda b_1, \qquad \varkappa a_2 + \lambda b_2, \qquad \varkappa a_3 + \lambda b_3, \qquad \varkappa a_4 + \lambda b_4\]</div>
+        <p>where <span class="math notranslate nohighlight">\(\varkappa\lambda\)</span> independently run through all real values, yet may not simultaneously become zero; retaining the above meaning of <span class="math notranslate nohighlight">\(\varrho\)</span>, the values <span class="math notranslate nohighlight">\(\varrho\varkappa, \varrho\lambda\)</span>—and only these—represent the same point as <span class="math notranslate nohighlight">\(\varkappa\lambda\)</span>. — If the expressions and notations relating to the incidence of the “elements”—point, straight line, plane—continue to be retained in the sense explained earlier, one recognizes that in the preceding remarks the words “point” and “plane” may be interchanged with one another, and that Theorems 1, 2, 4, 5, and 7–15 of the eighth section remain valid. Let the element <span class="math notranslate nohighlight">\((x_1 x_2 x_3 x_4)\)</span> be denoted by <span class="math notranslate nohighlight">\(x\)</span>, and so forth. If four planes of a pencil are then given, and one takes two points <span class="math notranslate nohighlight">\(x, y\)</span> on the axis of the pencil and four points <span class="math notranslate nohighlight">\(p, q, r, s\)</span> respectively in those planes but outside the axis, then the quotient</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{(xypr)(xyqs)}{(xyqr)(xyps)},\]</div>
+        <p>where, for instance, <span class="math notranslate nohighlight">\((xypr)\)</span> denotes the determinant <span class="math notranslate nohighlight">\(\Sigma \pm x_1 y_2 p_3 r_4\)</span>, represents a number dependent solely on the given planes. In view of this, one assigns</p>
+        <ol class="arabic" start="4">
+        <li><p>in the pencil whose axis contains the points <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span>, to the four planes passing to the points <span class="math notranslate nohighlight">\(p, q, r, s\)</span> (in this order), a definite cross-ratio, defined by the expression</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{(xypr)(xyqs)}{(xyqr)(xyps)}.\]</div>
+        </li>
+        </ol>
+        <p>Likewise,</p>
+        <ol class="arabic" start="5">
+        <li><p>on the straight line in which the planes <span class="math notranslate nohighlight">\(u\)</span> and <span class="math notranslate nohighlight">\(v\)</span> intersect, for the four points through which the planes <span class="math notranslate nohighlight">\(\alpha, \beta, \gamma, \delta\)</span> (in this order) pass, the expression</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{(uv\alpha\gamma)(uv\beta\delta)}{(uv\beta\gamma)(uv\alpha\delta)},\]</div>
+        <p>which depends solely on these four points, is introduced as their cross-ratio.</p>
+        </li>
+        </ol>
+        <p>If <span class="math notranslate nohighlight">\(\alpha, \beta, \gamma, \delta\)</span> are the planes <span class="math notranslate nohighlight">\(xyp, xyq, xyr, xys\)</span>, one may choose:</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\alpha_1 = \Sigma \pm x_2 y_3 p_4, \qquad \alpha_2 = -\Sigma \pm x_1 y_3 p_4, \qquad \alpha_3 = \Sigma \pm x_1 y_2 p_4, \\
+        \alpha_4 = -\Sigma \pm x_1 y_2 p_3\end{split}\]</div>
+        <p>and so forth, and obtains:</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}(uv\alpha\gamma) = -\begin{vmatrix}
+        u_1 &amp; u_2 &amp; u_3 &amp; u_4 \\
+        v_1 &amp; v_2 &amp; v_3 &amp; v_4 \\
+        \alpha_1 &amp; \alpha_2 &amp; \alpha_3 &amp; \alpha_4
+        \end{vmatrix}
+        \begin{vmatrix}
+        x_1 &amp; x_2 &amp; x_3 &amp; x_4 \\
+        y_1 &amp; y_2 &amp; y_3 &amp; y_4 \\
+        r_1 &amp; r_2 &amp; r_3 &amp; r_4
+        \end{vmatrix}
+        = -\begin{vmatrix}
+        u_x &amp; u_y &amp; u_r \\
+        v_x &amp; v_y &amp; v_r \\
+        \alpha_x &amp; \alpha_y &amp; \alpha_r
+        \end{vmatrix},\end{split}\]</div>
+        <p>where, for instance, <span class="math notranslate nohighlight">\(u_x = u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4\)</span>. Since <span class="math notranslate nohighlight">\(\alpha_x = \alpha_y = 0\)</span> and <span class="math notranslate nohighlight">\(\alpha_r = -(xypr)\)</span>, we get</p>
+        <div class="math notranslate nohighlight">
+        \[(uv\alpha\gamma) = (xypr)(u_x v_y - u_y v_x),\]</div>
+        <p>and likewise</p>
+        <div class="math notranslate nohighlight">
+        \[(uv\beta\delta) = (xyqs)(u_x v_y - u_y v_x)\]</div>
+        <p>and so forth. The difference <span class="math notranslate nohighlight">\(u_x v_y - u_y v_x\)</span> is not zero; consequently the planes <span class="math notranslate nohighlight">\(\alpha\beta\gamma\delta\)</span> have the same cross-ratio as the perspective range of points on the straight line <span class="math notranslate nohighlight">\(uv\)</span>. One concludes from this: any two perspective ranges of points have the same cross-ratio, and likewise any two perspective pencils of planes.</p>
+        <ol class="arabic simple" start="6">
+        <li><p>The fixed cross-ratio of all ranges of points and pencils of planes that lie in perspective with four rays of a pencil of rays is called the cross-ratio of the four rays.</p></li>
+        </ol>
+        <p>The cross-ratio of four elements <span class="math notranslate nohighlight">\(abcd\)</span> of a one-dimensional primitive form is therefore equal to the cross-ratio of every projective figure. It shall also be called the index of <span class="math notranslate nohighlight">\(d\)</span> in the net <span class="math notranslate nohighlight">\(abc\)</span>; if its value is an integer <span class="math notranslate nohighlight">\(n\)</span>, <span class="math notranslate nohighlight">\(d\)</span> shall be called the <span class="math notranslate nohighlight">\(n^{\mathrm{th}}\)</span> element of the net <span class="math notranslate nohighlight">\(abc\)</span>.</p>
+        <ol class="arabic simple" start="7">
+        <li><p>If <span class="math notranslate nohighlight">\(abcd\)</span> are four elements in a one-dimensional primitive form, the pairs <span class="math notranslate nohighlight">\(ab\)</span> (or <span class="math notranslate nohighlight">\(ba\)</span>) and <span class="math notranslate nohighlight">\(cd\)</span> (or <span class="math notranslate nohighlight">\(dc\)</span>) are said to be separated or not separated according as the cross-ratio of <span class="math notranslate nohighlight">\(abcd\)</span> is negative or positive.</p></li>
+        </ol>
+        <p>The words “point” and “plane” can now again be interchanged everywhere with one another.</p>
+        <p>The concepts thus introduced are again called graphic or projective. From them all concepts and designations that we had introduced in projective geometry are now likewise derived in the same way. This is of course admissible only because all graphic theorems—<em>and indeed now without any reservation</em>—remain valid, as shall first be briefly shown.</p>
+        <p>Namely, the cross-ratio of four points <span class="math notranslate nohighlight">\(pqrs\)</span> of a straight line can be brought into a simple form if one introduces two further points <span class="math notranslate nohighlight">\(ab\)</span> of the straight line and then sets, for <span class="math notranslate nohighlight">\(i = 1, 2, 3, 4\)</span>,</p>
+        <div class="math notranslate nohighlight">
+        \[p_i = a_i + \varkappa b_i, \qquad q_i = a_i + \lambda b_i, \qquad r_i = a_i + \mu b_i, \qquad s_i = a_i + \nu b_i,\]</div>
+        <p>whereby, using temporarily two arbitrary points <span class="math notranslate nohighlight">\(xy\)</span> on a straight line not intersecting the former, that cross-ratio becomes</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{(xypr)(xyqs)}{(xyqr)(xyps)} = \frac{(\varkappa - \mu)(\lambda - \nu)}{(\lambda - \mu)(\varkappa - \nu)}.\]</div>
+        <p>From this form one immediately derives the connection between the cross-ratios arising by permutation of the points <span class="math notranslate nohighlight">\(pqrs\)</span>, as stated in § 21 (p. 173), and carries it over to arbitrary one-dimensional primitive forms. One further proves for five elements <span class="math notranslate nohighlight">\(pqrst\)</span> of a one-dimensional primitive form that the cross-ratios of the three figures <span class="math notranslate nohighlight">\(pqst, pqtr, pqrs\)</span> yield unity as their product. From this follows the truth of the last four theorems of § 7. Of the graphic theorems of the ninth section only one need be proved here, say the third; retaining the notation used there, the cross-ratios of the figures <span class="math notranslate nohighlight">\(KLii'\)</span>, <span class="math notranslate nohighlight">\(LJkk'\)</span>, <span class="math notranslate nohighlight">\(JKll'\)</span> yield the product unity (cf. the consideration on p. 178); hence if the first cross-ratio is negative and the second positive, the third is negative. The graphic theorems of §§ 10–12 are deduced from the preceding graphic theorems. — Figures with equal cross-ratio are projective. The cross-ratio of four harmonic elements is negative and equal to its reciprocal value, hence <span class="math notranslate nohighlight">\(= -1\)</span>. Any four elements with cross-ratio <span class="math notranslate nohighlight">\(-1\)</span> are harmonic.</p>
+        <p>Retaining the previous notation, one finds:</p>
+        <div class="math notranslate nohighlight">
+        \[\overset{abs}{\operatorname{ind}}\, p = \frac{(xyas)(xybp)}{(xybs)(xyap)} = \frac{\nu}{\varkappa}, \qquad
+        \overset{abs}{\operatorname{ind}}\, q = \frac{\nu}{\lambda}, \qquad
+        \overset{abs}{\operatorname{ind}}\, r = \frac{\nu}{\mu},\]</div>
+        <div class="math notranslate nohighlight">
+        \[\overset{pqr}{\operatorname{ind}}\, a = \frac{(xypr)(xyqa)}{(xyqr)(xypa)} = \frac{(\mu - \varkappa)\lambda}{(\mu - \lambda)\varkappa} = \frac{\frac{\nu}{\varkappa} - \frac{\nu}{\mu}}{\frac{\nu}{\lambda} - \frac{\nu}{\mu}};\]</div>
+        <p>if, therefore, in the net <span class="math notranslate nohighlight">\(abs\)</span> the index of <span class="math notranslate nohighlight">\(r\)</span> lies between the indices of <span class="math notranslate nohighlight">\(p\)</span> and <span class="math notranslate nohighlight">\(q\)</span>, then the cross-ratio of the points <span class="math notranslate nohighlight">\(pqra\)</span> is negative, and the pairs <span class="math notranslate nohighlight">\(pq\)</span> and <span class="math notranslate nohighlight">\(ra\)</span> are separated. — The points <span class="math notranslate nohighlight">\(pqra\)</span> are harmonic under the condition</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{2}{\mu} = \frac{1}{\varkappa} + \frac{1}{\lambda}.\]</div>
+        <p>This is satisfied, among other cases, when <span class="math notranslate nohighlight">\(p, q, r\)</span> have the indices <span class="math notranslate nohighlight">\(n - 1, n + 1, n\)</span> in the net <span class="math notranslate nohighlight">\(abs\)</span>, where <span class="math notranslate nohighlight">\(n\)</span> denotes an integer; that is, under the present definition of integer indices as well, the <span class="math notranslate nohighlight">\((n - 1)^{\mathrm{st}}\)</span> point of the net is harmonically separated from the <span class="math notranslate nohighlight">\((n + 1)^{\mathrm{st}}\)</span> by the <span class="math notranslate nohighlight">\(n^{\mathrm{th}}\)</span> and the zero point, so the definition coincides with the earlier one. If now on a straight line the points <span class="math notranslate nohighlight">\(AB_1\)</span> are separated by <span class="math notranslate nohighlight">\(B_0 P\)</span>—so that the cross-ratio of the points <span class="math notranslate nohighlight">\(AB_1 B_0 P\)</span> is negative, and consequently that of the points <span class="math notranslate nohighlight">\(AB_0 B_1 P\)</span> is greater than unity—and if further <span class="math notranslate nohighlight">\(n\)</span> is the greatest positive integer not exceeding the index of <span class="math notranslate nohighlight">\(P\)</span> in the net <span class="math notranslate nohighlight">\(AB_0 B_1\)</span>, and <span class="math notranslate nohighlight">\(B_n\)</span> is the <span class="math notranslate nohighlight">\(n^{\mathrm{th}}\)</span> and <span class="math notranslate nohighlight">\(B_{n+1}\)</span> the <span class="math notranslate nohighlight">\((n + 1)^{\mathrm{st}}\)</span> point of the net <span class="math notranslate nohighlight">\(AB_0 B_1\)</span>, then either <span class="math notranslate nohighlight">\(B_n\)</span> coincides with <span class="math notranslate nohighlight">\(P\)</span>, or (the index of <span class="math notranslate nohighlight">\(P\)</span> falls between <span class="math notranslate nohighlight">\(n\)</span> and <span class="math notranslate nohighlight">\(n + 1\)</span> and) <span class="math notranslate nohighlight">\(B_n B_{n+1}\)</span> are separated by <span class="math notranslate nohighlight">\(AP\)</span>. Hereby that graphic theorem of § 15 (p. 120) is proved which from the standpoint taken there could not be deduced from graphic theorems, and all the remaining graphic theorems that we derived in §§ 15–18 follow immediately from it. — The pairs <span class="math notranslate nohighlight">\(pq\)</span> and <span class="math notranslate nohighlight">\(rs\)</span> are equivalent for <span class="math notranslate nohighlight">\(a\)</span> under the condition</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{\lambda} + \frac{1}{\mu} = \frac{1}{\varkappa} + \frac{1}{\nu}, \qquad \text{or } \frac{1}{\varkappa} - \frac{1}{\lambda} = \frac{1}{\mu} - \frac{1}{\nu}.\]</div>
+        <p>In order to be able to extend all theorems of § 21 to irrational indices, we observe that</p>
+        <div class="math notranslate nohighlight">
+        \[\overset{apq}{\operatorname{ind}}\, r = \overset{rqp}{\operatorname{ind}}\, a = \frac{(\varkappa - \mu)\lambda}{(\varkappa - \lambda)\mu} = \frac{\frac{1}{\varkappa} - \frac{1}{\mu}}{\frac{1}{\varkappa} - \frac{1}{\lambda}},\]</div>
+        <p>and define for an arbitrary position of the five points</p>
+        <div class="math notranslate nohighlight">
+        \[\overset{a}{\operatorname{ind}} \binom{rs}{pq} = \frac{\frac{1}{\mu} - \frac{1}{\nu}}{\frac{1}{\varkappa} - \frac{1}{\lambda}},\]</div>
+        <p>so that</p>
+        <div class="math notranslate nohighlight">
+        \[\overset{a}{\operatorname{ind}} \binom{pr}{pq} = \overset{apq}{\operatorname{ind}}\, r\]</div>
+        <p>and consequently, whenever the pairs <span class="math notranslate nohighlight">\(pq\)</span> and <span class="math notranslate nohighlight">\(rt\)</span> are equivalent for <span class="math notranslate nohighlight">\(a\)</span>:</p>
+        <div class="math notranslate nohighlight">
+        \[\overset{a}{\operatorname{ind}} \binom{rs}{pq} = \overset{a}{\operatorname{ind}} \binom{rs}{rt} = \overset{art}{\operatorname{ind}}\, s,\]</div>
+        <p>a definition which for the point-ranges considered in § 21 is easily brought into agreement with the one given there. The theorems given in § 21 are now recognized as valid also for indices that are not throughout rational—first in the range of points, and in consequence also in the pencil of rays and the pencil of planes. Thereby, finally, the restrictions in § 22 also fall away according to which the ratios of coordinates had to be rational numbers and only those elements were representable by coordinates which arose by certain constructions from the elements determining the coordinate system. The concept of coordinates is extended in such a way that a coordinate system can be formed from any five points of which no four lie in one plane, whereby the cross-ratios are computed from the coordinates in the same way in every coordinate system and the condition for the incidence of point and plane always possesses the exact same form.</p>
+        <p>Through the preceding stipulations, the nuclear concepts of projective geometry have attained that more comprehensive meaning to which reference was made at the end of the fifteenth section. To be able to state the theorem discussed there, all that is still needed is the stipulation that,</p>
+        <ol class="arabic simple" start="8">
+        <li><p>when <span class="math notranslate nohighlight">\(abc\)</span> are proper points on a straight line, with <span class="math notranslate nohighlight">\(c\)</span> lying between <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>, every point of the straight line <span class="math notranslate nohighlight">\(ab\)</span> not separated from <span class="math notranslate nohighlight">\(c\)</span> by <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> is called a “point of the segment <span class="math notranslate nohighlight">\(ab\)</span>” or a “point lying between <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>,” and</p></li>
+        <li><p>when <span class="math notranslate nohighlight">\(d\)</span> and <span class="math notranslate nohighlight">\(e\)</span> are points of the segment <span class="math notranslate nohighlight">\(ab\)</span>, every point <span class="math notranslate nohighlight">\(f\)</span> of the straight line <span class="math notranslate nohighlight">\(ab\)</span> separated from <span class="math notranslate nohighlight">\(a\)</span> or <span class="math notranslate nohighlight">\(b\)</span> by <span class="math notranslate nohighlight">\(d\)</span> and <span class="math notranslate nohighlight">\(e\)</span> is called a “point lying between <span class="math notranslate nohighlight">\(d\)</span> and <span class="math notranslate nohighlight">\(e\)</span>.”</p></li>
+        </ol>
+        <p>For the points of the segment <span class="math notranslate nohighlight">\(ab\)</span>, Theorems 6–18 and Definition 4 of the first section hold; for the proof one can introduce the indices in the net <span class="math notranslate nohighlight">\(abc\)</span>, whereby the points of the segment <span class="math notranslate nohighlight">\(ab\)</span> correspond to all positive values and the index of <span class="math notranslate nohighlight">\(f\)</span> falls between the indices of <span class="math notranslate nohighlight">\(d\)</span> and <span class="math notranslate nohighlight">\(e\)</span> (cf. § 21, p. 176). Let us now take within a straight segment <span class="math notranslate nohighlight">\(AB\)</span> the improper point <span class="math notranslate nohighlight">\(E\)</span>, and assume that on the straight line <span class="math notranslate nohighlight">\(AB\)</span> points <span class="math notranslate nohighlight">\(A_1 A_2 A_3 \ldots\)</span> are defined in unlimited number. In the net <span class="math notranslate nohighlight">\(ABE\)</span> let <span class="math notranslate nohighlight">\(a_1 a_2 a_3 \ldots\)</span> be the indices of the points <span class="math notranslate nohighlight">\(A_1 A_2 A_3 \ldots\)</span>; these positive numbers possess a positive lower bound <span class="math notranslate nohighlight">\(c\)</span>, such that none of those numbers falls below the value <span class="math notranslate nohighlight">\(c\)</span>, whereas, if <span class="math notranslate nohighlight">\(d\)</span> denotes any number lying above <span class="math notranslate nohighlight">\(c\)</span>, not all numbers <span class="math notranslate nohighlight">\(a_1 a_2 a_3 \ldots\)</span> lie above <span class="math notranslate nohighlight">\(d\)</span>. If one assigns to the indices <span class="math notranslate nohighlight">\(c\)</span> and <span class="math notranslate nohighlight">\(d\)</span> the points <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, then <span class="math notranslate nohighlight">\(C\)</span> either falls at <span class="math notranslate nohighlight">\(B\)</span> or between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>; no point of the sequence <span class="math notranslate nohighlight">\(A_1 A_2 A_3 \ldots\)</span> lies between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>; and not all points of the sequence lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span>. With this the theorem formulated in § 15 (pp. 125 f.) is proved, and at the same time also the more general theorem:</p>
+        <p>If three elements <span class="math notranslate nohighlight">\(ABF\)</span> are given in a one-dimensional primitive form, and if one can define in this form elements <span class="math notranslate nohighlight">\(A_1 A_2 A_3 \ldots\)</span> in unlimited number which are separated from <span class="math notranslate nohighlight">\(F\)</span> by <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, then there exists an element <span class="math notranslate nohighlight">\(C\)</span>, separated from <span class="math notranslate nohighlight">\(F\)</span> by <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> or identical with <span class="math notranslate nohighlight">\(B\)</span>, such that however the element <span class="math notranslate nohighlight">\(D\)</span> separated from <span class="math notranslate nohighlight">\(F\)</span> and <span class="math notranslate nohighlight">\(A\)</span> by <span class="math notranslate nohighlight">\(C\)</span> may be situated in the form, not all elements of the sequence <span class="math notranslate nohighlight">\(A_1 A_2 A_3 \ldots\)</span> are separated from <span class="math notranslate nohighlight">\(F\)</span> by <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, whereas no element of the sequence is separated from <span class="math notranslate nohighlight">\(F\)</span> by <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>.</p>
+        <p>One can apply this theorem, for example, in finding the double elements of an involution in a one-dimensional primitive form. The involution is determined by two pairs of elements; if the pairs are separated, no double elements exist (§ 16, p. 131). Accordingly, let the point pairs <span class="math notranslate nohighlight">\(a\alpha, b\beta\)</span> be given, say on a straight line <span class="math notranslate nohighlight">\(h\)</span>, in non-separated position; let the pairs <span class="math notranslate nohighlight">\(a\beta, b\alpha\)</span> be separated.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0207.g1.png">
+        <picture>
+        <source srcset="0207.g1_800w_6f8ffa5a.webp" type="image/webp">
+            <img src="0207.g1.png" alt="Unnumbered diagram showing straight line h with points a, b, c, f, gamma, beta, alpha">
+        </picture>
+        </a>
+        <figcaption>Unnumbered diagram (p. 197): locating the double point <span class="math notranslate nohighlight">\(f\)</span> of an involution determined by non-separated pairs <span class="math notranslate nohighlight">\(a\alpha, b\beta\)</span>.</figcaption>
+        </figure>
+        <p>If one takes on <span class="math notranslate nohighlight">\(h\)</span> the point <span class="math notranslate nohighlight">\(c\)</span> between <span class="math notranslate nohighlight">\(b\)</span> and <span class="math notranslate nohighlight">\(\beta\)</span> for the limit point <span class="math notranslate nohighlight">\(a\)</span>, and calls <span class="math notranslate nohighlight">\(\gamma\)</span> the homologous point in the involution determined by the pairs <span class="math notranslate nohighlight">\(a\alpha, b\beta\)</span>, then for <span class="math notranslate nohighlight">\(a\)</span> the point <span class="math notranslate nohighlight">\(\gamma\)</span> also lies between <span class="math notranslate nohighlight">\(b\)</span> and <span class="math notranslate nohighlight">\(\beta\)</span> (§ 16, p. 131), and consequently <span class="math notranslate nohighlight">\(\gamma\)</span> lies either between <span class="math notranslate nohighlight">\(b\)</span> and <span class="math notranslate nohighlight">\(c\)</span> or between <span class="math notranslate nohighlight">\(c\)</span> and <span class="math notranslate nohighlight">\(\beta\)</span>. If we consider only those positions of <span class="math notranslate nohighlight">\(c\)</span> for which the latter occurs, and call <span class="math notranslate nohighlight">\(f\)</span> the point of the straight line <span class="math notranslate nohighlight">\(h\)</span> between <span class="math notranslate nohighlight">\(b\)</span> and <span class="math notranslate nohighlight">\(\beta\)</span> determined by this set of points according to the preceding theorem, then <span class="math notranslate nohighlight">\(f\)</span> lies between <span class="math notranslate nohighlight">\(c\)</span> and <span class="math notranslate nohighlight">\(\gamma\)</span> (for no point <span class="math notranslate nohighlight">\(c\)</span> lies between <span class="math notranslate nohighlight">\(\beta\)</span> and <span class="math notranslate nohighlight">\(\gamma\)</span>); to every point between <span class="math notranslate nohighlight">\(b\)</span> and <span class="math notranslate nohighlight">\(f\)</span> there corresponds in the involution a point between <span class="math notranslate nohighlight">\(\beta\)</span> and <span class="math notranslate nohighlight">\(f\)</span>, and conversely; consequently <span class="math notranslate nohighlight">\(f\)</span> corresponds to itself, and likewise (§ 16, p. 131) the fourth harmonic point <span class="math notranslate nohighlight">\(g\)</span> to <span class="math notranslate nohighlight">\(a\alpha f\)</span>. <em>Thus, if two non-separated pairs of elements are given in a one-dimensional primitive form, the involution determined by them possesses two double elements.</em> The question of the double elements of two superposed one-dimensional primitive forms which are projective, yet neither equivalent nor involutory, can be reduced to the case of the involution; for such double elements must simultaneously become double elements of the involution determined by the given projectivity according to the last theorem of § 16, and conversely<a class="footnote-reference brackets" href="#f0207-1" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>.</p>
+        <p>The same result regarding the involution is reached from the equality of the cross-ratios <span class="math notranslate nohighlight">\((ab\beta x)\)</span> and <span class="math notranslate nohighlight">\((\alpha\beta b\xi)\)</span> for conjugate elements <span class="math notranslate nohighlight">\(x\xi\)</span>. If for brevity one sets the negative quantity <span class="math notranslate nohighlight">\((a\beta b\alpha) = -m\)</span>, then</p>
+        <div class="math notranslate nohighlight">
+        \[(ab\beta x) = 1 - (a\beta bx),\]</div>
+        <div class="math notranslate nohighlight">
+        \[(\alpha\beta b\xi) = \frac{(\alpha\beta ba)}{(\alpha\beta\xi a)} = \frac{1 + m}{1 - (a\beta\xi\alpha)} = \frac{1 + m}{1 + \frac{m}{(a\beta b\xi)}},\]</div>
+        <div class="math notranslate nohighlight">
+        \[\bigl(1 - (a\beta bx)\bigr)\bigl(m + (a\beta b\xi)\bigr) = (1 + m)(a\beta b\xi).\]</div>
+        <p>If <span class="math notranslate nohighlight">\(x\)</span> becomes a double point, so that <span class="math notranslate nohighlight">\((a\beta bx)\)</span> and <span class="math notranslate nohighlight">\((a\beta b\xi)\)</span> become equal to one and the same number <span class="math notranslate nohighlight">\(\varphi\)</span>, there results <span class="math notranslate nohighlight">\(\varphi^2 + 2m\varphi = m\)</span> and</p>
+        <div class="math notranslate nohighlight">
+        \[\varphi = -m \pm \sqrt{m(m + 1)}.\]</div>
+        <p>These two values of <span class="math notranslate nohighlight">\(\varphi\)</span> are the coordinates of the double points <span class="math notranslate nohighlight">\(f\)</span> and <span class="math notranslate nohighlight">\(g\)</span> in the net <span class="math notranslate nohighlight">\(a\beta b\)</span>. Since <span class="math notranslate nohighlight">\(m(m + 1) &lt; (1 + m)^2\)</span>, to the upper sign corresponds a value <span class="math notranslate nohighlight">\((a\beta bf)\)</span> between <span class="math notranslate nohighlight">\(0\)</span> and <span class="math notranslate nohighlight">\(1\)</span>, and to the lower a value <span class="math notranslate nohighlight">\((a\beta bg) &lt; -m\)</span>.</p>
+        <p>Both values are in general <em>irrational</em>, and the question therefore arises what they signify geometrically. Here we may restrict ourselves to the case in which the given points <span class="math notranslate nohighlight">\(a, \alpha, b, \beta\)</span> are proper points of a straight line; <span class="math notranslate nohighlight">\(m\)</span> is then a positive rational number and, conceived as index in the net <span class="math notranslate nohighlight">\(a\beta b\)</span>, designates the position of the point <span class="math notranslate nohighlight">\(\alpha\)</span> or of a point not noticeably distinct from <span class="math notranslate nohighlight">\(\alpha\)</span> which takes the place of <span class="math notranslate nohighlight">\(\alpha\)</span> for the further consideration. The index of <span class="math notranslate nohighlight">\(f\)</span> in that net,</p>
+        <div class="math notranslate nohighlight">
+        \[(a\beta bf) = x, \qquad \text{where } 0 &lt; x &lt; 1,\]</div>
+        <p>is in general irrational, yet even when it is rational, it may happen that it demands more constructions than the figure permits to be carried out.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0208.g1.png">
+        <picture>
+        <source srcset="0208.g1_800w_a3e4be5c.webp" type="image/webp">
+            <img src="0208.g1.png" alt="Unnumbered diagram showing collinear points a, b, A_v, f', B_v, e_2, e_1, beta, alpha">
+        </picture>
+        </a>
+        <figcaption>Unnumbered diagram (p. 198): rational harmonic approximation of an irrational double point <span class="math notranslate nohighlight">\(f'\)</span> within threshold segment <span class="math notranslate nohighlight">\(A_v B_v\)</span>.</figcaption>
+        </figure>
+        <p>One now determines the positive integer <span class="math notranslate nohighlight">\(\lambda\)</span> so large that the point <span class="math notranslate nohighlight">\(e_1\)</span> corresponding to the index <span class="math notranslate nohighlight">\(\lambda\)</span> in the net <span class="math notranslate nohighlight">\(\beta ab\)</span> bounds with <span class="math notranslate nohighlight">\(\beta\)</span> a segment not greater than the segment <span class="math notranslate nohighlight">\(MN\)</span> defined on p. 188. If in the net <span class="math notranslate nohighlight">\(a\beta e_1\)</span> the points <span class="math notranslate nohighlight">\(e_2, e_3, \ldots\)</span> correspond to the indices <span class="math notranslate nohighlight">\(2, 3, \ldots\)</span>, then</p>
+        <div class="math notranslate nohighlight">
+        \[(a\beta be_1) = \frac{1}{\lambda}, \qquad (a\beta be_2) = \frac{2}{\lambda}, \qquad (a\beta be_3) = \frac{3}{\lambda}, \ldots;\]</div>
+        <p>the forms <span class="math notranslate nohighlight">\(ae_1\beta e_2\)</span>, <span class="math notranslate nohighlight">\(ae_2 e_1 e_3\)</span>, <span class="math notranslate nohighlight">\(ae_3 e_2 e_4\)</span>, <span class="math notranslate nohighlight">\(\ldots\)</span> are harmonic, and by § 14 (p. 117) the segments <span class="math notranslate nohighlight">\(e_1 e_2, e_2 e_3, \ldots\)</span> are smaller than the segment <span class="math notranslate nohighlight">\(\beta e_1\)</span>, hence also smaller than <span class="math notranslate nohighlight">\(MN\)</span>. In the series</p>
+        <div class="math notranslate nohighlight">
+        \[0, \quad \frac{1}{w}, \quad \frac{2}{w}, \quad \ldots, \quad \frac{w - 1}{w}, \quad 1\]</div>
+        <p>let <span class="math notranslate nohighlight">\(a_w, a_w + \frac{1}{w}\)</span> be those numbers between which <span class="math notranslate nohighlight">\(x\)</span> lies, let <span class="math notranslate nohighlight">\(A_w\)</span> and <span class="math notranslate nohighlight">\(B_w\)</span> be the corresponding points, and in the series <span class="math notranslate nohighlight">\(2, 3, \ldots, \lambda\)</span> let <span class="math notranslate nohighlight">\(v\)</span> be the first number for which the segment <span class="math notranslate nohighlight">\(A_v B_v\)</span> turns out to be not greater than <span class="math notranslate nohighlight">\(MN\)</span>. If then <span class="math notranslate nohighlight">\(x\)</span> is not to be found among the numbers</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{2}; \quad \frac{1}{3}, \frac{2}{3}; \quad \ldots, \quad \frac{1}{v}, \frac{2}{v}, \ldots, \frac{v - 1}{v},\]</div>
+        <p>let <span class="math notranslate nohighlight">\(f'\)</span> denote a proper point between <span class="math notranslate nohighlight">\(A_v\)</span> and <span class="math notranslate nohighlight">\(B_v\)</span>; of the points conjugate to <span class="math notranslate nohighlight">\(A_v\)</span> and <span class="math notranslate nohighlight">\(B_v\)</span> in the involution, one lies outside the segment <span class="math notranslate nohighlight">\(A_v B_v\)</span>, while the other—say the one conjugate to <span class="math notranslate nohighlight">\(A_v\)</span>—falls between <span class="math notranslate nohighlight">\(A_v\)</span> and <span class="math notranslate nohighlight">\(B_v\)</span> and is thus not noticeably distinct from <span class="math notranslate nohighlight">\(f'\)</span>. Since accordingly <span class="math notranslate nohighlight">\(A_v f'\)</span> are approximately to be regarded as a pair of the involution, <span class="math notranslate nohighlight">\(f'\)</span> is not noticeably distinct from its conjugate point and possesses at least approximately the properties of the point <span class="math notranslate nohighlight">\(f\)</span>. For this reason, in the application of analytic geometry, the proper point which we just called <span class="math notranslate nohighlight">\(f'\)</span> is denoted outright by <span class="math notranslate nohighlight">\(f\)</span> and regarded as the point corresponding to the index <span class="math notranslate nohighlight">\(x\)</span>, hence as the double point of the involution. — According to the exposition on p. 189, this result can be carried over to arbitrary involutions in one-dimensional primitive forms.</p>
+        <p>In order to conceive the question just touched upon in full generality, I assume that by analytic means a point <span class="math notranslate nohighlight">\(f\)</span> has been determined which stands in a prescribed projective relation to a figure given by proper elements of a net <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\mathrm{E}\)</span> (cf. p. 190). We then have for that point coordinates <span class="math notranslate nohighlight">\(f_1 f_2 f_3 f_4\)</span> whose ratios are real, yet need not be rational, or at any rate need not be suited to exact construction. The preceding example may suffice to make clear that there always exists a proper point—or a point representable by proper rays—which stands exactly or approximately in the required relation to the given figure. In the application of analytic geometry this point is denoted outright by <span class="math notranslate nohighlight">\(f\)</span> and regarded as the geometric representative of the system of values <span class="math notranslate nohighlight">\(f_1 f_2 f_3 f_4\)</span>.</p>
+        <p>The given figure can be enlarged by the point now denoted by <span class="math notranslate nohighlight">\(f\)</span>, and the enlarged figure subjected anew to analytic treatment. If, however, one seeks to ascertain coordinates in the net <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\mathrm{E}\)</span> in accordance with the original stipulations, their ratios do not always turn out rational, and in any event need not agree with the ratios of the numbers <span class="math notranslate nohighlight">\(f_1 f_2 f_3 f_4\)</span>—which we have just set up as coordinates of <span class="math notranslate nohighlight">\(f\)</span>. The contradiction lying herein is removed only by taking proper account of the imprecision attaching to coordinates. Every determination of coordinates was reduced to the problem of representing, in the joining line of two proper points <span class="math notranslate nohighlight">\(B, E\)</span>, the position of the proper point <span class="math notranslate nohighlight">\(p\)</span> lying between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(E\)</span> by an index in the net <span class="math notranslate nohighlight">\(ABE\)</span>, where we took <span class="math notranslate nohighlight">\(A\)</span> outside the segment <span class="math notranslate nohighlight">\(BE\)</span>. When <span class="math notranslate nohighlight">\(\frac{r}{v}\)</span> and <span class="math notranslate nohighlight">\(\frac{s}{v}\)</span> were the indices of two proper points <span class="math notranslate nohighlight">\(h'\)</span> and <span class="math notranslate nohighlight">\(k'\)</span> between which <span class="math notranslate nohighlight">\(p\)</span> lies, such that within the segment <span class="math notranslate nohighlight">\(h'k'\)</span> individual points can no longer be distinguished from one another, and a proper point could be constructed for the rational number <span class="math notranslate nohighlight">\(\xi\)</span> lying between <span class="math notranslate nohighlight">\(\frac{r}{v}\)</span> and <span class="math notranslate nohighlight">\(\frac{s}{v}\)</span>, that point was not noticeably distinct from <span class="math notranslate nohighlight">\(p\)</span>, and we therefore took <span class="math notranslate nohighlight">\(\xi\)</span> as coordinate of <span class="math notranslate nohighlight">\(p\)</span> in the net <span class="math notranslate nohighlight">\(ABE\)</span>. We must now broaden this stipulation to the effect that every number <span class="math notranslate nohighlight">\(\xi'\)</span>—rational or irrational—lying between <span class="math notranslate nohighlight">\(\frac{r}{v}\)</span> and <span class="math notranslate nohighlight">\(\frac{s}{v}\)</span> can with equal right be taken as coordinate of <span class="math notranslate nohighlight">\(p\)</span>; for if one seeks to represent <span class="math notranslate nohighlight">\(\xi'\)</span> within the segment <span class="math notranslate nohighlight">\(BE\)</span> in the manner discussed just above, one arrives at a point not noticeably distinct from <span class="math notranslate nohighlight">\(p\)</span>. Thereby we assign to the point <span class="math notranslate nohighlight">\(p\)</span> a continuous range of numbers, each of which reproduces the position of <span class="math notranslate nohighlight">\(p\)</span> with sufficient accuracy; and coordinate ratios in general, since each may be taken arbitrarily from a certain range of numbers, acquire that indeterminacy which is conditioned by the imprecision of geometric concepts already emphasized at the close of the Introduction. Calculation infers from given numerical relations others that unconditionally coexist with them, and produces from given numbers others that correspond with complete exactness to prescribed relations with the given numbers; yet the translation of the figure into numbers and the return from the results of calculation to the figure cannot take place with equal accuracy.</p>
+        <p>In the foregoing we have taken only graphic constructions into consideration, yet those connected with the concept of congruence are no less affected by imprecision. If, as in § 20 (p. 162), <span class="math notranslate nohighlight">\(ABDEaa'\)</span> denote proper points of a plane such that <span class="math notranslate nohighlight">\(Aaa'\)</span> lie in a straight line, <span class="math notranslate nohighlight">\(A\)</span> between <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(a'\)</span>, <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(D\)</span> on the same side of <span class="math notranslate nohighlight">\(aa'\)</span>, <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(E\)</span> on opposite sides of <span class="math notranslate nohighlight">\(AB\)</span>, <span class="math notranslate nohighlight">\(aB\)</span> and <span class="math notranslate nohighlight">\(AD\)</span> stand perpendicular to <span class="math notranslate nohighlight">\(aa'\)</span>, and the figures <span class="math notranslate nohighlight">\(ABa\)</span>, <span class="math notranslate nohighlight">\(BAE\)</span> are congruent, then in Euclidean geometry the leg <span class="math notranslate nohighlight">\(AE\)</span> coincides with the leg <span class="math notranslate nohighlight">\(AD\)</span>, in Gauss’s geometry it falls between the legs <span class="math notranslate nohighlight">\(AD\)</span> and <span class="math notranslate nohighlight">\(Aa\)</span>, and in Riemann’s between the legs <span class="math notranslate nohighlight">\(AD\)</span> and <span class="math notranslate nohighlight">\(Aa'\)</span>. Accordingly the cross-ratio <span class="math notranslate nohighlight">\(A(BDaE)\)</span> is either zero, or negative, or positive. Experiment teaches that the legs <span class="math notranslate nohighlight">\(AD\)</span> and <span class="math notranslate nohighlight">\(AE\)</span> coincide or at least do not noticeably diverge. We are therefore entitled to take the value of that cross-ratio—the index of the ray <span class="math notranslate nohighlight">\(AE\)</span> in the net <span class="math notranslate nohighlight">\(A(BDa)\)</span>—arbitrarily from a continuous range of positive and negative numbers lying in a certain neighborhood of zero; yet we are not compelled to set it strictly equal to zero, as Euclidean geometry demands—which, to be sure, possesses sufficient accuracy for the figures considered by us (cf. § 1, p. 18).</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0211.g1.png">
+        <picture>
+        <source srcset="0211.g1_800w_b8beda51.webp" type="image/webp">
+            <img src="0211.g1.png" alt="Fig. 69: Orthogonal rays aB and AD on line aa' with ray AE distinguishing Euclidean, Gaussian, and Riemannian geometries">
+        </picture>
+        </a>
+        <figcaption>Fig. 69.</figcaption>
+        </figure>
+        <hr class="docutils" />
+        <section class="level-2" id="errata">
+        <h2>Errata<a class="headerlink" href="#errata" title="Link to this heading">¶</a></h2>
+        <div class="line-block">
+        <div class="line">Page 37, heading, read “Sheaf of Rays” (<em>Strahlenbündel</em>) instead of “Sheaf of Planes” (<em>Ebenenbündel</em>).</div>
+        <div class="line">Page 64, heading, read “<em>Anwendung</em>” instead of “<em>Anwenduug</em>”.</div>
+        <div class="line">Page 119, footnote, read “<em>Calcul</em>” instead of “<em>Calcul</em>”.</div>
+        <div class="line">Page 185, line 9 from top, read <span class="math notranslate nohighlight">\(p_1\)</span> instead of <span class="math notranslate nohighlight">\(p_2\)</span>.</div>
+        <div class="line">Page 185, line 11 from top, read <span class="math notranslate nohighlight">\(p_2\)</span> instead of <span class="math notranslate nohighlight">\(p_1\)</span>.</div>
+        </div>
+        <hr class="docutils" />
+        <aside class="footnote-list brackets">
+        <aside class="footnote brackets" id="f0201-1" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">1</a><span class="fn-bracket">]</span></span>
+        <p>The adjective “mathematical” will be omitted before points, straight lines, and planes in what follows; by contrast, proper elements or elements defined by proper elements will be specially marked.</p>
+        </aside>
+        <aside class="footnote brackets" id="f0207-1" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">2</a><span class="fn-bracket">]</span></span>
+        <p>Cf. <em>Zeitschrift f. Math. u. Phys.</em>, vol. 27, p. 124.</p>
+        </aside>
+        </aside>
+        <div class="toctree-wrapper compound">
+        </div>
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../sec_22/index.html" title="§ 22. Coordinates">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Lectures on Modern Geometry</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../inhalt/index.html" title="Table of Contents"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+          <nav class="book-footer-folios" aria-label="Source Folios">
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0197.png" target="_blank" rel="noopener" title="View Folio 0197 PNG" data-folio="0197">0197</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0198.png" target="_blank" rel="noopener" title="View Folio 0198 PNG" data-folio="0198">0198</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0199.png" target="_blank" rel="noopener" title="View Folio 0199 PNG" data-folio="0199">0199</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0200.png" target="_blank" rel="noopener" title="View Folio 0200 PNG" data-folio="0200">0200</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0201.png" target="_blank" rel="noopener" title="View Folio 0201 PNG" data-folio="0201">0201</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0202.png" target="_blank" rel="noopener" title="View Folio 0202 PNG" data-folio="0202">0202</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0203.png" target="_blank" rel="noopener" title="View Folio 0203 PNG" data-folio="0203">0203</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0204.png" target="_blank" rel="noopener" title="View Folio 0204 PNG" data-folio="0204">0204</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0205.png" target="_blank" rel="noopener" title="View Folio 0205 PNG" data-folio="0205">0205</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0206.png" target="_blank" rel="noopener" title="View Folio 0206 PNG" data-folio="0206">0206</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0207.png" target="_blank" rel="noopener" title="View Folio 0207 PNG" data-folio="0207">0207</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0208.png" target="_blank" rel="noopener" title="View Folio 0208 PNG" data-folio="0208">0208</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0209.png" target="_blank" rel="noopener" title="View Folio 0209 PNG" data-folio="0209">0209</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0210.png" target="_blank" rel="noopener" title="View Folio 0210 PNG" data-folio="0210">0210</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0211.png" target="_blank" rel="noopener" title="View Folio 0211 PNG" data-folio="0211">0211</a>
+          </nav>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Lectures on Modern Geometry</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.319-000000/index.html">Initialize pasch (codex)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/codex.html">codex</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/initialization.html">initialization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/contents.html">contents</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/notes.html">notes</a></li>
+        <li><a href="../../types/person.html">person</a></li>
+        <li><a href="../../types/reference.html">reference</a></li>
+        <li><a href="../../types/section.html">section</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../changelog.html"  >Changelog</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="https://github.com/geometor/pasch" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/pasch/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

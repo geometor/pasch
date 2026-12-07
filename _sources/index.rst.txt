@@ -17,7 +17,7 @@ Books in This Collection
 
 .. card:: vorlesungen_1882/index
    :layout: hero
-   :highlights: § 1: Linear Betweenness <vorlesungen_1882/sec_01_betweenness/index>, § 2 & §§ 8–12: Planar Separation <vorlesungen_1882/sec_02_planar_separation/index>
+   :highlights: Preface <vorlesungen_1882/vorwort/index>, § 1. On the Straight Line <vorlesungen_1882/sec_01/index>, § 2. On Planes <vorlesungen_1882/sec_02/index>, § 12. On Reciprocity <vorlesungen_1882/sec_12/index>, § 23. Continuous Number Series <vorlesungen_1882/sec_23/index>
 
 Key Features
 ------------
@@ -40,7 +40,7 @@ Key Features
 
       **Euclidean Gaps & Axiomatic Genealogy**
 
-      Calibrated vector figures expose the implicit order gaps in Euclid I.16 and I.21, tracing Pasch's direct influence on Hilbert, Russell, Veblen, Tarski, and Hoenen.
+      Calibrated vector figures expose the implicit order gaps in :ref:`Euclid I.16 <euclid:i.16>` and :ref:`I.21 <euclid:i.21>`, tracing Pasch's direct influence on Hilbert, Russell, Veblen, Tarski, and Hoenen.
 
 Reference & Project
 -------------------

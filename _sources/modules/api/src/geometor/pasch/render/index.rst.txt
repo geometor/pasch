@@ -5,8 +5,10 @@ src.geometor.pasch.render
 
 .. autoapi-nested-parse::
 
-   Exact SymPy-driven SVG figure builder generating the standalone ``.euclid-graphic``
-   diagrams for ``geometor/pasch``.
+   Exact SymPy-driven SVG figure builder for ``geometor/pasch``.
+
+   Generates standalone ``.euclid-graphic`` diagrams for Pasch's linear betweenness and
+   planar separation constructions.
 
 
 

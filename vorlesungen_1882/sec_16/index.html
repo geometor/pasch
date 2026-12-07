@@ -1,0 +1,333 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>§ 16. Projective One-Dimensional Primitive Forms — Lectures on Modern Geometry • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/pasch/vorlesungen_1882/sec_16/" />
+  <meta name="description" content="Establishes the theory of projective one-dimensional primitive forms, proves the Fundamental Theorem of Projective Geometry (uniqueness from three homologous element pairs), and analyzes…" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="§ 16. Projective One-Dimensional Primitive Forms — Lectures on Modern Geometry • GEOMETOR" />
+  <meta property="og:description" content="Establishes the theory of projective one-dimensional primitive forms, proves the Fundamental Theorem of Projective Geometry (uniqueness from three homologous element pairs), and analyzes…" />
+  <meta property="og:url" content="https://geometor.github.io/pasch/vorlesungen_1882/sec_16/" />
+  <meta property="og:image" content="https://geometor.github.io/pasch/_static/social/vorlesungen_1882.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Moritz Pasch — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="§ 16. Projective One-Dimensional Primitive Forms — Lectures on Modern Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Establishes the theory of projective one-dimensional primitive forms, proves the Fundamental Theorem of Projective Geometry (uniqueness from three homologous element pairs), and analyzes…" />
+  <meta name="twitter:image" content="https://geometor.github.io/pasch/_static/social/vorlesungen_1882.png" />
+  <meta name="twitter:image:alt" content="Moritz Pasch — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif" data-folio="0137">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR pasch"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">pasch</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Lectures on Modern Geometry</a>
+        </li>
+        <li>
+          <a href="../../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="vorlesungen_1882/sec_16/index" data-folio="0137" data-canonical-id="§ 16" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Lectures on Modern Geometry</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">§ 16</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../sec_15/index.html" title="§ 15. Derivation of Certain Graphic Theorems">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">English</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="de.html">German</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="notes.html">Notes</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../sec_17/index.html" title="§ 17. Collinear Figures"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="projective-one-dimensional-primitive-forms">
+        <span id="id2"></span><span id="id1"></span><span id="pasch-sec-16"></span><span id="pasch-sec-16-en"></span><span id="vorlesungen-1882-sec-16-en"></span><h1>§ 16. Projective One-Dimensional Primitive Forms<a class="headerlink" href="#projective-one-dimensional-primitive-forms" title="Link to this heading">¶</a></h1>
+        <p class="rubric">Moritz Pasch — <em>Vorlesungen über neuere Geometrie</em> (Leipzig, 1882), § 16 (pp. 127–135)</p>
+        <p>In § 12 we saw that all graphic theorems which were attainable at all from the standpoint then reached can be deduced from the graphic theorems of §§ 7–9. For the part of graphic geometry thereby delimited, we were able to infer the three laws of reciprocity from the circumstance that the words “point” and “plane” may be interchanged in the nuclear propositions.</p>
+        <p>The preceding section has carried us beyond that domain and permits us to add two further theorems to that group, namely: If in a straight line the points <span class="math notranslate nohighlight">\(AB_1\)</span> are separated by <span class="math notranslate nohighlight">\(B_0P\)</span>, then one can specify the positive integer <span class="math notranslate nohighlight">\(n\)</span> such that the <span class="math notranslate nohighlight">\(n^{\text{th}}\)</span> point of the net <span class="math notranslate nohighlight">\(AB_0B_1\)</span> either coincides with <span class="math notranslate nohighlight">\(P\)</span> or is separated from the <span class="math notranslate nohighlight">\((n+1)^{\text{th}}\)</span> by <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(P\)</span>; and: If in a pencil of planes the planes <span class="math notranslate nohighlight">\(AB_1\)</span> are separated by <span class="math notranslate nohighlight">\(B_0P\)</span>, then one can specify the positive integer <span class="math notranslate nohighlight">\(n\)</span> such that the <span class="math notranslate nohighlight">\(n^{\text{th}}\)</span> plane of the net <span class="math notranslate nohighlight">\(AB_0B_1\)</span> either coincides with <span class="math notranslate nohighlight">\(P\)</span> or is separated from the <span class="math notranslate nohighlight">\((n+1)^{\text{th}}\)</span> by <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(P\)</span>. The augmented group retains the property that “point” and “plane” are interchangeable, and since in what follows we shall not carry graphic geometry further than can be done with the help of the nuclear propositions thus augmented, reciprocity between points and planes is already sufficiently established for our purposes, and consequently also reciprocity between points and straight lines in a plane and between straight lines and planes through a point. The three laws of duality can therefore be applied without further ado to all graphic theorems of the preceding section; however, it is superfluous to state the resulting reciprocal theorems separately. —</p>
+        <p>We last considered rectilinear ranges of points which pass into one another through projections. When one passes from one range of points to another through one or more projections, the two ranges of points are called <em>projective</em>. The following theorems we can now state immediately.</p>
+        <p><em>If the ranges of points</em> <span class="math notranslate nohighlight">\(abcd\)</span> <em>and</em> <span class="math notranslate nohighlight">\(a'b'c'd'\)</span> <em>are projective, and</em> <span class="math notranslate nohighlight">\(ab\)</span> <em>are separated by</em> <span class="math notranslate nohighlight">\(cd\)</span>, <em>then</em> <span class="math notranslate nohighlight">\(a'b'\)</span> <em>are separated by</em> <span class="math notranslate nohighlight">\(c'd'\)</span>.</p>
+        <p><em>If the ranges of points</em> <span class="math notranslate nohighlight">\(abcd\)</span> <em>and</em> <span class="math notranslate nohighlight">\(abce\)</span> <em>are projective, then</em> <span class="math notranslate nohighlight">\(d\)</span> <em>and</em> <span class="math notranslate nohighlight">\(e\)</span> <em>coincide.</em></p>
+        <figure class="photon-picture archival-plate">
+        <a href="0138.g1.png">
+        <picture>
+        <source srcset="0138.g1_800w_a9e4684f.webp" type="image/webp">
+            <img src="0138.g1.png" alt="Fig. 47 — Projective equivalence of abcd and badc, and harmonic criterion via lines f, g and points A, B, alpha, beta, gamma, alpha'">
+        </picture>
+        </a>
+        <figcaption>Fig. 47.</figcaption>
+        </figure>
+        <p>The elements of one of two projective ranges may be ordered arbitrarily; however, the ordering adopted in the one range in general determines that to be adopted in the other. <em>If two ranges of points consist of equally many, but at most three, elements each, then they are always projective, no matter how one orders them.</em> Let us, however, take four points <span class="math notranslate nohighlight">\(abcd\)</span> in a straight line <span class="math notranslate nohighlight">\(f\)</span>. Through <span class="math notranslate nohighlight">\(d\)</span> draw a straight line <span class="math notranslate nohighlight">\(g\)</span>, choose outside both straight lines in their plane a point <span class="math notranslate nohighlight">\(A\)</span>, project <span class="math notranslate nohighlight">\(abc\)</span> from <span class="math notranslate nohighlight">\(A\)</span> onto <span class="math notranslate nohighlight">\(g\)</span> to <span class="math notranslate nohighlight">\(\alpha\beta\gamma\)</span>, and denote the point of intersection of <span class="math notranslate nohighlight">\(a\beta\)</span> and <span class="math notranslate nohighlight">\(c\gamma\)</span> by <span class="math notranslate nohighlight">\(B\)</span>; then <span class="math notranslate nohighlight">\(abcd\)</span> are projected from <span class="math notranslate nohighlight">\(A\)</span> onto <span class="math notranslate nohighlight">\(g\)</span> to <span class="math notranslate nohighlight">\(\alpha\beta\gamma d\)</span>, these from <span class="math notranslate nohighlight">\(a\)</span> onto <span class="math notranslate nohighlight">\(c\gamma\)</span> to <span class="math notranslate nohighlight">\(AB\gamma c\)</span>, and these finally from <span class="math notranslate nohighlight">\(\beta\)</span> back onto <span class="math notranslate nohighlight">\(f\)</span> to <span class="math notranslate nohighlight">\(badc\)</span>. <em>Consequently</em> <span class="math notranslate nohighlight">\(abcd\)</span> <em>and</em> <span class="math notranslate nohighlight">\(badc\)</span> <em>are projective, and in general</em> <span class="math notranslate nohighlight">\(abcd, badc, cdab, dcba\)</span>. Now let, say, <span class="math notranslate nohighlight">\(ab\)</span> be separated by <span class="math notranslate nohighlight">\(cd\)</span>. <em>If</em> <span class="math notranslate nohighlight">\(abcd\)</span> <em>are harmonic, then</em> <span class="math notranslate nohighlight">\(abcd\)</span> <em>and</em> <span class="math notranslate nohighlight">\(bacd, abdc, cdba, dcab\)</span> <em>are also projective.</em> Conversely: If <span class="math notranslate nohighlight">\(abcd\)</span> and <span class="math notranslate nohighlight">\(bacd\)</span> are projective, then at the same time <span class="math notranslate nohighlight">\(\alpha\beta\gamma d\)</span> and <span class="math notranslate nohighlight">\(bacd\)</span> are projective, hence, if <span class="math notranslate nohighlight">\(g\)</span> and <span class="math notranslate nohighlight">\(bB\)</span> intersect in <span class="math notranslate nohighlight">\(\alpha'\)</span>, <span class="math notranslate nohighlight">\(\alpha\beta\gamma d\)</span> and <span class="math notranslate nohighlight">\(\alpha'\beta\gamma d\)</span> are projective—that is, <span class="math notranslate nohighlight">\(\alpha\)</span> is identical with <span class="math notranslate nohighlight">\(\alpha'\)</span>, and <span class="math notranslate nohighlight">\(abcd\)</span> are harmonic. <em>If</em> <span class="math notranslate nohighlight">\(abcd\)</span> <em>are not harmonic, then</em> <span class="math notranslate nohighlight">\(abcd\)</span> <em>is projective to none of the ranges</em> <span class="math notranslate nohighlight">\(bacd, abdc, cdba, dcab\)</span>. There remain 16 further permutations that can be performed upon the points <span class="math notranslate nohighlight">\(abcd\)</span>; however, since neither <span class="math notranslate nohighlight">\(ac\)</span> are separated by <span class="math notranslate nohighlight">\(bd\)</span> nor <span class="math notranslate nohighlight">\(ad\)</span> by <span class="math notranslate nohighlight">\(bc\)</span>, the range <span class="math notranslate nohighlight">\(abcd\)</span> is never projective to any of these 16 permutations.</p>
+        <p>If one has two projective ranges of points <span class="math notranslate nohighlight">\(abc\ldots\)</span> and <span class="math notranslate nohighlight">\(a'b'c'\ldots\)</span>, then <span class="math notranslate nohighlight">\(aa'\)</span>, <span class="math notranslate nohighlight">\(bb'\)</span>, <span class="math notranslate nohighlight">\(cc',\ldots\)</span> are called homologous points; if a point coincides with its homologous point, we say that the two ranges have the point correspondingly in common. Any two homologous parts of the two ranges are projective. If three points are correspondingly in common, then all are.</p>
+        <div class="admonition note">
+        <p class="admonition-title">Note</p>
+        <p><strong>Archival Witness — Folio 0139 (p. 129):</strong> Verbatim transcription of this printed page awaits manual review (automated text-filter block during initial capture; no wording has been fabricated or substituted). <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0139.png">Inspect original scan (GitHub)</a> · <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0139.notes.rst">Read folio notes</a>.</p>
+        </div>
+        <div class="admonition note">
+        <p class="admonition-title">Note</p>
+        <p><strong>Archival Witness — Folio 0140 (p. 130):</strong> Verbatim transcription of this printed page awaits manual review (automated text-filter block during initial capture; no wording has been fabricated or substituted). <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0140.png">Inspect original scan (GitHub)</a> · <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0140.notes.rst">Read folio notes</a>.</p>
+        </div>
+        <p>lie, then <span class="math notranslate nohighlight">\(fghh_1\)</span> and <span class="math notranslate nohighlight">\(f_1g_1h_1h\)</span> are projective, and consequently the pairs <span class="math notranslate nohighlight">\(ff_1\)</span>, <span class="math notranslate nohighlight">\(gg_1\)</span>, <span class="math notranslate nohighlight">\(hh_1\)</span> are in involution. — Thus the construction described on page 82 yields, in the involution of points given by two pairs <span class="math notranslate nohighlight">\(ff_1\)</span> and <span class="math notranslate nohighlight">\(gg_1\)</span>, the conjugate <span class="math notranslate nohighlight">\(h_1\)</span> to the given point <span class="math notranslate nohighlight">\(h\)</span>; it can easily be transferred to involution in a pencil of planes and in a pencil of rays. It is also now clear that in that construction one may interchange <span class="math notranslate nohighlight">\(f\)</span> with <span class="math notranslate nohighlight">\(f_1\)</span> or <span class="math notranslate nohighlight">\(g\)</span> with <span class="math notranslate nohighlight">\(g_1\)</span>.</p>
+        <p><em>If in an involution any pair is separated by another, then every pair is separated by every other.</em> For if the elements <span class="math notranslate nohighlight">\(aa'\)</span> are separated by <span class="math notranslate nohighlight">\(bb'\)</span>, then with <span class="math notranslate nohighlight">\(c\)</span> excluded, of the elements <span class="math notranslate nohighlight">\(b\)</span> and <span class="math notranslate nohighlight">\(b'\)</span> the one (<span class="math notranslate nohighlight">\(b\)</span>) lies between <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(a'\)</span>, while the other (<span class="math notranslate nohighlight">\(b'\)</span>) does not; now if <span class="math notranslate nohighlight">\(aa'b'c\)</span> and <span class="math notranslate nohighlight">\(a'abc'\)</span> are to be projective, then <span class="math notranslate nohighlight">\(aa'\)</span> are separated by <span class="math notranslate nohighlight">\(bc\)</span>, but not by <span class="math notranslate nohighlight">\(bc'\)</span>; consequently <span class="math notranslate nohighlight">\(aa'\)</span> are separated by <span class="math notranslate nohighlight">\(cc'\)</span>, likewise <span class="math notranslate nohighlight">\(bb'\)</span> by <span class="math notranslate nohighlight">\(cc'\)</span>, and so on.</p>
+        <p>In superposed projective forms, any elements corresponding to themselves are also called double elements. <em>If in a one-dimensional primitive form the pairs</em> <span class="math notranslate nohighlight">\(aa', bb', cc'\ldots\)</span> <em>are harmonically separated by the fixed elements</em> <span class="math notranslate nohighlight">\(f\)</span> <em>and</em> <span class="math notranslate nohighlight">\(g\)</span>, <em>then they form an involution with the double elements</em> <span class="math notranslate nohighlight">\(f\)</span> <em>and</em> <span class="math notranslate nohighlight">\(g\)</span>. For (§ 11, page 90) <span class="math notranslate nohighlight">\(fga'b\)</span> and <span class="math notranslate nohighlight">\(fgab'\)</span>, and <span class="math notranslate nohighlight">\(fgab\)</span> and <span class="math notranslate nohighlight">\(fga'b'\)</span>, are projective; from this, however, one may infer the projectivity of the forms <span class="math notranslate nohighlight">\(fgaa'b\)</span> and <span class="math notranslate nohighlight">\(fga'ab'\)</span>, and in general of <span class="math notranslate nohighlight">\(fgaa'bc\ldots\)</span> and <span class="math notranslate nohighlight">\(fga'ab'c'\ldots\)</span>. Conversely: <em>If</em> <span class="math notranslate nohighlight">\(aa'\)</span> <em>are conjugate elements of an involution with the double elements</em> <span class="math notranslate nohighlight">\(f\)</span> <em>and</em> <span class="math notranslate nohighlight">\(g\)</span>, <em>then</em> <span class="math notranslate nohighlight">\(fgaa'\)</span> <em>are harmonic;</em> for then <span class="math notranslate nohighlight">\(fgaa'\)</span> and <span class="math notranslate nohighlight">\(fga'a\)</span> are projective. Further it follows (§ 11, page 90): <em>If</em> <span class="math notranslate nohighlight">\(aa'\)</span> <em>and</em> <span class="math notranslate nohighlight">\(bb'\)</span> <em>are pairs of an involution with two double elements, then</em> <span class="math notranslate nohighlight">\(aa'\)</span> <em>are not separated by</em> <span class="math notranslate nohighlight">\(bb'\)</span>.</p>
+        <p>Accordingly, two double elements cannot occur in every involution, and hence not in every projective correspondence between superposed projective forms<a class="footnote-reference brackets" href="#f0141-1" id="id5" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>. <em>However, if the projective one-dimensional primitive forms</em> <span class="math notranslate nohighlight">\(abc\ldots\)</span> <em>and</em> <span class="math notranslate nohighlight">\(a'b'c'\ldots\)</span> <em>are superposed and possess one double element</em> <span class="math notranslate nohighlight">\(f\)</span>, <em>then they have</em> (with an exception to be mentioned immediately) <em>a second double element as well.</em> Indeed, let neither <span class="math notranslate nohighlight">\(a\)</span> nor <span class="math notranslate nohighlight">\(b\)</span> be correspondingly in common, so that the pairs <span class="math notranslate nohighlight">\(ab'\)</span> and <span class="math notranslate nohighlight">\(ba'\)</span> determine an involution, and in this involution let <span class="math notranslate nohighlight">\(g\)</span> be the element conjugate to <span class="math notranslate nohighlight">\(f\)</span>, so that <span class="math notranslate nohighlight">\(fgab\)</span> and <span class="math notranslate nohighlight">\(gfb'a'\)</span> are projective; then <span class="math notranslate nohighlight">\(fgab\)</span> and <span class="math notranslate nohighlight">\(fga'b'\)</span> are also projective, so <span class="math notranslate nohighlight">\(g\)</span> is a double element of the given projectivity. — On this occasion we observe: <em>If in a one-dimensional primitive form</em> <span class="math notranslate nohighlight">\(fgab\)</span> <em>and</em> <span class="math notranslate nohighlight">\(fga'b'\)</span> <em>are projective, then the pairs</em> <span class="math notranslate nohighlight">\(fg, ab'\)</span> <em>and</em> <span class="math notranslate nohighlight">\(ba'\)</span> <em>are in involution, and conversely;</em> then <span class="math notranslate nohighlight">\(fgaa'\)</span> and <span class="math notranslate nohighlight">\(fgbb'\)</span> are also projective.</p>
+        <p>If the projective one-dimensional primitive forms <span class="math notranslate nohighlight">\(abc\ldots\)</span> and <span class="math notranslate nohighlight">\(a'b'c'\ldots\)</span>, assumed to be in united position and with one double element <span class="math notranslate nohighlight">\(f\)</span>, are to possess no further double element, then <span class="math notranslate nohighlight">\(f\)</span> must at the same time correspond to itself in the involution determined by the pairs <span class="math notranslate nohighlight">\(ab'\)</span> and <span class="math notranslate nohighlight">\(ba'\)</span> (<span class="math notranslate nohighlight">\(fab'b\)</span> and <span class="math notranslate nohighlight">\(fb'aa'\)</span> projective). If <span class="math notranslate nohighlight">\(m\)</span> is then the fourth harmonic element to <span class="math notranslate nohighlight">\(ab'f\)</span> (<span class="math notranslate nohighlight">\(fab'm\)</span> and <span class="math notranslate nohighlight">\(fb'am\)</span> projective, and consequently also <span class="math notranslate nohighlight">\(fmab'b\)</span> and <span class="math notranslate nohighlight">\(fmb'aa'\)</span>), then <span class="math notranslate nohighlight">\(m\)</span> is the other double element of that involution, hence simultaneously the fourth harmonic element to <span class="math notranslate nohighlight">\(ba'f\)</span>; that is, the pairs <span class="math notranslate nohighlight">\(ab\)</span> and <span class="math notranslate nohighlight">\(a'b'\)</span> are equivalent for the limit element <span class="math notranslate nohighlight">\(f\)</span>, likewise the pairs <span class="math notranslate nohighlight">\(ac\)</span> and <span class="math notranslate nohighlight">\(a'c'\)</span>, and so on. We shall therefore call a correspondence of this kind an <em>equivalence</em> with the limit element <span class="math notranslate nohighlight">\(f\)</span>; it is not involutory. To determine it, besides the limit element <span class="math notranslate nohighlight">\(f\)</span>, any two homologous elements <span class="math notranslate nohighlight">\(aa'\)</span> must be specified; if one constructs <span class="math notranslate nohighlight">\(a''\)</span> as the fourth harmonic element to <span class="math notranslate nohighlight">\(a'fa\)</span>, then the pairs <span class="math notranslate nohighlight">\(aa'\)</span> and <span class="math notranslate nohighlight">\(a'a''\)</span> are equivalent for the limit element <span class="math notranslate nohighlight">\(f\)</span>, and one has three pairs <span class="math notranslate nohighlight">\(ff, aa', a'a''\)</span> of the projective correspondence. —</p>
+        <p>If in a straight line <span class="math notranslate nohighlight">\(f\)</span><a class="footnote-reference brackets" href="#f0142-1" id="id6" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a> a projective correspondence is given by two projective but non-involutory ranges of points <span class="math notranslate nohighlight">\(P\)</span> and <span class="math notranslate nohighlight">\(P'\)</span>, and to the point <span class="math notranslate nohighlight">\(b\)</span> of the straight line <span class="math notranslate nohighlight">\(f\)</span>—which is not to be a double point—there corresponds under the correspondence <span class="math notranslate nohighlight">\(PP'\)</span> the point <span class="math notranslate nohighlight">\(c\)</span>, and under the correspondence <span class="math notranslate nohighlight">\(P'P\)</span> the point <span class="math notranslate nohighlight">\(a\)</span>, then the points <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(c\)</span> are distinct not only from <span class="math notranslate nohighlight">\(b\)</span> but also from one another. Thus if <span class="math notranslate nohighlight">\(cd\)</span> further represent homologous points under the correspondence <span class="math notranslate nohighlight">\(PP'\)</span>, the projective correspondence is determined by the points <span class="math notranslate nohighlight">\(abcd\)</span>, namely by the three pairs <span class="math notranslate nohighlight">\(ab, bc, cd\)</span>.</p>
+        <p>To the point <span class="math notranslate nohighlight">\(y\)</span> varying in the straight line <span class="math notranslate nohighlight">\(f\)</span>, let <span class="math notranslate nohighlight">\(z\)</span> correspond under the correspondence <span class="math notranslate nohighlight">\(PP'\)</span>, and on the other hand <span class="math notranslate nohighlight">\(x\)</span> under the correspondence <span class="math notranslate nohighlight">\(P'P\)</span>. If one draws another straight line <span class="math notranslate nohighlight">\(g\)</span> through <span class="math notranslate nohighlight">\(b\)</span>, takes in the plane <span class="math notranslate nohighlight">\(fg\)</span> the point <span class="math notranslate nohighlight">\(O\)</span> outside both straight lines, and projects <span class="math notranslate nohighlight">\(cdyz\)</span> from <span class="math notranslate nohighlight">\(O\)</span> onto <span class="math notranslate nohighlight">\(g\)</span> to <span class="math notranslate nohighlight">\(\beta\gamma\xi\eta\)</span>, then <span class="math notranslate nohighlight">\(abxy\)</span> and <span class="math notranslate nohighlight">\(bcyz\)</span> are projective, and <span class="math notranslate nohighlight">\(bcyz\)</span> and <span class="math notranslate nohighlight">\(b\beta\xi\eta\)</span> are perspective, consequently <span class="math notranslate nohighlight">\(abxy\)</span> and <span class="math notranslate nohighlight">\(b\beta\xi\eta\)</span> are projective, and likewise the pencils of rays <span class="math notranslate nohighlight">\(\eta(abxy)\)</span> and <span class="math notranslate nohighlight">\(y(b\beta\xi\eta)\)</span>, the latter therefore even perspective. Hence if the straight lines <span class="math notranslate nohighlight">\(x\eta\)</span> and <span class="math notranslate nohighlight">\(\xi y\)</span> meet in the point <span class="math notranslate nohighlight">\(Q\)</span>, then <span class="math notranslate nohighlight">\(a\beta Q\)</span> lie in a straight line, so <span class="math notranslate nohighlight">\(Q\)</span> lies in the fixed straight line <span class="math notranslate nohighlight">\(a\beta\)</span>.</p>
+        <p>To the point <span class="math notranslate nohighlight">\(m\)</span> of the straight line <span class="math notranslate nohighlight">\(f\)</span> (distinct from <span class="math notranslate nohighlight">\(a, b, c\)</span>), let the points <span class="math notranslate nohighlight">\(l\)</span> and <span class="math notranslate nohighlight">\(n\)</span> be assigned in the correspondences <span class="math notranslate nohighlight">\(P'P\)</span> and <span class="math notranslate nohighlight">\(PP'\)</span>. If one projects <span class="math notranslate nohighlight">\(m\)</span> and <span class="math notranslate nohighlight">\(n\)</span> from <span class="math notranslate nohighlight">\(O\)</span> onto <span class="math notranslate nohighlight">\(g\)</span> to <span class="math notranslate nohighlight">\(\lambda\)</span> and <span class="math notranslate nohighlight">\(\mu\)</span> respectively, then <span class="math notranslate nohighlight">\(ablx\)</span> and <span class="math notranslate nohighlight">\(bcmy\)</span>, and <span class="math notranslate nohighlight">\(bcmy\)</span> and <span class="math notranslate nohighlight">\(cdnz\)</span>, are projective, while <span class="math notranslate nohighlight">\(cdnz\)</span> and <span class="math notranslate nohighlight">\(\beta\gamma\mu\eta\)</span> are perspective, consequently <span class="math notranslate nohighlight">\(ablx\)</span> and <span class="math notranslate nohighlight">\(\beta\gamma\mu\eta\)</span> are projective. Introducing the point of intersection <span class="math notranslate nohighlight">\(R\)</span> of the straight lines <span class="math notranslate nohighlight">\(x\eta\)</span> and <span class="math notranslate nohighlight">\(l\mu\)</span>, we recognize the pencils of rays <span class="math notranslate nohighlight">\(\mu(ablx)\)</span> and <span class="math notranslate nohighlight">\(R(\beta\gamma\mu\eta)\)</span> not merely as projective but also as perspective, since the straight lines <span class="math notranslate nohighlight">\(\mu l\)</span> and <span class="math notranslate nohighlight">\(R\mu\)</span> coincide. Accordingly, the point of intersection of the rays <span class="math notranslate nohighlight">\(\mu a\)</span> and <span class="math notranslate nohighlight">\(R\beta\)</span> lies in a straight line with <span class="math notranslate nohighlight">\(\gamma\)</span> and <span class="math notranslate nohighlight">\(x\)</span>; the rays <span class="math notranslate nohighlight">\(\mu a\)</span> and <span class="math notranslate nohighlight">\(R\beta\)</span> intersect on the straight line <span class="math notranslate nohighlight">\(\gamma x\)</span>. Furthermore, the pencils <span class="math notranslate nohighlight">\(a(b\beta\gamma\mu)\)</span> and <span class="math notranslate nohighlight">\(\beta(xQ\eta R)\)</span> are perspective; for the rays <span class="math notranslate nohighlight">\(ab\)</span> and <span class="math notranslate nohighlight">\(\beta x\)</span> meet in <span class="math notranslate nohighlight">\(x\)</span>, <span class="math notranslate nohighlight">\(a\gamma\)</span> and <span class="math notranslate nohighlight">\(\beta\eta\)</span> in <span class="math notranslate nohighlight">\(\gamma\)</span>, <span class="math notranslate nohighlight">\(a\mu\)</span> and <span class="math notranslate nohighlight">\(\beta R\)</span> on <span class="math notranslate nohighlight">\(\gamma x\)</span>, and <span class="math notranslate nohighlight">\(a\beta\)</span> and <span class="math notranslate nohighlight">\(\beta Q\)</span> coincide. Since, therefore, the ranges of points <span class="math notranslate nohighlight">\(b\beta\gamma\mu\)</span> and <span class="math notranslate nohighlight">\(xQ\eta R\)</span>, <span class="math notranslate nohighlight">\(b\beta\gamma\mu\)</span> and <span class="math notranslate nohighlight">\(bcdn\)</span>, and <span class="math notranslate nohighlight">\(bcdn\)</span> and <span class="math notranslate nohighlight">\(abcm\)</span> are projective, there results finally the projectivity of the ranges of points <span class="math notranslate nohighlight">\(xQ\eta R\)</span> and <span class="math notranslate nohighlight">\(abcm\)</span>.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0143.g1.png">
+        <picture>
+        <source srcset="0143.g1_800w_7e981ae5.webp" type="image/webp">
+            <img src="0143.g1.png" alt="Fig. 48 — Projective construction via center O and lines f, g showing points l, a, m, b, n, c, q, x, d, r, y, s, z on f, lambda, mu, beta, gamma, xi, eta on g, and intersection points R, Q">
+        </picture>
+        </a>
+        <figcaption>Fig. 48.</figcaption>
+        </figure>
+        <p>From <span class="math notranslate nohighlight">\(O\)</span> I project <span class="math notranslate nohighlight">\(R\)</span> onto <span class="math notranslate nohighlight">\(f\)</span> to <span class="math notranslate nohighlight">\(r\)</span>. Then <span class="math notranslate nohighlight">\(xyzr\)</span> and <span class="math notranslate nohighlight">\(xQ\eta R\)</span> are perspective, and consequently <span class="math notranslate nohighlight">\(xyzr\)</span> and <span class="math notranslate nohighlight">\(abcm\)</span> are projective. Since by a suitable choice of the point <span class="math notranslate nohighlight">\(m\)</span> one can make the form <span class="math notranslate nohighlight">\(abcm\)</span> projective to an arbitrarily given one-dimensional primitive form consisting of four distinct elements, in the straight line <span class="math notranslate nohighlight">\(f\)</span> there is assigned to every point <span class="math notranslate nohighlight">\(y\)</span> a point <span class="math notranslate nohighlight">\(r\)</span> by the requirement that <span class="math notranslate nohighlight">\(xyzr\)</span> be projective to a fixed form. When <span class="math notranslate nohighlight">\(m\)</span> falls at a double point of the projectivity <span class="math notranslate nohighlight">\(PP'\)</span>, the point <span class="math notranslate nohighlight">\(m\)</span> unites with <span class="math notranslate nohighlight">\(l\)</span> and <span class="math notranslate nohighlight">\(n\)</span>, the point <span class="math notranslate nohighlight">\(\lambda\)</span> with <span class="math notranslate nohighlight">\(\mu\)</span>, the straight line <span class="math notranslate nohighlight">\(l\mu\)</span> with <span class="math notranslate nohighlight">\(Om\)</span>, and the point <span class="math notranslate nohighlight">\(r\)</span> permanently retains the position <span class="math notranslate nohighlight">\(m\)</span>. In every other case, as <span class="math notranslate nohighlight">\(y\)</span> varies, the rays <span class="math notranslate nohighlight">\(\gamma x\)</span> and <span class="math notranslate nohighlight">\(\beta R\)</span> describe perspective pencils about <span class="math notranslate nohighlight">\(\gamma\)</span> and <span class="math notranslate nohighlight">\(\beta\)</span> respectively with the perspective intersection <span class="math notranslate nohighlight">\(a\mu\)</span>, and consequently at the same time the points <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(R\)</span> describe projective ranges of points in the straight lines <span class="math notranslate nohighlight">\(f\)</span> and <span class="math notranslate nohighlight">\(l\mu\)</span> respectively; thus the correspondence between <span class="math notranslate nohighlight">\(y\)</span> and <span class="math notranslate nohighlight">\(r\)</span> in the straight line <span class="math notranslate nohighlight">\(f\)</span> is also a projectivity. If, finally, the points <span class="math notranslate nohighlight">\(z'\)</span> and <span class="math notranslate nohighlight">\(s\)</span> correspond under the correspondence <span class="math notranslate nohighlight">\(PP'\)</span> to the points <span class="math notranslate nohighlight">\(z\)</span> and <span class="math notranslate nohighlight">\(r\)</span> respectively—so that the pair <span class="math notranslate nohighlight">\(zs\)</span> corresponds to the pair <span class="math notranslate nohighlight">\(yr\)</span>—then <span class="math notranslate nohighlight">\(xyzr\)</span> and <span class="math notranslate nohighlight">\(yzz's\)</span> are projective, that is, <span class="math notranslate nohighlight">\(yzz's\)</span> is projective to the fixed form, and <span class="math notranslate nohighlight">\(z\)</span> and <span class="math notranslate nohighlight">\(s\)</span> are paired points of the projectivity subsisting between <span class="math notranslate nohighlight">\(y\)</span> and <span class="math notranslate nohighlight">\(r\)</span>. The pairs of this correspondence are carried by the projectivity <span class="math notranslate nohighlight">\(PP'\)</span> into pairs of the same correspondence, and we can therefore say that the correspondence <span class="math notranslate nohighlight">\(yr\)</span> is self-homologous under the projectivity <span class="math notranslate nohighlight">\(PP'\)</span>.</p>
+        <p><em>If on a straight line in which a projective correspondence is given by two projective but non-involutory ranges of points</em> <span class="math notranslate nohighlight">\(P\)</span> <em>and</em> <span class="math notranslate nohighlight">\(P'\)</span>, <em>to the point</em> <span class="math notranslate nohighlight">\(y\)</span> <em>are assigned by the correspondences</em> <span class="math notranslate nohighlight">\(P'P\)</span> <em>and</em> <span class="math notranslate nohighlight">\(PP'\)</span> <em>respectively the points</em> <span class="math notranslate nohighlight">\(x\)</span> <em>and</em> <span class="math notranslate nohighlight">\(z\)</span>, <em>and a further point</em> <span class="math notranslate nohighlight">\(r\)</span> <em>is constructed so that the rectilinear range of points</em> <span class="math notranslate nohighlight">\(xzyr\)</span> <em>turns out projective to a fixed form, then the correspondence arising between</em> <span class="math notranslate nohighlight">\(y\)</span> <em>and</em> <span class="math notranslate nohighlight">\(r\)</span> <em>is also a projectivity and is self-homologous under the projectivity</em> <span class="math notranslate nohighlight">\(PP'\)</span>. If, however, <span class="math notranslate nohighlight">\(r\)</span> falls at a double point of the projectivity <span class="math notranslate nohighlight">\(PP'\)</span> for one position of <span class="math notranslate nohighlight">\(y\)</span>, then <span class="math notranslate nohighlight">\(r\)</span> remains unchanged for all positions of <span class="math notranslate nohighlight">\(y\)</span>.</p>
+        <p>Under the correspondence <span class="math notranslate nohighlight">\(P'P\)</span>, let the point <span class="math notranslate nohighlight">\(q\)</span> (distinct from <span class="math notranslate nohighlight">\(r\)</span>) be assigned to the point <span class="math notranslate nohighlight">\(r\)</span>. Then <span class="math notranslate nohighlight">\(yrxq\)</span> and <span class="math notranslate nohighlight">\(zsyr\)</span> are projective, and consequently <span class="math notranslate nohighlight">\(yrxq\)</span> and <span class="math notranslate nohighlight">\(rysz\)</span> are also projective; hence the pairs <span class="math notranslate nohighlight">\(qz, ry, sx\)</span> are in involution, and <span class="math notranslate nohighlight">\(xzyr\)</span> and <span class="math notranslate nohighlight">\(sqry\)</span> are projective. — Thus if one takes <span class="math notranslate nohighlight">\(xzyr\)</span> to be harmonic, then <span class="math notranslate nohighlight">\(sqry\)</span> or <span class="math notranslate nohighlight">\(qsry\)</span> also become harmonic, and <span class="math notranslate nohighlight">\(xzyr\)</span> and <span class="math notranslate nohighlight">\(qsry\)</span> are projective; hence <span class="math notranslate nohighlight">\(y\)</span> is then determined by <span class="math notranslate nohighlight">\(r\)</span> in the same way as <span class="math notranslate nohighlight">\(r\)</span> is determined by <span class="math notranslate nohighlight">\(y\)</span>.</p>
+        <p><em>If on a straight line</em> <span class="math notranslate nohighlight">\(f\)</span>, <em>in which a projective correspondence is given by two projective but non-involutory ranges of points</em> <span class="math notranslate nohighlight">\(P\)</span> <em>and</em> <span class="math notranslate nohighlight">\(P'\)</span>, <em>to the point</em> <span class="math notranslate nohighlight">\(y\)</span> <em>are assigned by the correspondences</em> <span class="math notranslate nohighlight">\(P'P\)</span> <em>and</em> <span class="math notranslate nohighlight">\(PP'\)</span> <em>respectively the points</em> <span class="math notranslate nohighlight">\(x\)</span> <em>and</em> <span class="math notranslate nohighlight">\(z\)</span>, <em>and the fourth harmonic point</em> <span class="math notranslate nohighlight">\(r\)</span> <em>to the points</em> <span class="math notranslate nohighlight">\(xzy\)</span> <em>is sought, then the pairs</em> <span class="math notranslate nohighlight">\(yr\)</span> <em>form an involution which is carried into itself by the correspondence</em> <span class="math notranslate nohighlight">\(PP'\)</span><a class="footnote-reference brackets" href="#f0144-1" id="id7" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a>. However, if the correspondence <span class="math notranslate nohighlight">\(PP'\)</span> is an equivalence,</p>
+        <div class="admonition note">
+        <p class="admonition-title">Note</p>
+        <p><strong>Archival Witness — Folio 0145 (p. 135):</strong> Verbatim transcription of this printed page awaits manual review (automated text-filter block during initial capture; no wording has been fabricated or substituted). <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0145.png">Inspect original scan (GitHub)</a> · <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0145.notes.rst">Read folio notes</a>.</p>
+        </div>
+        <hr class="docutils" />
+        <aside class="footnote-list brackets">
+        <aside class="footnote brackets" id="f0141-1" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">1</a><span class="fn-bracket">]</span></span>
+        <p>See also § 23 below.</p>
+        </aside>
+        <aside class="footnote brackets" id="f0142-1" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id6">2</a><span class="fn-bracket">]</span></span>
+        <p>Cf. <em>Crelle’s Journal</em>, vol. 91, p. 349.</p>
+        </aside>
+        <aside class="footnote brackets" id="f0144-1" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id7">3</a><span class="fn-bracket">]</span></span>
+        <p>This theorem was stated by Herr <em>Schröter</em>. <em>Crelle’s Journ.</em>, vol. 77, p. 120.</p>
+        </aside>
+        </aside>
+        <div class="toctree-wrapper compound">
+        </div>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../sec_15/index.html" title="§ 15. Derivation of Certain Graphic Theorems">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Lectures on Modern Geometry</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../sec_17/index.html" title="§ 17. Collinear Figures"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+          <nav class="book-footer-folios" aria-label="Source Folios">
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0137.png" target="_blank" rel="noopener" title="View Folio 0137 PNG" data-folio="0137">0137</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0138.png" target="_blank" rel="noopener" title="View Folio 0138 PNG" data-folio="0138">0138</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0139.png" target="_blank" rel="noopener" title="View Folio 0139 PNG" data-folio="0139">0139</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0140.png" target="_blank" rel="noopener" title="View Folio 0140 PNG" data-folio="0140">0140</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0141.png" target="_blank" rel="noopener" title="View Folio 0141 PNG" data-folio="0141">0141</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0142.png" target="_blank" rel="noopener" title="View Folio 0142 PNG" data-folio="0142">0142</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0143.png" target="_blank" rel="noopener" title="View Folio 0143 PNG" data-folio="0143">0143</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0144.png" target="_blank" rel="noopener" title="View Folio 0144 PNG" data-folio="0144">0144</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0145.png" target="_blank" rel="noopener" title="View Folio 0145 PNG" data-folio="0145">0145</a>
+          </nav>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Lectures on Modern Geometry</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.319-000000/index.html">Initialize pasch (codex)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/codex.html">codex</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/initialization.html">initialization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/contents.html">contents</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/notes.html">notes</a></li>
+        <li><a href="../../types/person.html">person</a></li>
+        <li><a href="../../types/reference.html">reference</a></li>
+        <li><a href="../../types/section.html">section</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../changelog.html"  >Changelog</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="https://github.com/geometor/pasch" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/pasch/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

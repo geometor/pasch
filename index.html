@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="_static/css/print.css" type="text/css" media="print" />
@@ -105,7 +105,7 @@
                  data-topics=""
                  data-languages="English|German"
                  data-era=""
-                 data-search="Lectures on Modern Geometry Moritz Pasch 1882 The complete four-track edition uniting the 1882 German text, original English translation, structural summaries. English|German">
+                 data-search="Lectures on Modern Geometry Moritz Pasch 1882 Complete 26-unit critical edition of Moritz Pasch’s 1882 Vorlesungen über neuere Geometrie uniting the verbatim Leipzig print witness, direct-voice English translation, analytical summaries, archival plates, and scholarly notes. English|German">
           <div class="content card-inner">
             <figure class="card-media excerpt-svg">
               <a href="vorlesungen_1882/index.html" aria-label="Lectures on Modern Geometry">
@@ -172,20 +172,23 @@
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
-                  <div class="card-kicker card-kicker--hero">First Edition · 1882 (B. G. Teubner, Leipzig) · §§ 1–2 & §§ 8–12 · 4 Tracks</div>
+                  <div class="card-kicker card-kicker--hero">Leipzig · 1882 (B. G. Teubner) · Vorwort, Einleitung, §§ 1–23 & Inhalt · 217 Folios · 4 Tracks</div>
                   <h2 class="card-title"><a href="vorlesungen_1882/index.html">Lectures on Modern Geometry</a></h2>
-                  <p class="card-subtitle"><em>Vorlesungen über neuere Geometrie — Moritz Pasch (1882)</em></p>
+                  <p class="card-subtitle"><em>Vorlesungen über neuere Geometrie (1882) — Moritz Pasch</em></p>
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
-                <p>The complete four-track edition uniting the 1882 German text, original English translation, structural summaries.</p>
+                <p>Complete 26-unit critical edition of Moritz Pasch’s 1882 Vorlesungen über neuere Geometrie uniting the verbatim Leipzig print witness, direct-voice English translation, analytical summaries, archival plates, and scholarly notes.</p>
               </div>
               <footer class="card-hero-footer">
                 <a class="card-primary-link" href="vorlesungen_1882/index.html">Open Book &rarr;</a>
                 <div class="card-highlights" role="navigation" aria-label="Highlights">
                   <span class="card-highlights-label">Highlights:</span>
-                  <a href="vorlesungen_1882/sec_01_betweenness/index.html">§ 1: Linear Betweenness</a><span class="card-highlights-sep" aria-hidden="true">&middot;</span>
-                  <a href="vorlesungen_1882/sec_02_planar_separation/index.html">§ 2 & §§ 8–12: Planar Separation</a>
+                  <a href="vorlesungen_1882/vorwort/index.html">Preface</a><span class="card-highlights-sep" aria-hidden="true">&middot;</span>
+                  <a href="vorlesungen_1882/sec_01/index.html">§ 1. On the Straight Line</a><span class="card-highlights-sep" aria-hidden="true">&middot;</span>
+                  <a href="vorlesungen_1882/sec_02/index.html">§ 2. On Planes</a><span class="card-highlights-sep" aria-hidden="true">&middot;</span>
+                  <a href="vorlesungen_1882/sec_12/index.html">§ 12. On Reciprocity</a><span class="card-highlights-sep" aria-hidden="true">&middot;</span>
+                  <a href="vorlesungen_1882/sec_23/index.html">§ 23. Continuous Number Series</a>
                 </div>
               </footer>
             </section>
@@ -204,7 +207,7 @@
         </div>
         <div class="home-feature-card docutils container">
         <p><strong>Euclidean Gaps &amp; Axiomatic Genealogy</strong></p>
-        <p>Calibrated vector figures expose the implicit order gaps in Euclid I.16 and I.21, tracing Pasch’s direct influence on Hilbert, Russell, Veblen, Tarski, and Hoenen.</p>
+        <p>Calibrated vector figures expose the implicit order gaps in <span class="xref std std-ref">Euclid I.16</span> and <span class="xref std std-ref">I.21</span>, tracing Pasch’s direct influence on Hilbert, Russell, Veblen, Tarski, and Hoenen.</p>
         </div>
         </div>
         </section>
@@ -284,11 +287,12 @@
       <ul>
         <li><a href="types/book.html">book</a></li>
         <li><a href="types/book_title.html">book_title</a></li>
-        <li><a href="types/de.html">de</a></li>
+        <li><a href="types/contents.html">contents</a></li>
         <li><a href="types/log.html">log</a></li>
         <li><a href="types/notes.html">notes</a></li>
         <li><a href="types/person.html">person</a></li>
         <li><a href="types/reference.html">reference</a></li>
+        <li><a href="types/section.html">section</a></li>
         <li><a href="types/summary.html">summary</a></li>
       </ul>
     </aside>
@@ -314,13 +318,14 @@
 
   <script src="_static/jquery.js?v=5d32c60e"></script>
   <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="_static/documentation_options.js?v=01f34227"></script>
+  <script src="_static/documentation_options.js?v=938c9ccc"></script>
   <script src="_static/doctools.js?v=fd6eb6e6"></script>
   <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="_static/js/collection_controls.js?v=aec22690"></script>
   <script src="_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="_static/js/search_highlight.js"></script>
 

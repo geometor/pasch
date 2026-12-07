@@ -463,7 +463,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/pasch/changelog.html",
       "kicker": "GEOMETOR • pasch",
-      "description": "Initialize geometor.pasch (codex archetype): the German geometer whose 1882 Vorlesungen established the axioms of linear order, planar separation, and modern hypothetico-deductive rigor.",
+      "description": "Complete 1882 Archival Scan Corpus & Deterministic Assembly (geometor.pasch.assemble): Ingested all 217 archival 300-DPI scans of Moritz Pasch’s 1882 Vorlesungen über neuere Geometrie (Leipzig: B. G. Teubner; ia:vorlesungenubern028832mbp…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "changelog"
@@ -670,6 +670,18 @@
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "src.geometor.pasch.app"
     },
+    "modules/api/src/geometor/pasch/assemble/index": {
+      "id": "modules/api/src/geometor/pasch/assemble/index",
+      "docname": "modules/api/src/geometor/pasch/assemble/index",
+      "type": "article",
+      "title": "src.geometor.pasch.assemble",
+      "url": "https://geometor.github.io/pasch/modules/api/src/geometor/pasch/assemble/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Deterministic source-first Book Codex assembler for Pasch’s Vorlesungen (1882).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "src.geometor.pasch.assemble"
+    },
     "modules/api/src/geometor/pasch/index": {
       "id": "modules/api/src/geometor/pasch/index",
       "docname": "modules/api/src/geometor/pasch/index",
@@ -689,7 +701,7 @@
       "title": "src.geometor.pasch.order",
       "url": "https://geometor.github.io/pasch/modules/api/src/geometor/pasch/order/",
       "kicker": "GEOMETOR • pasch",
-      "description": "Moritz Pasch’s linear betweenness, planar separation axiom (Vorlesungen, 1882), and symbolic order audits of Euclid’s Elements I.16 and I.21.",
+      "description": "Linear betweenness, planar separation (Vorlesungen, 1882), and Euclid order audits.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "src.geometor.pasch.order"
@@ -701,7 +713,7 @@
       "title": "src.geometor.pasch.render",
       "url": "https://geometor.github.io/pasch/modules/api/src/geometor/pasch/render/",
       "kicker": "GEOMETOR • pasch",
-      "description": "Exact SymPy-driven SVG figure builder generating the standalone .euclid-graphic diagrams for geometor/pasch.",
+      "description": "Exact SymPy-driven SVG figure builder for geometor/pasch.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "src.geometor.pasch.render"
@@ -1158,7 +1170,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/pasch/sources/",
       "kicker": "GEOMETOR • pasch",
-      "description": "Lectures on Modern Geometry is transcribed directly from Public Domain archival scans indexed in resources/vorlesungen_1882/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description": "Lectures on Modern Geometry is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "Sources",
@@ -1192,20 +1204,110 @@
         "usage"
       ]
     },
+    "vorlesungen_1882/einleitung/de": {
+      "id": "vorlesungen_1882/einleitung/de",
+      "docname": "vorlesungen_1882/einleitung/de",
+      "type": "section",
+      "title": "Einleitung",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/einleitung/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Die neuere Geometrie bildet, ihrer Entstehung nach, einen Gegensatz nicht so sehr zur Geometrie der Alten, wie zur analytischen Geometrie. Von der Geometrie der Alten, wie sie von Euklid zusammengefasst, nachher stetig erweitert und…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Einleitung",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-einleitung-de",
+        "pasch-einleitung-de"
+      ]
+    },
+    "vorlesungen_1882/einleitung/index": {
+      "id": "vorlesungen_1882/einleitung/index",
+      "docname": "vorlesungen_1882/einleitung/index",
+      "type": "section",
+      "title": "Introduction",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/einleitung/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Contrasts elementary Euclidean, analytic, and modern synthetic geometry, isolating the empirical notions of physical body, bounded surface, bounded line, and point as the starting point of rigorous geometric deduction.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Introduction",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-einleitung-en",
+        "pasch-einleitung-en",
+        "pasch-einleitung"
+      ]
+    },
+    "vorlesungen_1882/einleitung/notes": {
+      "id": "vorlesungen_1882/einleitung/notes",
+      "docname": "vorlesungen_1882/einleitung/notes",
+      "type": "notes",
+      "title": "Critical Notes: Introduction",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/einleitung/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Contrasts elementary Euclidean, analytic, and modern synthetic geometry, isolating the empirical notions of physical body, bounded surface, bounded line, and point as the starting point of rigorous geometric deduction.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Critical Notes: Introduction",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-einleitung-notes",
+        "pasch-einleitung-notes"
+      ]
+    },
+    "vorlesungen_1882/einleitung/summary": {
+      "id": "vorlesungen_1882/einleitung/summary",
+      "docname": "vorlesungen_1882/einleitung/summary",
+      "type": "summary",
+      "title": "Summary: Introduction",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/einleitung/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Contrasts elementary Euclidean, analytic, and modern synthetic geometry, isolating the empirical notions of physical body, bounded surface, bounded line, and point as the starting point of rigorous geometric deduction.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Summary: Introduction",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-einleitung-summary",
+        "pasch-einleitung-summary"
+      ]
+    },
     "vorlesungen_1882/index": {
       "id": "vorlesungen_1882/index",
       "docname": "vorlesungen_1882/index",
       "type": "book",
       "title": "Lectures on Modern Geometry",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/",
-      "subtitle": "Vorlesungen über neuere Geometrie — Moritz Pasch (1882)",
+      "subtitle": "Vorlesungen über neuere Geometrie (1882) — Moritz Pasch",
       "kicker": "GEOMETOR • pasch",
-      "hero_kicker": "First Edition · 1882 (B. G. Teubner, Leipzig) · §§ 1–2 & §§ 8–12 · 4 Tracks",
-      "description": "The complete four-track edition uniting the 1882 German text, original English translation, structural summaries.",
+      "hero_kicker": "Leipzig · 1882 (B. G. Teubner) · Vorwort, Einleitung, §§ 1–23 & Inhalt · 217 Folios · 4 Tracks",
+      "description": "Complete 26-unit critical edition of Moritz Pasch’s 1882 Vorlesungen über neuere Geometrie uniting the verbatim Leipzig print witness, direct-voice English translation, analytical summaries, archival plates, and scholarly notes.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
       "image_alt": "Lectures on Modern Geometry",
+      "media_style": "vector",
       "facets": {
         "author": "Moritz Pasch",
         "year": "1882",
@@ -1222,18 +1324,17 @@
         "vorlesungen_1882-index"
       ]
     },
-    "vorlesungen_1882/sec_01_betweenness/de": {
-      "id": "vorlesungen_1882/sec_01_betweenness/de",
-      "docname": "vorlesungen_1882/sec_01_betweenness/de",
-      "type": "de",
-      "title": "§ 1: Grundlegung & Von der geraden Linie",
-      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01_betweenness/de.html",
+    "vorlesungen_1882/inhalt/de": {
+      "id": "vorlesungen_1882/inhalt/de",
+      "docname": "vorlesungen_1882/inhalt/de",
+      "type": "contents",
+      "title": "Inhaltsverzeichniss",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/inhalt/de.html",
       "kicker": "GEOMETOR • pasch",
-      "description": "Vorwort und Einleitung (Gießen, 1882)",
+      "description": "Von der geraden Linie",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
-      "image_alt": "Moritz Paschs Grundsätze I-VIII der linearen Zwischenbeziehung auf begrenzten geraden Strecken AB.",
+      "image_alt": "Inhaltsverzeichniss",
       "facets": {
         "languages": [
           "English",
@@ -1241,22 +1342,117 @@
         ]
       },
       "labels": [
+        "vorlesungen_1882-inhalt-de",
+        "pasch-inhalt-de"
+      ]
+    },
+    "vorlesungen_1882/inhalt/index": {
+      "id": "vorlesungen_1882/inhalt/index",
+      "docname": "vorlesungen_1882/inhalt/index",
+      "type": "contents",
+      "title": "Table of Contents",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/inhalt/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Authentic 1882 Leipzig B. G. Teubner printed Table of Contents (Inhaltsverzeichniss, p. [202]) listing the Introduction and all twenty-three paragraphs (§§ 1–23) with original pagination.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Table of Contents",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-inhalt-en",
+        "pasch-inhalt-en",
+        "pasch-inhalt"
+      ]
+    },
+    "vorlesungen_1882/inhalt/notes": {
+      "id": "vorlesungen_1882/inhalt/notes",
+      "docname": "vorlesungen_1882/inhalt/notes",
+      "type": "notes",
+      "title": "Critical Notes: Table of Contents",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/inhalt/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Authentic 1882 Leipzig B. G. Teubner printed Table of Contents (Inhaltsverzeichniss, p. [202]) listing the Introduction and all twenty-three paragraphs (§§ 1–23) with original pagination.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Critical Notes: Table of Contents",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-inhalt-notes",
+        "pasch-inhalt-notes"
+      ]
+    },
+    "vorlesungen_1882/inhalt/summary": {
+      "id": "vorlesungen_1882/inhalt/summary",
+      "docname": "vorlesungen_1882/inhalt/summary",
+      "type": "summary",
+      "title": "Summary: Table of Contents",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/inhalt/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Authentic 1882 Leipzig B. G. Teubner printed Table of Contents (Inhaltsverzeichniss, p. [202]) listing the Introduction and all twenty-three paragraphs (§§ 1–23) with original pagination.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Summary: Table of Contents",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-inhalt-summary",
+        "pasch-inhalt-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_01/de": {
+      "id": "vorlesungen_1882/sec_01/de",
+      "docname": "vorlesungen_1882/sec_01/de",
+      "type": "section",
+      "title": "§ 1. Von der geraden Linie",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Wir werden uns zunächst mit der geraden Linie beschäftigen. Man sagt: durch zwei Punkte kann man eine gerade Linie ziehen. Die Linie kann aber verschieden begrenzt werden; die Unbestimmtheit der Begrenzung hat dahin geführt, dass von der…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01/0015.g1_300w_ca3c836e.webp",
+      "image_alt": "Straight segment AB with interior point C",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_01-de",
+        "pasch-sec_01-de",
+        "pasch-sec-01-de",
         "pasch-sec-1-de",
         "pasch-unit-1-de"
       ]
     },
-    "vorlesungen_1882/sec_01_betweenness/index": {
-      "id": "vorlesungen_1882/sec_01_betweenness/index",
-      "docname": "vorlesungen_1882/sec_01_betweenness/index",
+    "vorlesungen_1882/sec_01/index": {
+      "id": "vorlesungen_1882/sec_01/index",
+      "docname": "vorlesungen_1882/sec_01/index",
       "type": "section",
-      "title": "§ 1: Grounding Geometry & Linear Betweenness",
-      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01_betweenness/",
+      "title": "§ 1. On the Straight Line",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01/",
       "kicker": "GEOMETOR • pasch",
-      "description": "Preface & Introduction (Vorwort & Einleitung, Giessen, 1882)",
-      "description_source": "fallback",
+      "description": "Establishes the eight nuclear axioms (Grundsätze I–VIII) of bounded straight segments and linear betweenness, derives the prolonged straight line, ray separation, four-point order, and examines the empirical limits of geometric observation.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
-      "image_alt": "Moritz Pasch's linear betweenness axioms (Grundsätze I-VIII) for open segments AB and four-point separation of collinear pairs.",
+      "image": "https://geometor.github.io/pasch/_images/pasch_sec01_linear_betweenness_separation.svg",
+      "image_alt": "Straight segment AB with interior point C",
+      "media_style": "vector",
+      "featured": 1,
       "facets": {
         "languages": [
           "English",
@@ -1264,22 +1460,27 @@
         ]
       },
       "labels": [
+        "vorlesungen_1882-sec_01-en",
+        "pasch-sec_01-en",
+        "pasch-sec_01",
+        "pasch-sec-01-en",
+        "pasch-sec-01",
         "pasch-sec-1-en",
         "pasch-unit-1-en"
       ]
     },
-    "vorlesungen_1882/sec_01_betweenness/notes": {
-      "id": "vorlesungen_1882/sec_01_betweenness/notes",
-      "docname": "vorlesungen_1882/sec_01_betweenness/notes",
+    "vorlesungen_1882/sec_01/notes": {
+      "id": "vorlesungen_1882/sec_01/notes",
+      "docname": "vorlesungen_1882/sec_01/notes",
       "type": "notes",
-      "title": "§ 1 Critical Notes: From Pasch’s Eight Grundsätze to Hilbert Group II",
-      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01_betweenness/notes.html",
+      "title": "Critical Notes: § 1. On the Straight Line",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01/notes.html",
       "kicker": "GEOMETOR • pasch",
-      "description": "Direct Lineage to Hilbert’s Axioms II 1–3 (1899): Seventeen years after Pasch’s Vorlesungen, David Hilbert (Grundlagen § 3, geometor/hilbert) compressed Pasch’s Grundsätze I–VIII into his Group II linear order axioms (II 1: symmetry…",
-      "description_source": "fallback",
+      "description": "Establishes the eight nuclear axioms (Grundsätze I–VIII) of bounded straight segments and linear betweenness, derives the prolonged straight line, ray separation, four-point order, and examines the empirical limits of geometric observation.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
-      "image_alt": "Moritz Pasch's linear betweenness axioms (Grundsätze I-VIII) for open segments AB and four-point separation of collinear pairs.",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01/0015.g1_300w_ca3c836e.webp",
+      "image_alt": "Straight segment AB with interior point C",
       "facets": {
         "languages": [
           "English",
@@ -1287,22 +1488,25 @@
         ]
       },
       "labels": [
+        "vorlesungen_1882-sec_01-notes",
+        "pasch-sec_01-notes",
+        "pasch-sec-01-notes",
         "pasch-sec-1-notes",
         "pasch-unit-1-notes"
       ]
     },
-    "vorlesungen_1882/sec_01_betweenness/summary": {
-      "id": "vorlesungen_1882/sec_01_betweenness/summary",
-      "docname": "vorlesungen_1882/sec_01_betweenness/summary",
+    "vorlesungen_1882/sec_01/summary": {
+      "id": "vorlesungen_1882/sec_01/summary",
+      "docname": "vorlesungen_1882/sec_01/summary",
       "type": "summary",
-      "title": "§ 1 Summary: Bounded Segments & Linear Betweenness Axioms",
-      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01_betweenness/summary.html",
+      "title": "Summary: § 1. On the Straight Line",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01/summary.html",
       "kicker": "GEOMETOR • pasch",
-      "description": "Bounded Segments Before Infinite Lines (Einleitung): Pasch begins from finite observable straight segments AB and the ternary relation “C lies inside AB” (betweenness) rather than assuming completed infinite lines a priori.",
-      "description_source": "fallback",
+      "description": "Establishes the eight nuclear axioms (Grundsätze I–VIII) of bounded straight segments and linear betweenness, derives the prolonged straight line, ray separation, four-point order, and examines the empirical limits of geometric observation.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
-      "image_alt": "Moritz Pasch's linear betweenness axioms (Grundsätze I-VIII) for open segments AB and four-point separation of collinear pairs.",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_01/0015.g1_300w_ca3c836e.webp",
+      "image_alt": "Straight segment AB with interior point C",
       "facets": {
         "languages": [
           "English",
@@ -1310,22 +1514,25 @@
         ]
       },
       "labels": [
+        "vorlesungen_1882-sec_01-summary",
+        "pasch-sec_01-summary",
+        "pasch-sec-01-summary",
         "pasch-sec-1-summary",
         "pasch-unit-1-summary"
       ]
     },
-    "vorlesungen_1882/sec_02_planar_separation/de": {
-      "id": "vorlesungen_1882/sec_02_planar_separation/de",
-      "docname": "vorlesungen_1882/sec_02_planar_separation/de",
-      "type": "de",
-      "title": "§ 2 & §§ 8–12: Von der Ebene, Strahlenbündel & Deduktives Manifest",
-      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02_planar_separation/de.html",
+    "vorlesungen_1882/sec_02/de": {
+      "id": "vorlesungen_1882/sec_02/de",
+      "docname": "vorlesungen_1882/sec_02/de",
+      "type": "section",
+      "title": "§ 2. Von den Ebenen",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02/de.html",
       "kicker": "GEOMETOR • pasch",
-      "description": "§ 2. Von der Ebene — Der IV. Grundsatz (S. 17–27)",
+      "description": "Gehen wir nun von drei beliebigen, nicht in eine Gerade gehörigen Punkten A, B, C aus und legen durch sie eine ebene Fläche. Wenn durch die Punkte A, B, C und einen weiteren Punkt D sich ebenfalls eine ebene Fläche legen lässt, so braucht…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg",
-      "image_alt": "Paschs IV. Grundsatz der Ebene (1882 S. 21) am Dreieck ABC und deduktiver Nachweis für Euklid I.21.",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02/0031.g1_300w_4b4fec5a.webp",
+      "image_alt": "Fig. 5: Pasch's Axiom diagram — triangle ABC with transversal DE through F on AB and G on AC",
       "facets": {
         "languages": [
           "English",
@@ -1333,22 +1540,27 @@
         ]
       },
       "labels": [
+        "vorlesungen_1882-sec_02-de",
+        "pasch-sec_02-de",
+        "pasch-sec-02-de",
         "pasch-sec-2-de",
         "pasch-unit-2-de"
       ]
     },
-    "vorlesungen_1882/sec_02_planar_separation/index": {
-      "id": "vorlesungen_1882/sec_02_planar_separation/index",
-      "docname": "vorlesungen_1882/sec_02_planar_separation/index",
+    "vorlesungen_1882/sec_02/index": {
+      "id": "vorlesungen_1882/sec_02/index",
+      "docname": "vorlesungen_1882/sec_02/index",
       "type": "section",
-      "title": "§ 2 & §§ 8–12: Planar Separation Axiom & Ideal Sheaves",
-      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02_planar_separation/",
+      "title": "§ 2. On Planes",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02/",
       "kicker": "GEOMETOR • pasch",
-      "description": "§ 2. On the Plane and Pasch’s Planar Separation Axiom (pp. 17–27)",
-      "description_source": "fallback",
+      "description": "Introduces bounded planar surfaces and the four planar nuclear axioms—culminating in Pasch’s Axiom (IV. Grundsatz, p. 21)—and proves that a transversal enters and exits a triangle through strictly two open sides, dividing every plane into…",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg",
-      "image_alt": "Pasch's IV. Grundsatz (1882 p. 21) on triangle ABC and deductive proof of Euclid I.21 ray exit E on AC.",
+      "image": "https://geometor.github.io/pasch/_images/pasch_sec02_planar_axiom_euclid_gaps.svg",
+      "image_alt": "Fig. 5: Pasch's Axiom diagram — triangle ABC with transversal DE through F on AB and G on AC",
+      "media_style": "vector",
+      "featured": 1,
       "facets": {
         "languages": [
           "English",
@@ -1356,22 +1568,27 @@
         ]
       },
       "labels": [
+        "vorlesungen_1882-sec_02-en",
+        "pasch-sec_02-en",
+        "pasch-sec_02",
+        "pasch-sec-02-en",
+        "pasch-sec-02",
         "pasch-sec-2-en",
         "pasch-unit-2-en"
       ]
     },
-    "vorlesungen_1882/sec_02_planar_separation/notes": {
-      "id": "vorlesungen_1882/sec_02_planar_separation/notes",
-      "docname": "vorlesungen_1882/sec_02_planar_separation/notes",
+    "vorlesungen_1882/sec_02/notes": {
+      "id": "vorlesungen_1882/sec_02/notes",
+      "docname": "vorlesungen_1882/sec_02/notes",
       "type": "notes",
-      "title": "§ 2 & §§ 8–12 Critical Notes: Closing Euclid’s Gaps & the Birth of Modern Axiomatics",
-      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02_planar_separation/notes.html",
+      "title": "Critical Notes: § 2. On Planes",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02/notes.html",
       "kicker": "GEOMETOR • pasch",
-      "description": "Closing Euclid’s I.16 and I.21 Order Gaps (`geometor.pasch.order`):",
-      "description_source": "fallback",
+      "description": "Introduces bounded planar surfaces and the four planar nuclear axioms—culminating in Pasch’s Axiom (IV. Grundsatz, p. 21)—and proves that a transversal enters and exits a triangle through strictly two open sides, dividing every plane into…",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg",
-      "image_alt": "Pasch's IV. Grundsatz (1882 p. 21) on triangle ABC and deductive proof of Euclid I.21 ray exit E on AC.",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02/0031.g1_300w_4b4fec5a.webp",
+      "image_alt": "Fig. 5: Pasch's Axiom diagram — triangle ABC with transversal DE through F on AB and G on AC",
       "facets": {
         "languages": [
           "English",
@@ -1379,22 +1596,25 @@
         ]
       },
       "labels": [
+        "vorlesungen_1882-sec_02-notes",
+        "pasch-sec_02-notes",
+        "pasch-sec-02-notes",
         "pasch-sec-2-notes",
         "pasch-unit-2-notes"
       ]
     },
-    "vorlesungen_1882/sec_02_planar_separation/summary": {
-      "id": "vorlesungen_1882/sec_02_planar_separation/summary",
-      "docname": "vorlesungen_1882/sec_02_planar_separation/summary",
+    "vorlesungen_1882/sec_02/summary": {
+      "id": "vorlesungen_1882/sec_02/summary",
+      "docname": "vorlesungen_1882/sec_02/summary",
       "type": "summary",
-      "title": "§ 2 & §§ 8–12 Summary: Pasch’s Axiom, Finite Sheaves & Formal Deduction",
-      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02_planar_separation/summary.html",
+      "title": "Summary: § 2. On Planes",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02/summary.html",
       "kicker": "GEOMETOR • pasch",
-      "description": "Pasch’s Planar Separation Axiom (§ 2, IV. Grundsatz, p. 21): Any coplanar line avoiding vertices A, B, C that enters open side AB must exit through open side AC or open side BC.",
-      "description_source": "fallback",
+      "description": "Introduces bounded planar surfaces and the four planar nuclear axioms—culminating in Pasch’s Axiom (IV. Grundsatz, p. 21)—and proves that a transversal enters and exits a triangle through strictly two open sides, dividing every plane into…",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg",
-      "image_alt": "Pasch's IV. Grundsatz (1882 p. 21) on triangle ABC and deductive proof of Euclid I.21 ray exit E on AC.",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_02/0031.g1_300w_4b4fec5a.webp",
+      "image_alt": "Fig. 5: Pasch's Axiom diagram — triangle ABC with transversal DE through F on AB and G on AC",
       "facets": {
         "languages": [
           "English",
@@ -1402,8 +1622,2092 @@
         ]
       },
       "labels": [
+        "vorlesungen_1882-sec_02-summary",
+        "pasch-sec_02-summary",
+        "pasch-sec-02-summary",
         "pasch-sec-2-summary",
         "pasch-unit-2-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_03/de": {
+      "id": "vorlesungen_1882/sec_03/de",
+      "docname": "vorlesungen_1882/sec_03/de",
+      "type": "section",
+      "title": "§ 3. Vom Strahlenbüschel",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_03/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Wenn in einer Geraden m drei Punkte A, B, C angenommen werden, so muss einer zwischen den beiden andern liegen. Wie schon in § 1 erwähnt worden ist, sagt man: die Punkte A und B liegen auf derselben Seite von C, wenn C nicht zwischen…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_03/0038.g1_300w_9b94548a.webp",
+      "image_alt": "Fig. 9. Strahlenbüschel S mit Schenkeln SA, SB, SC und Schnittpunkt M auf AB",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_03-de",
+        "pasch-sec_03-de",
+        "pasch-sec-03-de"
+      ]
+    },
+    "vorlesungen_1882/sec_03/index": {
+      "id": "vorlesungen_1882/sec_03/index",
+      "docname": "vorlesungen_1882/sec_03/index",
+      "type": "section",
+      "title": "§ 3. On the Pencil of Rays",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_03/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Defines the flat pencil of rays through a vertex in a plane, transfers linear order to rays via transversals, and derives the separation of four coplanar rays without invoking angular measurement.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_03/0038.g1.png",
+      "image_alt": "Fig. 9: Pencil of rays S with half-lines SA, SB, SC and intersection point M on AB",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_03-en",
+        "pasch-sec_03-en",
+        "pasch-sec_03",
+        "pasch-sec-03-en",
+        "pasch-sec-03"
+      ]
+    },
+    "vorlesungen_1882/sec_03/notes": {
+      "id": "vorlesungen_1882/sec_03/notes",
+      "docname": "vorlesungen_1882/sec_03/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 3. On the Pencil of Rays",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_03/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Defines the flat pencil of rays through a vertex in a plane, transfers linear order to rays via transversals, and derives the separation of four coplanar rays without invoking angular measurement.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_03/0038.g1_300w_9b94548a.webp",
+      "image_alt": "Fig. 9: Pencil of rays S with half-lines SA, SB, SC and intersection point M on AB",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_03-notes",
+        "pasch-sec_03-notes",
+        "pasch-sec-03-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_03/summary": {
+      "id": "vorlesungen_1882/sec_03/summary",
+      "docname": "vorlesungen_1882/sec_03/summary",
+      "type": "summary",
+      "title": "Summary: § 3. On the Pencil of Rays",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_03/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Defines the flat pencil of rays through a vertex in a plane, transfers linear order to rays via transversals, and derives the separation of four coplanar rays without invoking angular measurement.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_03/0038.g1_300w_9b94548a.webp",
+      "image_alt": "Fig. 9: Pencil of rays S with half-lines SA, SB, SC and intersection point M on AB",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_03-summary",
+        "pasch-sec_03-summary",
+        "pasch-sec-03-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_04/de": {
+      "id": "vorlesungen_1882/sec_04/de",
+      "docname": "vorlesungen_1882/sec_04/de",
+      "type": "section",
+      "title": "§ 4. Vom Ebenenbüschel",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_04/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Wenn die Punkte A und B ausserhalb der Ebene P liegen, so sind zwei Fälle zu unterscheiden: die Ebene P schneidet entweder die Gerade AB zwischen A und B, oder nicht. Im ersten Falle sagt man: die Ebene P geht zwischen A und B hindurch…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "§ 4. Vom Ebenenbüschel",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_04-de",
+        "pasch-sec_04-de",
+        "pasch-sec-04-de"
+      ]
+    },
+    "vorlesungen_1882/sec_04/index": {
+      "id": "vorlesungen_1882/sec_04/index",
+      "docname": "vorlesungen_1882/sec_04/index",
+      "type": "section",
+      "title": "§ 4. On the Pencil of Planes",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_04/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends order and separation to space, showing how every plane partitions space into two half-spaces and how a pencil of planes sharing an axis inherits separation from any transverse pencil of rays.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "§ 4. On the Pencil of Planes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_04-en",
+        "pasch-sec_04-en",
+        "pasch-sec_04",
+        "pasch-sec-04-en",
+        "pasch-sec-04"
+      ]
+    },
+    "vorlesungen_1882/sec_04/notes": {
+      "id": "vorlesungen_1882/sec_04/notes",
+      "docname": "vorlesungen_1882/sec_04/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 4. On the Pencil of Planes",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_04/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends order and separation to space, showing how every plane partitions space into two half-spaces and how a pencil of planes sharing an axis inherits separation from any transverse pencil of rays.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 4. On the Pencil of Planes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_04-notes",
+        "pasch-sec_04-notes",
+        "pasch-sec-04-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_04/summary": {
+      "id": "vorlesungen_1882/sec_04/summary",
+      "docname": "vorlesungen_1882/sec_04/summary",
+      "type": "summary",
+      "title": "Summary: § 4. On the Pencil of Planes",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_04/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends order and separation to space, showing how every plane partitions space into two half-spaces and how a pencil of planes sharing an axis inherits separation from any transverse pencil of rays.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Summary: § 4. On the Pencil of Planes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_04-summary",
+        "pasch-sec_04-summary",
+        "pasch-sec-04-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_05/de": {
+      "id": "vorlesungen_1882/sec_05/de",
+      "docname": "vorlesungen_1882/sec_05/de",
+      "type": "section",
+      "title": "§ 5. Vom Strahlenbündel",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_05/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Zwei Geraden l, m in einer Ebene bestimmen, sobald sie einen Punkt gemein haben, ein Strahlenbündel lm. Nimmt man einen Punkt A ausserhalb der Ebene lm, so entsteht die Forderung, A mit dem Scheitel des Bündels lm durch eine Gerade zu…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_05/0043.g1_300w_eb46ce79.webp",
+      "image_alt": "Fig. 11. Desargues-artige Raumkonstruktion zu den Geraden l, m, lambda",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_05-de",
+        "pasch-sec_05-de",
+        "pasch-sec-05-de"
+      ]
+    },
+    "vorlesungen_1882/sec_05/index": {
+      "id": "vorlesungen_1882/sec_05/index",
+      "docname": "vorlesungen_1882/sec_05/index",
+      "type": "section",
+      "title": "§ 5. On the Sheaf of Rays",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_05/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Constructs the sheaf of rays determined by two coplanar non-intersecting lines purely through finite intersections of planes, laying the finite geometric basis for ideal points without Euclid’s parallel postulate.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_05/0043.g1.png",
+      "image_alt": "Fig. 11. Spatial Desargues-type construction on the lines l, m, and lambda with points A, B, G on l, quadrangle C, D, E, F in plane lm, and C', D', E', F' in plane l-lambda",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_05-en",
+        "pasch-sec_05-en",
+        "pasch-sec_05",
+        "pasch-sec-05-en",
+        "pasch-sec-05"
+      ]
+    },
+    "vorlesungen_1882/sec_05/notes": {
+      "id": "vorlesungen_1882/sec_05/notes",
+      "docname": "vorlesungen_1882/sec_05/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 5. On the Sheaf of Rays",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_05/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Constructs the sheaf of rays determined by two coplanar non-intersecting lines purely through finite intersections of planes, laying the finite geometric basis for ideal points without Euclid’s parallel postulate.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_05/0043.g1_300w_eb46ce79.webp",
+      "image_alt": "Fig. 11. Spatial Desargues-type construction on the lines l, m, and lambda with points A, B, G on l, quadrangle C, D, E, F in plane lm, and C', D', E', F' in plane l-lambda",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_05-notes",
+        "pasch-sec_05-notes",
+        "pasch-sec-05-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_05/summary": {
+      "id": "vorlesungen_1882/sec_05/summary",
+      "docname": "vorlesungen_1882/sec_05/summary",
+      "type": "summary",
+      "title": "Summary: § 5. On the Sheaf of Rays",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_05/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Constructs the sheaf of rays determined by two coplanar non-intersecting lines purely through finite intersections of planes, laying the finite geometric basis for ideal points without Euclid’s parallel postulate.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_05/0043.g1_300w_eb46ce79.webp",
+      "image_alt": "Fig. 11. Spatial Desargues-type construction on the lines l, m, and lambda with points A, B, G on l, quadrangle C, D, E, F in plane lm, and C', D', E', F' in plane l-lambda",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_05-summary",
+        "pasch-sec_05-summary",
+        "pasch-sec-05-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_06/de": {
+      "id": "vorlesungen_1882/sec_06/de",
+      "docname": "vorlesungen_1882/sec_06/de",
+      "type": "section",
+      "title": "§ 6. Ausgedehntere Anwendung des Wortes „Punkt“",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_06/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Wir könnten auf dem Standpunkte, den wir jetzt einnehmen, das Wort „Punkt“ gänzlich entbehren und statt dessen bloss von Strahlenbündeln (beliebigen und eigentlichen) sprechen. Wir könnten dann eine Reihe von Beziehungen, zu denen wir…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "§ 6. Ausgedehntere Anwendung des Wortes „Punkt“",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_06-de",
+        "pasch-sec_06-de",
+        "pasch-sec-06-de"
+      ]
+    },
+    "vorlesungen_1882/sec_06/index": {
+      "id": "vorlesungen_1882/sec_06/index",
+      "docname": "vorlesungen_1882/sec_06/index",
+      "type": "section",
+      "title": "§ 6. Extended Use of the Word “Point”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_06/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends the name point to improper ray sheaves, proves incidence theorems uniformly for proper and improper points, and delivers a penetrating critique of unstated order gaps in Euclid’s Elements.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "§ 6. Extended Use of the Word “Point”",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_06-en",
+        "pasch-sec_06-en",
+        "pasch-sec_06",
+        "pasch-sec-06-en",
+        "pasch-sec-06"
+      ]
+    },
+    "vorlesungen_1882/sec_06/notes": {
+      "id": "vorlesungen_1882/sec_06/notes",
+      "docname": "vorlesungen_1882/sec_06/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 6. Extended Use of the Word “Point”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_06/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends the name point to improper ray sheaves, proves incidence theorems uniformly for proper and improper points, and delivers a penetrating critique of unstated order gaps in Euclid’s Elements.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 6. Extended Use of the Word “Point”",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_06-notes",
+        "pasch-sec_06-notes",
+        "pasch-sec-06-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_06/summary": {
+      "id": "vorlesungen_1882/sec_06/summary",
+      "docname": "vorlesungen_1882/sec_06/summary",
+      "type": "summary",
+      "title": "Summary: § 6. Extended Use of the Word “Point”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_06/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends the name point to improper ray sheaves, proves incidence theorems uniformly for proper and improper points, and delivers a penetrating critique of unstated order gaps in Euclid’s Elements.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Summary: § 6. Extended Use of the Word “Point”",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_06-summary",
+        "pasch-sec_06-summary",
+        "pasch-sec-06-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_07/de": {
+      "id": "vorlesungen_1882/sec_07/de",
+      "docname": "vorlesungen_1882/sec_07/de",
+      "type": "section",
+      "title": "§ 7. Ausgedehntere Anwendung des Wortes „Gerade“",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_07/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Die bisherigen Erörterungen haben nicht entschieden, ob man durch zwei beliebige Punkte eine Gerade ziehen kann, ob gemeinschaftliche Punkte zweier Ebenen in einer Geraden liegen, ob eine Ebene durch drei beliebige ihr angehörige und…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_07/0056.g1_300w_5b4654d5.webp",
+      "image_alt": "Fig. 12. Schematische Darstellung der Ebenen P und Q mit den Punkten A, B, C, D, E, F",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_07-de",
+        "pasch-sec_07-de",
+        "pasch-sec-07-de"
+      ]
+    },
+    "vorlesungen_1882/sec_07/index": {
+      "id": "vorlesungen_1882/sec_07/index",
+      "docname": "vorlesungen_1882/sec_07/index",
+      "type": "section",
+      "title": "§ 7. Extended Use of the Word “Straight Line”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_07/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Introduces improper straight lines determined by two improper points, proves the fundamental theorems of perspective triangles (Desargues), and establishes full planar incidence across proper and improper lines.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_07/0056.g1.png",
+      "image_alt": "Fig. 12. Schematic diagram of two overlapping planes P (containing D) and Q (containing E), sharing points A, B, C, with an external point F",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_07-en",
+        "pasch-sec_07-en",
+        "pasch-sec_07",
+        "pasch-sec-07-en",
+        "pasch-sec-07"
+      ]
+    },
+    "vorlesungen_1882/sec_07/notes": {
+      "id": "vorlesungen_1882/sec_07/notes",
+      "docname": "vorlesungen_1882/sec_07/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 7. Extended Use of the Word “Straight Line”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_07/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Introduces improper straight lines determined by two improper points, proves the fundamental theorems of perspective triangles (Desargues), and establishes full planar incidence across proper and improper lines.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_07/0056.g1_300w_5b4654d5.webp",
+      "image_alt": "Fig. 12. Schematic diagram of two overlapping planes P (containing D) and Q (containing E), sharing points A, B, C, with an external point F",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_07-notes",
+        "pasch-sec_07-notes",
+        "pasch-sec-07-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_07/summary": {
+      "id": "vorlesungen_1882/sec_07/summary",
+      "docname": "vorlesungen_1882/sec_07/summary",
+      "type": "summary",
+      "title": "Summary: § 7. Extended Use of the Word “Straight Line”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_07/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Introduces improper straight lines determined by two improper points, proves the fundamental theorems of perspective triangles (Desargues), and establishes full planar incidence across proper and improper lines.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_07/0056.g1_300w_5b4654d5.webp",
+      "image_alt": "Fig. 12. Schematic diagram of two overlapping planes P (containing D) and Q (containing E), sharing points A, B, C, with an external point F",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_07-summary",
+        "pasch-sec_07-summary",
+        "pasch-sec-07-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_08/de": {
+      "id": "vorlesungen_1882/sec_08/de",
+      "docname": "vorlesungen_1882/sec_08/de",
+      "type": "section",
+      "title": "§ 8. Ausgedehntere Anwendung des Wortes „Ebene“",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_08/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Durch die Sätze 3. 6. 8. des vorigen Paragraphen wird die Frage veranlasst, ob man durch drei Punkte, durch eine Gerade und einen Punkt, durch zwei einander schneidende Geraden eine Ebene legen kann, ohne über einen eigentlichen Punkt…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_08/0066.g1_300w_50c355a3.webp",
+      "image_alt": "Fig. 18",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_08-de",
+        "pasch-sec_08-de",
+        "pasch-sec-08-de"
+      ]
+    },
+    "vorlesungen_1882/sec_08/index": {
+      "id": "vorlesungen_1882/sec_08/index",
+      "docname": "vorlesungen_1882/sec_08/index",
+      "type": "section",
+      "title": "§ 8. Extended Use of the Word “Plane”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_08/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Completes the finite projective extension of space by defining improper planes, proving universal incidence of points, lines, and planes, and demonstrating invariance of four-element separation under central projection.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_08/0066.g1.png",
+      "image_alt": "Fig. 18. Triangle ABC with point D on line AB and point E on line AC, showing line DE directed toward side BC",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_08-en",
+        "pasch-sec_08-en",
+        "pasch-sec_08",
+        "pasch-sec-08-en",
+        "pasch-sec-08"
+      ]
+    },
+    "vorlesungen_1882/sec_08/notes": {
+      "id": "vorlesungen_1882/sec_08/notes",
+      "docname": "vorlesungen_1882/sec_08/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 8. Extended Use of the Word “Plane”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_08/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Completes the finite projective extension of space by defining improper planes, proving universal incidence of points, lines, and planes, and demonstrating invariance of four-element separation under central projection.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_08/0066.g1_300w_50c355a3.webp",
+      "image_alt": "Fig. 18. Triangle ABC with point D on line AB and point E on line AC, showing line DE directed toward side BC",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_08-notes",
+        "pasch-sec_08-notes",
+        "pasch-sec-08-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_08/summary": {
+      "id": "vorlesungen_1882/sec_08/summary",
+      "docname": "vorlesungen_1882/sec_08/summary",
+      "type": "summary",
+      "title": "Summary: § 8. Extended Use of the Word “Plane”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_08/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Completes the finite projective extension of space by defining improper planes, proving universal incidence of points, lines, and planes, and demonstrating invariance of four-element separation under central projection.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_08/0066.g1_300w_50c355a3.webp",
+      "image_alt": "Fig. 18. Triangle ABC with point D on line AB and point E on line AC, showing line DE directed toward side BC",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_08-summary",
+        "pasch-sec_08-summary",
+        "pasch-sec-08-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_09/de": {
+      "id": "vorlesungen_1882/sec_09/de",
+      "docname": "vorlesungen_1882/sec_09/de",
+      "type": "section",
+      "title": "§ 9. Ausgedehntere Anwendung des Wortes „zwischen“",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_09/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Geraden den Satz dahin formuliren, dass die Punkte AB durch cc' getrennt werden, wenn BC durch aa' und CA nicht durch bb' getrennt werden.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_09/0075.g1_300w_adc76ec2.webp",
+      "image_alt": "Fig. 28.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_09-de",
+        "pasch-sec_09-de",
+        "pasch-sec-09-de"
+      ]
+    },
+    "vorlesungen_1882/sec_09/index": {
+      "id": "vorlesungen_1882/sec_09/index",
+      "docname": "vorlesungen_1882/sec_09/index",
+      "type": "section",
+      "title": "§ 9. Extended Use of the Word “Between”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_09/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends betweenness and separation uniformly to all proper and improper elements of lines, flat pencils, and axial pencils so projective order obeys identical laws across every primitive one-dimensional form.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_09/0075.g1.png",
+      "image_alt": "Fig. 28. Triangle ABC cut by two transversals at a, b, c and a', b', c'.",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_09-en",
+        "pasch-sec_09-en",
+        "pasch-sec_09",
+        "pasch-sec-09-en",
+        "pasch-sec-09"
+      ]
+    },
+    "vorlesungen_1882/sec_09/notes": {
+      "id": "vorlesungen_1882/sec_09/notes",
+      "docname": "vorlesungen_1882/sec_09/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 9. Extended Use of the Word “Between”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_09/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends betweenness and separation uniformly to all proper and improper elements of lines, flat pencils, and axial pencils so projective order obeys identical laws across every primitive one-dimensional form.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_09/0075.g1_300w_adc76ec2.webp",
+      "image_alt": "Fig. 28. Triangle ABC cut by two transversals at a, b, c and a', b', c'.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_09-notes",
+        "pasch-sec_09-notes",
+        "pasch-sec-09-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_09/summary": {
+      "id": "vorlesungen_1882/sec_09/summary",
+      "docname": "vorlesungen_1882/sec_09/summary",
+      "type": "summary",
+      "title": "Summary: § 9. Extended Use of the Word “Between”",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_09/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends betweenness and separation uniformly to all proper and improper elements of lines, flat pencils, and axial pencils so projective order obeys identical laws across every primitive one-dimensional form.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_09/0075.g1_300w_adc76ec2.webp",
+      "image_alt": "Fig. 28. Triangle ABC cut by two transversals at a, b, c and a', b', c'.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_09-summary",
+        "pasch-sec_09-summary",
+        "pasch-sec-09-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_10/de": {
+      "id": "vorlesungen_1882/sec_10/de",
+      "docname": "vorlesungen_1882/sec_10/de",
+      "type": "section",
+      "title": "§ 10. Perspective Figuren",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_10/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Im vorigen Paragraphen sind Planfiguren und centrische Figuren wiederholt zu einander in Beziehung gesetzt worden, um Eigenschaften solcher Figuren zu beweisen. Mit einem Punkte ausserhalb ihrer Ebene wurden die Punkte einer Planfigur…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_10/0089.g1_300w_a092719f.webp",
+      "image_alt": "Fig. 31",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_10-de",
+        "pasch-sec_10-de",
+        "pasch-sec-10-de"
+      ]
+    },
+    "vorlesungen_1882/sec_10/index": {
+      "id": "vorlesungen_1882/sec_10/index",
+      "docname": "vorlesungen_1882/sec_10/index",
+      "type": "section",
+      "title": "§ 10. Perspective Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_10/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Develops the theory of perspective figures in plane and space, proves Desargues’s theorem and its converse for complete quadrangles and quadrilaterals, and lays the groundwork for harmonic constructions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_10/0089.g1.png",
+      "image_alt": "Fig. 31. Perspective triangles abc and a'b'c' from center O with corresponding side intersections f, g, h (Desargues configuration).",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_10-en",
+        "pasch-sec_10-en",
+        "pasch-sec_10",
+        "pasch-sec-10-en",
+        "pasch-sec-10"
+      ]
+    },
+    "vorlesungen_1882/sec_10/notes": {
+      "id": "vorlesungen_1882/sec_10/notes",
+      "docname": "vorlesungen_1882/sec_10/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 10. Perspective Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_10/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Develops the theory of perspective figures in plane and space, proves Desargues’s theorem and its converse for complete quadrangles and quadrilaterals, and lays the groundwork for harmonic constructions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_10/0089.g1_300w_a092719f.webp",
+      "image_alt": "Fig. 31. Perspective triangles abc and a'b'c' from center O with corresponding side intersections f, g, h (Desargues configuration).",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_10-notes",
+        "pasch-sec_10-notes",
+        "pasch-sec-10-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_10/summary": {
+      "id": "vorlesungen_1882/sec_10/summary",
+      "docname": "vorlesungen_1882/sec_10/summary",
+      "type": "summary",
+      "title": "Summary: § 10. Perspective Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_10/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Develops the theory of perspective figures in plane and space, proves Desargues’s theorem and its converse for complete quadrangles and quadrilaterals, and lays the groundwork for harmonic constructions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_10/0089.g1_300w_a092719f.webp",
+      "image_alt": "Fig. 31. Perspective triangles abc and a'b'c' from center O with corresponding side intersections f, g, h (Desargues configuration).",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_10-summary",
+        "pasch-sec_10-summary",
+        "pasch-sec-10-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_11/de": {
+      "id": "vorlesungen_1882/sec_11/de",
+      "docname": "vorlesungen_1882/sec_11/de",
+      "type": "section",
+      "title": "§ 11. Harmonische Gebilde",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_11/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Wenn zwei (gerade) Punktreihen auf verschiedenen Trägern aus gleichviel Elementen bestehen, und es soll geprüft werden, ob sie sich als perspective Gebilde auffassen lassen, so besteht das erste Erforderniss darin, dass die Träger in…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_11/0094.g1_300w_fec91c4c.webp",
+      "image_alt": "Fig. 34 — Vollständiges Viereck abcd und harmonische Punkte f, g, h, k",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_11-de",
+        "pasch-sec_11-de",
+        "pasch-sec-11-de"
+      ]
+    },
+    "vorlesungen_1882/sec_11/index": {
+      "id": "vorlesungen_1882/sec_11/index",
+      "docname": "vorlesungen_1882/sec_11/index",
+      "type": "section",
+      "title": "§ 11. Harmonic Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_11/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Defines harmonic quadruples via complete quadrangles, proves uniqueness, projective invariance, and mutual separation of conjugate harmonic pairs purely from the axioms of order, and derives harmonic poles and polars.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_11/0094.g1.png",
+      "image_alt": "Fig. 34. Complete quadrangle abcd constructing the fourth harmonic point k to f, g, h (with auxiliary point l).",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_11-en",
+        "pasch-sec_11-en",
+        "pasch-sec_11",
+        "pasch-sec-11-en",
+        "pasch-sec-11"
+      ]
+    },
+    "vorlesungen_1882/sec_11/notes": {
+      "id": "vorlesungen_1882/sec_11/notes",
+      "docname": "vorlesungen_1882/sec_11/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 11. Harmonic Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_11/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Defines harmonic quadruples via complete quadrangles, proves uniqueness, projective invariance, and mutual separation of conjugate harmonic pairs purely from the axioms of order, and derives harmonic poles and polars.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_11/0094.g1_300w_fec91c4c.webp",
+      "image_alt": "Fig. 34. Complete quadrangle abcd constructing the fourth harmonic point k to f, g, h (with auxiliary point l).",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_11-notes",
+        "pasch-sec_11-notes",
+        "pasch-sec-11-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_11/summary": {
+      "id": "vorlesungen_1882/sec_11/summary",
+      "docname": "vorlesungen_1882/sec_11/summary",
+      "type": "summary",
+      "title": "Summary: § 11. Harmonic Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_11/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Defines harmonic quadruples via complete quadrangles, proves uniqueness, projective invariance, and mutual separation of conjugate harmonic pairs purely from the axioms of order, and derives harmonic poles and polars.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_11/0094.g1_300w_fec91c4c.webp",
+      "image_alt": "Fig. 34. Complete quadrangle abcd constructing the fourth harmonic point k to f, g, h (with auxiliary point l).",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_11-summary",
+        "pasch-sec_11-summary",
+        "pasch-sec-11-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_12/de": {
+      "id": "vorlesungen_1882/sec_12/de",
+      "docname": "vorlesungen_1882/sec_12/de",
+      "type": "section",
+      "title": "§ 12. Von der Reciprocität",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_12/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Es ist jetzt an der Zeit, auf die zwischen graphischen Sätzen bestehenden Zusammenhänge näher einzugehen, welche zuerst in § 9 wahrgenommen werden konnten. Die eine Art der Zusammengehörigkeit wurde in § 10 begründet und in § 11 bereits…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "§ 12. Von der Reciprocität",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_12-de",
+        "pasch-sec_12-de",
+        "pasch-sec-12-de"
+      ]
+    },
+    "vorlesungen_1882/sec_12/index": {
+      "id": "vorlesungen_1882/sec_12/index",
+      "docname": "vorlesungen_1882/sec_12/index",
+      "type": "section",
+      "title": "§ 12. On Reciprocity",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_12/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Establishes the Principle of Reciprocity (duality between points and planes) from the formal symmetry of incidence and separation, culminating on p. 98 in Pasch’s landmark manifesto of modern formal deduction.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "§ 12. On Reciprocity",
+      "featured": 1,
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_12-en",
+        "pasch-sec_12-en",
+        "pasch-sec_12",
+        "pasch-sec-12-en",
+        "pasch-sec-12"
+      ]
+    },
+    "vorlesungen_1882/sec_12/notes": {
+      "id": "vorlesungen_1882/sec_12/notes",
+      "docname": "vorlesungen_1882/sec_12/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 12. On Reciprocity",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_12/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Establishes the Principle of Reciprocity (duality between points and planes) from the formal symmetry of incidence and separation, culminating on p. 98 in Pasch’s landmark manifesto of modern formal deduction.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 12. On Reciprocity",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_12-notes",
+        "pasch-sec_12-notes",
+        "pasch-sec-12-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_12/summary": {
+      "id": "vorlesungen_1882/sec_12/summary",
+      "docname": "vorlesungen_1882/sec_12/summary",
+      "type": "summary",
+      "title": "Summary: § 12. On Reciprocity",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_12/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Establishes the Principle of Reciprocity (duality between points and planes) from the formal symmetry of incidence and separation, culminating on p. 98 in Pasch’s landmark manifesto of modern formal deduction.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Summary: § 12. On Reciprocity",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_12-summary",
+        "pasch-sec_12-summary",
+        "pasch-sec-12-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_13/de": {
+      "id": "vorlesungen_1882/sec_13/de",
+      "docname": "vorlesungen_1882/sec_13/de",
+      "type": "section",
+      "title": "§ 13. Von den congruenten Figuren",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_13/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Bei der geometrischen Betrachtung einer Figur wird immer vorausgesetzt, dass ihre Bestandtheile einem festen Körper angehören oder doch mit einander in hinreichend fester Verbindung stehen. In den bisherigen Entwickelungen wurde sogar…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_13/0114.g1_300w_a0b19a14.webp",
+      "image_alt": "Fig. 37 — Abtragung der Strecke ab auf die Gerade g mit den Punkten b' und b''",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_13-de",
+        "pasch-sec_13-de",
+        "pasch-sec-13-de"
+      ]
+    },
+    "vorlesungen_1882/sec_13/index": {
+      "id": "vorlesungen_1882/sec_13/index",
+      "docname": "vorlesungen_1882/sec_13/index",
+      "type": "section",
+      "title": "§ 13. On Congruent Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_13/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Introduces congruence as an empirical nuclear relation on finite figures via ten explicit congruence axioms, proving segment transport, symmetry, transitivity, and rigid extension of congruent triangles and spatial figures.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_13/0114.g1.png",
+      "image_alt": "Fig. 37 — Laying off segment ab onto straight line g yielding points b' and b'' on opposite rays ac and ac'",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_13-en",
+        "pasch-sec_13-en",
+        "pasch-sec_13",
+        "pasch-sec-13-en",
+        "pasch-sec-13"
+      ]
+    },
+    "vorlesungen_1882/sec_13/notes": {
+      "id": "vorlesungen_1882/sec_13/notes",
+      "docname": "vorlesungen_1882/sec_13/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 13. On Congruent Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_13/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Introduces congruence as an empirical nuclear relation on finite figures via ten explicit congruence axioms, proving segment transport, symmetry, transitivity, and rigid extension of congruent triangles and spatial figures.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_13/0114.g1_300w_a0b19a14.webp",
+      "image_alt": "Fig. 37 — Laying off segment ab onto straight line g yielding points b' and b'' on opposite rays ac and ac'",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_13-notes",
+        "pasch-sec_13-notes",
+        "pasch-sec-13-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_13/summary": {
+      "id": "vorlesungen_1882/sec_13/summary",
+      "docname": "vorlesungen_1882/sec_13/summary",
+      "type": "summary",
+      "title": "Summary: § 13. On Congruent Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_13/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Introduces congruence as an empirical nuclear relation on finite figures via ten explicit congruence axioms, proving segment transport, symmetry, transitivity, and rigid extension of congruent triangles and spatial figures.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_13/0114.g1_300w_a0b19a14.webp",
+      "image_alt": "Fig. 37 — Laying off segment ab onto straight line g yielding points b' and b'' on opposite rays ac and ac'",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_13-summary",
+        "pasch-sec_13-summary",
+        "pasch-sec-13-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_14/de": {
+      "id": "vorlesungen_1882/sec_14/de",
+      "docname": "vorlesungen_1882/sec_14/de",
+      "type": "section",
+      "title": "§ 14. Ausdehnung der Congruenz auf beliebige Elemente",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_14/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "In den vorstehenden Grundsätzen treten als Elemente von congruenten Figuren nur Punkte und zwar eigentliche Punkte auf. In den beigegebenen Erläuterungen ist zwar diese Einschränkung nicht beobachtet worden; doch sollen für unsere ganze…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_14/0125.g1_300w_33e51af6.webp",
+      "image_alt": "Unnumbered inline diagram showing collinear points A, B, C with B as midpoint of AC",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_14-de",
+        "pasch-sec_14-de",
+        "pasch-sec-14-de"
+      ]
+    },
+    "vorlesungen_1882/sec_14/index": {
+      "id": "vorlesungen_1882/sec_14/index",
+      "docname": "vorlesungen_1882/sec_14/index",
+      "type": "section",
+      "title": "§ 14. Extension of Congruence to Arbitrary Elements",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_14/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends congruence from proper point configurations to arbitrary proper and improper elements, proving existence and uniqueness of segment midpoints, perpendicularity, and comparison of unequal segments.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_14/0126.g1.png",
+      "image_alt": "Unnumbered inline diagram showing collinear points A, B, C with B as midpoint of AC",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_14-en",
+        "pasch-sec_14-en",
+        "pasch-sec_14",
+        "pasch-sec-14-en",
+        "pasch-sec-14"
+      ]
+    },
+    "vorlesungen_1882/sec_14/notes": {
+      "id": "vorlesungen_1882/sec_14/notes",
+      "docname": "vorlesungen_1882/sec_14/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 14. Extension of Congruence to Arbitrary Elements",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_14/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends congruence from proper point configurations to arbitrary proper and improper elements, proving existence and uniqueness of segment midpoints, perpendicularity, and comparison of unequal segments.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_14/0125.g1_300w_33e51af6.webp",
+      "image_alt": "Unnumbered inline diagram showing collinear points A, B, C with B as midpoint of AC",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_14-notes",
+        "pasch-sec_14-notes",
+        "pasch-sec-14-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_14/summary": {
+      "id": "vorlesungen_1882/sec_14/summary",
+      "docname": "vorlesungen_1882/sec_14/summary",
+      "type": "summary",
+      "title": "Summary: § 14. Extension of Congruence to Arbitrary Elements",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_14/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Extends congruence from proper point configurations to arbitrary proper and improper elements, proving existence and uniqueness of segment midpoints, perpendicularity, and comparison of unequal segments.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_14/0125.g1_300w_33e51af6.webp",
+      "image_alt": "Unnumbered inline diagram showing collinear points A, B, C with B as midpoint of AC",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_14-summary",
+        "pasch-sec_14-summary",
+        "pasch-sec-14-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_15/de": {
+      "id": "vorlesungen_1882/sec_15/de",
+      "docname": "vorlesungen_1882/sec_15/de",
+      "type": "section",
+      "title": "§ 15. Herleitung einiger graphischen Sätze",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_15/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Die Lehre von den congruenten Figuren wollen wir zunächst benutzen, um die Stammsätze der projectiven Geometrie zu vervollständigen. Dabei muss wieder die Bestimmung festgehalten werden, wonach alle in die Betrachtung eingehenden Elemente…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_15/0128.g1_300w_e4372c18.webp",
+      "image_alt": "Unnumbered inline diagram showing harmonic net points A, B_0, B_1, B_2, B_3, B_4, ..., B_lambda, P, B_{lambda+1} and congruent segment markers C_2 through C_6",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_15-de",
+        "pasch-sec_15-de",
+        "pasch-sec-15-de"
+      ]
+    },
+    "vorlesungen_1882/sec_15/index": {
+      "id": "vorlesungen_1882/sec_15/index",
+      "docname": "vorlesungen_1882/sec_15/index",
+      "type": "section",
+      "title": "§ 15. Derivation of Certain Graphic Theorems",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_15/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Derives key projective graphic theorems—including Möbius’s harmonic net density, Pappus’s hexagon configuration, and the invariance of projectivities—combining order and congruence axioms before ascending to general projectivity.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_15/0129.g1.png",
+      "image_alt": "Unnumbered inline diagram showing harmonic net points A, B_0, B_1, B_2, B_3, B_4, ..., B_lambda, P, B_{lambda+1} and congruent segment markers C_2 through C_6",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_15-en",
+        "pasch-sec_15-en",
+        "pasch-sec_15",
+        "pasch-sec-15-en",
+        "pasch-sec-15"
+      ]
+    },
+    "vorlesungen_1882/sec_15/notes": {
+      "id": "vorlesungen_1882/sec_15/notes",
+      "docname": "vorlesungen_1882/sec_15/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 15. Derivation of Certain Graphic Theorems",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_15/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Derives key projective graphic theorems—including Möbius’s harmonic net density, Pappus’s hexagon configuration, and the invariance of projectivities—combining order and congruence axioms before ascending to general projectivity.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_15/0128.g1_300w_e4372c18.webp",
+      "image_alt": "Unnumbered inline diagram showing harmonic net points A, B_0, B_1, B_2, B_3, B_4, ..., B_lambda, P, B_{lambda+1} and congruent segment markers C_2 through C_6",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_15-notes",
+        "pasch-sec_15-notes",
+        "pasch-sec-15-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_15/summary": {
+      "id": "vorlesungen_1882/sec_15/summary",
+      "docname": "vorlesungen_1882/sec_15/summary",
+      "type": "summary",
+      "title": "Summary: § 15. Derivation of Certain Graphic Theorems",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_15/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Derives key projective graphic theorems—including Möbius’s harmonic net density, Pappus’s hexagon configuration, and the invariance of projectivities—combining order and congruence axioms before ascending to general projectivity.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_15/0128.g1_300w_e4372c18.webp",
+      "image_alt": "Unnumbered inline diagram showing harmonic net points A, B_0, B_1, B_2, B_3, B_4, ..., B_lambda, P, B_{lambda+1} and congruent segment markers C_2 through C_6",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_15-summary",
+        "pasch-sec_15-summary",
+        "pasch-sec-15-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_16/de": {
+      "id": "vorlesungen_1882/sec_16/de",
+      "docname": "vorlesungen_1882/sec_16/de",
+      "type": "section",
+      "title": "§ 16. Projective einförmige Gebilde",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_16/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "In § 12 haben wir gesehen, dass alle graphischen Sätze, welche auf dem damaligen Standpunkte überhaupt erreichbar waren, sich aus den graphischen Sätzen der §§ 7–9 deduciren lassen. Für den dadurch abgegrenzten Theil der graphischen…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_16/0138.g1_300w_e0f024b7.webp",
+      "image_alt": "Fig. 47 — Projective equivalence of abcd and badc, and harmonic criterion via lines f, g and points A, B, alpha, beta, gamma, alpha'",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_16-de",
+        "pasch-sec_16-de",
+        "pasch-sec-16-de"
+      ]
+    },
+    "vorlesungen_1882/sec_16/index": {
+      "id": "vorlesungen_1882/sec_16/index",
+      "docname": "vorlesungen_1882/sec_16/index",
+      "type": "section",
+      "title": "§ 16. Projective One-Dimensional Primitive Forms",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_16/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Establishes the theory of projective one-dimensional primitive forms, proves the Fundamental Theorem of Projective Geometry (uniqueness from three homologous element pairs), and analyzes superposed projectivities and involutions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_16/0138.g1.png",
+      "image_alt": "Fig. 47 — Projective equivalence of abcd and badc, and harmonic criterion via lines f, g and points A, B, alpha, beta, gamma, alpha'",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_16-en",
+        "pasch-sec_16-en",
+        "pasch-sec_16",
+        "pasch-sec-16-en",
+        "pasch-sec-16"
+      ]
+    },
+    "vorlesungen_1882/sec_16/notes": {
+      "id": "vorlesungen_1882/sec_16/notes",
+      "docname": "vorlesungen_1882/sec_16/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 16. Projective One-Dimensional Primitive Forms",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_16/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Establishes the theory of projective one-dimensional primitive forms, proves the Fundamental Theorem of Projective Geometry (uniqueness from three homologous element pairs), and analyzes superposed projectivities and involutions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_16/0138.g1_300w_e0f024b7.webp",
+      "image_alt": "Fig. 47 — Projective equivalence of abcd and badc, and harmonic criterion via lines f, g and points A, B, alpha, beta, gamma, alpha'",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_16-notes",
+        "pasch-sec_16-notes",
+        "pasch-sec-16-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_16/summary": {
+      "id": "vorlesungen_1882/sec_16/summary",
+      "docname": "vorlesungen_1882/sec_16/summary",
+      "type": "summary",
+      "title": "Summary: § 16. Projective One-Dimensional Primitive Forms",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_16/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Establishes the theory of projective one-dimensional primitive forms, proves the Fundamental Theorem of Projective Geometry (uniqueness from three homologous element pairs), and analyzes superposed projectivities and involutions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_16/0138.g1_300w_e0f024b7.webp",
+      "image_alt": "Fig. 47 — Projective equivalence of abcd and badc, and harmonic criterion via lines f, g and points A, B, alpha, beta, gamma, alpha'",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_16-summary",
+        "pasch-sec_16-summary",
+        "pasch-sec-16-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_17/de": {
+      "id": "vorlesungen_1882/sec_17/de",
+      "docname": "vorlesungen_1882/sec_17/de",
+      "type": "section",
+      "title": "§ 17. Collineare Figuren",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_17/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "einer Geraden stets Punkte einer Geraden entsprechen. Sind in der That abc Punkte einer Geraden g, so liegen die homologen Punkte a'b'c' auf einer Geraden g'. Ist g in P enthalten, so sind abc entsprechend gemein; liegt g ausserhalb P…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "§ 17. Collineare Figuren",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_17-de",
+        "pasch-sec_17-de",
+        "pasch-sec-17-de"
+      ]
+    },
+    "vorlesungen_1882/sec_17/index": {
+      "id": "vorlesungen_1882/sec_17/index",
+      "docname": "vorlesungen_1882/sec_17/index",
+      "type": "section",
+      "title": "§ 17. Collinear Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_17/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Develops planar and spatial collineations, proving determination from four general points in a plane or five in space, and characterizing collineations as bijections preserving all graphic properties.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "§ 17. Collinear Figures",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_17-en",
+        "pasch-sec_17-en",
+        "pasch-sec_17",
+        "pasch-sec-17-en",
+        "pasch-sec-17"
+      ]
+    },
+    "vorlesungen_1882/sec_17/notes": {
+      "id": "vorlesungen_1882/sec_17/notes",
+      "docname": "vorlesungen_1882/sec_17/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 17. Collinear Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_17/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Develops planar and spatial collineations, proving determination from four general points in a plane or five in space, and characterizing collineations as bijections preserving all graphic properties.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 17. Collinear Figures",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_17-notes",
+        "pasch-sec_17-notes",
+        "pasch-sec-17-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_17/summary": {
+      "id": "vorlesungen_1882/sec_17/summary",
+      "docname": "vorlesungen_1882/sec_17/summary",
+      "type": "summary",
+      "title": "Summary: § 17. Collinear Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_17/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Develops planar and spatial collineations, proving determination from four general points in a plane or five in space, and characterizing collineations as bijections preserving all graphic properties.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Summary: § 17. Collinear Figures",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_17-summary",
+        "pasch-sec_17-summary",
+        "pasch-sec-17-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_18/de": {
+      "id": "vorlesungen_1882/sec_18/de",
+      "docname": "vorlesungen_1882/sec_18/de",
+      "type": "section",
+      "title": "§ 18. Reciproke Figuren",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_18/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Der Name Projectivität wird, wie schon erwähnt, nicht bloss auf die collinearen Beziehungen angewendet. Um auch die übrigen hierher gehörigen Beziehungen kennen zu lernen, kann man folgenden Ausgangspunkt wählen.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "§ 18. Reciproke Figuren",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_18-de",
+        "pasch-sec_18-de",
+        "pasch-sec-18-de"
+      ]
+    },
+    "vorlesungen_1882/sec_18/index": {
+      "id": "vorlesungen_1882/sec_18/index",
+      "docname": "vorlesungen_1882/sec_18/index",
+      "type": "section",
+      "title": "§ 18. Reciprocal Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_18/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Constructs reciprocal (correlative) transformations between dual figures in plane and space, classifies involutory correlations into polar systems and null systems, and establishes their projective determination.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "§ 18. Reciprocal Figures",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_18-en",
+        "pasch-sec_18-en",
+        "pasch-sec_18",
+        "pasch-sec-18-en",
+        "pasch-sec-18"
+      ]
+    },
+    "vorlesungen_1882/sec_18/notes": {
+      "id": "vorlesungen_1882/sec_18/notes",
+      "docname": "vorlesungen_1882/sec_18/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 18. Reciprocal Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_18/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Constructs reciprocal (correlative) transformations between dual figures in plane and space, classifies involutory correlations into polar systems and null systems, and establishes their projective determination.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 18. Reciprocal Figures",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_18-notes",
+        "pasch-sec_18-notes",
+        "pasch-sec-18-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_18/summary": {
+      "id": "vorlesungen_1882/sec_18/summary",
+      "docname": "vorlesungen_1882/sec_18/summary",
+      "type": "summary",
+      "title": "Summary: § 18. Reciprocal Figures",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_18/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Constructs reciprocal (correlative) transformations between dual figures in plane and space, classifies involutory correlations into polar systems and null systems, and establishes their projective determination.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Summary: § 18. Reciprocal Figures",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_18-summary",
+        "pasch-sec_18-summary",
+        "pasch-sec-18-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_19/de": {
+      "id": "vorlesungen_1882/sec_19/de",
+      "docname": "vorlesungen_1882/sec_19/de",
+      "type": "section",
+      "title": "§ 19. Congruente Figuren in der eigentlichen Ebene",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_19/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "congruente Theile vorkommen, sind auch die homologen Theile der andern Figur congruent (§ 14 Seite 115).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_19/0156.g1_300w_87374e31.webp",
+      "image_alt": "Unnumbered diagram showing collinear points a, b, c on line f",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_19-de",
+        "pasch-sec_19-de",
+        "pasch-sec-19-de"
+      ]
+    },
+    "vorlesungen_1882/sec_19/index": {
+      "id": "vorlesungen_1882/sec_19/index",
+      "docname": "vorlesungen_1882/sec_19/index",
+      "type": "section",
+      "title": "§ 19. Congruent Figures in the Proper Plane",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_19/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Treats plane congruences as special collineations, derives perpendicularity, absolute poles and polars, axial reflections, rotations, and translations without presupposing the Euclidean parallel axiom.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_19/0157.g1.png",
+      "image_alt": "Unnumbered diagram showing collinear points a, b, c on the line f",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_19-en",
+        "pasch-sec_19-en",
+        "pasch-sec_19",
+        "pasch-sec-19-en",
+        "pasch-sec-19"
+      ]
+    },
+    "vorlesungen_1882/sec_19/notes": {
+      "id": "vorlesungen_1882/sec_19/notes",
+      "docname": "vorlesungen_1882/sec_19/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 19. Congruent Figures in the Proper Plane",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_19/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Treats plane congruences as special collineations, derives perpendicularity, absolute poles and polars, axial reflections, rotations, and translations without presupposing the Euclidean parallel axiom.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_19/0156.g1_300w_87374e31.webp",
+      "image_alt": "Unnumbered diagram showing collinear points a, b, c on the line f",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_19-notes",
+        "pasch-sec_19-notes",
+        "pasch-sec-19-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_19/summary": {
+      "id": "vorlesungen_1882/sec_19/summary",
+      "docname": "vorlesungen_1882/sec_19/summary",
+      "type": "summary",
+      "title": "Summary: § 19. Congruent Figures in the Proper Plane",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_19/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Treats plane congruences as special collineations, derives perpendicularity, absolute poles and polars, axial reflections, rotations, and translations without presupposing the Euclidean parallel axiom.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_19/0156.g1_300w_87374e31.webp",
+      "image_alt": "Unnumbered diagram showing collinear points a, b, c on the line f",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_19-summary",
+        "pasch-sec_19-summary",
+        "pasch-sec-19-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_20/de": {
+      "id": "vorlesungen_1882/sec_20/de",
+      "docname": "vorlesungen_1882/sec_20/de",
+      "type": "section",
+      "title": "§ 20. Die absoluten Polarsysteme",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_20/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Wir werden jetzt an den Begriff der absoluten Polare anknüpfen. Es seien RST eigentliche Punkte in einer Ebene E, rst ihre absoluten Polaren in E; die Gerade RS wird von r in dem mit R verknüpften Punkte R', von s in dem mit S verknüpften…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_20/0165.g1_300w_c62a44a5.webp",
+      "image_alt": "Fig. 64",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_20-de",
+        "pasch-sec_20-de",
+        "pasch-sec-20-de"
+      ]
+    },
+    "vorlesungen_1882/sec_20/index": {
+      "id": "vorlesungen_1882/sec_20/index",
+      "docname": "vorlesungen_1882/sec_20/index",
+      "type": "section",
+      "title": "§ 20. The Absolute Polar Systems",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_20/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Synthesizes Cayley and Klein’s projective metric viewpoint through the spatial absolute polar system, unifying Euclidean, hyperbolic (Gauss-Lobachevsky), and elliptic (Riemann) geometries under one projective framework.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_20/0165.g1.png",
+      "image_alt": "Fig. 64. Orthogonal ray pairs a, alpha at R and a', alpha' at S cutting the same absolute involution on the absolute line e.",
+      "media_style": "dark-plate",
+      "featured": 1,
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_20-en",
+        "pasch-sec_20-en",
+        "pasch-sec_20",
+        "pasch-sec-20-en",
+        "pasch-sec-20"
+      ]
+    },
+    "vorlesungen_1882/sec_20/notes": {
+      "id": "vorlesungen_1882/sec_20/notes",
+      "docname": "vorlesungen_1882/sec_20/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 20. The Absolute Polar Systems",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_20/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Synthesizes Cayley and Klein’s projective metric viewpoint through the spatial absolute polar system, unifying Euclidean, hyperbolic (Gauss-Lobachevsky), and elliptic (Riemann) geometries under one projective framework.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_20/0165.g1_300w_c62a44a5.webp",
+      "image_alt": "Fig. 64. Orthogonal ray pairs a, alpha at R and a', alpha' at S cutting the same absolute involution on the absolute line e.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_20-notes",
+        "pasch-sec_20-notes",
+        "pasch-sec-20-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_20/summary": {
+      "id": "vorlesungen_1882/sec_20/summary",
+      "docname": "vorlesungen_1882/sec_20/summary",
+      "type": "summary",
+      "title": "Summary: § 20. The Absolute Polar Systems",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_20/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Synthesizes Cayley and Klein’s projective metric viewpoint through the spatial absolute polar system, unifying Euclidean, hyperbolic (Gauss-Lobachevsky), and elliptic (Riemann) geometries under one projective framework.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_20/0165.g1_300w_c62a44a5.webp",
+      "image_alt": "Fig. 64. Orthogonal ray pairs a, alpha at R and a', alpha' at S cutting the same absolute involution on the absolute line e.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_20-summary",
+        "pasch-sec_20-summary",
+        "pasch-sec-20-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_21/de": {
+      "id": "vorlesungen_1882/sec_21/de",
+      "docname": "vorlesungen_1882/sec_21/de",
+      "type": "section",
+      "title": "§ 21. Doppelverhältnisse",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_21/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Unter den Begriffen, welche zur Beschreibung der Erscheinungen dienen, bilden die mathematischen Begriffe eine selbstständige Gruppe. Sie lassen sich mit einander durch eine Reihe von Beziehungen verknüpfen, ohne dass man andere Begriffe…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_21/0175.g1_300w_809f9a42.webp",
+      "image_alt": "Unnumbered diagram showing net elements a_{-2}, a_{-1}, a_0, a_1, a_2, u on a line",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_21-de",
+        "pasch-sec_21-de",
+        "pasch-sec-21-de"
+      ]
+    },
+    "vorlesungen_1882/sec_21/index": {
+      "id": "vorlesungen_1882/sec_21/index",
+      "docname": "vorlesungen_1882/sec_21/index",
+      "type": "section",
+      "title": "§ 21. Cross-Ratios",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_21/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Introduces numerical indices and projective cross-ratios directly from harmonic nets (following von Staudt and Möbius), proving the algebraic identities, permutation laws, and order-sign criterion of cross-ratios.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_21/0175.g1.png",
+      "image_alt": "Unnumbered diagram showing net elements a_{-2}, a_{-1}, a_0, a_1, a_2, u on a line",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_21-en",
+        "pasch-sec_21-en",
+        "pasch-sec_21",
+        "pasch-sec-21-en",
+        "pasch-sec-21"
+      ]
+    },
+    "vorlesungen_1882/sec_21/notes": {
+      "id": "vorlesungen_1882/sec_21/notes",
+      "docname": "vorlesungen_1882/sec_21/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 21. Cross-Ratios",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_21/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Introduces numerical indices and projective cross-ratios directly from harmonic nets (following von Staudt and Möbius), proving the algebraic identities, permutation laws, and order-sign criterion of cross-ratios.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_21/0175.g1_300w_809f9a42.webp",
+      "image_alt": "Unnumbered diagram showing net elements a_{-2}, a_{-1}, a_0, a_1, a_2, u on a line",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_21-notes",
+        "pasch-sec_21-notes",
+        "pasch-sec-21-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_21/summary": {
+      "id": "vorlesungen_1882/sec_21/summary",
+      "docname": "vorlesungen_1882/sec_21/summary",
+      "type": "summary",
+      "title": "Summary: § 21. Cross-Ratios",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_21/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Introduces numerical indices and projective cross-ratios directly from harmonic nets (following von Staudt and Möbius), proving the algebraic identities, permutation laws, and order-sign criterion of cross-ratios.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_21/0175.g1_300w_809f9a42.webp",
+      "image_alt": "Unnumbered diagram showing net elements a_{-2}, a_{-1}, a_0, a_1, a_2, u on a line",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_21-summary",
+        "pasch-sec_21-summary",
+        "pasch-sec-21-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_22/de": {
+      "id": "vorlesungen_1882/sec_22/de",
+      "docname": "vorlesungen_1882/sec_22/de",
+      "type": "section",
+      "title": "§ 22. Coordinaten",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_22/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Werden in einem einförmigen Gebilde drei Elemente abe festgehalten, und wird unter p ein beliebiges Element des Netzes abe, unter x der Index von p in dem Netze verstanden, so durchläuft x = (abep) alle rationalen Werthe2, mit Einschluss…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_22/0188.g1_300w_3836a11a.webp",
+      "image_alt": "Fig. 68",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_22-de",
+        "pasch-sec_22-de",
+        "pasch-sec-22-de"
+      ]
+    },
+    "vorlesungen_1882/sec_22/index": {
+      "id": "vorlesungen_1882/sec_22/index",
+      "docname": "vorlesungen_1882/sec_22/index",
+      "type": "section",
+      "title": "§ 22. Coordinates",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_22/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Constructs homogeneous projective coordinates for points, lines, and planes from fundamental reference frames, derives linear equations of incidence and duality, and represents projectivities, collineations, and correlations algebraically.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_22/0188.g1.png",
+      "image_alt": "Fig. 68: Projection of unit point e and point p from vertices a, b, c onto sides bc, ca, ab of fundamental triangle abc",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_22-en",
+        "pasch-sec_22-en",
+        "pasch-sec_22",
+        "pasch-sec-22-en",
+        "pasch-sec-22"
+      ]
+    },
+    "vorlesungen_1882/sec_22/notes": {
+      "id": "vorlesungen_1882/sec_22/notes",
+      "docname": "vorlesungen_1882/sec_22/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 22. Coordinates",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_22/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Constructs homogeneous projective coordinates for points, lines, and planes from fundamental reference frames, derives linear equations of incidence and duality, and represents projectivities, collineations, and correlations algebraically.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_22/0188.g1_300w_3836a11a.webp",
+      "image_alt": "Fig. 68: Projection of unit point e and point p from vertices a, b, c onto sides bc, ca, ab of fundamental triangle abc",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_22-notes",
+        "pasch-sec_22-notes",
+        "pasch-sec-22-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_22/summary": {
+      "id": "vorlesungen_1882/sec_22/summary",
+      "docname": "vorlesungen_1882/sec_22/summary",
+      "type": "summary",
+      "title": "Summary: § 22. Coordinates",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_22/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Constructs homogeneous projective coordinates for points, lines, and planes from fundamental reference frames, derives linear equations of incidence and duality, and represents projectivities, collineations, and correlations algebraically.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_22/0188.g1_300w_3836a11a.webp",
+      "image_alt": "Fig. 68: Projection of unit point e and point p from vertices a, b, c onto sides bc, ca, ab of fundamental triangle abc",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_22-summary",
+        "pasch-sec_22-summary",
+        "pasch-sec-22-summary"
+      ]
+    },
+    "vorlesungen_1882/sec_23/de": {
+      "id": "vorlesungen_1882/sec_23/de",
+      "docname": "vorlesungen_1882/sec_23/de",
+      "type": "section",
+      "title": "§ 23. Die stetige Zahlenreihe in der Geometrie",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_23/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Wurden fünf Punkte a, b, c, d, e festgehalten, von denen keine vier in einer Ebene liegen, so konnten wir jedes Element des Netzes abcde durch Zahlen darstellen. Jeder graphischen Beziehung zwischen solchen Elementen entsprach ein…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_23/0198.g1_300w_6bc36675.webp",
+      "image_alt": "Unnumbered inline diagram showing line segment BE with points h, p, k and approximating points h', k'",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_23-de",
+        "pasch-sec_23-de",
+        "pasch-sec-23-de"
+      ]
+    },
+    "vorlesungen_1882/sec_23/index": {
+      "id": "vorlesungen_1882/sec_23/index",
+      "docname": "vorlesungen_1882/sec_23/index",
+      "type": "section",
+      "title": "§ 23. The Continuous Number Series in Geometry",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_23/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Completes the treatise by analyzing the passage from rational harmonic nets to the real continuum via nested intervals, establishing analytic geometry over continuous coordinates, and assessing Euclidean versus non-Euclidean accuracy…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_23/0211.g1.png",
+      "image_alt": "Unnumbered diagram showing segment BE with points h, p, k and approximating net points h', k'",
+      "media_style": "dark-plate",
+      "featured": 1,
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_23-en",
+        "pasch-sec_23-en",
+        "pasch-sec_23",
+        "pasch-sec-23-en",
+        "pasch-sec-23"
+      ]
+    },
+    "vorlesungen_1882/sec_23/notes": {
+      "id": "vorlesungen_1882/sec_23/notes",
+      "docname": "vorlesungen_1882/sec_23/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 23. The Continuous Number Series in Geometry",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_23/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Completes the treatise by analyzing the passage from rational harmonic nets to the real continuum via nested intervals, establishing analytic geometry over continuous coordinates, and assessing Euclidean versus non-Euclidean accuracy…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_23/0198.g1_300w_6bc36675.webp",
+      "image_alt": "Unnumbered diagram showing segment BE with points h, p, k and approximating net points h', k'",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_23-notes",
+        "pasch-sec_23-notes",
+        "pasch-sec-23-notes"
+      ]
+    },
+    "vorlesungen_1882/sec_23/summary": {
+      "id": "vorlesungen_1882/sec_23/summary",
+      "docname": "vorlesungen_1882/sec_23/summary",
+      "type": "summary",
+      "title": "Summary: § 23. The Continuous Number Series in Geometry",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/sec_23/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Completes the treatise by analyzing the passage from rational harmonic nets to the real continuum via nested intervals, establishing analytic geometry over continuous coordinates, and assessing Euclidean versus non-Euclidean accuracy…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/sec_23/0198.g1_300w_6bc36675.webp",
+      "image_alt": "Unnumbered diagram showing segment BE with points h, p, k and approximating net points h', k'",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-sec_23-summary",
+        "pasch-sec_23-summary",
+        "pasch-sec-23-summary"
+      ]
+    },
+    "vorlesungen_1882/summary": {
+      "id": "vorlesungen_1882/summary",
+      "docname": "vorlesungen_1882/summary",
+      "type": "summary",
+      "title": "Lectures on Modern Geometry — Summary",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Book-level analytical summary of Moritz Pasch’s Vorlesungen über neuere Geometrie (Leipzig, 1882) spanning the Preface, Introduction, all twenty-three paragraphs (§§ 1–23), and the printed Inhaltsverzeichniss.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/0007.g1_300w_d4558440.webp",
+      "image_alt": "Verlagsmonogramm von B. G. Teubner (BGT) auf dem Titelblatt von 1882.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "pasch-summary",
+        "vorlesungen-summary",
+        "vorlesungen_1882-summary"
       ]
     },
     "vorlesungen_1882/title-de": {
@@ -1412,12 +3716,13 @@
       "type": "book_title",
       "title": "Vorlesungen über neuere Geometrie",
       "url": "https://geometor.github.io/pasch/vorlesungen_1882/title-de.html",
-      "subtitle": "Moritz Pasch (Leipzig, 1882)",
+      "subtitle": "Dr. Moritz Pasch (Leipzig: B. G. Teubner, 1882)",
       "kicker": "GEOMETOR • pasch",
-      "description": "„Es muss in der That, wenn anders die Geometrie wirklich deductiv sein soll, der Process des Folgerns überall unabhängig sein vom Sinn der geometrischen Begriffe, wie er unabhängig sein muss von den Figuren; nur die in den benutzten…",
-      "description_source": "fallback",
+      "description": "Originales Leipziger Titelblatt (B. G. Teubner, 1882) von Moritz Paschs Vorlesungen über neuere Geometrie mit vollständigem Inhaltsverzeichniss über alle 26 Abschnitte.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image_alt": "Vorlesungen über neuere Geometrie",
+      "image": "https://geometor.github.io/pasch/vorlesungen_1882/0007.g1_300w_d4558440.webp",
+      "image_alt": "Verlagsmonogramm von B. G. Teubner (BGT) auf dem Titelblatt von 1882.",
       "facets": {
         "author": "Moritz Pasch",
         "languages": [
@@ -1427,6 +3732,96 @@
       },
       "labels": [
         "vorlesungen_1882-title-de"
+      ]
+    },
+    "vorlesungen_1882/vorwort/de": {
+      "id": "vorlesungen_1882/vorwort/de",
+      "docname": "vorlesungen_1882/vorwort/de",
+      "type": "section",
+      "title": "Vorwort",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/vorwort/de.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Bei den bisherigen Bestrebungen, die grundlegenden Theile der Geometrie in eine Gestalt zu bringen, welche den mit der Zeit verschärften Anforderungen entspricht, ist der empirische Ursprung der Geometrie nicht mit voller Entschiedenheit…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Vorwort",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-vorwort-de",
+        "pasch-vorwort-de"
+      ]
+    },
+    "vorlesungen_1882/vorwort/index": {
+      "id": "vorlesungen_1882/vorwort/index",
+      "docname": "vorlesungen_1882/vorwort/index",
+      "type": "section",
+      "title": "Preface",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/vorwort/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Pasch announces his program of grounding projective geometry on its irreducible empirical kernel of nuclear concepts and propositions, excluding unexamined intuitions and establishing projective geometry independently of the parallel…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Preface",
+      "featured": 1,
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-vorwort-en",
+        "pasch-vorwort-en",
+        "pasch-vorwort"
+      ]
+    },
+    "vorlesungen_1882/vorwort/notes": {
+      "id": "vorlesungen_1882/vorwort/notes",
+      "docname": "vorlesungen_1882/vorwort/notes",
+      "type": "notes",
+      "title": "Critical Notes: Preface",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/vorwort/notes.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Pasch announces his program of grounding projective geometry on its irreducible empirical kernel of nuclear concepts and propositions, excluding unexamined intuitions and establishing projective geometry independently of the parallel…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Critical Notes: Preface",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-vorwort-notes",
+        "pasch-vorwort-notes"
+      ]
+    },
+    "vorlesungen_1882/vorwort/summary": {
+      "id": "vorlesungen_1882/vorwort/summary",
+      "docname": "vorlesungen_1882/vorwort/summary",
+      "type": "summary",
+      "title": "Summary: Preface",
+      "url": "https://geometor.github.io/pasch/vorlesungen_1882/vorwort/summary.html",
+      "kicker": "GEOMETOR • pasch",
+      "description": "Pasch announces his program of grounding projective geometry on its irreducible empirical kernel of nuclear concepts and propositions, excluding unexamined intuitions and establishing projective geometry independently of the parallel…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Summary: Preface",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "vorlesungen_1882-vorwort-summary",
+        "pasch-vorwort-summary"
       ]
     }
   },
@@ -1489,25 +3884,377 @@
     "person-veblen": "people/veblen",
     "sources": "sources/index",
     "usage": "usage/index",
+    "vorlesungen_1882-einleitung-de": "vorlesungen_1882/einleitung/de",
+    "pasch-einleitung-de": "vorlesungen_1882/einleitung/de",
+    "vorlesungen_1882-einleitung-en": "vorlesungen_1882/einleitung/index",
+    "pasch-einleitung-en": "vorlesungen_1882/einleitung/index",
+    "pasch-einleitung": "vorlesungen_1882/einleitung/index",
+    "vorlesungen_1882-einleitung-notes": "vorlesungen_1882/einleitung/notes",
+    "pasch-einleitung-notes": "vorlesungen_1882/einleitung/notes",
+    "vorlesungen_1882-einleitung-summary": "vorlesungen_1882/einleitung/summary",
+    "pasch-einleitung-summary": "vorlesungen_1882/einleitung/summary",
     "pasch-index": "vorlesungen_1882/index",
     "vorlesungen-index": "vorlesungen_1882/index",
     "vorlesungen_1882-index": "vorlesungen_1882/index",
-    "pasch-sec-1-de": "vorlesungen_1882/sec_01_betweenness/de",
-    "pasch-unit-1-de": "vorlesungen_1882/sec_01_betweenness/de",
-    "pasch-sec-1-en": "vorlesungen_1882/sec_01_betweenness/index",
-    "pasch-unit-1-en": "vorlesungen_1882/sec_01_betweenness/index",
-    "pasch-sec-1-notes": "vorlesungen_1882/sec_01_betweenness/notes",
-    "pasch-unit-1-notes": "vorlesungen_1882/sec_01_betweenness/notes",
-    "pasch-sec-1-summary": "vorlesungen_1882/sec_01_betweenness/summary",
-    "pasch-unit-1-summary": "vorlesungen_1882/sec_01_betweenness/summary",
-    "pasch-sec-2-de": "vorlesungen_1882/sec_02_planar_separation/de",
-    "pasch-unit-2-de": "vorlesungen_1882/sec_02_planar_separation/de",
-    "pasch-sec-2-en": "vorlesungen_1882/sec_02_planar_separation/index",
-    "pasch-unit-2-en": "vorlesungen_1882/sec_02_planar_separation/index",
-    "pasch-sec-2-notes": "vorlesungen_1882/sec_02_planar_separation/notes",
-    "pasch-unit-2-notes": "vorlesungen_1882/sec_02_planar_separation/notes",
-    "pasch-sec-2-summary": "vorlesungen_1882/sec_02_planar_separation/summary",
-    "pasch-unit-2-summary": "vorlesungen_1882/sec_02_planar_separation/summary",
-    "vorlesungen_1882-title-de": "vorlesungen_1882/title-de"
+    "vorlesungen_1882-inhalt-de": "vorlesungen_1882/inhalt/de",
+    "pasch-inhalt-de": "vorlesungen_1882/inhalt/de",
+    "vorlesungen_1882-inhalt-en": "vorlesungen_1882/inhalt/index",
+    "pasch-inhalt-en": "vorlesungen_1882/inhalt/index",
+    "pasch-inhalt": "vorlesungen_1882/inhalt/index",
+    "vorlesungen_1882-inhalt-notes": "vorlesungen_1882/inhalt/notes",
+    "pasch-inhalt-notes": "vorlesungen_1882/inhalt/notes",
+    "vorlesungen_1882-inhalt-summary": "vorlesungen_1882/inhalt/summary",
+    "pasch-inhalt-summary": "vorlesungen_1882/inhalt/summary",
+    "vorlesungen_1882-sec_01-de": "vorlesungen_1882/sec_01/de",
+    "pasch-sec_01-de": "vorlesungen_1882/sec_01/de",
+    "pasch-sec-01-de": "vorlesungen_1882/sec_01/de",
+    "pasch-sec-1-de": "vorlesungen_1882/sec_01/de",
+    "pasch-unit-1-de": "vorlesungen_1882/sec_01/de",
+    "vorlesungen_1882-sec_01-en": "vorlesungen_1882/sec_01/index",
+    "pasch-sec_01-en": "vorlesungen_1882/sec_01/index",
+    "pasch-sec_01": "vorlesungen_1882/sec_01/index",
+    "pasch-sec-01-en": "vorlesungen_1882/sec_01/index",
+    "pasch-sec-01": "vorlesungen_1882/sec_01/index",
+    "pasch-sec-1-en": "vorlesungen_1882/sec_01/index",
+    "pasch-unit-1-en": "vorlesungen_1882/sec_01/index",
+    "vorlesungen_1882-sec_01-notes": "vorlesungen_1882/sec_01/notes",
+    "pasch-sec_01-notes": "vorlesungen_1882/sec_01/notes",
+    "pasch-sec-01-notes": "vorlesungen_1882/sec_01/notes",
+    "pasch-sec-1-notes": "vorlesungen_1882/sec_01/notes",
+    "pasch-unit-1-notes": "vorlesungen_1882/sec_01/notes",
+    "vorlesungen_1882-sec_01-summary": "vorlesungen_1882/sec_01/summary",
+    "pasch-sec_01-summary": "vorlesungen_1882/sec_01/summary",
+    "pasch-sec-01-summary": "vorlesungen_1882/sec_01/summary",
+    "pasch-sec-1-summary": "vorlesungen_1882/sec_01/summary",
+    "pasch-unit-1-summary": "vorlesungen_1882/sec_01/summary",
+    "vorlesungen_1882-sec_02-de": "vorlesungen_1882/sec_02/de",
+    "pasch-sec_02-de": "vorlesungen_1882/sec_02/de",
+    "pasch-sec-02-de": "vorlesungen_1882/sec_02/de",
+    "pasch-sec-2-de": "vorlesungen_1882/sec_02/de",
+    "pasch-unit-2-de": "vorlesungen_1882/sec_02/de",
+    "vorlesungen_1882-sec_02-en": "vorlesungen_1882/sec_02/index",
+    "pasch-sec_02-en": "vorlesungen_1882/sec_02/index",
+    "pasch-sec_02": "vorlesungen_1882/sec_02/index",
+    "pasch-sec-02-en": "vorlesungen_1882/sec_02/index",
+    "pasch-sec-02": "vorlesungen_1882/sec_02/index",
+    "pasch-sec-2-en": "vorlesungen_1882/sec_02/index",
+    "pasch-unit-2-en": "vorlesungen_1882/sec_02/index",
+    "vorlesungen_1882-sec_02-notes": "vorlesungen_1882/sec_02/notes",
+    "pasch-sec_02-notes": "vorlesungen_1882/sec_02/notes",
+    "pasch-sec-02-notes": "vorlesungen_1882/sec_02/notes",
+    "pasch-sec-2-notes": "vorlesungen_1882/sec_02/notes",
+    "pasch-unit-2-notes": "vorlesungen_1882/sec_02/notes",
+    "vorlesungen_1882-sec_02-summary": "vorlesungen_1882/sec_02/summary",
+    "pasch-sec_02-summary": "vorlesungen_1882/sec_02/summary",
+    "pasch-sec-02-summary": "vorlesungen_1882/sec_02/summary",
+    "pasch-sec-2-summary": "vorlesungen_1882/sec_02/summary",
+    "pasch-unit-2-summary": "vorlesungen_1882/sec_02/summary",
+    "vorlesungen_1882-sec_03-de": "vorlesungen_1882/sec_03/de",
+    "pasch-sec_03-de": "vorlesungen_1882/sec_03/de",
+    "pasch-sec-03-de": "vorlesungen_1882/sec_03/de",
+    "vorlesungen_1882-sec_03-en": "vorlesungen_1882/sec_03/index",
+    "pasch-sec_03-en": "vorlesungen_1882/sec_03/index",
+    "pasch-sec_03": "vorlesungen_1882/sec_03/index",
+    "pasch-sec-03-en": "vorlesungen_1882/sec_03/index",
+    "pasch-sec-03": "vorlesungen_1882/sec_03/index",
+    "vorlesungen_1882-sec_03-notes": "vorlesungen_1882/sec_03/notes",
+    "pasch-sec_03-notes": "vorlesungen_1882/sec_03/notes",
+    "pasch-sec-03-notes": "vorlesungen_1882/sec_03/notes",
+    "vorlesungen_1882-sec_03-summary": "vorlesungen_1882/sec_03/summary",
+    "pasch-sec_03-summary": "vorlesungen_1882/sec_03/summary",
+    "pasch-sec-03-summary": "vorlesungen_1882/sec_03/summary",
+    "vorlesungen_1882-sec_04-de": "vorlesungen_1882/sec_04/de",
+    "pasch-sec_04-de": "vorlesungen_1882/sec_04/de",
+    "pasch-sec-04-de": "vorlesungen_1882/sec_04/de",
+    "vorlesungen_1882-sec_04-en": "vorlesungen_1882/sec_04/index",
+    "pasch-sec_04-en": "vorlesungen_1882/sec_04/index",
+    "pasch-sec_04": "vorlesungen_1882/sec_04/index",
+    "pasch-sec-04-en": "vorlesungen_1882/sec_04/index",
+    "pasch-sec-04": "vorlesungen_1882/sec_04/index",
+    "vorlesungen_1882-sec_04-notes": "vorlesungen_1882/sec_04/notes",
+    "pasch-sec_04-notes": "vorlesungen_1882/sec_04/notes",
+    "pasch-sec-04-notes": "vorlesungen_1882/sec_04/notes",
+    "vorlesungen_1882-sec_04-summary": "vorlesungen_1882/sec_04/summary",
+    "pasch-sec_04-summary": "vorlesungen_1882/sec_04/summary",
+    "pasch-sec-04-summary": "vorlesungen_1882/sec_04/summary",
+    "vorlesungen_1882-sec_05-de": "vorlesungen_1882/sec_05/de",
+    "pasch-sec_05-de": "vorlesungen_1882/sec_05/de",
+    "pasch-sec-05-de": "vorlesungen_1882/sec_05/de",
+    "vorlesungen_1882-sec_05-en": "vorlesungen_1882/sec_05/index",
+    "pasch-sec_05-en": "vorlesungen_1882/sec_05/index",
+    "pasch-sec_05": "vorlesungen_1882/sec_05/index",
+    "pasch-sec-05-en": "vorlesungen_1882/sec_05/index",
+    "pasch-sec-05": "vorlesungen_1882/sec_05/index",
+    "vorlesungen_1882-sec_05-notes": "vorlesungen_1882/sec_05/notes",
+    "pasch-sec_05-notes": "vorlesungen_1882/sec_05/notes",
+    "pasch-sec-05-notes": "vorlesungen_1882/sec_05/notes",
+    "vorlesungen_1882-sec_05-summary": "vorlesungen_1882/sec_05/summary",
+    "pasch-sec_05-summary": "vorlesungen_1882/sec_05/summary",
+    "pasch-sec-05-summary": "vorlesungen_1882/sec_05/summary",
+    "vorlesungen_1882-sec_06-de": "vorlesungen_1882/sec_06/de",
+    "pasch-sec_06-de": "vorlesungen_1882/sec_06/de",
+    "pasch-sec-06-de": "vorlesungen_1882/sec_06/de",
+    "vorlesungen_1882-sec_06-en": "vorlesungen_1882/sec_06/index",
+    "pasch-sec_06-en": "vorlesungen_1882/sec_06/index",
+    "pasch-sec_06": "vorlesungen_1882/sec_06/index",
+    "pasch-sec-06-en": "vorlesungen_1882/sec_06/index",
+    "pasch-sec-06": "vorlesungen_1882/sec_06/index",
+    "vorlesungen_1882-sec_06-notes": "vorlesungen_1882/sec_06/notes",
+    "pasch-sec_06-notes": "vorlesungen_1882/sec_06/notes",
+    "pasch-sec-06-notes": "vorlesungen_1882/sec_06/notes",
+    "vorlesungen_1882-sec_06-summary": "vorlesungen_1882/sec_06/summary",
+    "pasch-sec_06-summary": "vorlesungen_1882/sec_06/summary",
+    "pasch-sec-06-summary": "vorlesungen_1882/sec_06/summary",
+    "vorlesungen_1882-sec_07-de": "vorlesungen_1882/sec_07/de",
+    "pasch-sec_07-de": "vorlesungen_1882/sec_07/de",
+    "pasch-sec-07-de": "vorlesungen_1882/sec_07/de",
+    "vorlesungen_1882-sec_07-en": "vorlesungen_1882/sec_07/index",
+    "pasch-sec_07-en": "vorlesungen_1882/sec_07/index",
+    "pasch-sec_07": "vorlesungen_1882/sec_07/index",
+    "pasch-sec-07-en": "vorlesungen_1882/sec_07/index",
+    "pasch-sec-07": "vorlesungen_1882/sec_07/index",
+    "vorlesungen_1882-sec_07-notes": "vorlesungen_1882/sec_07/notes",
+    "pasch-sec_07-notes": "vorlesungen_1882/sec_07/notes",
+    "pasch-sec-07-notes": "vorlesungen_1882/sec_07/notes",
+    "vorlesungen_1882-sec_07-summary": "vorlesungen_1882/sec_07/summary",
+    "pasch-sec_07-summary": "vorlesungen_1882/sec_07/summary",
+    "pasch-sec-07-summary": "vorlesungen_1882/sec_07/summary",
+    "vorlesungen_1882-sec_08-de": "vorlesungen_1882/sec_08/de",
+    "pasch-sec_08-de": "vorlesungen_1882/sec_08/de",
+    "pasch-sec-08-de": "vorlesungen_1882/sec_08/de",
+    "vorlesungen_1882-sec_08-en": "vorlesungen_1882/sec_08/index",
+    "pasch-sec_08-en": "vorlesungen_1882/sec_08/index",
+    "pasch-sec_08": "vorlesungen_1882/sec_08/index",
+    "pasch-sec-08-en": "vorlesungen_1882/sec_08/index",
+    "pasch-sec-08": "vorlesungen_1882/sec_08/index",
+    "vorlesungen_1882-sec_08-notes": "vorlesungen_1882/sec_08/notes",
+    "pasch-sec_08-notes": "vorlesungen_1882/sec_08/notes",
+    "pasch-sec-08-notes": "vorlesungen_1882/sec_08/notes",
+    "vorlesungen_1882-sec_08-summary": "vorlesungen_1882/sec_08/summary",
+    "pasch-sec_08-summary": "vorlesungen_1882/sec_08/summary",
+    "pasch-sec-08-summary": "vorlesungen_1882/sec_08/summary",
+    "vorlesungen_1882-sec_09-de": "vorlesungen_1882/sec_09/de",
+    "pasch-sec_09-de": "vorlesungen_1882/sec_09/de",
+    "pasch-sec-09-de": "vorlesungen_1882/sec_09/de",
+    "vorlesungen_1882-sec_09-en": "vorlesungen_1882/sec_09/index",
+    "pasch-sec_09-en": "vorlesungen_1882/sec_09/index",
+    "pasch-sec_09": "vorlesungen_1882/sec_09/index",
+    "pasch-sec-09-en": "vorlesungen_1882/sec_09/index",
+    "pasch-sec-09": "vorlesungen_1882/sec_09/index",
+    "vorlesungen_1882-sec_09-notes": "vorlesungen_1882/sec_09/notes",
+    "pasch-sec_09-notes": "vorlesungen_1882/sec_09/notes",
+    "pasch-sec-09-notes": "vorlesungen_1882/sec_09/notes",
+    "vorlesungen_1882-sec_09-summary": "vorlesungen_1882/sec_09/summary",
+    "pasch-sec_09-summary": "vorlesungen_1882/sec_09/summary",
+    "pasch-sec-09-summary": "vorlesungen_1882/sec_09/summary",
+    "vorlesungen_1882-sec_10-de": "vorlesungen_1882/sec_10/de",
+    "pasch-sec_10-de": "vorlesungen_1882/sec_10/de",
+    "pasch-sec-10-de": "vorlesungen_1882/sec_10/de",
+    "vorlesungen_1882-sec_10-en": "vorlesungen_1882/sec_10/index",
+    "pasch-sec_10-en": "vorlesungen_1882/sec_10/index",
+    "pasch-sec_10": "vorlesungen_1882/sec_10/index",
+    "pasch-sec-10-en": "vorlesungen_1882/sec_10/index",
+    "pasch-sec-10": "vorlesungen_1882/sec_10/index",
+    "vorlesungen_1882-sec_10-notes": "vorlesungen_1882/sec_10/notes",
+    "pasch-sec_10-notes": "vorlesungen_1882/sec_10/notes",
+    "pasch-sec-10-notes": "vorlesungen_1882/sec_10/notes",
+    "vorlesungen_1882-sec_10-summary": "vorlesungen_1882/sec_10/summary",
+    "pasch-sec_10-summary": "vorlesungen_1882/sec_10/summary",
+    "pasch-sec-10-summary": "vorlesungen_1882/sec_10/summary",
+    "vorlesungen_1882-sec_11-de": "vorlesungen_1882/sec_11/de",
+    "pasch-sec_11-de": "vorlesungen_1882/sec_11/de",
+    "pasch-sec-11-de": "vorlesungen_1882/sec_11/de",
+    "vorlesungen_1882-sec_11-en": "vorlesungen_1882/sec_11/index",
+    "pasch-sec_11-en": "vorlesungen_1882/sec_11/index",
+    "pasch-sec_11": "vorlesungen_1882/sec_11/index",
+    "pasch-sec-11-en": "vorlesungen_1882/sec_11/index",
+    "pasch-sec-11": "vorlesungen_1882/sec_11/index",
+    "vorlesungen_1882-sec_11-notes": "vorlesungen_1882/sec_11/notes",
+    "pasch-sec_11-notes": "vorlesungen_1882/sec_11/notes",
+    "pasch-sec-11-notes": "vorlesungen_1882/sec_11/notes",
+    "vorlesungen_1882-sec_11-summary": "vorlesungen_1882/sec_11/summary",
+    "pasch-sec_11-summary": "vorlesungen_1882/sec_11/summary",
+    "pasch-sec-11-summary": "vorlesungen_1882/sec_11/summary",
+    "vorlesungen_1882-sec_12-de": "vorlesungen_1882/sec_12/de",
+    "pasch-sec_12-de": "vorlesungen_1882/sec_12/de",
+    "pasch-sec-12-de": "vorlesungen_1882/sec_12/de",
+    "vorlesungen_1882-sec_12-en": "vorlesungen_1882/sec_12/index",
+    "pasch-sec_12-en": "vorlesungen_1882/sec_12/index",
+    "pasch-sec_12": "vorlesungen_1882/sec_12/index",
+    "pasch-sec-12-en": "vorlesungen_1882/sec_12/index",
+    "pasch-sec-12": "vorlesungen_1882/sec_12/index",
+    "vorlesungen_1882-sec_12-notes": "vorlesungen_1882/sec_12/notes",
+    "pasch-sec_12-notes": "vorlesungen_1882/sec_12/notes",
+    "pasch-sec-12-notes": "vorlesungen_1882/sec_12/notes",
+    "vorlesungen_1882-sec_12-summary": "vorlesungen_1882/sec_12/summary",
+    "pasch-sec_12-summary": "vorlesungen_1882/sec_12/summary",
+    "pasch-sec-12-summary": "vorlesungen_1882/sec_12/summary",
+    "vorlesungen_1882-sec_13-de": "vorlesungen_1882/sec_13/de",
+    "pasch-sec_13-de": "vorlesungen_1882/sec_13/de",
+    "pasch-sec-13-de": "vorlesungen_1882/sec_13/de",
+    "vorlesungen_1882-sec_13-en": "vorlesungen_1882/sec_13/index",
+    "pasch-sec_13-en": "vorlesungen_1882/sec_13/index",
+    "pasch-sec_13": "vorlesungen_1882/sec_13/index",
+    "pasch-sec-13-en": "vorlesungen_1882/sec_13/index",
+    "pasch-sec-13": "vorlesungen_1882/sec_13/index",
+    "vorlesungen_1882-sec_13-notes": "vorlesungen_1882/sec_13/notes",
+    "pasch-sec_13-notes": "vorlesungen_1882/sec_13/notes",
+    "pasch-sec-13-notes": "vorlesungen_1882/sec_13/notes",
+    "vorlesungen_1882-sec_13-summary": "vorlesungen_1882/sec_13/summary",
+    "pasch-sec_13-summary": "vorlesungen_1882/sec_13/summary",
+    "pasch-sec-13-summary": "vorlesungen_1882/sec_13/summary",
+    "vorlesungen_1882-sec_14-de": "vorlesungen_1882/sec_14/de",
+    "pasch-sec_14-de": "vorlesungen_1882/sec_14/de",
+    "pasch-sec-14-de": "vorlesungen_1882/sec_14/de",
+    "vorlesungen_1882-sec_14-en": "vorlesungen_1882/sec_14/index",
+    "pasch-sec_14-en": "vorlesungen_1882/sec_14/index",
+    "pasch-sec_14": "vorlesungen_1882/sec_14/index",
+    "pasch-sec-14-en": "vorlesungen_1882/sec_14/index",
+    "pasch-sec-14": "vorlesungen_1882/sec_14/index",
+    "vorlesungen_1882-sec_14-notes": "vorlesungen_1882/sec_14/notes",
+    "pasch-sec_14-notes": "vorlesungen_1882/sec_14/notes",
+    "pasch-sec-14-notes": "vorlesungen_1882/sec_14/notes",
+    "vorlesungen_1882-sec_14-summary": "vorlesungen_1882/sec_14/summary",
+    "pasch-sec_14-summary": "vorlesungen_1882/sec_14/summary",
+    "pasch-sec-14-summary": "vorlesungen_1882/sec_14/summary",
+    "vorlesungen_1882-sec_15-de": "vorlesungen_1882/sec_15/de",
+    "pasch-sec_15-de": "vorlesungen_1882/sec_15/de",
+    "pasch-sec-15-de": "vorlesungen_1882/sec_15/de",
+    "vorlesungen_1882-sec_15-en": "vorlesungen_1882/sec_15/index",
+    "pasch-sec_15-en": "vorlesungen_1882/sec_15/index",
+    "pasch-sec_15": "vorlesungen_1882/sec_15/index",
+    "pasch-sec-15-en": "vorlesungen_1882/sec_15/index",
+    "pasch-sec-15": "vorlesungen_1882/sec_15/index",
+    "vorlesungen_1882-sec_15-notes": "vorlesungen_1882/sec_15/notes",
+    "pasch-sec_15-notes": "vorlesungen_1882/sec_15/notes",
+    "pasch-sec-15-notes": "vorlesungen_1882/sec_15/notes",
+    "vorlesungen_1882-sec_15-summary": "vorlesungen_1882/sec_15/summary",
+    "pasch-sec_15-summary": "vorlesungen_1882/sec_15/summary",
+    "pasch-sec-15-summary": "vorlesungen_1882/sec_15/summary",
+    "vorlesungen_1882-sec_16-de": "vorlesungen_1882/sec_16/de",
+    "pasch-sec_16-de": "vorlesungen_1882/sec_16/de",
+    "pasch-sec-16-de": "vorlesungen_1882/sec_16/de",
+    "vorlesungen_1882-sec_16-en": "vorlesungen_1882/sec_16/index",
+    "pasch-sec_16-en": "vorlesungen_1882/sec_16/index",
+    "pasch-sec_16": "vorlesungen_1882/sec_16/index",
+    "pasch-sec-16-en": "vorlesungen_1882/sec_16/index",
+    "pasch-sec-16": "vorlesungen_1882/sec_16/index",
+    "vorlesungen_1882-sec_16-notes": "vorlesungen_1882/sec_16/notes",
+    "pasch-sec_16-notes": "vorlesungen_1882/sec_16/notes",
+    "pasch-sec-16-notes": "vorlesungen_1882/sec_16/notes",
+    "vorlesungen_1882-sec_16-summary": "vorlesungen_1882/sec_16/summary",
+    "pasch-sec_16-summary": "vorlesungen_1882/sec_16/summary",
+    "pasch-sec-16-summary": "vorlesungen_1882/sec_16/summary",
+    "vorlesungen_1882-sec_17-de": "vorlesungen_1882/sec_17/de",
+    "pasch-sec_17-de": "vorlesungen_1882/sec_17/de",
+    "pasch-sec-17-de": "vorlesungen_1882/sec_17/de",
+    "vorlesungen_1882-sec_17-en": "vorlesungen_1882/sec_17/index",
+    "pasch-sec_17-en": "vorlesungen_1882/sec_17/index",
+    "pasch-sec_17": "vorlesungen_1882/sec_17/index",
+    "pasch-sec-17-en": "vorlesungen_1882/sec_17/index",
+    "pasch-sec-17": "vorlesungen_1882/sec_17/index",
+    "vorlesungen_1882-sec_17-notes": "vorlesungen_1882/sec_17/notes",
+    "pasch-sec_17-notes": "vorlesungen_1882/sec_17/notes",
+    "pasch-sec-17-notes": "vorlesungen_1882/sec_17/notes",
+    "vorlesungen_1882-sec_17-summary": "vorlesungen_1882/sec_17/summary",
+    "pasch-sec_17-summary": "vorlesungen_1882/sec_17/summary",
+    "pasch-sec-17-summary": "vorlesungen_1882/sec_17/summary",
+    "vorlesungen_1882-sec_18-de": "vorlesungen_1882/sec_18/de",
+    "pasch-sec_18-de": "vorlesungen_1882/sec_18/de",
+    "pasch-sec-18-de": "vorlesungen_1882/sec_18/de",
+    "vorlesungen_1882-sec_18-en": "vorlesungen_1882/sec_18/index",
+    "pasch-sec_18-en": "vorlesungen_1882/sec_18/index",
+    "pasch-sec_18": "vorlesungen_1882/sec_18/index",
+    "pasch-sec-18-en": "vorlesungen_1882/sec_18/index",
+    "pasch-sec-18": "vorlesungen_1882/sec_18/index",
+    "vorlesungen_1882-sec_18-notes": "vorlesungen_1882/sec_18/notes",
+    "pasch-sec_18-notes": "vorlesungen_1882/sec_18/notes",
+    "pasch-sec-18-notes": "vorlesungen_1882/sec_18/notes",
+    "vorlesungen_1882-sec_18-summary": "vorlesungen_1882/sec_18/summary",
+    "pasch-sec_18-summary": "vorlesungen_1882/sec_18/summary",
+    "pasch-sec-18-summary": "vorlesungen_1882/sec_18/summary",
+    "vorlesungen_1882-sec_19-de": "vorlesungen_1882/sec_19/de",
+    "pasch-sec_19-de": "vorlesungen_1882/sec_19/de",
+    "pasch-sec-19-de": "vorlesungen_1882/sec_19/de",
+    "vorlesungen_1882-sec_19-en": "vorlesungen_1882/sec_19/index",
+    "pasch-sec_19-en": "vorlesungen_1882/sec_19/index",
+    "pasch-sec_19": "vorlesungen_1882/sec_19/index",
+    "pasch-sec-19-en": "vorlesungen_1882/sec_19/index",
+    "pasch-sec-19": "vorlesungen_1882/sec_19/index",
+    "vorlesungen_1882-sec_19-notes": "vorlesungen_1882/sec_19/notes",
+    "pasch-sec_19-notes": "vorlesungen_1882/sec_19/notes",
+    "pasch-sec-19-notes": "vorlesungen_1882/sec_19/notes",
+    "vorlesungen_1882-sec_19-summary": "vorlesungen_1882/sec_19/summary",
+    "pasch-sec_19-summary": "vorlesungen_1882/sec_19/summary",
+    "pasch-sec-19-summary": "vorlesungen_1882/sec_19/summary",
+    "vorlesungen_1882-sec_20-de": "vorlesungen_1882/sec_20/de",
+    "pasch-sec_20-de": "vorlesungen_1882/sec_20/de",
+    "pasch-sec-20-de": "vorlesungen_1882/sec_20/de",
+    "vorlesungen_1882-sec_20-en": "vorlesungen_1882/sec_20/index",
+    "pasch-sec_20-en": "vorlesungen_1882/sec_20/index",
+    "pasch-sec_20": "vorlesungen_1882/sec_20/index",
+    "pasch-sec-20-en": "vorlesungen_1882/sec_20/index",
+    "pasch-sec-20": "vorlesungen_1882/sec_20/index",
+    "vorlesungen_1882-sec_20-notes": "vorlesungen_1882/sec_20/notes",
+    "pasch-sec_20-notes": "vorlesungen_1882/sec_20/notes",
+    "pasch-sec-20-notes": "vorlesungen_1882/sec_20/notes",
+    "vorlesungen_1882-sec_20-summary": "vorlesungen_1882/sec_20/summary",
+    "pasch-sec_20-summary": "vorlesungen_1882/sec_20/summary",
+    "pasch-sec-20-summary": "vorlesungen_1882/sec_20/summary",
+    "vorlesungen_1882-sec_21-de": "vorlesungen_1882/sec_21/de",
+    "pasch-sec_21-de": "vorlesungen_1882/sec_21/de",
+    "pasch-sec-21-de": "vorlesungen_1882/sec_21/de",
+    "vorlesungen_1882-sec_21-en": "vorlesungen_1882/sec_21/index",
+    "pasch-sec_21-en": "vorlesungen_1882/sec_21/index",
+    "pasch-sec_21": "vorlesungen_1882/sec_21/index",
+    "pasch-sec-21-en": "vorlesungen_1882/sec_21/index",
+    "pasch-sec-21": "vorlesungen_1882/sec_21/index",
+    "vorlesungen_1882-sec_21-notes": "vorlesungen_1882/sec_21/notes",
+    "pasch-sec_21-notes": "vorlesungen_1882/sec_21/notes",
+    "pasch-sec-21-notes": "vorlesungen_1882/sec_21/notes",
+    "vorlesungen_1882-sec_21-summary": "vorlesungen_1882/sec_21/summary",
+    "pasch-sec_21-summary": "vorlesungen_1882/sec_21/summary",
+    "pasch-sec-21-summary": "vorlesungen_1882/sec_21/summary",
+    "vorlesungen_1882-sec_22-de": "vorlesungen_1882/sec_22/de",
+    "pasch-sec_22-de": "vorlesungen_1882/sec_22/de",
+    "pasch-sec-22-de": "vorlesungen_1882/sec_22/de",
+    "vorlesungen_1882-sec_22-en": "vorlesungen_1882/sec_22/index",
+    "pasch-sec_22-en": "vorlesungen_1882/sec_22/index",
+    "pasch-sec_22": "vorlesungen_1882/sec_22/index",
+    "pasch-sec-22-en": "vorlesungen_1882/sec_22/index",
+    "pasch-sec-22": "vorlesungen_1882/sec_22/index",
+    "vorlesungen_1882-sec_22-notes": "vorlesungen_1882/sec_22/notes",
+    "pasch-sec_22-notes": "vorlesungen_1882/sec_22/notes",
+    "pasch-sec-22-notes": "vorlesungen_1882/sec_22/notes",
+    "vorlesungen_1882-sec_22-summary": "vorlesungen_1882/sec_22/summary",
+    "pasch-sec_22-summary": "vorlesungen_1882/sec_22/summary",
+    "pasch-sec-22-summary": "vorlesungen_1882/sec_22/summary",
+    "vorlesungen_1882-sec_23-de": "vorlesungen_1882/sec_23/de",
+    "pasch-sec_23-de": "vorlesungen_1882/sec_23/de",
+    "pasch-sec-23-de": "vorlesungen_1882/sec_23/de",
+    "vorlesungen_1882-sec_23-en": "vorlesungen_1882/sec_23/index",
+    "pasch-sec_23-en": "vorlesungen_1882/sec_23/index",
+    "pasch-sec_23": "vorlesungen_1882/sec_23/index",
+    "pasch-sec-23-en": "vorlesungen_1882/sec_23/index",
+    "pasch-sec-23": "vorlesungen_1882/sec_23/index",
+    "vorlesungen_1882-sec_23-notes": "vorlesungen_1882/sec_23/notes",
+    "pasch-sec_23-notes": "vorlesungen_1882/sec_23/notes",
+    "pasch-sec-23-notes": "vorlesungen_1882/sec_23/notes",
+    "vorlesungen_1882-sec_23-summary": "vorlesungen_1882/sec_23/summary",
+    "pasch-sec_23-summary": "vorlesungen_1882/sec_23/summary",
+    "pasch-sec-23-summary": "vorlesungen_1882/sec_23/summary",
+    "pasch-summary": "vorlesungen_1882/summary",
+    "vorlesungen-summary": "vorlesungen_1882/summary",
+    "vorlesungen_1882-summary": "vorlesungen_1882/summary",
+    "vorlesungen_1882-title-de": "vorlesungen_1882/title-de",
+    "vorlesungen_1882-vorwort-de": "vorlesungen_1882/vorwort/de",
+    "pasch-vorwort-de": "vorlesungen_1882/vorwort/de",
+    "vorlesungen_1882-vorwort-en": "vorlesungen_1882/vorwort/index",
+    "pasch-vorwort-en": "vorlesungen_1882/vorwort/index",
+    "pasch-vorwort": "vorlesungen_1882/vorwort/index",
+    "vorlesungen_1882-vorwort-notes": "vorlesungen_1882/vorwort/notes",
+    "pasch-vorwort-notes": "vorlesungen_1882/vorwort/notes",
+    "vorlesungen_1882-vorwort-summary": "vorlesungen_1882/vorwort/summary",
+    "pasch-vorwort-summary": "vorlesungen_1882/vorwort/summary"
   }
 }

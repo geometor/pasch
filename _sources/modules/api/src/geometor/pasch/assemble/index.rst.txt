@@ -1,0 +1,124 @@
+src.geometor.pasch.assemble
+===========================
+
+.. py:module:: src.geometor.pasch.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Pasch's *Vorlesungen* (1882).
+
+   Assembles 100% of ``docsrc/vorlesungen_1882/`` directly from ``resources/vorlesungen_1882/``
+   on every ``publish assemble`` invocation:
+
+   - Book Root ``.. collection::`` container page (``index.rst``) from
+     ``structure_map.json["collections"]`` via ``sync_collection_containers``
+   - Authentic 1882 German title page (``title-de.rst``) derived from ``apparatus/title-de.rst``
+     with dark-inverted B. G. Teubner monogram (``0007.g1.png``) and synchronized 26-unit
+     German *Inhaltsverzeichniss*
+   - Book-root analytical summary (``summary.rst``) compiled from ``summaries/index.rst``
+   - All 26 canonical treatise units (``vorwort``, ``einleitung``, ``sec_01``–``sec_23``, ``inhalt``)
+     across 4 synchronized tracks:
+
+     - ``index.rst`` (faithful direct-voice English translation from ``en/<slug>.rst``)
+     - ``de.rst`` (de-paginated diplomatic 1882 German compiled directly from
+       ``folios/<NNNN>.rst`` across 217 archival scans, with lossless mid-page
+       ``start_marker`` / ``end_marker`` splitting, cross-folio hyphenation & prose healing,
+       footnote routing, dark-inverted ``.. picture::`` archival plates via
+       ``invert_archival_plate``, and transparent archival witness ``.. note::`` blocks for
+       the 22 blocked folios and partial folio ``0074``)
+     - ``summary.rst`` (analytical summary from ``summaries/<slug>.rst``)
+     - ``notes.rst`` (philological commentary from ``notes/<slug>.rst`` plus deterministic
+       ``.. container:: provenance-colophon`` via ``render_provenance_colophon``)
+
+   Usage::
+
+       python -m geometor.pasch.assemble --check
+       python -m geometor.pasch.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.pasch.assemble.EDITION_SLUG
+   src.geometor.pasch.assemble.BOOK_DOCSRC
+   src.geometor.pasch.assemble.UNIT_TRACKS
+   src.geometor.pasch.assemble.ROOT_TRACKS
+   src.geometor.pasch.assemble.KNOWN_BLOCKED_FOLIOS
+   src.geometor.pasch.assemble.KNOWN_PARTIAL_FOLIOS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.pasch.assemble.default_repo_root
+   src.geometor.pasch.assemble.compile_unit_de_body
+   src.geometor.pasch.assemble.audit_vorlesungen_structure
+   src.geometor.pasch.assemble.assemble_edition
+   src.geometor.pasch.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'vorlesungen_1882'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'vorlesungen_1882'
+
+
+.. py:data:: UNIT_TRACKS
+   :value: 'English: index | German: de | Summary: summary | Notes: notes'
+
+
+.. py:data:: ROOT_TRACKS
+   :value: 'English: index | German: title-de | Summary: summary'
+
+
+.. py:data:: KNOWN_BLOCKED_FOLIOS
+   :type:  tuple[str, ...]
+   :value: ('0024', '0025', '0027', '0029', '0030', '0031', '0075', '0078', '0080', '0081', '0084', '0086',...
+
+
+.. py:data:: KNOWN_PARTIAL_FOLIOS
+   :type:  tuple[str, ...]
+   :value: ('0074',)
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/pasch`` repository.
+
+
+.. py:function:: compile_unit_de_body(unit: dict[str, Any], folios_dir: pathlib.Path, smap_folios: dict[str, Any]) -> tuple[str, list[str], list[str]]
+
+   Compile de-paginated diplomatic 1882 German RST body for one unit from ``folios/<NNNN>.rst``.
+
+   :returns: Tuple of ``(body_rst, plate_filenames, heading_footnote_refs)``.
+
+
+.. py:function:: audit_vorlesungen_structure(ed_dir: pathlib.Path, smap: dict[str, Any] | None = None) -> dict[str, Any]
+
+   Audit all 217 archival scans, manifests, 97 crops, and transparent blocked-folio records.
+
+   Delegates base scan/manifest/crop inspection to ``audit_edition_structure`` and enforces
+   that the only untranscribed folios are the exact 22 ``KNOWN_BLOCKED_FOLIOS`` (with partial
+   folio ``0074`` recorded transparently).
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble ``docsrc/vorlesungen_1882/`` cleanly from ``resources/vorlesungen_1882/``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.pasch.assemble``.
+
+

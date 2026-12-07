@@ -17,6 +17,7 @@ Submodules
 
    /modules/api/src/geometor/pasch/__main__/index
    /modules/api/src/geometor/pasch/app/index
+   /modules/api/src/geometor/pasch/assemble/index
    /modules/api/src/geometor/pasch/order/index
    /modules/api/src/geometor/pasch/render/index
 
@@ -148,7 +149,8 @@ Package Contents
    2. Apply :func:`demonstrate_pasch_axiom` to sub-triangle :math:`\triangle AMC` and
       transversal :math:`\ell = [BD]`:
 
-      - :math:`\ell` misses all three vertices :math:`A, M, C` (since :math:`A\text{--}M\text{--}B`).
+      - :math:`\ell` misses all three vertices :math:`A, M, C`
+        (since :math:`A\text{--}M\text{--}B`).
       - :math:`\ell` enters side :math:`CM` strictly at :math:`D`.
       - :math:`\ell` cannot exit side :math:`AM`, because :math:`\ell \cap [AM] = B` lies
         outside segment :math:`AM`.
@@ -158,15 +160,16 @@ Package Contents
 
 .. py:function:: demonstrate_pasch_axiom(model: geometor.model.Model, A: sympy.geometry.Point, B: sympy.geometry.Point, C: sympy.geometry.Point, line_P: sympy.geometry.Point, line_Q: sympy.geometry.Point) -> PaschAuditResult
 
-   Audit and verify Pasch's *IV. Grundsatz* (1882, § 2, p. 21) & *10. Lehrsatz* (p. 25) on :math:`\triangle ABC`.
+   Audit Pasch's *IV. Grundsatz* (p. 21) & *10. Lehrsatz* (p. 25) on :math:`\triangle ABC`.
 
    Given non-collinear vertices :math:`A, B, C` in the plane and a straight line
    :math:`\ell = [P Q]`:
 
-   * Computes exact signed half-plane orientations :math:`\operatorname{orient}(P, Q, V) \in \{-1, 0, +1\}`
-     for each vertex :math:`V \in \{A, B, C\}`.
-   * When :math:`\ell` passes through **no vertex** (:math:`\operatorname{orient} \neq 0` for all three):
-     if :math:`\ell` meets any open triangle side strictly between its endpoints
+   * Computes exact signed half-plane orientations
+     :math:`\operatorname{orient}(P, Q, V) \in \{-1, 0, +1\}` for each vertex
+     :math:`V \in \{A, B, C\}`.
+   * When :math:`\ell` passes through **no vertex** (:math:`\operatorname{orient} \neq 0` for
+     all three): if :math:`\ell` meets any open triangle side strictly between its endpoints
      (:func:`~geometor.pasch.order.is_between`), it **must** exit strictly through
      **one and only one** of the remaining two sides (*10. Lehrsatz*, p. 25: it cannot meet
      all three open sides, nor meet only one).
@@ -174,7 +177,7 @@ Package Contents
 
 .. py:function:: is_between(A: sympy.geometry.Point, B: sympy.geometry.Point, C: sympy.geometry.Point) -> bool
 
-   Return ``True`` iff ``C`` lies strictly between ``A`` and ``B`` (Pasch § 1 Grundsatz V–VIII).
+   Return ``True`` iff ``C`` lies strictly between ``A`` and ``B`` (Pasch § 1 Axioms V–VIII).
 
    Verifies exact collinearity together with positive inner product of directed segments
    :math:`\overrightarrow{AC} \cdot \overrightarrow{CB} > 0`.
@@ -206,6 +209,6 @@ Package Contents
 
 
 .. py:data:: __version__
-   :value: '0.1.0'
+   :value: '0.2.0'
 
 

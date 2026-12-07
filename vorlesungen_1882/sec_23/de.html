@@ -1,0 +1,908 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>§ 23. Die stetige Zahlenreihe in der Geometrie — Lectures on Modern Geometry • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/pasch/vorlesungen_1882/sec_23/de.html" />
+  <meta name="description" content="Wurden fünf Punkte a, b, c, d, e festgehalten, von denen keine vier in einer Ebene liegen, so konnten wir jedes Element des Netzes abcde durch Zahlen darstellen. Jeder graphischen Beziehung…" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="§ 23. Die stetige Zahlenreihe in der Geometrie — Lectures on Modern Geometry • GEOMETOR" />
+  <meta property="og:description" content="Wurden fünf Punkte a, b, c, d, e festgehalten, von denen keine vier in einer Ebene liegen, so konnten wir jedes Element des Netzes abcde durch Zahlen darstellen. Jeder graphischen Beziehung…" />
+  <meta property="og:url" content="https://geometor.github.io/pasch/vorlesungen_1882/sec_23/de.html" />
+  <meta property="og:image" content="https://geometor.github.io/pasch/_static/social/vorlesungen_1882.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Moritz Pasch — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="§ 23. Die stetige Zahlenreihe in der Geometrie — Lectures on Modern Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Wurden fünf Punkte a, b, c, d, e festgehalten, von denen keine vier in einer Ebene liegen, so konnten wir jedes Element des Netzes abcde durch Zahlen darstellen. Jeder graphischen Beziehung…" />
+  <meta name="twitter:image" content="https://geometor.github.io/pasch/_static/social/vorlesungen_1882.png" />
+  <meta name="twitter:image:alt" content="Moritz Pasch — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif" data-folio="0197">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR pasch"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">pasch</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Lectures on Modern Geometry</a>
+        </li>
+        <li>
+          <a href="../../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="vorlesungen_1882/sec_23/de" data-folio="0197" data-canonical-id="§ 23" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Lectures on Modern Geometry</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="index.html">§ 23</a>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../sec_22/de.html" title="§ 22. Coordinates">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <a class="book-track-item" href="index.html">English</a>
+                <span class="book-track-sep">&middot;</span>
+                <strong class="book-track-item is-active" aria-current="page">German</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="notes.html">Notes</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../inhalt/de.html" title="Table of Contents"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="die-stetige-zahlenreihe-in-der-geometrie">
+        <span id="id1"></span><span id="pasch-sec-23-de"></span><span id="vorlesungen-1882-sec-23-de"></span><h1>§ 23. Die stetige Zahlenreihe in der Geometrie<a class="headerlink" href="#die-stetige-zahlenreihe-in-der-geometrie" title="Link to this heading">¶</a></h1>
+        <p class="rubric">Moritz Pasch — <em>Vorlesungen über neuere Geometrie</em> (Leipzig, 1882), § 23 (S. 187–201)</p>
+        <p class="german-source">Wurden fünf Punkte <span class="math notranslate nohighlight">\(a, b, c, d, e\)</span> festgehalten, von denen keine
+        vier in einer Ebene liegen, so konnten wir jedes Element des Netzes
+        <span class="math notranslate nohighlight">\(abcde\)</span> durch Zahlen darstellen. Jeder graphischen Beziehung zwischen
+        solchen Elementen entsprach ein gewisser Zusammenhang
+        zwischen den Zahlen, welche zur Darstellung der Elemente dienten.</p>
+        <p>Es war aber noch nicht zu erkennen, ob sich die analytische Behandlung
+        auf alle Elemente ausdehnen lässt.</p>
+        <p>Zuerst waren Zahlen zur Unterscheidung der Elemente von
+        Netzen in einförmigen Gebilden eingeführt worden; wir werden demgemäss
+        auch jetzt zuerst ein einförmiges Gebilde in Betracht ziehen.
+        Es seien <span class="math notranslate nohighlight">\(a, b, e\)</span> beliebige Punkte einer Geraden, welche den eigentlichen
+        Punkt <span class="math notranslate nohighlight">\(p\)</span> enthält, und in dieser Geraden mögen die eigentlichen
+        Punkte <span class="math notranslate nohighlight">\(f\)</span> und <span class="math notranslate nohighlight">\(g\)</span> auf verschiedenen Seiten von <span class="math notranslate nohighlight">\(p\)</span> angenommen
+        werden. Im Netze <span class="math notranslate nohighlight">\(abe\)</span> kann ich (§ 21 Seite 176) einen eigentlichen
+        Punkt <span class="math notranslate nohighlight">\(B\)</span> zwischen <span class="math notranslate nohighlight">\(f\)</span> und <span class="math notranslate nohighlight">\(p\)</span>, einen eigentlichen Punkt <span class="math notranslate nohighlight">\(E\)</span> zwischen
+        <span class="math notranslate nohighlight">\(p\)</span> und <span class="math notranslate nohighlight">\(g\)</span>, endlich einen nicht zur Strecke <span class="math notranslate nohighlight">\(BE\)</span> gehörigen Punkt <span class="math notranslate nohighlight">\(A\)</span>
+        construiren, so dass <span class="math notranslate nohighlight">\(BE\)</span> durch <span class="math notranslate nohighlight">\(Ap\)</span>
+        getrennt werden, und um festzustellen,
+        ob <span class="math notranslate nohighlight">\(p\)</span> zum Netze <span class="math notranslate nohighlight">\(abe\)</span> gehört, brauche
+        ich nur die Beziehung jenes Punktes
+        zum Netze <span class="math notranslate nohighlight">\(ABE\)</span> zu untersuchen.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0198.g1.png">
+        <picture>
+        <source srcset="0198.g1_800w_326746c6.webp" type="image/webp">
+            <img src="0198.g1.png" alt="Unnumbered inline diagram showing line segment BE with points h, p, k and approximating points h', k'">
+        </picture>
+        </a>
+        </figure>
+        <p>Wenn nun der Punkt <span class="math notranslate nohighlight">\(p\)</span> einen
+        Index im Netze <span class="math notranslate nohighlight">\(ABE\)</span> besitzt, so ist der letztere jedenfalls zwischen
+        <span class="math notranslate nohighlight">\(0\)</span> und <span class="math notranslate nohighlight">\(1\)</span> gelegen (§ 21 Seite 176); es wird daher genügen, die
+        Punkte des Netzes <span class="math notranslate nohighlight">\(ABE\)</span>, welche den Indices</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{2}; \quad \frac{1}{3}, \frac{2}{3}; \quad \frac{1}{4}, \frac{2}{4}, \frac{3}{4}; \quad \ldots\]</div>
+        <p>entsprechen, der Reihe nach zu construiren und darauf zu achten,
+        ob man unter ihnen dem Punkte <span class="math notranslate nohighlight">\(p\)</span> begegnet.</p>
+        <p>Allein nach den bereits in den beiden ersten Paragraphen
+        (Seite 18 und 25, vergl. auch § 15 Schluss) gemachten Bemerkungen
+        ist diese Construction nicht beliebig weit auszudehnen, vielmehr
+        lässt sich allemal unter Berücksichtigung der Verhältnisse des einzelnen
+        Falles eine Grenze angeben, welche man nicht zu überschreiten
+        hat. Um eine solche Grenze zu ermitteln, geht man von
+        der Erwägung aus:</p>
+        <blockquote>
+        <div><p>dass man in jedem einzelnen Falle eine Strecke <span class="math notranslate nohighlight">\(MN\)</span>
+        anzugeben vermag, innerhalb deren einzelne Punkte
+        nicht mehr von einander unterschieden werden, und
+        dass von jeder congruenten oder kleineren Strecke
+        dasselbe gilt.</p>
+        </div></blockquote>
+        <p>(Vergl. die Einleitung, Seite 3.) Man mache nun auf der Geraden
+        <span class="math notranslate nohighlight">\(ab\)</span> zu beiden Seiten von <span class="math notranslate nohighlight">\(p\)</span> die Strecken <span class="math notranslate nohighlight">\(ph\)</span> und <span class="math notranslate nohighlight">\(pk\)</span> mit <span class="math notranslate nohighlight">\(MN\)</span> congruent
+        und bestimme zwei Punkte <span class="math notranslate nohighlight">\(h'\)</span> und <span class="math notranslate nohighlight">\(k'\)</span> des Netzes <span class="math notranslate nohighlight">\(ABE\)</span>,
+        welche zwischen <span class="math notranslate nohighlight">\(p\)</span> und <span class="math notranslate nohighlight">\(h\)</span>, resp. zwischen <span class="math notranslate nohighlight">\(p\)</span> und <span class="math notranslate nohighlight">\(k\)</span> fallen; die Indices
+        von <span class="math notranslate nohighlight">\(h'\)</span> und <span class="math notranslate nohighlight">\(k'\)</span> im Netze <span class="math notranslate nohighlight">\(ABE\)</span> sind positive echte Brüche,
+        welche — auf den kleinsten gemeinschaftlichen Nenner gebracht — durch <span class="math notranslate nohighlight">\(\frac{r}{v}, \frac{s}{v}\)</span> dargestellt werden mögen. Da <span class="math notranslate nohighlight">\(p\)</span> zwischen <span class="math notranslate nohighlight">\(h'\)</span> und <span class="math notranslate nohighlight">\(k'\)</span>
+        liegt, so können (§ 21 Seite 176) als etwaige Indices von <span class="math notranslate nohighlight">\(p\)</span> im
+        Netze <span class="math notranslate nohighlight">\(ABE\)</span> nur diejenigen (positiven, echt gebrochenen) Zahlen
+        in Betracht kommen, welche zwischen <span class="math notranslate nohighlight">\(\frac{r}{v}\)</span> und <span class="math notranslate nohighlight">\(\frac{s}{v}\)</span> liegen. Mindestens
+        eine solche Zahl kommt in der Reihe</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{v+1}, \frac{2}{v+1}, \ldots, \frac{v}{v+1}\]</div>
+        <p>vor; der entsprechende Punkt ist, wenn er nicht genau mit <span class="math notranslate nohighlight">\(p\)</span> zusammenfällt,
+        doch nicht merklich von <span class="math notranslate nohighlight">\(p\)</span> verschieden, da er sonst
+        zwischen <span class="math notranslate nohighlight">\(h'\)</span> und <span class="math notranslate nohighlight">\(p\)</span> oder zwischen <span class="math notranslate nohighlight">\(p\)</span> und <span class="math notranslate nohighlight">\(k'\)</span> musste eingeschaltet werden
+        können. Dasselbe gilt für die Nenner <span class="math notranslate nohighlight">\(v+2, v+3, \ldots\)</span>;
+        überhaupt werden die Punkte, welche den Zahlen zwischen <span class="math notranslate nohighlight">\(\frac{r}{v}\)</span> und
+        <span class="math notranslate nohighlight">\(\frac{s}{v}\)</span> entsprechen, soweit deren Construction gelingt, von <span class="math notranslate nohighlight">\(p\)</span> nicht merklich
+        differiren.</p>
+        <p>Wenn man nicht schon unter den positiven echten Brüchen
+        mit kleinerem Nenner eine Zahl angetroffen hat, welche den Punkt
+        <span class="math notranslate nohighlight">\(p\)</span> genau darstellt, so wird es hiernach zwecklos sein, die Versuche
+        über den Nenner <span class="math notranslate nohighlight">\(v+1\)</span> hinaus fortzusetzen, und so führt immer
+        eine endliche Anzahl von Constructionen zu einer Zahl <span class="math notranslate nohighlight">\(\xi\)</span>, welche
+        als Index im Netze <span class="math notranslate nohighlight">\(ABE\)</span> den Punkt <span class="math notranslate nohighlight">\(p\)</span> mit hinreichender Genauigkeit
+        darstellt. Endlich berechnet man eine rationale Zahl <span class="math notranslate nohighlight">\(x\)</span>,
+        welche als Index im Netze <span class="math notranslate nohighlight">\(abe\)</span> den Punkt <span class="math notranslate nohighlight">\(p\)</span> hinreichend genau
+        angiebt, aus der Gleichung</p>
+        <div class="math notranslate nohighlight">
+        \[\xi = \frac{(abeA) - (abeE)}{(abeB) - (abeE)} \frac{(abeB) - x}{(abeA) - x}.\]</div>
+        <p>Es werde jetzt ein Strahlenbüschel mit eigentlichem Scheitel
+        angenommen, und in ihm werden drei Strahlen <span class="math notranslate nohighlight">\(\alpha\beta\varepsilon\)</span> festgehalten.
+        Bezeichnet man mit <span class="math notranslate nohighlight">\(\varrho\)</span> einen beliebigen Strahl des Büschels, so entsteht
+        die Frage, ob <span class="math notranslate nohighlight">\(\varrho\)</span> durch einen Index im Netze <span class="math notranslate nohighlight">\(\alpha\beta\varepsilon\)</span> dargestellt
+        werden kann. Man lege durch einen (vom Scheitel des Büschels
+        möglichst entfernten) eigentlichen Punkt <span class="math notranslate nohighlight">\(p\)</span> des Strahles <span class="math notranslate nohighlight">\(\varrho\)</span> eine Gerade,
+        welche <span class="math notranslate nohighlight">\(\alpha, \beta, \varepsilon\)</span> in resp. <span class="math notranslate nohighlight">\(a, b, e\)</span> schneidet, und bestimme
+        eine rationale Zahl <span class="math notranslate nohighlight">\(x\)</span>, welche als Index im Netze <span class="math notranslate nohighlight">\(abe\)</span> den Punkt <span class="math notranslate nohighlight">\(p\)</span>
+        genau oder doch hinreichend genau wiedergiebt; die Zahl <span class="math notranslate nohighlight">\(x\)</span>, als
+        Index im Netze <span class="math notranslate nohighlight">\(\alpha\beta\varepsilon\)</span> aufgefasst, darf für einen hinreichend genauen
+        Repräsentanten des Strahles <span class="math notranslate nohighlight">\(\varrho\)</span> erklärt werden. Auf diese Bestimmung
+        kann man immer zurückgehen, wenn in einem einförmigen
+        Gebilde vier Elemente <span class="math notranslate nohighlight">\(a'b'e'p'\)</span> gegeben sind und gefragt wird, ob
+        zu <span class="math notranslate nohighlight">\(p'\)</span> ein Index im Netze <span class="math notranslate nohighlight">\(a'b'e'\)</span> gehört; denn man kann im Büschel <span class="math notranslate nohighlight">\(\alpha\beta\)</span> den Strahl <span class="math notranslate nohighlight">\(\varrho\)</span> derart construiren, dass die Figuren <span class="math notranslate nohighlight">\(\alpha\beta\varepsilon\varrho\)</span> und <span class="math notranslate nohighlight">\(a'b'e'p'\)</span>
+        projectiv werden, und darf dann die nach der obigen Vorschrift
+        bestimmte Zahl <span class="math notranslate nohighlight">\(x\)</span>, als Index im Netze <span class="math notranslate nohighlight">\(a'b'e'\)</span> aufgefasst, für einen
+        hinreichend genauen Repräsentanten des Elementes <span class="math notranslate nohighlight">\(p'\)</span> erklären.</p>
+        <p>Da hiermit die Möglichkeit gegeben ist, in jedem einförmigen
+        Gebilde die Lage eines beliebigen Elementes gegen
+        drei feste durch eine gewöhnliche Coordinate und
+        folglich auch durch zwei homogene Coordinaten hinreichend
+        genau zu bezeichnen, so wird die entsprechende Forderung
+        zunächst für die Gebilde zweiter Stufe ebenfalls erfüllbar.
+        Sind z. B. <span class="math notranslate nohighlight">\(abce\)</span> vier Punkte einer Ebene, von denen keine drei
+        in gerader Linie liegen, <span class="math notranslate nohighlight">\(p\)</span> ein Punkt der Ebene <span class="math notranslate nohighlight">\(abc\)</span> ausserhalb der
+        Geraden <span class="math notranslate nohighlight">\(bc\, ca\, ab\)</span>, so untersucht man, wie der Strahl <span class="math notranslate nohighlight">\(ap\)</span> gegen
+        die Strahlen <span class="math notranslate nohighlight">\(ab\, ac\, ae\)</span> liegt, der Strahl <span class="math notranslate nohighlight">\(bp\)</span> gegen <span class="math notranslate nohighlight">\(bc\, ba\, be\)</span>, u. s. w.
+        Hat man zwei dieser Strahlen möglichst genau durch Indices in den
+        betreffenden Netzen dargestellt, so geben die drei homogenen Coordinaten,
+        welche nach § 22 Seite 178 den beiden Indices entsprechen,
+        die Lage des Punktes <span class="math notranslate nohighlight">\(p\)</span> mit hinreichender Genauigkeit an. Versteht
+        man endlich unter <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\mathrm{E}\)</span> fünf Punkte, von denen keine
+        vier in einer Ebene liegen, unter <span class="math notranslate nohighlight">\(p\)</span> einen Punkt ausserhalb der
+        Ebenen <span class="math notranslate nohighlight">\(\mathrm{B}\Gamma\Delta\ \Gamma\Delta\mathrm{A}\ \Delta\mathrm{AB}\ \mathrm{AB}\Gamma\)</span> oder eine Ebene ausserhalb der
+        Bündel <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\)</span>, so ergeben sich aus drei Indices-Bestimmungen die
+        vier homogenen Coordinaten eines mit <span class="math notranslate nohighlight">\(p\)</span> genau oder annähernd zusammenfallenden
+        Elementes, und wenn es sich darum handelt, die
+        Lage einer Geraden zu bezeichnen, so werden zwei an ihr gelegene
+        Punkte oder Ebenen benutzt.</p>
+        <p>Uebrigens kann man als gegebene Elemente in letzter Linie
+        stets eine Anzahl von eigentlichen Punkten ansehen, welche
+        möglichst genau durch eigentliche Punkte des Netzes <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\mathrm{E}\)</span> darzustellen
+        sind. Dabei wird man die zwischen den gegebenen Elementen
+        stattfindenden Beziehungen berücksichtigen; sollen z. B. vier
+        Punkte <span class="math notranslate nohighlight">\(pqrs\)</span> in einer Ebene liegen, aber <span class="math notranslate nohighlight">\(pqr\)</span> nicht in einer Geraden,
+        so sucht man, nachdem die Punkte <span class="math notranslate nohighlight">\(pqr\)</span> und also auch die
+        Ebene <span class="math notranslate nohighlight">\(pqr\)</span> dargestellt sind, von den drei für <span class="math notranslate nohighlight">\(s\)</span> erforderlichen Indices
+        nur zwei direct auf, während man den dritten aus der Bedingung
+        für das Aneinanderliegen der Ebene <span class="math notranslate nohighlight">\(pqr\)</span> und des Punktes <span class="math notranslate nohighlight">\(s\)</span>
+        berechnet, u. s. w.</p>
+        <p>Der Einfachheit wegen wollen wir nur Punkte als gegeben
+        betrachten. Wenn diese nicht durchweg mit Punkten des Netzes
+        <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\mathrm{E}\)</span> genau zusammenfallen, wenn also die den ermittelten
+        Coordinaten entsprechende Figur nicht genau mit der gegebenen
+        übereinstimmt, so kann doch die analytische Untersuchung sich nur auf die erstere beziehen, und ihre Resultate werden an der letzteren
+        sich <em>nur annähernd</em> bestätigen. In jedem Falle aber gelten für
+        die analytische Untersuchung folgende Bestimmungen:</p>
+        <ol class="arabic">
+        <li><p>Jedes System von vier reellen, rationalen oder irrationalen,
+        aber nicht gleichzeitig verschwindenden Zahlen <span class="math notranslate nohighlight">\(x_1 x_2 x_3 x_4\)</span> wird
+        ein in dem zu Grunde gelegten Coordinatensysteme mit den homogenen
+        Coordinaten <span class="math notranslate nohighlight">\(x_1 x_2 x_3 x_4\)</span> behafteter mathematischer Punkt
+        genannt. Dabei sollen alle Systeme <span class="math notranslate nohighlight">\(\varrho x_1\, \varrho x_2\, \varrho x_3\, \varrho x_4\)</span>, wo <span class="math notranslate nohighlight">\(\varrho\)</span> eine
+        beliebige, endliche und von Null verschiedene Zahl bedeutet, —
+        aber nur solche — Repräsentanten eines und desselben Punktes
+        sein.</p></li>
+        <li><p>Von den mathematischen Punkten, welche einer linearen
+        Gleichung</p>
+        <div class="math notranslate nohighlight">
+        \[u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4 = 0\]</div>
+        <p>genügen, sagen wir, dass sie in einer mathematischen Ebene
+        liegen, und nennen <span class="math notranslate nohighlight">\(u_1 u_2 u_3 u_4\)</span> die homogenen Coordinaten dieser
+        Ebene.</p>
+        </li>
+        <li><p>Von den mathematischen Punkten, welche gleichzeitig in
+        zwei Ebenen enthalten sind, welche also zwei lineare Gleichungen
+        <span class="math notranslate nohighlight">\(u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4 = 0\)</span>, <span class="math notranslate nohighlight">\(v_1 x_1 + v_2 x_2 + v_3 x_3 + v_4 x_4 = 0\)</span>
+        erfüllen, sagen wir, dass sie in einer mathematischen geraden
+        Linie liegen.</p></li>
+        </ol>
+        <p>Ziehen wir hieraus, ehe wir weitere Bestimmungen treffen,
+        einige Folgerungen. Vier mathematische Punkte <span class="math notranslate nohighlight">\((x_1 x_2 x_3 x_4)\)</span>,
+        <span class="math notranslate nohighlight">\((y_1 y_2 y_3 y_4)\)</span>, <span class="math notranslate nohighlight">\((z_1 z_2 z_3 z_4)\)</span>, <span class="math notranslate nohighlight">\((t_1 t_2 t_3 t_4)\)</span> liegen dann und nur dann in
+        einer Ebene<a class="footnote-reference brackets" href="#f0201-1" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>, wenn die Determinante <span class="math notranslate nohighlight">\(\Sigma \pm x_1 y_2 z_3 t_4\)</span> verschwindet.
+        Drei Punkte <span class="math notranslate nohighlight">\((x_1 x_2 x_3 x_4)\)</span>, <span class="math notranslate nohighlight">\((y_1 y_2 y_3 y_4)\)</span>, <span class="math notranslate nohighlight">\((z_1 z_2 z_3 z_4)\)</span> liegen dann und nur
+        dann in einer Geraden, wenn alle Determinanten aus je drei Colonnen
+        des Systemes</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\begin{matrix}
+        x_1 &amp; x_2 &amp; x_3 &amp; x_4 \\
+        y_1 &amp; y_2 &amp; y_3 &amp; y_4 \\
+        z_1 &amp; z_2 &amp; z_3 &amp; z_4
+        \end{matrix}\end{split}\]</div>
+        <p>verschwinden. Nimmt man in einer Ebene drei Punkte <span class="math notranslate nohighlight">\((a_1 a_2 a_3 a_4)\)</span>,
+        <span class="math notranslate nohighlight">\((b_1 b_2 b_3 b_4)\)</span>, <span class="math notranslate nohighlight">\((c_1 c_2 c_3 c_4)\)</span> an, welche nicht in gerader Linie liegen, so
+        werden alle Punkte der Ebene durch die Zahlensysteme</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\varkappa a_1 + \lambda b_1 + \mu c_1, \qquad \varkappa a_2 + \lambda b_2 + \mu c_2, \qquad \varkappa a_3 + \lambda b_3 + \mu c_3, \\
+        \varkappa a_4 + \lambda b_4 + \mu c_4\end{split}\]</div>
+        <p>repräsentirt, wo <span class="math notranslate nohighlight">\(\varkappa\lambda\mu\)</span> unabhängig von einander alle reellen Werthe durchlaufen, aber nicht zu gleicher Zeit Null werden dürfen; die
+        Werthe <span class="math notranslate nohighlight">\(\varrho\varkappa\, \varrho\lambda\, \varrho\mu\)</span>, wo <span class="math notranslate nohighlight">\(\varrho\)</span> beliebig, aber weder Null noch unendlich,
+        — und nur diese — stellen denselben Punkt dar, wie <span class="math notranslate nohighlight">\(\varkappa\lambda\mu\)</span>. Nimmt
+        man in einer Geraden zwei Punkte <span class="math notranslate nohighlight">\((a_1 a_2 a_3 a_4)\)</span>, <span class="math notranslate nohighlight">\((b_1 b_2 b_3 b_4)\)</span> an, so
+        werden alle Punkte der Geraden durch die Zahlensysteme</p>
+        <div class="math notranslate nohighlight">
+        \[\varkappa a_1 + \lambda b_1, \qquad \varkappa a_2 + \lambda b_2, \qquad \varkappa a_3 + \lambda b_3, \qquad \varkappa a_4 + \lambda b_4\]</div>
+        <p>repräsentirt, wo <span class="math notranslate nohighlight">\(\varkappa\lambda\)</span> unabhängig von einander alle reellen Werthe
+        durchlaufen, aber nicht zu gleicher Zeit Null werden dürfen; behält
+        <span class="math notranslate nohighlight">\(\varrho\)</span> die obige Bedeutung, so stellen die Werthe <span class="math notranslate nohighlight">\(\varrho\varkappa\, \varrho\lambda\)</span> — und nur
+        diese — denselben Punkt dar, wie <span class="math notranslate nohighlight">\(\varkappa\lambda\)</span>. — Werden die auf das Aneinanderliegen
+        der „Elemente“: Punkt, gerade Linie, Ebene bezüglichen
+        Ausdrücke und Bezeichnungsweisen in dem früher erklärten
+        Sinne weiter beibehalten, so erkennt man, dass in den vorstehenden
+        Bemerkungen die Worte „Punkt“ und „Ebene“ mit einander vertauscht
+        werden dürfen, und dass die Sätze 1. 2. 4. 5. 7.—15 des
+        achten Paragraphen gültig bleiben. Das Element <span class="math notranslate nohighlight">\((x_1 x_2 x_3 x_4)\)</span> werde
+        mit <span class="math notranslate nohighlight">\(x\)</span> bezeichnet u. s. w. Sind dann vier Ebenen eines Büschels
+        gegeben, und nimmt man auf der Axe des Büschels zwei Punkte
+        <span class="math notranslate nohighlight">\(x, y\)</span> und in jenen Ebenen, aber ausserhalb der Axe, vier Punkte
+        resp. <span class="math notranslate nohighlight">\(p, q, r, s\)</span>, so stellt der Quotient</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{(xypr)(xyqs)}{(xyqr)(xyps)},\]</div>
+        <p>wo z. B. <span class="math notranslate nohighlight">\((xypr)\)</span> die Determinante <span class="math notranslate nohighlight">\(\Sigma \pm x_1 y_2 p_3 r_4\)</span> bedeuten soll, eine
+        nur von den gegebenen Ebenen abhängige Zahl vor. In Rücksicht
+        hierauf schreibt man</p>
+        <ol class="arabic" start="4">
+        <li><p>in dem Büschel, dessen Axe die Punkte <span class="math notranslate nohighlight">\(x\)</span> und <span class="math notranslate nohighlight">\(y\)</span> enthält,
+        den vier Ebenen, welche nach den Punkten <span class="math notranslate nohighlight">\(p, q, r, s\)</span> (in dieser
+        Reihenfolge) hingehen, ein bestimmtes Doppelverhältniss zu,
+        welches durch den Ausdruck</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{(xypr)(xyqs)}{(xyqr)(xyps)}\]</div>
+        <p>definirt wird.</p>
+        </li>
+        </ol>
+        <p>Ebenso wird</p>
+        <ol class="arabic" start="5">
+        <li><p>auf der Geraden, in welcher die Ebenen <span class="math notranslate nohighlight">\(u\)</span> und <span class="math notranslate nohighlight">\(v\)</span> sich
+        durchschneiden, für die vier Punkte, durch welche die Ebenen
+        <span class="math notranslate nohighlight">\(\alpha, \beta, \gamma, \delta\)</span> (in dieser Reihenfolge) hindurchgehen, der nur von
+        diesen vier Punkten abhängige Ausdruck</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{(uv\alpha\gamma)(uv\beta\delta)}{(uv\beta\gamma)(uv\alpha\delta)}\]</div>
+        <p>als Doppelverhältniss eingeführt.</p>
+        </li>
+        </ol>
+        <p>Sind <span class="math notranslate nohighlight">\(\alpha, \beta, \gamma, \delta\)</span> die Ebenen <span class="math notranslate nohighlight">\(xyp, xyq, xyr, xys\)</span>, so kann
+        man wählen:</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\alpha_1 = \Sigma \pm x_2 y_3 p_4, \qquad \alpha_2 = -\Sigma \pm x_1 y_3 p_4, \qquad \alpha_3 = \Sigma \pm x_1 y_2 p_4, \\
+        \alpha_4 = -\Sigma \pm x_1 y_2 p_3\end{split}\]</div>
+        <ol class="loweralpha simple" start="21">
+        <li><ol class="loweralpha simple" start="19">
+        <li><ol class="loweralpha simple" start="23">
+        <li><p>und erhält:</p></li>
+        </ol>
+        </li>
+        </ol>
+        </li>
+        </ol>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}(uv\alpha\gamma) = -\begin{vmatrix}
+        u_1 &amp; u_2 &amp; u_3 &amp; u_4 \\
+        v_1 &amp; v_2 &amp; v_3 &amp; v_4 \\
+        \alpha_1 &amp; \alpha_2 &amp; \alpha_3 &amp; \alpha_4
+        \end{vmatrix}
+        \begin{vmatrix}
+        x_1 &amp; x_2 &amp; x_3 &amp; x_4 \\
+        y_1 &amp; y_2 &amp; y_3 &amp; y_4 \\
+        r_1 &amp; r_2 &amp; r_3 &amp; r_4
+        \end{vmatrix}
+        = -\begin{vmatrix}
+        u_x &amp; u_y &amp; u_r \\
+        v_x &amp; v_y &amp; v_r \\
+        \alpha_x &amp; \alpha_y &amp; \alpha_r
+        \end{vmatrix},\end{split}\]</div>
+        <p>wo z. B. <span class="math notranslate nohighlight">\(u_x = u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4\)</span>. Da <span class="math notranslate nohighlight">\(\alpha_x = \alpha_y = 0\)</span>,
+        <span class="math notranslate nohighlight">\(\alpha_r = -(xypr)\)</span>, so wird</p>
+        <div class="math notranslate nohighlight">
+        \[(uv\alpha\gamma) = (xypr)(u_x v_y - u_y v_x),\]</div>
+        <p>ebenso</p>
+        <div class="math notranslate nohighlight">
+        \[(uv\beta\delta) = (xyqs)(u_x v_y - u_y v_x)\]</div>
+        <p>u. s. w. Die Differenz <span class="math notranslate nohighlight">\(u_x v_y - u_y v_x\)</span> ist nicht Null, folglich haben
+        die Ebenen <span class="math notranslate nohighlight">\(\alpha\beta\gamma\delta\)</span> dasselbe Doppelverhältniss, wie die perspective
+        Punktreihe auf der Geraden <span class="math notranslate nohighlight">\(uv\)</span>. Man schliesst hieraus: Je zwei
+        perspective Punktreihen haben einerlei Doppelverhältniss, ebenso
+        je zwei perspective Ebenenbüschel.</p>
+        <ol class="arabic simple" start="6">
+        <li><p>Das feste Doppelverhältniss aller Punktreihen und Ebenenbüschel,
+        welche mit vier Strahlen eines Strahlenbüschels perspectiv
+        liegen, wird das Doppelverhältniss der vier Strahlen
+        genannt.</p></li>
+        </ol>
+        <p>Das Doppelverhältniss von vier Elementen <span class="math notranslate nohighlight">\(abcd\)</span> eines einförmigen
+        Gebildes ist also gleich dem Doppelverhältnisse jeder projectiven
+        Figur. Dasselbe soll auch der Index von <span class="math notranslate nohighlight">\(d\)</span> im Netze <span class="math notranslate nohighlight">\(abc\)</span>
+        genannt werden; ist sein Werth eine ganze Zahl <span class="math notranslate nohighlight">\(n\)</span>, so soll <span class="math notranslate nohighlight">\(d\)</span> das
+        <span class="math notranslate nohighlight">\(n^{\text{te}}\)</span> Element des Netzes <span class="math notranslate nohighlight">\(abc\)</span> heissen.</p>
+        <ol class="arabic simple" start="7">
+        <li><p>Sind <span class="math notranslate nohighlight">\(abcd\)</span> vier Elemente in einem einförmigen Gebilde,
+        so sagt man von den Paaren <span class="math notranslate nohighlight">\(ab\)</span> (oder <span class="math notranslate nohighlight">\(ba\)</span>) und <span class="math notranslate nohighlight">\(cd\)</span> (oder <span class="math notranslate nohighlight">\(dc\)</span>),
+        dass sie getrennt oder nicht getrennt liegen, je nachdem das
+        Doppelverhältniss von <span class="math notranslate nohighlight">\(abcd\)</span> negativ oder positiv ist.</p></li>
+        </ol>
+        <p>Die Worte „Punkt“ und „Ebene“ können auch jetzt überall
+        mit einander vertauscht werden.</p>
+        <p>Die so eingeführten Begriffe werden wieder graphische oder
+        projective genannt. Aus ihnen werden alle Begriffe und Bezeichnungen,
+        welche wir in der projectiven Geometrie eingeführt
+        hatten, auch jetzt in gleicher Weise abgeleitet. Dies ist
+        freilich nur deshalb zulässig, weil alle graphischen Sätze — <em>und
+        zwar jetzt ohne jeden Vorbehalt</em> — gültig bleiben, wie zunächst in
+        Kürze gezeigt werden soll.</p>
+        <p>Das Doppelverhältniss von vier Punkten <span class="math notranslate nohighlight">\(pqrs\)</span> einer Geraden
+        lässt sich nämlich auf eine einfache Form bringen, wenn man zwei weitere Punkte <span class="math notranslate nohighlight">\(ab\)</span> der Geraden einführt und dann für <span class="math notranslate nohighlight">\(i = 1, 2, 3, 4\)</span> setzt</p>
+        <div class="math notranslate nohighlight">
+        \[p_i = a_i + \varkappa b_i, \qquad q_i = a_i + \lambda b_i, \qquad r_i = a_i + \mu b_i, \qquad s_i = a_i + \nu b_i,\]</div>
+        <p>wodurch unter vorübergehender Benutzung von zwei willkürlichen
+        Punkten <span class="math notranslate nohighlight">\(xy\)</span> auf einer die vorige nicht schneidenden Geraden jenes
+        Doppelverhältniss</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{(xypr)(xyqs)}{(xyqr)(xyps)} = \frac{(\varkappa - \mu)(\lambda - \nu)}{(\lambda - \mu)(\varkappa - \nu)}\]</div>
+        <p>sich ergiebt. Aus dieser Form leitet man sofort den Zusammenhang
+        zwischen den durch Permutation der Punkte <span class="math notranslate nohighlight">\(pqrs\)</span> sich ergebenden
+        Doppelverhältnissen ab, wie er in § 21 Seite 173 angegeben
+        ist, und überträgt ihn auf beliebige einförmige Gebilde.
+        Man beweist ferner für fünf Elemente <span class="math notranslate nohighlight">\(pqrst\)</span> eines einförmigen
+        Gebildes, dass die Doppelverhältnisse der drei Figuren <span class="math notranslate nohighlight">\(pqst, pqtr, pqrs\)</span>
+        als Product die Einheit liefern. Daraus folgt die Richtigkeit
+        der vier letzten Sätze des § 7. Von den graphischen Sätzen des
+        neunten Paragraphen braucht nur einer hier bewiesen zu werden,
+        etwa der dritte; behält man die dortigen Bezeichnungen bei, so
+        liefern die Doppelverhältnisse der Figuren <span class="math notranslate nohighlight">\(KLii'\)</span>, <span class="math notranslate nohighlight">\(LJkk'\)</span>, <span class="math notranslate nohighlight">\(JKll'\)</span>
+        das Product Eins (vgl. die Betrachtung auf Seite 178); wenn also das
+        erste Doppelverhältniss negativ und das zweite positiv ist, so ist
+        das dritte negativ. Die graphischen Sätze der §§ 10—12 werden
+        aus den vorhergehenden graphischen Sätzen gefolgert. — Figuren
+        mit gleichem Doppelverhältniss sind projectiv. Das Doppelverhältniss
+        von vier harmonischen Elementen ist negativ und gleich seinem
+        reciproken Werthe, also <span class="math notranslate nohighlight">\(= -1\)</span>. Je vier Elemente mit dem
+        Doppelverhältniss <span class="math notranslate nohighlight">\(-1\)</span> sind harmonisch.</p>
+        <p>Unter Beibehaltung der vorigen Bezeichnungen findet man:</p>
+        <div class="math notranslate nohighlight">
+        \[\overset{abs}{\operatorname{ind}}\, p = \frac{(xyas)(xybp)}{(xybs)(xyap)} = \frac{\nu}{\varkappa}, \qquad
+        \overset{abs}{\operatorname{ind}}\, q = \frac{\nu}{\lambda}, \qquad
+        \overset{abs}{\operatorname{ind}}\, r = \frac{\nu}{\mu},\]</div>
+        <div class="math notranslate nohighlight">
+        \[\overset{pqr}{\operatorname{ind}}\, a = \frac{(xypr)(xyqa)}{(xyqr)(xypa)} = \frac{(\mu - \varkappa)\lambda}{(\mu - \lambda)\varkappa} = \frac{\frac{\nu}{\varkappa} - \frac{\nu}{\mu}}{\frac{\nu}{\lambda} - \frac{\nu}{\mu}};\]</div>
+        <p>wenn also im Netze <span class="math notranslate nohighlight">\(abs\)</span> der Index von <span class="math notranslate nohighlight">\(r\)</span> zwischen den Indices
+        von <span class="math notranslate nohighlight">\(p\)</span> und <span class="math notranslate nohighlight">\(q\)</span> liegt, so ist das Doppelverhältniss der Punkte <span class="math notranslate nohighlight">\(pqra\)</span>
+        negativ, die Paare <span class="math notranslate nohighlight">\(pq\)</span> und <span class="math notranslate nohighlight">\(ra\)</span> liegen getrennt. — Die Punkte <span class="math notranslate nohighlight">\(pqra\)</span>
+        liegen harmonisch unter der Bedingung</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{2}{\mu} = \frac{1}{\varkappa} + \frac{1}{\lambda}\]</div>
+        <p>Diese ist u. A. erfüllt, wenn <span class="math notranslate nohighlight">\(p, q, r\)</span> im Netze <span class="math notranslate nohighlight">\(abs\)</span> die Indices <span class="math notranslate nohighlight">\(n - 1\)</span>,
+        <span class="math notranslate nohighlight">\(n + 1\)</span>, <span class="math notranslate nohighlight">\(n\)</span> besitzen, wo <span class="math notranslate nohighlight">\(n\)</span> eine ganze Zahl bedeutet, d. h. auch bei der jetzigen Definition der ganzzahligen Indices wird der <span class="math notranslate nohighlight">\((n - 1)^{\text{te}}\)</span>
+        Punkt des Netzes vom <span class="math notranslate nohighlight">\((n + 1)^{\text{ten}}\)</span> durch den <span class="math notranslate nohighlight">\(n^{\text{ten}}\)</span> und den Nullpunkt
+        harmonisch getrennt, die Definition fällt also mit der früheren zusammen.
+        Werden nun in einer Geraden die Punkte <span class="math notranslate nohighlight">\(AB_1\)</span> durch
+        <span class="math notranslate nohighlight">\(B_0 P\)</span> getrennt, ist also das Doppelverhältniss der Punkte <span class="math notranslate nohighlight">\(AB_1 B_0 P\)</span>
+        negativ, folglich das der Punkte <span class="math notranslate nohighlight">\(AB_0 B_1 P\)</span> grösser als Eins, ist
+        ferner <span class="math notranslate nohighlight">\(n\)</span> die grösste positive ganze Zahl, welche den Index von <span class="math notranslate nohighlight">\(P\)</span>
+        im Netze <span class="math notranslate nohighlight">\(AB_0 B_1\)</span> nicht übersteigt, <span class="math notranslate nohighlight">\(B_n\)</span> der <span class="math notranslate nohighlight">\(n^{\text{te}}\)</span> und <span class="math notranslate nohighlight">\(B_{n+1}\)</span> der <span class="math notranslate nohighlight">\((n + 1)^{\text{te}}\)</span>
+        Punkt des Netzes <span class="math notranslate nohighlight">\(AB_0 B_1\)</span>, so fällt entweder <span class="math notranslate nohighlight">\(B_n\)</span> mit <span class="math notranslate nohighlight">\(P\)</span> zusammen
+        oder (der Index von <span class="math notranslate nohighlight">\(P\)</span> fällt zwischen <span class="math notranslate nohighlight">\(n\)</span> und <span class="math notranslate nohighlight">\(n + 1\)</span> und) es werden
+        <span class="math notranslate nohighlight">\(B_n B_{n+1}\)</span> durch <span class="math notranslate nohighlight">\(AP\)</span> getrennt. Damit ist jenes graphische Theorem
+        des § 15 (Seite 120) erwiesen, welches auf dem damaligen Standpunkte
+        nicht aus graphischen Sätzen deducirt werden konnte, und
+        es schliessen sich daran ohne Weiteres alle übrigen graphischen
+        Sätze an, welche wir in den §§ 15—18 abgeleitet haben. — Die
+        Paare <span class="math notranslate nohighlight">\(pq\)</span> und <span class="math notranslate nohighlight">\(rs\)</span> sind für <span class="math notranslate nohighlight">\(a\)</span> äquivalent unter der Bedingung</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{\lambda} + \frac{1}{\mu} = \frac{1}{\varkappa} + \frac{1}{\nu}, \qquad \text{oder } \frac{1}{\varkappa} - \frac{1}{\lambda} = \frac{1}{\mu} - \frac{1}{\nu}\]</div>
+        <p>Um alle Sätze des § 21 auf irrationale Indices ausdehnen zu
+        können, bemerken wir, dass</p>
+        <div class="math notranslate nohighlight">
+        \[\overset{apq}{\operatorname{ind}}\, r = \overset{rqp}{\operatorname{ind}}\, a = \frac{(\varkappa - \mu)\lambda}{(\varkappa - \lambda)\mu} = \frac{\frac{1}{\varkappa} - \frac{1}{\mu}}{\frac{1}{\varkappa} - \frac{1}{\lambda}},\]</div>
+        <p>und definiren für beliebige Lage der fünf Punkte</p>
+        <div class="math notranslate nohighlight">
+        \[\overset{a}{\operatorname{ind}} \binom{rs}{pq} = \frac{\frac{1}{\mu} - \frac{1}{\nu}}{\frac{1}{\varkappa} - \frac{1}{\lambda}},\]</div>
+        <p>so dass</p>
+        <div class="math notranslate nohighlight">
+        \[\overset{a}{\operatorname{ind}} \binom{pr}{pq} = \overset{apq}{\operatorname{ind}}\, r\]</div>
+        <p>und mithin, wenn für <span class="math notranslate nohighlight">\(a\)</span> die Paare <span class="math notranslate nohighlight">\(pq\)</span> und <span class="math notranslate nohighlight">\(rt\)</span> äquivalent sind:</p>
+        <div class="math notranslate nohighlight">
+        \[\overset{a}{\operatorname{ind}} \binom{rs}{pq} = \overset{a}{\operatorname{ind}} \binom{rs}{rt} = \overset{art}{\operatorname{ind}}\, s,\]</div>
+        <p>eine Erklärung, welche man für die in § 21 betrachteten Punktreihen
+        leicht mit der dort gegebenen in Uebereinstimmung bringt.
+        Die in § 21 gegebenen Sätze werden jetzt auch für nicht durchweg
+        rationale Indices als gültig erkannt, zunächst in der Punktreihe,
+        in Folge dessen aber auch im Strahlen- und Ebenenbüschel.
+        Dadurch kommen schliesslich auch in § 22 die Beschränkungen in
+        Wegfall, wonach die Coordinatenverhältnisse rationale Zahlen sein mussten und nur diejenigen Elemente durch Coordinaten darstellbar
+        waren, welche sich aus den das Coordinatensystem bestimmenden
+        Elementen durch gewisse Constructionen ergeben. Der Coordinatenbegriff
+        wird derart erweitert, dass aus irgend fünf Punkten, von
+        denen keine vier in einer Ebene liegen, ein Coordinatensystem gebildet
+        werden kann, wobei die Doppelverhältnisse in jedem Coordinatensysteme
+        in gleicher Weise aus den Coordinaten berechnet
+        werden und die Bedingung des Aneinanderliegens von Punkt und
+        Ebene immer die nämliche Gestalt besitzt.</p>
+        <p>Die Stammbegriffe der projectiven Geometrie haben durch die
+        vorstehenden Festsetzungen diejenige umfassendere Bedeutung erlangt,
+        auf welche am Ende des <span class="math notranslate nohighlight">\(15^{\text{ten}}\)</span> Paragraphen hingewiesen
+        wurde. Um den dort besprochenen Satz aufstellen zu können, bedarf
+        es nur noch der Bestimmung, dass,</p>
+        <ol class="arabic simple" start="8">
+        <li><p>wenn <span class="math notranslate nohighlight">\(abc\)</span> eigentliche Punkte auf einer Geraden sind, <span class="math notranslate nohighlight">\(c\)</span>
+        zwischen <span class="math notranslate nohighlight">\(a\)</span> und <span class="math notranslate nohighlight">\(b\)</span> gelegen, jeder durch <span class="math notranslate nohighlight">\(a\)</span> und <span class="math notranslate nohighlight">\(b\)</span> nicht von <span class="math notranslate nohighlight">\(c\)</span> getrennte
+        Punkt der Geraden <span class="math notranslate nohighlight">\(ab\)</span> ein „Punkt der Strecke <span class="math notranslate nohighlight">\(ab\)</span>“
+        oder ein „zwischen <span class="math notranslate nohighlight">\(a\)</span> und <span class="math notranslate nohighlight">\(b\)</span> gelegener Punkt“ und</p></li>
+        <li><p>wenn <span class="math notranslate nohighlight">\(d\)</span> und <span class="math notranslate nohighlight">\(e\)</span> Punkte der Strecke <span class="math notranslate nohighlight">\(ab\)</span> sind, jeder durch
+        <span class="math notranslate nohighlight">\(d\)</span> und <span class="math notranslate nohighlight">\(e\)</span> von <span class="math notranslate nohighlight">\(a\)</span> oder <span class="math notranslate nohighlight">\(b\)</span> getrennte Punkt <span class="math notranslate nohighlight">\(f\)</span> der Geraden <span class="math notranslate nohighlight">\(ab\)</span> ein
+        „zwischen <span class="math notranslate nohighlight">\(d\)</span> und <span class="math notranslate nohighlight">\(e\)</span> gelegener Punkt“ genannt wird.</p></li>
+        </ol>
+        <p>Von den Punkten der Strecke <span class="math notranslate nohighlight">\(ab\)</span> gelten die Sätze 6—18. und
+        die Definition 4 des ersten Paragraphen; zum Beweise kann man
+        die Indices im Netze <span class="math notranslate nohighlight">\(abc\)</span> einführen, wobei die Punkte der Strecke
+        <span class="math notranslate nohighlight">\(ab\)</span> allen positiven Werthen entsprechen und der Index von <span class="math notranslate nohighlight">\(f\)</span> zwischen
+        die Indices von <span class="math notranslate nohighlight">\(d\)</span> und <span class="math notranslate nohighlight">\(e\)</span> fällt (vgl. § 21 Seite 176). Nehmen
+        wir nun innerhalb einer geraden Strecke <span class="math notranslate nohighlight">\(AB\)</span> den uneigentlichen
+        Punkt <span class="math notranslate nohighlight">\(E\)</span>, und setzen wir voraus, dass auf der Geraden <span class="math notranslate nohighlight">\(AB\)</span> Punkte
+        <span class="math notranslate nohighlight">\(A_1 A_2 A_3 \ldots\)</span> in unbegrenzter Anzahl definirt werden. Im Netze
+        <span class="math notranslate nohighlight">\(ABE\)</span> seien <span class="math notranslate nohighlight">\(a_1 a_2 a_3 \ldots\)</span> die Indices der Punkte <span class="math notranslate nohighlight">\(A_1 A_2 A_3 \ldots\)</span>; diese
+        positiven Zahlen besitzen eine positive untere Grenze <span class="math notranslate nohighlight">\(c\)</span>, derart dass
+        keine jener Zahlen unter den Werth <span class="math notranslate nohighlight">\(c\)</span> sinkt, dass aber, wenn <span class="math notranslate nohighlight">\(d\)</span>
+        irgend eine über <span class="math notranslate nohighlight">\(c\)</span> gelegene Zahl bedeutet, nicht alle Zahlen
+        <span class="math notranslate nohighlight">\(a_1 a_2 a_3 \ldots\)</span> über <span class="math notranslate nohighlight">\(d\)</span> liegen. Ordnet man den Indices <span class="math notranslate nohighlight">\(c\)</span> und <span class="math notranslate nohighlight">\(d\)</span> die
+        Punkte <span class="math notranslate nohighlight">\(C\)</span> und <span class="math notranslate nohighlight">\(D\)</span> zu, so fällt <span class="math notranslate nohighlight">\(C\)</span> entweder nach <span class="math notranslate nohighlight">\(B\)</span> oder zwischen
+        <span class="math notranslate nohighlight">\(A\)</span> und <span class="math notranslate nohighlight">\(B\)</span>; kein Punkt der Reihe <span class="math notranslate nohighlight">\(A_1 A_2 A_3 \ldots\)</span> liegt zwischen <span class="math notranslate nohighlight">\(B\)</span>
+        und <span class="math notranslate nohighlight">\(C\)</span>; zwischen <span class="math notranslate nohighlight">\(A\)</span> und <span class="math notranslate nohighlight">\(D\)</span> liegen nicht alle Punkte der Reihe.
+        Damit ist der in § 15 Seite 125 f. formulirte Satz bewiesen, zugleich
+        aber auch der allgemeinere:</p>
+        <p>Sind drei Elemente <span class="math notranslate nohighlight">\(ABF\)</span> in einem einförmigen Gebilde
+        gegeben, und kann man in diesem Gebilde Elemente <span class="math notranslate nohighlight">\(A_1 A_2 A_3 \ldots\)</span>
+        in unbegrenzter Anzahl definiren, welche von <span class="math notranslate nohighlight">\(F\)</span> durch <span class="math notranslate nohighlight">\(A\)</span> und <span class="math notranslate nohighlight">\(B\)</span> getrennt werden, so existirt ein von <span class="math notranslate nohighlight">\(F\)</span> durch <span class="math notranslate nohighlight">\(A\)</span> und <span class="math notranslate nohighlight">\(B\)</span> getrenntes
+        oder mit <span class="math notranslate nohighlight">\(B\)</span> identisches Element <span class="math notranslate nohighlight">\(C\)</span>, derart dass, wie immer das
+        von <span class="math notranslate nohighlight">\(F\)</span> und <span class="math notranslate nohighlight">\(A\)</span> durch <span class="math notranslate nohighlight">\(C\)</span> getrennte Element <span class="math notranslate nohighlight">\(D\)</span> in dem Gebilde
+        gelegen sein mag, nicht alle Elemente der Reihe <span class="math notranslate nohighlight">\(A_1 A_2 A_3 \ldots\)</span>
+        durch <span class="math notranslate nohighlight">\(A\)</span> und <span class="math notranslate nohighlight">\(D\)</span> von <span class="math notranslate nohighlight">\(F\)</span> getrennt werden, während kein Element
+        der Reihe durch <span class="math notranslate nohighlight">\(B\)</span> und <span class="math notranslate nohighlight">\(C\)</span> von <span class="math notranslate nohighlight">\(F\)</span> getrennt wird.</p>
+        <p>Diesen Satz kann man beispielsweise bei der Aufsuchung der
+        Doppelelemente einer Involution im einförmigen Gebilde anwenden.
+        Die Involution ist durch zwei Elementenpaare bestimmt; liegen die
+        Paare getrennt, so sind keine Doppelelemente vorhanden (§ 16
+        Seite 131). Demnach seien etwa auf einer Geraden <span class="math notranslate nohighlight">\(h\)</span> die Punktepaare
+        <span class="math notranslate nohighlight">\(a\alpha, b\beta\)</span> in nicht getrennter Lage gegeben; die Paare <span class="math notranslate nohighlight">\(a\beta, b\alpha\)</span>
+        mögen getrennt liegen. Nimmt man auf <span class="math notranslate nohighlight">\(h\)</span> den Punkt <span class="math notranslate nohighlight">\(c\)</span> zwischen</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0207.g1.png">
+        <picture>
+        <source srcset="0207.g1_800w_6f8ffa5a.webp" type="image/webp">
+            <img src="0207.g1.png" alt="Unnumbered inline diagram showing line h with points a, b, c, f, gamma, beta, alpha">
+        </picture>
+        </a>
+        </figure>
+        <p><span class="math notranslate nohighlight">\(b\)</span> und <span class="math notranslate nohighlight">\(\beta\)</span> für den Grenzpunkt <span class="math notranslate nohighlight">\(a\)</span> und nennt <span class="math notranslate nohighlight">\(\gamma\)</span> den homologen Punkt
+        in der durch die Paare <span class="math notranslate nohighlight">\(a\alpha, b\beta\)</span> bestimmten Involution, so liegt für
+        <span class="math notranslate nohighlight">\(a\)</span> auch <span class="math notranslate nohighlight">\(\gamma\)</span> zwischen <span class="math notranslate nohighlight">\(b\)</span> und <span class="math notranslate nohighlight">\(\beta\)</span> (§ 16 Seite 131), folglich <span class="math notranslate nohighlight">\(\gamma\)</span> entweder
+        zwischen <span class="math notranslate nohighlight">\(b\)</span> und <span class="math notranslate nohighlight">\(c\)</span> oder zwischen <span class="math notranslate nohighlight">\(c\)</span> und <span class="math notranslate nohighlight">\(\beta\)</span>. Fassen wir nur diejenigen
+        Lagen von <span class="math notranslate nohighlight">\(c\)</span> in’s Auge, bei denen das letztere eintritt, und
+        nennen wir <span class="math notranslate nohighlight">\(f\)</span> den durch diese Punktmenge nach dem vorstehenden
+        Satze bestimmten Punkt der Geraden <span class="math notranslate nohighlight">\(h\)</span> zwischen <span class="math notranslate nohighlight">\(b\)</span> und <span class="math notranslate nohighlight">\(\beta\)</span>, so liegt
+        <span class="math notranslate nohighlight">\(f\)</span> zwischen <span class="math notranslate nohighlight">\(c\)</span> und <span class="math notranslate nohighlight">\(\gamma\)</span> (denn zwischen <span class="math notranslate nohighlight">\(\beta\)</span> und <span class="math notranslate nohighlight">\(\gamma\)</span> liegt kein Punkt <span class="math notranslate nohighlight">\(c\)</span>);
+        jedem Punkte zwischen <span class="math notranslate nohighlight">\(b\)</span> und <span class="math notranslate nohighlight">\(f\)</span> entspricht in der Involution ein
+        Punkt zwischen <span class="math notranslate nohighlight">\(\beta\)</span> und <span class="math notranslate nohighlight">\(f\)</span>, und umgekehrt; folglich entspricht <span class="math notranslate nohighlight">\(f\)</span> sich
+        selbst, ebenso (§ 16 Seite 131) der vierte harmonische Punkt <span class="math notranslate nohighlight">\(g\)</span> zu
+        <span class="math notranslate nohighlight">\(a\alpha f\)</span>. <em>Sind also in einem einförmigen Gebilde zwei nicht getrennte
+        Elementenpaare gegeben, so besitzt die dadurch bestimmte Involution
+        zwei Doppelelemente.</em> Die Frage nach den Doppelelementen
+        zweier aufeinanderliegenden einförmigen Gebilde,
+        welche projectiv, aber weder äquivalent noch involutorisch
+        sind, lässt sich auf den Fall der Involution zurückführen;
+        denn solche Doppelelemente müssen zugleich Doppelelemente
+        der durch die gegebene Projectivität nach dem letzten Satze des
+        § 16 bestimmten Involution werden, und umgekehrt<a class="footnote-reference brackets" href="#f0207-1" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>.</p>
+        <p>Zu demselben Ergebniss bezüglich der Involution führt die
+        Gleichheit der Doppelverhältnisse <span class="math notranslate nohighlight">\((ab\beta x)\)</span> und <span class="math notranslate nohighlight">\((\alpha\beta b\xi)\)</span> für conjugirte
+        Elemente <span class="math notranslate nohighlight">\(x\xi\)</span>. Setzt man zur Abkürzung die negative Grösse
+        <span class="math notranslate nohighlight">\((a\beta b\alpha) = -m\)</span>, so wird</p>
+        <div class="math notranslate nohighlight">
+        \[(ab\beta x) = 1 - (a\beta bx),\]</div>
+        <div class="math notranslate nohighlight">
+        \[(\alpha\beta b\xi) = \frac{(\alpha\beta ba)}{(\alpha\beta\xi a)} = \frac{1 + m}{1 - (a\beta\xi\alpha)} = \frac{1 + m}{1 + \frac{m}{(a\beta b\xi)}},\]</div>
+        <div class="math notranslate nohighlight">
+        \[\bigl(1 - (a\beta bx)\bigr)\bigl(m + (a\beta b\xi)\bigr) = (1 + m)(a\beta b\xi).\]</div>
+        <p>Wird <span class="math notranslate nohighlight">\(x\)</span> ein Doppelpunkt, werden also <span class="math notranslate nohighlight">\((a\beta bx)\)</span> und <span class="math notranslate nohighlight">\((a\beta b\xi)\)</span> einer
+        und derselben Zahl <span class="math notranslate nohighlight">\(\varphi\)</span> gleich, so kommt: <span class="math notranslate nohighlight">\(\varphi^2 + 2m\varphi = m\)</span> und</p>
+        <div class="math notranslate nohighlight">
+        \[\varphi = -m \pm \sqrt{m(m + 1)}.\]</div>
+        <p>Diese beiden Werthe von <span class="math notranslate nohighlight">\(\varphi\)</span> sind die Coordinaten der Doppelpunkte
+        <span class="math notranslate nohighlight">\(f\)</span> und <span class="math notranslate nohighlight">\(g\)</span> im Netze <span class="math notranslate nohighlight">\(a\beta b\)</span>. Da <span class="math notranslate nohighlight">\(m(m + 1) &lt; (1 + m)^2\)</span>, so entspricht
+        dem oberen Zeichen ein Werth <span class="math notranslate nohighlight">\((a\beta bf)\)</span> zwischen <span class="math notranslate nohighlight">\(0\)</span> und <span class="math notranslate nohighlight">\(1\)</span>, dem
+        unteren ein Werth <span class="math notranslate nohighlight">\((a\beta bg) &lt; -m\)</span>.</p>
+        <p>Beide Werthe sind im Allgemeinen <em>irrational</em>, und es entsteht
+        daher die Frage, was dieselben geometrisch zu bedeuten haben.
+        Dabei können wir uns auf den Fall beschränken, wo die gegebenen
+        Punkte <span class="math notranslate nohighlight">\(a, \alpha, b, \beta\)</span> eigentliche Punkte einer Geraden sind; <span class="math notranslate nohighlight">\(m\)</span> ist
+        dann eine positive rationale Zahl und bezeichnet, als Index im
+        Netze <span class="math notranslate nohighlight">\(a\beta b\)</span> aufgefasst, die Lage des Punktes <span class="math notranslate nohighlight">\(\alpha\)</span> oder eines von <span class="math notranslate nohighlight">\(\alpha\)</span>
+        nicht merklich verschiedenen Punktes, der für die weitere Betrachtung
+        an Stelle von <span class="math notranslate nohighlight">\(\alpha\)</span> tritt. Der Index von <span class="math notranslate nohighlight">\(f\)</span> in jenem Netze</p>
+        <div class="math notranslate nohighlight">
+        \[(a\beta bf) = x, \qquad \text{wo } 0 &lt; x &lt; 1,\]</div>
+        <p>ist im Allgemeinen irrational, aber auch wenn er rational ist, so
+        kann es vorkommen, dass er mehr Constructionen verlangt, als die
+        Figur auszuführen gestattet. Man bestimme nun die positive ganze</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0208.g1.png">
+        <picture>
+        <source srcset="0208.g1_800w_a3e4be5c.webp" type="image/webp">
+            <img src="0208.g1.png" alt="Unnumbered inline diagram showing points a, b, A_v, f', B_v, e_2, e_1, beta, alpha on a line">
+        </picture>
+        </a>
+        </figure>
+        <p>Zahl <span class="math notranslate nohighlight">\(\lambda\)</span> so gross, dass der dem Index <span class="math notranslate nohighlight">\(\lambda\)</span> im Netze <span class="math notranslate nohighlight">\(\beta ab\)</span> entsprechende
+        Punkt <span class="math notranslate nohighlight">\(e_1\)</span> mit <span class="math notranslate nohighlight">\(\beta\)</span> eine Strecke begrenzt, welche nicht grösser ist, als
+        die auf Seite 188 definirte Strecke <span class="math notranslate nohighlight">\(MN\)</span>. Wenn im Netze <span class="math notranslate nohighlight">\(a\beta e_1\)</span>
+        den Indices <span class="math notranslate nohighlight">\(2, 3, \ldots\)</span> die Punkte <span class="math notranslate nohighlight">\(e_2, e_3, \ldots\)</span> entsprechen, so ist</p>
+        <div class="math notranslate nohighlight">
+        \[(a\beta be_1) = \frac{1}{\lambda}, \qquad (a\beta be_2) = \frac{2}{\lambda}, \qquad (a\beta be_3) = \frac{3}{\lambda}, \ldots;\]</div>
+        <p>die Gebilde <span class="math notranslate nohighlight">\(ae_1\beta e_2\)</span>, <span class="math notranslate nohighlight">\(ae_2 e_1 e_3\)</span>, <span class="math notranslate nohighlight">\(ae_3 e_2 e_4\)</span>, <span class="math notranslate nohighlight">\(\ldots\)</span> sind harmonisch, und
+        nach § 14 Seite 117 sind die Strecken <span class="math notranslate nohighlight">\(e_1 e_2, e_2 e_3, \ldots\)</span> kleiner als
+        die Strecke <span class="math notranslate nohighlight">\(\beta e_1\)</span>, folglich auch kleiner als <span class="math notranslate nohighlight">\(MN\)</span>. In der Reihe</p>
+        <div class="math notranslate nohighlight">
+        \[0, \quad \frac{1}{w}, \quad \frac{2}{w}, \quad \ldots, \quad \frac{w - 1}{w}, \quad 1\]</div>
+        <p>seien <span class="math notranslate nohighlight">\(a_w, a_w + \frac{1}{w}\)</span> diejenigen Zahlen, zwischen denen <span class="math notranslate nohighlight">\(x\)</span> liegt, <span class="math notranslate nohighlight">\(A_w\)</span>
+        und <span class="math notranslate nohighlight">\(B_w\)</span> seien die entsprechenden Punkte, und in der Reihe <span class="math notranslate nohighlight">\(2, 3,\)</span> <span class="math notranslate nohighlight">\(\ldots, \lambda\)</span> sei <span class="math notranslate nohighlight">\(v\)</span> die erste Zahl, für welche die Strecke <span class="math notranslate nohighlight">\(A_v B_v\)</span> nicht
+        grösser als <span class="math notranslate nohighlight">\(MN\)</span> ausfällt. Ist dann <span class="math notranslate nohighlight">\(x\)</span> unter den Zahlen</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{2}; \quad \frac{1}{3}, \frac{2}{3}; \quad \ldots, \quad \frac{1}{v}, \frac{2}{v}, \ldots, \frac{v - 1}{v}\]</div>
+        <p>nicht anzutreffen, so nenne man <span class="math notranslate nohighlight">\(f'\)</span> einen eigentlichen Punkt zwischen
+        <span class="math notranslate nohighlight">\(A_v\)</span> und <span class="math notranslate nohighlight">\(B_v\)</span>; von den mit <span class="math notranslate nohighlight">\(A_v\)</span> und <span class="math notranslate nohighlight">\(B_v\)</span> in der Involution conjugirten
+        Punkten liegt einer ausserhalb der Strecke <span class="math notranslate nohighlight">\(A_v B_v\)</span>, der
+        andere — etwa der mit <span class="math notranslate nohighlight">\(A_v\)</span> conjugirte — fällt zwischen <span class="math notranslate nohighlight">\(A_v\)</span> und
+        <span class="math notranslate nohighlight">\(B_v\)</span> und ist also nicht merklich von <span class="math notranslate nohighlight">\(f'\)</span> verschieden. Da hiernach
+        <span class="math notranslate nohighlight">\(A_v f'\)</span> annähernd als ein Paar der Involution zu betrachten sind, so
+        ist <span class="math notranslate nohighlight">\(f'\)</span> von seinem conjugirten Punkte nicht merklich verschieden
+        und hat wenigstens annähernd die Eigenschaften des Punktes <span class="math notranslate nohighlight">\(f\)</span>.
+        Deshalb wird bei der Anwendung der analytischen Geometrie der
+        eigentliche Punkt, den wir vorhin <span class="math notranslate nohighlight">\(f'\)</span> genannt haben, geradezu mit
+        <span class="math notranslate nohighlight">\(f\)</span> bezeichnet und als der dem Index <span class="math notranslate nohighlight">\(x\)</span> entsprechende Punkt, also
+        als Doppelpunkt der Involution angesehen. — Nach der Auseinandersetzung
+        auf Seite 189 lässt sich dieses Ergebniss auf beliebige
+        Involutionen in einförmigen Gebilden übertragen.</p>
+        <p>Um die berührte Frage allgemein aufzufassen, nehme ich an,
+        dass auf analytischem Wege ein Punkt <span class="math notranslate nohighlight">\(f\)</span> ermittelt sei, welcher zu
+        einer durch eigentliche Elemente eines Netzes <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\mathrm{E}\)</span> (vgl. S. 190)
+        gegebenen Figur in einer vorgeschriebenen projectiven Beziehung
+        steht. Wir haben dann für jenen Punkt Coordinaten <span class="math notranslate nohighlight">\(f_1 f_2 f_3 f_4\)</span>,
+        deren Verhältnisse reell sind, aber nicht rational, oder doch zur
+        genauen Construction nicht geeignet zu sein brauchen. Das vorausgeschickte
+        Beispiel mag genügen, um erkennen zu lassen, dass
+        immer ein eigentlicher oder durch eigentliche Strahlen darstellbarer
+        Punkt existirt, welcher zur gegebenen Figur genau oder annähernd
+        in der verlangten Beziehung steht. Dieser Punkt wird bei der
+        Anwendung der analytischen Geometrie geradezu mit <span class="math notranslate nohighlight">\(f\)</span> bezeichnet
+        und als der geometrische Repräsentant des Werthsystemes
+        <span class="math notranslate nohighlight">\(f_1 f_2 f_3 f_4\)</span> angesehen.</p>
+        <p>Die gegebene Figur kann um den jetzt mit <span class="math notranslate nohighlight">\(f\)</span> bezeichneten Punkt
+        erweitert und die erweiterte Figur von Neuem der analytischen
+        Behandlung unterworfen werden. Sucht man aber den ursprünglichen
+        Bestimmungen gemäss Coordinaten im Netze <span class="math notranslate nohighlight">\(\mathrm{AB}\Gamma\Delta\mathrm{E}\)</span> zu
+        ermitteln, so fallen deren Verhältnisse nicht immer rational aus und
+        brauchen jedenfalls mit den Verhältnissen der Zahlen <span class="math notranslate nohighlight">\(f_1 f_2 f_3 f_4\)</span> —
+        welche wir doch soeben als Coordinaten von <span class="math notranslate nohighlight">\(f\)</span> hingestellt haben —
+        nicht übereinzustimmen. Der hierin gelegene Widerspruch wird
+        nur dadurch gehoben, dass wir der Ungenauigkeit, welche den
+        Coordinaten anhaftet, gehörig Rechnung tragen. Jede Coordinatenbestimmung wurde auf die Aufgabe zurückgeführt, in der Verbindungslinie
+        zweier eigentlichen Punkte <span class="math notranslate nohighlight">\(B, E\)</span> die Lage des zwischen
+        <span class="math notranslate nohighlight">\(B\)</span> und <span class="math notranslate nohighlight">\(E\)</span> gelegenen eigentlichen Punktes <span class="math notranslate nohighlight">\(p\)</span> durch einen Index
+        im Netze <span class="math notranslate nohighlight">\(ABE\)</span> darzustellen, wobei wir <span class="math notranslate nohighlight">\(A\)</span> ausserhalb der Strecke
+        <span class="math notranslate nohighlight">\(BE\)</span> annahmen. Waren <span class="math notranslate nohighlight">\(\frac{r}{v}\)</span> und <span class="math notranslate nohighlight">\(\frac{s}{v}\)</span> die Indices zweier eigentlichen
+        Punkte <span class="math notranslate nohighlight">\(h'\)</span> und <span class="math notranslate nohighlight">\(k'\)</span>, zwischen denen <span class="math notranslate nohighlight">\(p\)</span> liegt, derart dass innerhalb
+        der Strecke <span class="math notranslate nohighlight">\(h'k'\)</span> einzelne Punkte nicht mehr von einander unterschieden
+        werden können, und liess sich zu der zwischen <span class="math notranslate nohighlight">\(\frac{r}{v}\)</span> und <span class="math notranslate nohighlight">\(\frac{s}{v}\)</span>
+        gelegenen rationalen Zahl <span class="math notranslate nohighlight">\(\xi\)</span> ein eigentlicher Punkt construiren, so
+        war derselbe von <span class="math notranslate nohighlight">\(p\)</span> nicht merklich verschieden, und wir nahmen
+        deshalb <span class="math notranslate nohighlight">\(\xi\)</span> als Coordinate von <span class="math notranslate nohighlight">\(p\)</span> im Netze <span class="math notranslate nohighlight">\(ABE\)</span>. Diese Bestimmung
+        müssen wir jetzt dahin erweitern, dass jede zwischen <span class="math notranslate nohighlight">\(\frac{r}{v}\)</span> und
+        <span class="math notranslate nohighlight">\(\frac{s}{v}\)</span> gelegene — rationale oder irrationale — Zahl <span class="math notranslate nohighlight">\(\xi'\)</span> mit gleichem
+        Rechte als Coordinate von <span class="math notranslate nohighlight">\(p\)</span> genommen werden kann; denn sucht
+        man <span class="math notranslate nohighlight">\(\xi'\)</span> auf die vorhin erörterte Weise innerhalb der Strecke <span class="math notranslate nohighlight">\(BE\)</span>
+        darzustellen, so gelangt man zu einem von <span class="math notranslate nohighlight">\(p\)</span> nicht merklich verschiedenen
+        Punkte. Dadurch ordnen wir dem Punkte <span class="math notranslate nohighlight">\(p\)</span> eine stetige
+        Folge von Zahlen zu, deren jede die Lage von <span class="math notranslate nohighlight">\(p\)</span> mit hinreichender
+        Genauigkeit wiedergiebt; und die Coordinatenverhältnisse
+        überhaupt erhalten, indem jedes aus einer gewissen Zahlenfolge
+        willkürlich entnommen werden darf, diejenige Unbestimmtheit,
+        welche durch die am Schluss der Einleitung schon hervorgehobene
+        Ungenauigkeit der geometrischen Begriffe bedingt wird. Die Rechnung
+        folgert aus gegebenen Zahlenrelationen andere, welche mit
+        jenen unbedingt zusammenbestehen, und bringt aus gegebenen
+        Zahlen andere hervor, welche vorgeschriebenen Beziehungen zu den
+        gegebenen Zahlen vollkommen genau entsprechen; aber die Uebertragung
+        der Figur in Zahlen und die Rückkehr von den
+        Rechnungsresultaten zur Figur kann nicht mit gleicher
+        Genauigkeit erfolgen.</p>
+        <p>Wir haben im Vorstehenden nur graphische Constructionen in
+        Betracht gezogen, aber die mit dem Begriff der Congruenz zusammenhängenden
+        sind nicht minder mit Ungenauigkeit behaftet. Bezeichnet
+        man, wie in § 20 Seite 162, mit <span class="math notranslate nohighlight">\(ABDEaa'\)</span> eigentliche Punkte
+        einer Ebene, derart dass <span class="math notranslate nohighlight">\(Aaa'\)</span> in einer Geraden, <span class="math notranslate nohighlight">\(A\)</span> zwischen <span class="math notranslate nohighlight">\(a\)</span> und
+        <span class="math notranslate nohighlight">\(a'\)</span>, <span class="math notranslate nohighlight">\(B\)</span> und <span class="math notranslate nohighlight">\(D\)</span> auf einerlei Seite der <span class="math notranslate nohighlight">\(aa'\)</span>, <span class="math notranslate nohighlight">\(a\)</span> und <span class="math notranslate nohighlight">\(E\)</span> auf verschiedenen
+        Seiten der <span class="math notranslate nohighlight">\(AB\)</span> liegen, <span class="math notranslate nohighlight">\(aB\)</span> und <span class="math notranslate nohighlight">\(AD\)</span> auf <span class="math notranslate nohighlight">\(aa'\)</span> senkrecht
+        stehen und die Figuren <span class="math notranslate nohighlight">\(ABa\)</span>, <span class="math notranslate nohighlight">\(BAE\)</span> congruent sind, so fällt in
+        der Euklidischen Geometrie der Schenkel <span class="math notranslate nohighlight">\(AE\)</span> mit dem Schenkel <span class="math notranslate nohighlight">\(AD\)</span> zusammen, in der Gauss’schen fällt er zwischen die Schenkel
+        <span class="math notranslate nohighlight">\(AD\)</span> und <span class="math notranslate nohighlight">\(Aa\)</span>, in der Riemann’schen zwischen die Schenkel <span class="math notranslate nohighlight">\(AD\)</span>
+        und <span class="math notranslate nohighlight">\(Aa'\)</span>. Danach ist das Doppelverhältniss
+        <span class="math notranslate nohighlight">\(A(BDaE)\)</span> entweder Null oder negativ oder
+        positiv. Der Versuch lehrt, dass die Schenkel
+        <span class="math notranslate nohighlight">\(AD\)</span> und <span class="math notranslate nohighlight">\(AE\)</span> zusammenfallen oder
+        doch nicht merklich auseinandergehen.
+        Wir sind daher berechtigt, den Werth jenes
+        Doppelverhältnisses, den Index des Strahles <span class="math notranslate nohighlight">\(AE\)</span>
+        im Netze <span class="math notranslate nohighlight">\(A(BDa)\)</span>, aus einer stetigen Folge von
+        positiven und negativen Zahlen, welche in gewisser
+        Nähe der Null liegen, beliebig zu entnehmen;
+        aber wir sind nicht genöthigt, ihn genau gleich Null zu
+        setzen, wie es die Euklidische Geometrie verlangt, welche freilich
+        für die von uns betrachteten Figuren (vgl. § 1 Seite 18) hinreichende
+        Genauigkeit besitzt.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0211.g1.png">
+        <picture>
+        <source srcset="0211.g1_800w_b8beda51.webp" type="image/webp">
+            <img src="0211.g1.png" alt="Fig. 69">
+        </picture>
+        </a>
+        <figcaption>Fig. 69.</figcaption>
+        </figure>
+        <hr class="docutils" />
+        <section class="level-2" id="berichtigungen">
+        <h2>Berichtigungen.<a class="headerlink" href="#berichtigungen" title="Link to this heading">¶</a></h2>
+        <div class="line-block">
+        <div class="line">Seite 37, Ueberschrift, lies „Strahlenbündel“ statt „Ebenenbündel“.</div>
+        <div class="line">„ 64, Ueberschrift, lies „Anwendung“ statt „Anwenduug“</div>
+        <div class="line">„ 119, Fussnote, lies „Calcul“ statt „Calcul“</div>
+        <div class="line">„ 185 Z. 9 v. o. lies <span class="math notranslate nohighlight">\(p_1\)</span> statt <span class="math notranslate nohighlight">\(p_2\)</span></div>
+        <div class="line">„ „ Z. 11 v. o. lies <span class="math notranslate nohighlight">\(p_2\)</span> statt <span class="math notranslate nohighlight">\(p_1\)</span>.</div>
+        </div>
+        <hr class="docutils" />
+        <aside class="footnote-list brackets">
+        <aside class="footnote brackets" id="f0201-1" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">1</a><span class="fn-bracket">]</span></span>
+        <p>Das Beiwort „mathematisch“ wird bei den Punkten, Geraden und Ebenen im Folgenden weggelassen, dagegen werden die eigentlichen oder durch eigentliche Elemente definirten Elemente besonders kenntlich gemacht.</p>
+        </aside>
+        <aside class="footnote brackets" id="f0207-1" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">2</a><span class="fn-bracket">]</span></span>
+        <p>Vgl. Zeitschrift f. Math. u. Phys., Jahrg. 27 S. 124.</p>
+        </aside>
+        </aside>
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../sec_22/de.html" title="§ 22. Coordinates">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Lectures on Modern Geometry</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../inhalt/de.html" title="Table of Contents"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+          <nav class="book-footer-folios" aria-label="Source Folios">
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0197.png" target="_blank" rel="noopener" title="View Folio 0197 PNG" data-folio="0197">0197</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0198.png" target="_blank" rel="noopener" title="View Folio 0198 PNG" data-folio="0198">0198</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0199.png" target="_blank" rel="noopener" title="View Folio 0199 PNG" data-folio="0199">0199</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0200.png" target="_blank" rel="noopener" title="View Folio 0200 PNG" data-folio="0200">0200</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0201.png" target="_blank" rel="noopener" title="View Folio 0201 PNG" data-folio="0201">0201</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0202.png" target="_blank" rel="noopener" title="View Folio 0202 PNG" data-folio="0202">0202</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0203.png" target="_blank" rel="noopener" title="View Folio 0203 PNG" data-folio="0203">0203</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0204.png" target="_blank" rel="noopener" title="View Folio 0204 PNG" data-folio="0204">0204</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0205.png" target="_blank" rel="noopener" title="View Folio 0205 PNG" data-folio="0205">0205</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0206.png" target="_blank" rel="noopener" title="View Folio 0206 PNG" data-folio="0206">0206</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0207.png" target="_blank" rel="noopener" title="View Folio 0207 PNG" data-folio="0207">0207</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0208.png" target="_blank" rel="noopener" title="View Folio 0208 PNG" data-folio="0208">0208</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0209.png" target="_blank" rel="noopener" title="View Folio 0209 PNG" data-folio="0209">0209</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0210.png" target="_blank" rel="noopener" title="View Folio 0210 PNG" data-folio="0210">0210</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0211.png" target="_blank" rel="noopener" title="View Folio 0211 PNG" data-folio="0211">0211</a>
+          </nav>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Lectures on Modern Geometry</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.319-000000/index.html">Initialize pasch (codex)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/codex.html">codex</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/initialization.html">initialization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/contents.html">contents</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/notes.html">notes</a></li>
+        <li><a href="../../types/person.html">person</a></li>
+        <li><a href="../../types/reference.html">reference</a></li>
+        <li><a href="../../types/section.html">section</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../changelog.html"  >Changelog</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="https://github.com/geometor/pasch" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/pasch/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

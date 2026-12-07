@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
@@ -103,6 +103,7 @@
         <ul>
         <li class="toctree-l1"><a class="reference internal" href="__main__/index.html">src.geometor.pasch.__main__</a></li>
         <li class="toctree-l1"><a class="reference internal" href="app/index.html">src.geometor.pasch.app</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="assemble/index.html">src.geometor.pasch.assemble</a></li>
         <li class="toctree-l1"><a class="reference internal" href="order/index.html">src.geometor.pasch.order</a></li>
         <li class="toctree-l1"><a class="reference internal" href="render/index.html">src.geometor.pasch.render</a></li>
         </ul>
@@ -148,10 +149,10 @@
         <td><p>Prove Euclid <code class="docutils literal notranslate"><span class="pre">I.21</span></code>'s unstated ray-exit assumption directly from Pasch's <em>IV. Grundsatz</em>.</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.pasch.demonstrate_pasch_axiom" title="src.geometor.pasch.demonstrate_pasch_axiom"><code class="xref py py-obj docutils literal notranslate"><span class="pre">demonstrate_pasch_axiom</span></code></a>(model, A, B, C, line_P, line_Q) → PaschAuditResult</p></td>
-        <td><p>Audit and verify Pasch's <em>IV. Grundsatz</em> (1882, § 2, p. 21) &amp; <em>10. Lehrsatz</em> (p. 25) on <span class="math notranslate nohighlight">\(\triangle ABC\)</span>.</p></td>
+        <td><p>Audit Pasch's <em>IV. Grundsatz</em> (p. 21) &amp; <em>10. Lehrsatz</em> (p. 25) on <span class="math notranslate nohighlight">\(\triangle ABC\)</span>.</p></td>
         </tr>
         <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.pasch.is_between" title="src.geometor.pasch.is_between"><code class="xref py py-obj docutils literal notranslate"><span class="pre">is_between</span></code></a>(A, B, C) → bool</p></td>
-        <td><p>Return <code class="docutils literal notranslate"><span class="pre">True</span></code> iff <code class="docutils literal notranslate"><span class="pre">C</span></code> lies strictly between <code class="docutils literal notranslate"><span class="pre">A</span></code> and <code class="docutils literal notranslate"><span class="pre">B</span></code> (Pasch § 1 Grundsatz V–VIII).</p></td>
+        <td><p>Return <code class="docutils literal notranslate"><span class="pre">True</span></code> iff <code class="docutils literal notranslate"><span class="pre">C</span></code> lies strictly between <code class="docutils literal notranslate"><span class="pre">A</span></code> and <code class="docutils literal notranslate"><span class="pre">B</span></code> (Pasch § 1 Axioms V–VIII).</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.pasch.is_collinear" title="src.geometor.pasch.is_collinear"><code class="xref py py-obj docutils literal notranslate"><span class="pre">is_collinear</span></code></a>(A, B, C) → bool</p></td>
         <td><p>Return <code class="docutils literal notranslate"><span class="pre">True</span></code> iff points <code class="docutils literal notranslate"><span class="pre">A</span></code>, <code class="docutils literal notranslate"><span class="pre">B</span></code>, <code class="docutils literal notranslate"><span class="pre">C</span></code> are collinear in exact SymPy algebra.</p></td>
@@ -276,7 +277,8 @@
         <li><p>Apply <a class="reference internal" href="#src.geometor.pasch.demonstrate_pasch_axiom" title="src.geometor.pasch.demonstrate_pasch_axiom"><code class="xref py py-func docutils literal notranslate"><span class="pre">demonstrate_pasch_axiom()</span></code></a> to sub-triangle <span class="math notranslate nohighlight">\(\triangle AMC\)</span> and
         transversal <span class="math notranslate nohighlight">\(\ell = [BD]\)</span>:</p>
         <ul class="simple">
-        <li><p><span class="math notranslate nohighlight">\(\ell\)</span> misses all three vertices <span class="math notranslate nohighlight">\(A, M, C\)</span> (since <span class="math notranslate nohighlight">\(A\text{--}M\text{--}B\)</span>).</p></li>
+        <li><p><span class="math notranslate nohighlight">\(\ell\)</span> misses all three vertices <span class="math notranslate nohighlight">\(A, M, C\)</span>
+        (since <span class="math notranslate nohighlight">\(A\text{--}M\text{--}B\)</span>).</p></li>
         <li><p><span class="math notranslate nohighlight">\(\ell\)</span> enters side <span class="math notranslate nohighlight">\(CM\)</span> strictly at <span class="math notranslate nohighlight">\(D\)</span>.</p></li>
         <li><p><span class="math notranslate nohighlight">\(\ell\)</span> cannot exit side <span class="math notranslate nohighlight">\(AM\)</span>, because <span class="math notranslate nohighlight">\(\ell \cap [AM] = B\)</span> lies
         outside segment <span class="math notranslate nohighlight">\(AM\)</span>.</p></li>
@@ -290,14 +292,15 @@
         <dl class="py function">
         <dt class="sig sig-object py" id="src.geometor.pasch.demonstrate_pasch_axiom">
         <span class="sig-prename descclassname"><span class="pre">src.geometor.pasch.</span></span><span class="sig-name descname"><span class="pre">demonstrate_pasch_axiom</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">geometor.model.Model</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">A</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.geometry.Point</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">B</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.geometry.Point</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">C</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.geometry.Point</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">line_P</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.geometry.Point</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">line_Q</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.geometry.Point</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.geometor.pasch.PaschAuditResult" title="src.geometor.pasch.PaschAuditResult"><span class="pre">PaschAuditResult</span></a></span></span><a class="headerlink" href="#src.geometor.pasch.demonstrate_pasch_axiom" title="Link to this definition">¶</a></dt>
-        <dd><p>Audit and verify Pasch’s <em>IV. Grundsatz</em> (1882, § 2, p. 21) &amp; <em>10. Lehrsatz</em> (p. 25) on <span class="math notranslate nohighlight">\(\triangle ABC\)</span>.</p>
+        <dd><p>Audit Pasch’s <em>IV. Grundsatz</em> (p. 21) &amp; <em>10. Lehrsatz</em> (p. 25) on <span class="math notranslate nohighlight">\(\triangle ABC\)</span>.</p>
         <p>Given non-collinear vertices <span class="math notranslate nohighlight">\(A, B, C\)</span> in the plane and a straight line
         <span class="math notranslate nohighlight">\(\ell = [P Q]\)</span>:</p>
         <ul class="simple">
-        <li><p>Computes exact signed half-plane orientations <span class="math notranslate nohighlight">\(\operatorname{orient}(P, Q, V) \in \{-1, 0, +1\}\)</span>
-        for each vertex <span class="math notranslate nohighlight">\(V \in \{A, B, C\}\)</span>.</p></li>
-        <li><p>When <span class="math notranslate nohighlight">\(\ell\)</span> passes through <strong>no vertex</strong> (<span class="math notranslate nohighlight">\(\operatorname{orient} \neq 0\)</span> for all three):
-        if <span class="math notranslate nohighlight">\(\ell\)</span> meets any open triangle side strictly between its endpoints
+        <li><p>Computes exact signed half-plane orientations
+        <span class="math notranslate nohighlight">\(\operatorname{orient}(P, Q, V) \in \{-1, 0, +1\}\)</span> for each vertex
+        <span class="math notranslate nohighlight">\(V \in \{A, B, C\}\)</span>.</p></li>
+        <li><p>When <span class="math notranslate nohighlight">\(\ell\)</span> passes through <strong>no vertex</strong> (<span class="math notranslate nohighlight">\(\operatorname{orient} \neq 0\)</span> for
+        all three): if <span class="math notranslate nohighlight">\(\ell\)</span> meets any open triangle side strictly between its endpoints
         (<code class="xref py py-func docutils literal notranslate"><span class="pre">is_between()</span></code>), it <strong>must</strong> exit strictly through
         <strong>one and only one</strong> of the remaining two sides (<em>10. Lehrsatz</em>, p. 25: it cannot meet
         all three open sides, nor meet only one).</p></li>
@@ -307,7 +310,7 @@
         <dl class="py function">
         <dt class="sig sig-object py" id="src.geometor.pasch.is_between">
         <span class="sig-prename descclassname"><span class="pre">src.geometor.pasch.</span></span><span class="sig-name descname"><span class="pre">is_between</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">A</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.geometry.Point</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">B</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.geometry.Point</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">C</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.geometry.Point</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#src.geometor.pasch.is_between" title="Link to this definition">¶</a></dt>
-        <dd><p>Return <code class="docutils literal notranslate"><span class="pre">True</span></code> iff <code class="docutils literal notranslate"><span class="pre">C</span></code> lies strictly between <code class="docutils literal notranslate"><span class="pre">A</span></code> and <code class="docutils literal notranslate"><span class="pre">B</span></code> (Pasch § 1 Grundsatz V–VIII).</p>
+        <dd><p>Return <code class="docutils literal notranslate"><span class="pre">True</span></code> iff <code class="docutils literal notranslate"><span class="pre">C</span></code> lies strictly between <code class="docutils literal notranslate"><span class="pre">A</span></code> and <code class="docutils literal notranslate"><span class="pre">B</span></code> (Pasch § 1 Axioms V–VIII).</p>
         <p>Verifies exact collinearity together with positive inner product of directed segments
         <span class="math notranslate nohighlight">\(\overrightarrow{AC} \cdot \overrightarrow{CB} &gt; 0\)</span>.</p>
         </dd></dl>
@@ -342,7 +345,7 @@
 
         <dl class="py data">
         <dt class="sig sig-object py" id="src.geometor.pasch.__version__">
-        <span class="sig-prename descclassname"><span class="pre">src.geometor.pasch.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.1.0'</span></span><a class="headerlink" href="#src.geometor.pasch.__version__" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.pasch.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.2.0'</span></span><a class="headerlink" href="#src.geometor.pasch.__version__" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         </section>
@@ -406,11 +409,12 @@
       <ul>
         <li><a href="../../../../../types/book.html">book</a></li>
         <li><a href="../../../../../types/book_title.html">book_title</a></li>
-        <li><a href="../../../../../types/de.html">de</a></li>
+        <li><a href="../../../../../types/contents.html">contents</a></li>
         <li><a href="../../../../../types/log.html">log</a></li>
         <li><a href="../../../../../types/notes.html">notes</a></li>
         <li><a href="../../../../../types/person.html">person</a></li>
         <li><a href="../../../../../types/reference.html">reference</a></li>
+        <li><a href="../../../../../types/section.html">section</a></li>
         <li><a href="../../../../../types/summary.html">summary</a></li>
       </ul>
     </aside>
@@ -436,13 +440,14 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../../../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>

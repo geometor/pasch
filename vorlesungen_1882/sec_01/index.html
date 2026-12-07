@@ -1,0 +1,636 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>§ 1. On the Straight Line — Lectures on Modern Geometry • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/pasch/vorlesungen_1882/sec_01/" />
+  <meta name="description" content="Establishes the eight nuclear axioms (Grundsätze I–VIII) of bounded straight segments and linear betweenness, derives the prolonged straight line, ray separation, four-point order, and examines…" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="§ 1. On the Straight Line — Lectures on Modern Geometry • GEOMETOR" />
+  <meta property="og:description" content="Establishes the eight nuclear axioms (Grundsätze I–VIII) of bounded straight segments and linear betweenness, derives the prolonged straight line, ray separation, four-point order, and examines…" />
+  <meta property="og:url" content="https://geometor.github.io/pasch/vorlesungen_1882/sec_01/" />
+  <meta property="og:image" content="https://geometor.github.io/pasch/_static/social/vorlesungen_1882.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Moritz Pasch — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="§ 1. On the Straight Line — Lectures on Modern Geometry • GEOMETOR" />
+  <meta name="twitter:description" content="Establishes the eight nuclear axioms (Grundsätze I–VIII) of bounded straight segments and linear betweenness, derives the prolonged straight line, ray separation, four-point order, and examines…" />
+  <meta name="twitter:image" content="https://geometor.github.io/pasch/_static/social/vorlesungen_1882.png" />
+  <meta name="twitter:image:alt" content="Moritz Pasch — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif" data-folio="0014">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR pasch"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">pasch</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Lectures on Modern Geometry</a>
+        </li>
+        <li>
+          <a href="../../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="vorlesungen_1882/sec_01/index" data-folio="0014" data-canonical-id="§ 1" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Lectures on Modern Geometry</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">§ 1</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../einleitung/index.html" title="Introduction">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">English</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="de.html">German</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="notes.html">Notes</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../sec_02/index.html" title="§ 2. On Planes"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="on-the-straight-line">
+        <span id="pasch-unit-1-en"></span><span id="pasch-sec-1-en"></span><span id="id2"></span><span id="id1"></span><span id="pasch-sec-01"></span><span id="pasch-sec-01-en"></span><span id="vorlesungen-1882-sec-01-en"></span><h1>§ 1. On the Straight Line<a class="headerlink" href="#on-the-straight-line" title="Link to this heading">¶</a></h1>
+        <p class="rubric">Moritz Pasch — <em>Vorlesungen über neuere Geometrie</em> (Leipzig, 1882), § 1 (pp. 4–20)</p>
+        <p>We shall occupy ourselves first with the straight line. One says: through two points one can draw a straight line. Yet the line can be bounded in different ways; the indefiniteness of its bounding has led to its being said of the straight line that it is unbounded, that it must be “imagined” unbounded, in infinite extension. This demand corresponds to no perceptible object; rather, directly from perceptions only the well-bounded straight line—the straight path between two points, the <em>straight segment</em>—is apprehended. We shall hold fast to this last expression and speak</p>
+        <ol class="arabic simple">
+        <li><p>of a straight segment drawn between two points,</p></li>
+        <li><p>of points which lie <em>inside</em> a straight segment.</p></li>
+        </ol>
+        <p>All modes of expression that occur in this section can be reduced to the two just stated. We shall mostly say “segment” instead of “straight segment.” If a segment is drawn between the points <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> (or <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(A\)</span>), it is also said: the segment joins <span class="math notranslate nohighlight">\(A\)</span> with <span class="math notranslate nohighlight">\(B\)</span>, it goes from <span class="math notranslate nohighlight">\(A\)</span> to <span class="math notranslate nohighlight">\(B\)</span>, it has the endpoints <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, it is bounded by the points <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>. When a point <span class="math notranslate nohighlight">\(C\)</span> is called a “point of a segment,” or it is asserted that <span class="math notranslate nohighlight">\(C\)</span> belongs to the segment or that the segment passes through <span class="math notranslate nohighlight">\(C\)</span>, it is meant that <span class="math notranslate nohighlight">\(C\)</span> lies either inside the segment or is an endpoint. A point of which this does not hold lies “outside the segment.”</p>
+        <p>The following consideration is to acquaint us with the properties noticed on straight segments and their points. We state them in the form of individual propositions. The propositions, however, are introduced in different ways. Some of them are proved—that is, it is shown how their content is conditioned by other propositions; the propositions used in the proof must in each case precede it. We now set the propositions that are proved, as theorems (<em>Lehrsätze</em>), over against the others, which we designate as axioms (<em>Grundsätze</em>). The theorems are deduced from the axioms, so that <em>everything that belongs to the grounding of the theorems must without exception be found laid down in the axioms.</em></p>
+        <p>The most primitive observations concerning straight segments and their points yield a series of relations; a part of the latter forms the content of the axioms in this section. However the points <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> are taken (within the limits to be discussed more closely at the end of this section), one can always join <span class="math notranslate nohighlight">\(A\)</span> with <span class="math notranslate nohighlight">\(B\)</span> by a straight segment; yet one cannot accomplish this in several ways. Inside the segment a point <span class="math notranslate nohighlight">\(C\)</span> can be taken. One can draw a straight segment from <span class="math notranslate nohighlight">\(A\)</span> to <span class="math notranslate nohighlight">\(C\)</span>; this does not pass through <span class="math notranslate nohighlight">\(B\)</span>, yet with all its points it falls within the preceding segment. Thus, if one joins <span class="math notranslate nohighlight">\(A\)</span> with <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(C\)</span> with <span class="math notranslate nohighlight">\(B\)</span>, one encounters no point that was not already to be met with in the first segment; and conversely the points of the first segment are exhausted by those two segments. Axioms I–V express these observations.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0015.g1.png">
+        <picture>
+        <source srcset="0015.g1_800w_04cbcc5a.webp" type="image/webp">
+            <img src="0015.g1.png" alt="Straight segment AB with interior point C">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: segment <span class="math notranslate nohighlight">\(AB\)</span> with interior point <span class="math notranslate nohighlight">\(C\)</span> (p. 5).</figcaption>
+        </figure>
+        <p><strong>I. Axiom.</strong> — Between two points one can always draw a straight segment, and indeed only one.</p>
+        <p>Accordingly, specifying the endpoints suffices to designate the segment. The segment from <span class="math notranslate nohighlight">\(A\)</span> to <span class="math notranslate nohighlight">\(B\)</span> is denoted by <span class="math notranslate nohighlight">\(AB\)</span> or <span class="math notranslate nohighlight">\(BA\)</span>.</p>
+        <p><strong>II. Axiom.</strong> — One can always specify a point that lies inside a given straight segment.</p>
+        <p><strong>III. Axiom.</strong> — If the point <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AB\)</span>, then the point <span class="math notranslate nohighlight">\(A\)</span> lies outside the segment <span class="math notranslate nohighlight">\(BC\)</span>.</p>
+        <p>Likewise, the point <span class="math notranslate nohighlight">\(B\)</span> lies outside the segment <span class="math notranslate nohighlight">\(AC\)</span>.</p>
+        <p><strong>IV. Axiom.</strong> — If the point <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AB\)</span>, then all points of the segment <span class="math notranslate nohighlight">\(AC\)</span> are at the same time points of the segment <span class="math notranslate nohighlight">\(AB\)</span>.</p>
+        <p>Or: If the point <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AB\)</span>, and the point <span class="math notranslate nohighlight">\(D\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AC\)</span> or <span class="math notranslate nohighlight">\(BC\)</span>, then <span class="math notranslate nohighlight">\(D\)</span> also lies inside the segment <span class="math notranslate nohighlight">\(AB\)</span>.</p>
+        <p><strong>V. Axiom.</strong> — If the point <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AB\)</span>, then a point that belongs to neither of the segments <span class="math notranslate nohighlight">\(AC\)</span> and <span class="math notranslate nohighlight">\(BC\)</span> cannot belong to the segment <span class="math notranslate nohighlight">\(AB\)</span>.</p>
+        <p>Or: If the points <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span> lie inside the segment <span class="math notranslate nohighlight">\(AB\)</span>, and the point <span class="math notranslate nohighlight">\(D\)</span> lies outside the segment <span class="math notranslate nohighlight">\(AC\)</span>, then the point <span class="math notranslate nohighlight">\(D\)</span> lies inside the segment <span class="math notranslate nohighlight">\(BC\)</span>.</p>
+        <p>Now if we assume the point <span class="math notranslate nohighlight">\(C\)</span> inside the segment <span class="math notranslate nohighlight">\(AB\)</span> and the point <span class="math notranslate nohighlight">\(D\)</span> inside the segment <span class="math notranslate nohighlight">\(BC\)</span>, it appears that the point <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AD\)</span>. This observation forces itself upon us just as directly as the preceding ones; however, it can be brought into a connection with them whose statement must not be omitted. Thus it happens that the new relation appears not as an axiom, but as a theorem.</p>
+        <p><strong>1. Theorem.</strong> — If the point <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AB\)</span>, and the point <span class="math notranslate nohighlight">\(D\)</span> lies inside the segment <span class="math notranslate nohighlight">\(BC\)</span>, then the point <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AD\)</span>.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0016.g1.png">
+        <picture>
+        <source srcset="0016.g1_800w_07e6a08b.webp" type="image/webp">
+            <img src="0016.g1.png" alt="Straight segment AB with interior points C and D in order A, C, D, B">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: collinear points <span class="math notranslate nohighlight">\(A, C, D, B\)</span> (p. 6).</figcaption>
+        </figure>
+        <p><strong>Proof.</strong> — Since the point <span class="math notranslate nohighlight">\(D\)</span> is assumed inside the segment <span class="math notranslate nohighlight">\(BC\)</span>, <span class="math notranslate nohighlight">\(C\)</span> lies outside the segment <span class="math notranslate nohighlight">\(BD\)</span> (III); since <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AB\)</span> and <span class="math notranslate nohighlight">\(D\)</span> inside the segment <span class="math notranslate nohighlight">\(BC\)</span>, <span class="math notranslate nohighlight">\(D\)</span> also lies inside the segment <span class="math notranslate nohighlight">\(AB\)</span> (IV); since <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span> lie inside the segment <span class="math notranslate nohighlight">\(AB\)</span>, and <span class="math notranslate nohighlight">\(C\)</span> outside the segment <span class="math notranslate nohighlight">\(BD\)</span>, <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AD\)</span> (V).</p>
+        <p>The segment <span class="math notranslate nohighlight">\(CD\)</span> is called a part of the segment <span class="math notranslate nohighlight">\(AB\)</span> when the latter contains all points of the former, yet not only these (Definition 1).</p>
+        <p><strong>2. Theorem.</strong> — If <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span> are points of the segment <span class="math notranslate nohighlight">\(AB\)</span>, and at least one of them lies inside it, then the segment <span class="math notranslate nohighlight">\(CD\)</span> is a part of the segment <span class="math notranslate nohighlight">\(AB\)</span>.</p>
+        <p><strong>Proof.</strong> — Let <span class="math notranslate nohighlight">\(C\)</span> lie inside the segment <span class="math notranslate nohighlight">\(AB\)</span>. Then <span class="math notranslate nohighlight">\(D\)</span> belongs to one of the two segments <span class="math notranslate nohighlight">\(AC\)</span> or <span class="math notranslate nohighlight">\(BC\)</span> (V), say to <span class="math notranslate nohighlight">\(BC\)</span>; consequently <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AD\)</span> (1), and <span class="math notranslate nohighlight">\(A\)</span> is not a point of the segment <span class="math notranslate nohighlight">\(CD\)</span> (III), all of whose points belong to the segment <span class="math notranslate nohighlight">\(AD\)</span> (IV) and hence also to the segment <span class="math notranslate nohighlight">\(AB\)</span> (IV); that is, the segments <span class="math notranslate nohighlight">\(CD\)</span> and <span class="math notranslate nohighlight">\(AB\)</span> stand in the relation required by Def. 1.</p>
+        <p>The first axiom has already been used in formulating the remaining ones; for without it one could not speak of “the” segment <span class="math notranslate nohighlight">\(AB\)</span>, of “the” segment <span class="math notranslate nohighlight">\(BC\)</span>, and so on. To give a special formulation to so trivial an assertion as that contained, for example, in the third axiom will readily be considered pointless. Yet it has been brought into play in the foregoing proofs, and we resolve <em>to render an account of all grounds of proof without distinction, even of the most inconspicuous ones</em><a class="footnote-reference brackets" href="#f0016-1" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>.</p>
+        <p>When the point <span class="math notranslate nohighlight">\(B\)</span> is assumed inside the segment <span class="math notranslate nohighlight">\(AC\)</span>, the segments <span class="math notranslate nohighlight">\(AB\)</span> and <span class="math notranslate nohighlight">\(BC\)</span> compose the segment <span class="math notranslate nohighlight">\(AC\)</span>, and one may then say: the segment <span class="math notranslate nohighlight">\(BC\)</span> is an extension of the segment <span class="math notranslate nohighlight">\(AB\)</span> beyond <span class="math notranslate nohighlight">\(B\)</span>, the segment <span class="math notranslate nohighlight">\(AB\)</span> is extended beyond <span class="math notranslate nohighlight">\(B\)</span> to <span class="math notranslate nohighlight">\(C\)</span>. However the points <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> are taken (within the limits to be discussed more closely at the end of this section), one can always extend the segment <span class="math notranslate nohighlight">\(AB\)</span> beyond <span class="math notranslate nohighlight">\(A\)</span> and beyond <span class="math notranslate nohighlight">\(B\)</span>. Now if one extends the segment <span class="math notranslate nohighlight">\(AB\)</span> first beyond <span class="math notranslate nohighlight">\(B\)</span> to <span class="math notranslate nohighlight">\(C\)</span>, and then again beyond <span class="math notranslate nohighlight">\(B\)</span> to <span class="math notranslate nohighlight">\(D\)</span>, there arise the segments <span class="math notranslate nohighlight">\(AC\)</span> and <span class="math notranslate nohighlight">\(AD\)</span>, one of which falls with all its points inside the other. If the segment <span class="math notranslate nohighlight">\(AB\)</span> is extended first beyond <span class="math notranslate nohighlight">\(B\)</span> to <span class="math notranslate nohighlight">\(C\)</span>, then beyond <span class="math notranslate nohighlight">\(A\)</span> to <span class="math notranslate nohighlight">\(E\)</span>, and <span class="math notranslate nohighlight">\(C\)</span> is joined with <span class="math notranslate nohighlight">\(E\)</span> by a straight segment, then the segment <span class="math notranslate nohighlight">\(AB\)</span> falls with all its points inside the segment <span class="math notranslate nohighlight">\(CE\)</span>. We thus obtain three further axioms, the last ones still to be given in this section.</p>
+        <p><strong>VI. Axiom.</strong> — If <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> are arbitrary points, one can choose the point <span class="math notranslate nohighlight">\(C\)</span> so that <span class="math notranslate nohighlight">\(B\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AC\)</span>.</p>
+        <p><strong>VII. Axiom.</strong> — If the point <span class="math notranslate nohighlight">\(B\)</span> lies inside the segments <span class="math notranslate nohighlight">\(AC\)</span> and <span class="math notranslate nohighlight">\(AD\)</span>, then either the point <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AD\)</span>, or the point <span class="math notranslate nohighlight">\(D\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AC\)</span>.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0017.g1.png">
+        <picture>
+        <source srcset="0017.g1_800w_68c50878.webp" type="image/webp">
+            <img src="0017.g1.png" alt="Collinear points in order A, B, C, D illustrating Axiom VII">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: collinear points <span class="math notranslate nohighlight">\(A, B, C, D\)</span> (p. 7, Axiom VII).</figcaption>
+        </figure>
+        <p><strong>VIII. Axiom.</strong> — If the point <span class="math notranslate nohighlight">\(B\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AC\)</span> and the point <span class="math notranslate nohighlight">\(A\)</span> lies inside the segment <span class="math notranslate nohighlight">\(BD\)</span>, and <span class="math notranslate nohighlight">\(CD\)</span> are joined by a straight segment, then the point <span class="math notranslate nohighlight">\(A\)</span> also lies inside the segment <span class="math notranslate nohighlight">\(CD\)</span>.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0017.g2.png">
+        <picture>
+        <source srcset="0017.g2_800w_8a48174e.webp" type="image/webp">
+            <img src="0017.g2.png" alt="Collinear points in order D, A, B, C illustrating Axiom VIII">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: collinear points <span class="math notranslate nohighlight">\(D, A, B, C\)</span> (p. 7, Axiom VIII).</figcaption>
+        </figure>
+        <p>Likewise, the point <span class="math notranslate nohighlight">\(B\)</span> then also lies inside the segment <span class="math notranslate nohighlight">\(CD\)</span>. —</p>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-label="Moritz Pasch (1882) §§ 1 &amp; 11: Open Linear Betweenness vs. 4-Point Projective Separation" width="760" height="400" data-graphic-id="pasch_sec01_linear_betweenness_separation" data-svg-scope="s-755194dc">
+          <style>
+            svg[data-svg-scope="s-755194dc"] .line-primary { stroke: var(--color-gold, #c8922a); stroke-width: 2.2px; stroke-linecap: round }
+            svg[data-svg-scope="s-755194dc"] .line-secondary { stroke: var(--color-indigo, #3b5998); stroke-width: 1.8px; stroke-linecap: round }
+            svg[data-svg-scope="s-755194dc"] .line-accent { stroke: var(--color-crimson, #b02a30); stroke-width: 1.8px; stroke-linecap: round }
+            svg[data-svg-scope="s-755194dc"] .line-guide { stroke: var(--color-text-muted, #8a8a8a); stroke-width: 1.1px; stroke-dasharray: 4 3; opacity: 0.85 }
+            svg[data-svg-scope="s-755194dc"] .line-result { stroke: var(--color-emerald, #1f7a4d); stroke-width: 2.4px; stroke-linecap: round }
+            svg[data-svg-scope="s-755194dc"] .poly-fill { fill: var(--color-poly-fill, rgba(200, 146, 42, 0.08)); stroke: var(--color-gold, #c8922a); stroke-width: 1.6px; stroke-linejoin: round }
+            svg[data-svg-scope="s-755194dc"] .poly-accent { fill: var(--color-poly-fill-accent, rgba(59, 89, 152, 0.10)); stroke: var(--color-indigo, #3b5998); stroke-width: 1.5px; stroke-linejoin: round }
+            svg[data-svg-scope="s-755194dc"] .pt-given { fill: var(--color-indigo, #3b5998); stroke: var(--color-surface, #ffffff); stroke-width: 1.5px }
+            svg[data-svg-scope="s-755194dc"] .pt-aux { fill: var(--color-text-muted, #666666); stroke: var(--color-surface, #ffffff); stroke-width: 1.5px }
+            svg[data-svg-scope="s-755194dc"] .pt-result { fill: var(--color-crimson, #b02a30); stroke: var(--color-surface, #ffffff); stroke-width: 1.5px }
+            svg[data-svg-scope="s-755194dc"] .pt-emerald { fill: var(--color-emerald, #1f7a4d); stroke: var(--color-surface, #ffffff); stroke-width: 1.5px }
+            svg[data-svg-scope="s-755194dc"] .lbl-pt { font-family: "Cinzel", "STIX Two Text", "DejaVu Serif", serif; font-size: 13.5px; fill: var(--color-text-primary, #1a1a1a); font-style: italic }
+            svg[data-svg-scope="s-755194dc"] .lbl-caption { font-family: "Cinzel", "STIX Two Text", "DejaVu Serif", serif; font-size: 13.5px; fill: var(--color-text-primary, #2a2a2a); font-style: italic }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .line-primary { stroke: #e0aa3e }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .line-secondary { stroke: #6b8fd4 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .line-accent { stroke: #e0535a }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .line-guide { stroke: #7a8291 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .line-result { stroke: #38b775 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .poly-fill { fill: rgba(224, 170, 62, 0.12); stroke: #e0aa3e }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .poly-accent { fill: rgba(107, 143, 212, 0.14); stroke: #6b8fd4 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .pt-given { fill: #6b8fd4; stroke: #14161a }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .pt-aux { fill: #9aa0a6; stroke: #14161a }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .pt-result { fill: #e0535a; stroke: #14161a }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .pt-emerald { fill: #38b775; stroke: #14161a }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .lbl-pt { fill: #e6e8eb }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .lbl-caption { fill: #e6e8eb }
+          </style>
+        <title>Moritz Pasch (1882) §§ 1 &amp; 11: Open Linear Betweenness vs. 4-Point Projective Separation</title>
+        <desc>Segment interior points C between A and B vs. exterior point D, showing pair separation AB // CD preserved across perspective section.</desc>
+          <line x1="90.29" y1="305.86" x2="664.14" y2="305.86" class="line-primary" />
+          <line x1="129.29" y1="305.86" x2="463.57" y2="305.86" class="line-accent" />
+          <line x1="101.43" y1="199.07" x2="658.57" y2="106.21" class="line-secondary" />
+          <line x1="352.14" y1="83.00" x2="129.29" y2="305.86" class="line-guide" />
+          <line x1="352.14" y1="83.00" x2="296.43" y2="305.86" class="line-guide" />
+          <line x1="352.14" y1="83.00" x2="463.57" y2="305.86" class="line-guide" />
+          <line x1="352.14" y1="83.00" x2="630.71" y2="305.86" class="line-guide" />
+          <circle cx="352.14" cy="83.00" r="4.2" class="pt-aux" />
+          <text x="352.14" y="73.00" class="lbl-pt" text-anchor="middle">S</text>
+          <circle cx="129.29" cy="305.86" r="4.2" class="pt-given" />
+          <text x="129.29" y="324.86" class="lbl-pt" text-anchor="middle">A</text>
+          <circle cx="296.43" cy="305.86" r="4.2" class="pt-result" />
+          <text x="296.43" y="324.86" class="lbl-pt" text-anchor="middle">C (inside AB)</text>
+          <circle cx="463.57" cy="305.86" r="4.2" class="pt-given" />
+          <text x="463.57" y="324.86" class="lbl-pt" text-anchor="middle">B</text>
+          <circle cx="630.71" cy="305.86" r="4.2" class="pt-emerald" />
+          <text x="630.71" y="324.86" class="lbl-pt" text-anchor="middle">D (outside AB)</text>
+          <circle cx="263.00" cy="172.14" r="4.2" class="pt-aux" />
+          <text x="255.00" y="164.14" class="lbl-pt" text-anchor="end">A&#x27;</text>
+          <circle cx="332.76" cy="160.52" r="4.2" class="pt-result" />
+          <text x="328.76" y="150.52" class="lbl-pt" text-anchor="middle">C&#x27;</text>
+          <circle cx="386.43" cy="151.57" r="4.2" class="pt-aux" />
+          <text x="392.43" y="141.57" class="lbl-pt" text-anchor="start">B&#x27;</text>
+          <circle cx="428.99" cy="144.48" r="4.2" class="pt-emerald" />
+          <text x="436.99" y="136.48" class="lbl-pt" text-anchor="start">D&#x27;</text>
+          <text x="380.0" y="382.0" class="lbl-caption" text-anchor="middle">Pasch (1882) § 1 Grundsätze V–VIII &amp; Lehrsätze 19–23: C lies between A and B while D lies outside AB, yielding invariant pair separation AB // CD</text>
+        </svg>
+        <figcaption><strong>Pasch’s Nuclear Axioms of Linear Betweenness (1882 § 1, pp. 4–16):</strong> Bounded segments <span class="math notranslate nohighlight">\(AB\)</span>, interior density (<span class="math notranslate nohighlight">\(C\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>), prolongation (<span class="math notranslate nohighlight">\(B\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span>), and linear partition of four collinear points into a unique ordered quadruple <span class="math notranslate nohighlight">\(A\text{--}C\text{--}B\text{--}D\)</span>.</figcaption>
+        </figure>
+        <p>Three points, of which one lies inside the straight segment bounded by the other two, may be called a straight row (Definition 2).</p>
+        <p><strong>3. Theorem.</strong> — If the points <span class="math notranslate nohighlight">\(ABC\)</span> and <span class="math notranslate nohighlight">\(ABD\)</span> form straight rows, then the same holds of the points <span class="math notranslate nohighlight">\(ACD\)</span> and <span class="math notranslate nohighlight">\(BCD\)</span>.</p>
+        <p><strong>Proof.</strong> — By hypothesis (Def. 2), either <span class="math notranslate nohighlight">\(A\)</span> lies inside the segment <span class="math notranslate nohighlight">\(BC\)</span>, or <span class="math notranslate nohighlight">\(B\)</span> inside <span class="math notranslate nohighlight">\(AC\)</span>, or <span class="math notranslate nohighlight">\(C\)</span> inside <span class="math notranslate nohighlight">\(AB\)</span>; at the same time (Def. 2), either <span class="math notranslate nohighlight">\(A\)</span> lies inside <span class="math notranslate nohighlight">\(BD\)</span>, or <span class="math notranslate nohighlight">\(B\)</span> inside <span class="math notranslate nohighlight">\(AD\)</span>, or <span class="math notranslate nohighlight">\(D\)</span> inside <span class="math notranslate nohighlight">\(AB\)</span>. If <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span> lie inside <span class="math notranslate nohighlight">\(AB\)</span>, then (V) either <span class="math notranslate nohighlight">\(D\)</span> lies inside <span class="math notranslate nohighlight">\(BC\)</span> and (1) <span class="math notranslate nohighlight">\(C\)</span> inside <span class="math notranslate nohighlight">\(AD\)</span>, or <span class="math notranslate nohighlight">\(D\)</span> lies inside <span class="math notranslate nohighlight">\(AC\)</span> and (1) <span class="math notranslate nohighlight">\(C\)</span> inside <span class="math notranslate nohighlight">\(BD\)</span>.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0017.g3.png">
+        <picture>
+        <source srcset="0017.g3_800w_8d07e012.webp" type="image/webp">
+            <img src="0017.g3.png" alt="Collinear points in order A, C, D, B illustrating case 1 of Theorem 3">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: collinear points <span class="math notranslate nohighlight">\(A, C, D, B\)</span> (p. 7, Theorem 3).</figcaption>
+        </figure>
+        <p>If <span class="math notranslate nohighlight">\(C\)</span> lies inside and <span class="math notranslate nohighlight">\(D\)</span> outside <span class="math notranslate nohighlight">\(AB\)</span>, we can choose the labeling of the points <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> so that the segment <span class="math notranslate nohighlight">\(AD\)</span> passes through <span class="math notranslate nohighlight">\(B\)</span>; then (IV) <span class="math notranslate nohighlight">\(AD\)</span> also passes through <span class="math notranslate nohighlight">\(C\)</span>, and (1) <span class="math notranslate nohighlight">\(CD\)</span> passes through <span class="math notranslate nohighlight">\(B\)</span>.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0018.g1.png">
+        <picture>
+        <source srcset="0018.g1_800w_37d6f3bc.webp" type="image/webp">
+            <img src="0018.g1.png" alt="Collinear points in order A, C, B, D">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: collinear points <span class="math notranslate nohighlight">\(A, C, B, D\)</span> (p. 8, Theorem 3).</figcaption>
+        </figure>
+        <p>If <span class="math notranslate nohighlight">\(C\)</span> lies outside <span class="math notranslate nohighlight">\(AB\)</span>, we label the points <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> so that the segment <span class="math notranslate nohighlight">\(AC\)</span> passes through <span class="math notranslate nohighlight">\(B\)</span>. Either <span class="math notranslate nohighlight">\(A\)</span> now lies inside <span class="math notranslate nohighlight">\(BD\)</span>, and hence (VIII) <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> inside <span class="math notranslate nohighlight">\(CD\)</span>;</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0018.g2.png">
+        <picture>
+        <source srcset="0018.g2_800w_548d7f69.webp" type="image/webp">
+            <img src="0018.g2.png" alt="Collinear points in order D, A, B, C">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: collinear points <span class="math notranslate nohighlight">\(D, A, B, C\)</span> (p. 8, Theorem 3).</figcaption>
+        </figure>
+        <p>or <span class="math notranslate nohighlight">\(B\)</span> lies inside <span class="math notranslate nohighlight">\(AD\)</span>, and hence (VII) either <span class="math notranslate nohighlight">\(C\)</span> lies inside <span class="math notranslate nohighlight">\(AD\)</span> and (1) <span class="math notranslate nohighlight">\(BD\)</span>, or <span class="math notranslate nohighlight">\(D\)</span> lies inside <span class="math notranslate nohighlight">\(AC\)</span> and (1) <span class="math notranslate nohighlight">\(BC\)</span>;</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0018.g3.png">
+        <picture>
+        <source srcset="0018.g3_800w_6219bf93.webp" type="image/webp">
+            <img src="0018.g3.png" alt="Collinear points in order A, B, C, D">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: collinear points <span class="math notranslate nohighlight">\(A, B, C, D\)</span> (p. 8, Theorem 3).</figcaption>
+        </figure>
+        <p>or <span class="math notranslate nohighlight">\(D\)</span> lies inside <span class="math notranslate nohighlight">\(AB\)</span>, and hence (IV) <span class="math notranslate nohighlight">\(D\)</span> lies inside <span class="math notranslate nohighlight">\(AC\)</span> and (1) <span class="math notranslate nohighlight">\(B\)</span> inside <span class="math notranslate nohighlight">\(CD\)</span>.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0018.g4.png">
+        <picture>
+        <source srcset="0018.g4_800w_d38d2a8b.webp" type="image/webp">
+            <img src="0018.g4.png" alt="Collinear points in order A, D, B, C">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: collinear points <span class="math notranslate nohighlight">\(A, D, B, C\)</span> (p. 8, Theorem 3).</figcaption>
+        </figure>
+        <p>Accordingly, <span class="math notranslate nohighlight">\(ACD\)</span> and <span class="math notranslate nohighlight">\(BCD\)</span> form straight rows in all cases (Def. 2).</p>
+        <p>Under the assumption made here regarding the points <span class="math notranslate nohighlight">\(ABC\)</span>, the straight path leading over the points <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, when suitably extended, will pass over the point <span class="math notranslate nohighlight">\(C\)</span>. One therefore says (Definition 3): <span class="math notranslate nohighlight">\(C\)</span> lies in the straight line of the points <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, or more briefly: in the straight line <span class="math notranslate nohighlight">\(AB\)</span> (or <span class="math notranslate nohighlight">\(BA\)</span>). Equivalent expressions are: the straight line <span class="math notranslate nohighlight">\(AB\)</span> passes through <span class="math notranslate nohighlight">\(C\)</span>, is laid through <span class="math notranslate nohighlight">\(C\)</span>, <span class="math notranslate nohighlight">\(C\)</span> is a point of the straight line <span class="math notranslate nohighlight">\(AB\)</span>, and so forth. The statements—<span class="math notranslate nohighlight">\(A\)</span> lies in the straight line <span class="math notranslate nohighlight">\(BC\)</span>, <span class="math notranslate nohighlight">\(B\)</span> lies in the straight line <span class="math notranslate nohighlight">\(AC\)</span>, <span class="math notranslate nohighlight">\(C\)</span> lies in the straight line <span class="math notranslate nohighlight">\(AB\)</span>—have one and the same sense. However the points <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span> are taken, there always exists a straight line that passes through them; for if one takes, say (I, II), <span class="math notranslate nohighlight">\(A\)</span> inside the segment <span class="math notranslate nohighlight">\(CD\)</span> and (I, II) <span class="math notranslate nohighlight">\(B\)</span> inside the segment <span class="math notranslate nohighlight">\(AC\)</span>, then (Def. 2) <span class="math notranslate nohighlight">\(ABC\)</span> and (1) <span class="math notranslate nohighlight">\(ABD\)</span> are straight rows, that is (Def. 3), the straight line <span class="math notranslate nohighlight">\(AB\)</span> passes through <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span>;</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0018.g5.png">
+        <picture>
+        <source srcset="0018.g5_800w_ab838d88.webp" type="image/webp">
+            <img src="0018.g5.png" alt="Collinear points in order C, B, A, D">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: collinear points <span class="math notranslate nohighlight">\(C, B, A, D\)</span> (p. 8, Definition 3).</figcaption>
+        </figure>
+        <p>likewise if one takes (VI) <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> so that <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AD\)</span> and <span class="math notranslate nohighlight">\(D\)</span> inside the segment <span class="math notranslate nohighlight">\(AB\)</span> (IV).</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0018.g6.png">
+        <picture>
+        <source srcset="0018.g6_800w_ec392d36.webp" type="image/webp">
+            <img src="0018.g6.png" alt="Collinear points in order A, C, D, B">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: collinear points <span class="math notranslate nohighlight">\(A, C, D, B\)</span> (p. 8, Definition 3).</figcaption>
+        </figure>
+        <p>Hence holds the</p>
+        <p><strong>4. Theorem.</strong> — Through any two arbitrary points one can always lay a straight line.</p>
+        <p>Let <span class="math notranslate nohighlight">\(A'\)</span> be a point of the straight line <span class="math notranslate nohighlight">\(AB\)</span> (so that <span class="math notranslate nohighlight">\(A\)</span> is a point of the straight line <span class="math notranslate nohighlight">\(A'B\)</span>). If <span class="math notranslate nohighlight">\(C\)</span> likewise denotes a point of the straight line <span class="math notranslate nohighlight">\(AB\)</span>, then <span class="math notranslate nohighlight">\(C\)</span> is either distinct from <span class="math notranslate nohighlight">\(A'\)</span> or not. In the first case (Def. 3), <span class="math notranslate nohighlight">\(ABC\)</span> and <span class="math notranslate nohighlight">\(ABA'\)</span> are straight rows, and consequently (3) <span class="math notranslate nohighlight">\(BCA'\)</span> is also, that is, <span class="math notranslate nohighlight">\(C\)</span> lies in the straight line <span class="math notranslate nohighlight">\(A'B\)</span> (Def. 3). Now if one stipulates that <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> are also called points of the straight line <span class="math notranslate nohighlight">\(AB\)</span>, so that <span class="math notranslate nohighlight">\(A'\)</span> is a point of the straight line <span class="math notranslate nohighlight">\(A'B\)</span>, then in the second case as well <span class="math notranslate nohighlight">\(C\)</span> belongs to the straight line <span class="math notranslate nohighlight">\(A'B\)</span>. (In the first case one must then subsequently take into account the possibility of <span class="math notranslate nohighlight">\(C\)</span> coinciding with <span class="math notranslate nohighlight">\(A\)</span> or <span class="math notranslate nohighlight">\(B\)</span>, which changes nothing in the result; <span class="math notranslate nohighlight">\(A'\)</span>, however, we presuppose to be distinct from <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>.) Accordingly, all points of the straight line <span class="math notranslate nohighlight">\(AB\)</span> lie in the straight line <span class="math notranslate nohighlight">\(A'B\)</span>, and likewise all points of the straight line <span class="math notranslate nohighlight">\(A'B\)</span> lie in the straight line <span class="math notranslate nohighlight">\(AB\)</span>; the statement “<span class="math notranslate nohighlight">\(C\)</span> lies in the straight line <span class="math notranslate nohighlight">\(AB\)</span>” is identical with the statement “<span class="math notranslate nohighlight">\(C\)</span> lies in the straight line <span class="math notranslate nohighlight">\(A'B\)</span>,” and one therefore says: the straight lines <span class="math notranslate nohighlight">\(AB\)</span> and <span class="math notranslate nohighlight">\(A'B\)</span> coincide with one another. Now if one takes any two points <span class="math notranslate nohighlight">\(A'\)</span> and <span class="math notranslate nohighlight">\(B'\)</span> in the straight line <span class="math notranslate nohighlight">\(AB\)</span> arbitrarily, then the straight lines <span class="math notranslate nohighlight">\(AB\)</span> and <span class="math notranslate nohighlight">\(A'B'\)</span> coincide with one another, and finally also the straight lines <span class="math notranslate nohighlight">\(AB\)</span> and <span class="math notranslate nohighlight">\(CD\)</span>, whenever both are laid through <span class="math notranslate nohighlight">\(A'\)</span> and <span class="math notranslate nohighlight">\(B'\)</span>. This is expressed in the following theorem:</p>
+        <p><strong>5. Theorem.</strong> — Every straight line is determined by any two of its points; that is, all straight lines that have two points in common coincide with one another.</p>
+        <p>Frequently a single special letter is used to denote a straight line instead of the juxtaposition of two points. If <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> are points of the straight line <span class="math notranslate nohighlight">\(g\)</span>, then <span class="math notranslate nohighlight">\(g\)</span> signifies the straight line <span class="math notranslate nohighlight">\(AB\)</span> (5); one says: the straight line <span class="math notranslate nohighlight">\(g\)</span> joins <span class="math notranslate nohighlight">\(A\)</span> with <span class="math notranslate nohighlight">\(B\)</span>. All points of the segment <span class="math notranslate nohighlight">\(AB\)</span> belong to the straight line <span class="math notranslate nohighlight">\(g\)</span> (Def. 3); one calls this segment a segment of the straight line <span class="math notranslate nohighlight">\(g\)</span>. In the figures the straight line is represented by one of its segments.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0019.g1.png">
+        <picture>
+        <source srcset="0019.g1_800w_e2094701.webp" type="image/webp">
+            <img src="0019.g1.png" alt="Fig. 1: Two intersecting lines g (through A and B) and h meeting at point A">
+        </picture>
+        </a>
+        <figcaption>Fig. 1.</figcaption>
+        </figure>
+        <p>When two straight lines <span class="math notranslate nohighlight">\(g\)</span> and <span class="math notranslate nohighlight">\(h\)</span> have a point <span class="math notranslate nohighlight">\(A\)</span> in common, they have no other point in common besides it (5). One says: the straight lines <span class="math notranslate nohighlight">\(g\)</span> and <span class="math notranslate nohighlight">\(h\)</span> meet (intersect) in the point <span class="math notranslate nohighlight">\(A\)</span>; this point is called the point of intersection of the two straight lines and is denoted by <span class="math notranslate nohighlight">\(gh\)</span>.</p>
+        <p>We take into consideration at first only a single straight line. If <span class="math notranslate nohighlight">\(A, B, C\)</span> are points of a straight line <span class="math notranslate nohighlight">\(g\)</span>, so that <span class="math notranslate nohighlight">\(C\)</span> lies in the straight line <span class="math notranslate nohighlight">\(AB\)</span> (5), then (Def. 3) the three points form a straight row; that is (Def. 2), either <span class="math notranslate nohighlight">\(A\)</span> lies inside the segment <span class="math notranslate nohighlight">\(BC\)</span>, or <span class="math notranslate nohighlight">\(B\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AC\)</span>, or <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AB\)</span>.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0019.g2.png">
+        <picture>
+        <source srcset="0019.g2_800w_eb5deda7.webp" type="image/webp">
+            <img src="0019.g2.png" alt="Inline diagram: line g with points A, C, B in order">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: line <span class="math notranslate nohighlight">\(g\)</span> with points <span class="math notranslate nohighlight">\(A, C, B\)</span> (p. 9).</figcaption>
+        </figure>
+        <p>If, say, <span class="math notranslate nohighlight">\(C\)</span> lies inside the segment <span class="math notranslate nohighlight">\(AB\)</span>, one says: the point <span class="math notranslate nohighlight">\(C\)</span> lies in the straight line <span class="math notranslate nohighlight">\(g\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>; <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span> lie on the same side of <span class="math notranslate nohighlight">\(B\)</span>; <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span> on the same side of <span class="math notranslate nohighlight">\(A\)</span>; <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> on different sides of <span class="math notranslate nohighlight">\(C\)</span>. Then, however, <span class="math notranslate nohighlight">\(A\)</span> does not lie between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, and likewise <span class="math notranslate nohighlight">\(B\)</span> does not lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span> (III). Hence the</p>
+        <p><strong>6. Theorem.</strong> — If three points lie in a straight line, then one of them lies between the other two. — And:</p>
+        <p><strong>7. Theorem.</strong> — If the points <span class="math notranslate nohighlight">\(A, B, C\)</span> lie in a straight line, and <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, then neither does <span class="math notranslate nohighlight">\(A\)</span> lie between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, nor does <span class="math notranslate nohighlight">\(B\)</span> lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>.</p>
+        <p>If in place of the concepts originally introduced we put the new ones—1) point in a straight line, 2) point between two points (in the straight line)—then all propositions are reformulated. We first go through Axioms I–VI and bring their content, insofar as it has not already passed into Theorems 4–7, to expression by means of the following four theorems:</p>
+        <p><strong>8. Theorem.</strong> — If two points <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> are given in a straight line, one can always choose <span class="math notranslate nohighlight">\(C\)</span> in it so that <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>.</p>
+        <p><strong>9. Theorem.</strong> — If two points <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> are given in a straight line, one can always choose <span class="math notranslate nohighlight">\(C\)</span> in it so that <span class="math notranslate nohighlight">\(A\)</span> lies between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>.</p>
+        <p><strong>10. Theorem.</strong> — If the points <span class="math notranslate nohighlight">\(A, B, C, D\)</span> lie in a straight line, <span class="math notranslate nohighlight">\(C\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, and <span class="math notranslate nohighlight">\(D\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, then <span class="math notranslate nohighlight">\(D\)</span> also lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>.</p>
+        <p><strong>11. Theorem.</strong> — If the points <span class="math notranslate nohighlight">\(A, B, C, D\)</span> lie in a straight line, <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, but <span class="math notranslate nohighlight">\(D\)</span> not between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, then <span class="math notranslate nohighlight">\(D\)</span> lies between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>.</p>
+        <p>The last two theorems can be replaced by a single one, which comes about by using 6, 10, and 11. Namely, let <span class="math notranslate nohighlight">\(A, B, C, D\)</span> be points of a straight line, with <span class="math notranslate nohighlight">\(D\)</span> lying between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>; then (6) either <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, so that the 11th theorem applies, or <span class="math notranslate nohighlight">\(A\)</span> lies between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span> and hence (10) <span class="math notranslate nohighlight">\(D\)</span> lies between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, or <span class="math notranslate nohighlight">\(B\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span> and hence (10) <span class="math notranslate nohighlight">\(D\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>; that is:</p>
+        <p><strong>12. Theorem.</strong> — If the points <span class="math notranslate nohighlight">\(A, B, C, D\)</span> lie in a straight line, and <span class="math notranslate nohighlight">\(D\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, then <span class="math notranslate nohighlight">\(D\)</span> lies either between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span> or between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>.</p>
+        <p>In this the 11th theorem is indeed directly contained; the 10th follows from 7 and 12 as follows. Let <span class="math notranslate nohighlight">\(A, B, C, D\)</span> be points of a straight line fulfilling the hypotheses made in the 10th theorem. Since <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, (12) <span class="math notranslate nohighlight">\(C\)</span> is between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span> or between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(D\)</span>; since <span class="math notranslate nohighlight">\(D\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, (12) <span class="math notranslate nohighlight">\(D\)</span> is between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> or between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>. Now (7) <span class="math notranslate nohighlight">\(C\)</span> is not between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, hence <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, and therefore (7) <span class="math notranslate nohighlight">\(D\)</span> is not between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, but rather <span class="math notranslate nohighlight">\(D\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>.</p>
+        <p>From 7, 10, and 11—hence also from 7 and 12—one can prove the following theorem, corresponding to the 1st theorem:</p>
+        <p><strong>13. Theorem.</strong> — If the points <span class="math notranslate nohighlight">\(A, B, C, D\)</span> lie in a straight line, <span class="math notranslate nohighlight">\(C\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, and <span class="math notranslate nohighlight">\(D\)</span> between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, then <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span>.</p>
+        <p>To the seventh axiom corresponds:</p>
+        <p><strong>14. Theorem.</strong> — If <span class="math notranslate nohighlight">\(A, B, C, D\)</span> lie in a straight line, <span class="math notranslate nohighlight">\(B\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, and at the same time <span class="math notranslate nohighlight">\(B\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, then <span class="math notranslate nohighlight">\(A\)</span> does not lie between <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span>.</p>
+        <p>This, however, can be derived from 7 and 12 with the aid of 13. For if under those hypotheses <span class="math notranslate nohighlight">\(A\)</span> lay between <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, then (13) <span class="math notranslate nohighlight">\(A\)</span> would lie between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, whereas <span class="math notranslate nohighlight">\(B\)</span> is supposed to lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span> (7).</p>
+        <p>By (6), either <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span> and hence (13) between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, or <span class="math notranslate nohighlight">\(D\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span> and hence (13) between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>; in either case (7) <span class="math notranslate nohighlight">\(B\)</span> does not lie between <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, that is:</p>
+        <p><strong>15. Theorem.</strong> — If <span class="math notranslate nohighlight">\(A, B, C, D\)</span> lie in a straight line, <span class="math notranslate nohighlight">\(B\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, and at the same time <span class="math notranslate nohighlight">\(B\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, then <span class="math notranslate nohighlight">\(B\)</span> does not lie between <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span>.</p>
+        <p>One need only interchange <span class="math notranslate nohighlight">\(B\)</span> with <span class="math notranslate nohighlight">\(D\)</span> in order to recognize herein a supplement to the twelfth theorem, according to which the two possibilities stated in it are mutually exclusive. This supplement, however, has proved to be a consequence of Theorems 6, 7, and 12.</p>
+        <p>Finally, to the eighth axiom corresponds:</p>
+        <p><strong>16. Theorem.</strong> — If <span class="math notranslate nohighlight">\(A, B, C, D\)</span> lie in a straight line, <span class="math notranslate nohighlight">\(A\)</span> between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, and <span class="math notranslate nohighlight">\(B\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, then <span class="math notranslate nohighlight">\(A\)</span> lies between <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span>.</p>
+        <p>This too can be derived from 6, 7, and 12. For if (6) <span class="math notranslate nohighlight">\(C\)</span> lay between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, then (7 and 11) <span class="math notranslate nohighlight">\(C\)</span> would lie between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(D\)</span>, and consequently <span class="math notranslate nohighlight">\(B\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span> (13); if <span class="math notranslate nohighlight">\(D\)</span> lay between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, then <span class="math notranslate nohighlight">\(B\)</span> would also lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span> (10). Both are impossible (7).</p>
+        <p>Whereas both endpoints are required to determine a segment, any two of its points may be taken to determine a straight line. This circumstance has the consequence that Theorems 4, 5, and 6 take the place of Axiom I, whereas only the single Theorem 12 takes the place of Axioms IV, V, VII, and VIII; Axioms II, III, and VI have furnished Theorems 8, 7, and 9, respectively. From Theorems 4–9 and 12, or from Theorems 4–11, the same consequences can be drawn as may be deduced from the axioms. Only the following two theorems are of interest here.</p>
+        <p><strong>17. Theorem.</strong> — If one has an arbitrary (finite) set of points in a straight line, then one can single out two points between which all the remaining ones lie.</p>
+        <p><strong>Proof.</strong> — If one singles out the points <span class="math notranslate nohighlight">\(A, B\)</span> arbitrarily, then in general the remaining points will lie partly between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> and partly not. Let <span class="math notranslate nohighlight">\(C\)</span>, say, belong to the latter class, and indeed let <span class="math notranslate nohighlight">\(B\)</span> lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span> (6). Then (10) the points lying between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> are also located between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, and in addition the point <span class="math notranslate nohighlight">\(B\)</span>, and perhaps still others of the given points. If a part of them does not lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, then <span class="math notranslate nohighlight">\(A\)</span> or <span class="math notranslate nohighlight">\(C\)</span> is replaced by a new point. And so forth.</p>
+        <p><strong>18. Theorem.</strong> — If one has an arbitrary set of points in a straight line, one can specify two points in it such that all the given points lie between them.</p>
+        <p><strong>Proof.</strong> — Among the given points one can (17) single out two between which all the remaining ones lie, say <span class="math notranslate nohighlight">\(E\)</span> and <span class="math notranslate nohighlight">\(F\)</span>. Now choose (9) in the given straight line the point <span class="math notranslate nohighlight">\(M\)</span> so that <span class="math notranslate nohighlight">\(E\)</span> lies between <span class="math notranslate nohighlight">\(F\)</span> and <span class="math notranslate nohighlight">\(M\)</span>, and then (9) the point <span class="math notranslate nohighlight">\(N\)</span> so that <span class="math notranslate nohighlight">\(F\)</span> lies between <span class="math notranslate nohighlight">\(M\)</span> and <span class="math notranslate nohighlight">\(N\)</span>. By (10), all points lying between <span class="math notranslate nohighlight">\(E\)</span> and <span class="math notranslate nohighlight">\(F\)</span> are also located between <span class="math notranslate nohighlight">\(M\)</span> and <span class="math notranslate nohighlight">\(F\)</span>, and hence also (10) between <span class="math notranslate nohighlight">\(M\)</span> and <span class="math notranslate nohighlight">\(N\)</span>. The same holds of <span class="math notranslate nohighlight">\(E\)</span> (10) and <span class="math notranslate nohighlight">\(F\)</span>, hence of all the given points.</p>
+        <p>Theorems 4 and 5 express the distinctive property of the straight line. Theorems 6–11, on the other hand, apply to every bounded line (nowhere intersecting or touching itself). If one takes three points <span class="math notranslate nohighlight">\(A, B, C\)</span> within such a line, then one of them lies between the other two; if <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, then <span class="math notranslate nohighlight">\(A\)</span> does not lie between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, and so on. Accordingly, all propositions that arise from 6–11 alone will apply.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0022.g1.png">
+        <picture>
+        <source srcset="0022.g1_800w_e0e1161c.webp" type="image/webp">
+            <img src="0022.g1.png" alt="Fig. 2: Closed oval curve with points A, C, B, and excluded point E">
+        </picture>
+        </a>
+        <figcaption>Fig. 2.</figcaption>
+        </figure>
+        <p>If, on the other hand, one chooses three points <span class="math notranslate nohighlight">\(A, B, C\)</span> on a closed line (nowhere intersecting or touching itself), it makes no sense to say, for instance, that <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, because two paths lead from <span class="math notranslate nohighlight">\(A\)</span> to <span class="math notranslate nohighlight">\(B\)</span> along that line, one of which goes through <span class="math notranslate nohighlight">\(C\)</span> while the other does not. Nevertheless, a similar concept can be produced. I take an arbitrary point <span class="math notranslate nohighlight">\(E\)</span> in the given line and stipulate that only those paths are admitted which exclude the point <span class="math notranslate nohighlight">\(E\)</span>. Then there is only one path from <span class="math notranslate nohighlight">\(A\)</span> to <span class="math notranslate nohighlight">\(B\)</span>; if this leads through <span class="math notranslate nohighlight">\(C\)</span>, then <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> under observance of the stipulation made, and I say: <em>with</em> <span class="math notranslate nohighlight">\(E\)</span> <em>excluded,</em> <span class="math notranslate nohighlight">\(C\)</span> <em>lies between</em> <span class="math notranslate nohighlight">\(A\)</span> <em>and</em> <span class="math notranslate nohighlight">\(B\)</span> (or <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(A\)</span>). I shall designate the point <span class="math notranslate nohighlight">\(E\)</span> here as the “<em>boundary point</em>” (<em>Grenzpunkt</em>).</p>
+        <p>With this new concept one can operate just as with the one pertaining to the bounded line, and Theorems 6–11 hold once again when <span class="math notranslate nohighlight">\(E\)</span> is introduced and the qualification “with <span class="math notranslate nohighlight">\(E\)</span> excluded” or “for the boundary point <span class="math notranslate nohighlight">\(E\)</span>” is attached throughout. The new concept relates to four points <span class="math notranslate nohighlight">\(A, B, C, E\)</span> on a closed line. It is to be applied when, of the paths leading from <span class="math notranslate nohighlight">\(A\)</span> to <span class="math notranslate nohighlight">\(B\)</span>, one passes through <span class="math notranslate nohighlight">\(C\)</span> and not at the same time through <span class="math notranslate nohighlight">\(E\)</span>; then, however, the other path passes through <span class="math notranslate nohighlight">\(E\)</span> and not at the same time through <span class="math notranslate nohighlight">\(C\)</span>—that is, for the boundary point <span class="math notranslate nohighlight">\(C\)</span>, <span class="math notranslate nohighlight">\(E\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>. The points <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(E\)</span> can therefore exchange their roles, and since one cannot get from <span class="math notranslate nohighlight">\(A\)</span> to <span class="math notranslate nohighlight">\(B\)</span> without encountering one of them, one says: <span class="math notranslate nohighlight">\(A\)</span> <em>and</em> <span class="math notranslate nohighlight">\(B\)</span> <em>are separated by</em> <span class="math notranslate nohighlight">\(C\)</span> <em>and</em> <span class="math notranslate nohighlight">\(E\)</span> (or <span class="math notranslate nohighlight">\(E\)</span> and <span class="math notranslate nohighlight">\(C\)</span>).</p>
+        <p>Transferring Theorems 6–11 now to the closed line gives rise to the propositions listed below under b–f, before which we place one that holds only for the closed line, namely:</p>
+        <p>a) If <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> with <span class="math notranslate nohighlight">\(E\)</span> excluded, then <span class="math notranslate nohighlight">\(E\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> with <span class="math notranslate nohighlight">\(C\)</span> excluded.</p>
+        <p>Here, as in the following propositions, we speak only of points of one and the same closed line and of their position on this line.</p>
+        <p>b) With <span class="math notranslate nohighlight">\(E\)</span> excluded, either <span class="math notranslate nohighlight">\(A\)</span> lies between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, or <span class="math notranslate nohighlight">\(B\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, or <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, and indeed each of these positions excludes the other two.</p>
+        <p>c) If for the boundary point <span class="math notranslate nohighlight">\(E\)</span> the point <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, and the point <span class="math notranslate nohighlight">\(D\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, then <span class="math notranslate nohighlight">\(D\)</span> also lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> for the boundary point <span class="math notranslate nohighlight">\(E\)</span>.</p>
+        <p>d) If for the boundary point <span class="math notranslate nohighlight">\(E\)</span> the points <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span> lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, then for the same boundary point the point <span class="math notranslate nohighlight">\(D\)</span> lies either between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span> or between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span>.</p>
+        <p>e) If three points <span class="math notranslate nohighlight">\(A, B, E\)</span> are given, then one can choose <span class="math notranslate nohighlight">\(C\)</span> so that <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> for the boundary point <span class="math notranslate nohighlight">\(E\)</span>.</p>
+        <p>f) If three points <span class="math notranslate nohighlight">\(A, B, E\)</span> are given, then one can choose <span class="math notranslate nohighlight">\(D\)</span> so that <span class="math notranslate nohighlight">\(B\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(D\)</span> for the boundary point <span class="math notranslate nohighlight">\(E\)</span>.</p>
+        <p>Now, however, this last proposition depends upon the preceding ones; it can be derived from a, b, and e. First, namely, one draws a consequence from a and b:</p>
+        <p>g) If <span class="math notranslate nohighlight">\(AB\)</span> are separated by <span class="math notranslate nohighlight">\(CE\)</span>, then <span class="math notranslate nohighlight">\(CE\)</span> are also separated by <span class="math notranslate nohighlight">\(AB\)</span>.</p>
+        <div class="admonition note">
+        <p class="admonition-title">Note</p>
+        <p><strong>Archival Witness — Folio 0024 (p. 14):</strong> Verbatim transcription of this printed page awaits manual review (automated text-filter block during initial capture; no wording has been fabricated or substituted). <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0024.png">Inspect original scan (GitHub)</a> · <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0024.notes.rst">Read folio notes</a>.</p>
+        </div>
+        <div class="admonition note">
+        <p class="admonition-title">Note</p>
+        <p><strong>Archival Witness — Folio 0025 (p. 15):</strong> Verbatim transcription of this printed page awaits manual review (automated text-filter block during initial capture; no wording has been fabricated or substituted). <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0025.png">Inspect original scan (GitHub)</a> · <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0025.notes.rst">Read folio notes</a>.</p>
+        </div>
+        <p>… <span class="math notranslate nohighlight">\(C\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> (8). If <span class="math notranslate nohighlight">\(E\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, then choose <span class="math notranslate nohighlight">\(C\)</span> so that <span class="math notranslate nohighlight">\(B\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span> or <span class="math notranslate nohighlight">\(A\)</span> between <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span> (9), so that <span class="math notranslate nohighlight">\(C\)</span> does not lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> (7). In both cases <span class="math notranslate nohighlight">\(AB\)</span> are separated by <span class="math notranslate nohighlight">\(CE\)</span> (Def. 4).</p>
+        <p><strong>21. Theorem.</strong> — If in a straight line the points <span class="math notranslate nohighlight">\(AB\)</span> are separated by one of the pairs <span class="math notranslate nohighlight">\(CE\)</span> and <span class="math notranslate nohighlight">\(DE\)</span>, but not by the other, then <span class="math notranslate nohighlight">\(AB\)</span> are separated by <span class="math notranslate nohighlight">\(CD\)</span>.</p>
+        <p><strong>Proof.</strong> — Let <span class="math notranslate nohighlight">\(AB\)</span> be separated, say, by <span class="math notranslate nohighlight">\(CE\)</span>, and not separated by <span class="math notranslate nohighlight">\(DE\)</span>. Now if <span class="math notranslate nohighlight">\(C\)</span> lies between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, so that (Def. 4) <span class="math notranslate nohighlight">\(E\)</span> does not, then (Def. 4) <span class="math notranslate nohighlight">\(D\)</span> also does not lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>. If, however, <span class="math notranslate nohighlight">\(C\)</span> does not lie between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, then (Def. 4) <span class="math notranslate nohighlight">\(E\)</span> is located between these two points, and hence (Def. 4) <span class="math notranslate nohighlight">\(D\)</span> is as well. In both cases <span class="math notranslate nohighlight">\(AB\)</span> are separated by <span class="math notranslate nohighlight">\(CD\)</span> (Def. 4).</p>
+        <p>Herewith the transfer of propositions a, b, e, and k into propositions referring to points on a straight line has been carried out. To the three theorems obtained there attach directly the consequences corresponding to the remaining propositions of the preceding group. Propositions g and l pass into the following two theorems:</p>
+        <p><strong>22. Theorem (Converse of the preceding).</strong> — If <span class="math notranslate nohighlight">\(A, B, C, D, E\)</span> are points in a straight line and <span class="math notranslate nohighlight">\(AB\)</span> are separated by <span class="math notranslate nohighlight">\(CD\)</span>, then <span class="math notranslate nohighlight">\(AB\)</span> are separated by one of the pairs <span class="math notranslate nohighlight">\(CE\)</span> and <span class="math notranslate nohighlight">\(DE\)</span>, but not by the other.</p>
+        <p><strong>23. Theorem.</strong> — If in a straight line the points <span class="math notranslate nohighlight">\(AB\)</span> are separated by <span class="math notranslate nohighlight">\(CE\)</span>, then <span class="math notranslate nohighlight">\(CE\)</span> are also separated by <span class="math notranslate nohighlight">\(AB\)</span>.</p>
+        <p>Through these results it becomes possible to treat the straight line in a manner similar to a closed line. —</p>
+        <p>In the course of the development, new geometrical concepts entered alongside those originally introduced, which can, however, be reduced to the latter. We shall call these <em>derived concepts</em> (<em>abgeleitete Begriffe</em>), and the others <em>primitive concepts</em> (<em>Grundbegriffe</em>). The derived concepts were defined, in every case using only the preceding ones and no others; and whenever a derived concept came to be applied, reference was made directly or indirectly to its definition; without such an appeal the proof in question was impossible. The primitive concepts have not been defined; no verbal explanation is capable of replacing the sole means that unlocks the comprehension of those simple concepts, irreducible to others—namely, pointing to suitable objects of nature. When <a class="person-ref" id="occ-person-euclid-1" href="../../people/euclid.html" data-person="euclid" title="Euclid (fl. c. 300 BCE): Euclid of Alexandria (fl. c. 300 BCE)">Euclid</a> says: “A point is that which has no parts; a line is length without breadth; a straight line (segment) is that which lies evenly with the points on itself,” he explains the concepts cited…</p>
+        <div class="admonition note">
+        <p class="admonition-title">Note</p>
+        <p><strong>Archival Witness — Folio 0027 (p. 17):</strong> Verbatim transcription of this printed page awaits manual review (automated text-filter block during initial capture; no wording has been fabricated or substituted). <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0027.png">Inspect original scan (GitHub)</a> · <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0027.notes.rst">Read folio notes</a>.</p>
+        </div>
+        <p>… affected by the reservation—will always hold. Yet upon repeated application of this theorem, the figure loses its original character. If <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> are points of the original figure, and in the straight line <span class="math notranslate nohighlight">\(AB\)</span> a point <span class="math notranslate nohighlight">\(C\)</span> is inserted between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, next <span class="math notranslate nohighlight">\(C_1\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C\)</span>, <span class="math notranslate nohighlight">\(C_2\)</span> between <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(C_1\)</span>, and so on, one can come ever closer to the point <span class="math notranslate nohighlight">\(A\)</span> and must then finally renounce further insertions<a class="footnote-reference brackets" href="#f0028-1" id="id8" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>. Thus the eighth theorem cannot be applied arbitrarily often to a straight line. A perfectly sharp boundary cannot, to be sure, be specified; yet one must beware of inferring from the lack of a sharply specifiable boundary the absence of any boundary at all.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0028.g1.png">
+        <picture>
+        <source srcset="0028.g1_800w_2ea3ee97.webp" type="image/webp">
+            <img src="0028.g1.png" alt="Inline diagram: line with successively interpolated points A, C_2, C_1, C, B">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: line with points <span class="math notranslate nohighlight">\(A, C_2, C_1, C, B\)</span> (p. 18).</figcaption>
+        </figure>
+        <p>One learns the geometrical primitive concepts and axioms from objects from which one is comparatively only slightly distant; beyond such a region, therefore, their application is not without further ado justified. If, for example, one starts from a straight segment <span class="math notranslate nohighlight">\(AB\)</span> and (VI) extends it beyond <span class="math notranslate nohighlight">\(B\)</span> to <span class="math notranslate nohighlight">\(B_1\)</span>, then <span class="math notranslate nohighlight">\(BB_1\)</span> beyond <span class="math notranslate nohighlight">\(B_1\)</span> to <span class="math notranslate nohighlight">\(B_2\)</span>, <span class="math notranslate nohighlight">\(B_1B_2\)</span> beyond <span class="math notranslate nohighlight">\(B_2\)</span> to <span class="math notranslate nohighlight">\(B_3\)</span>, and so forth, one can indeed still introduce straight segments <span class="math notranslate nohighlight">\(AB_1\)</span>, <span class="math notranslate nohighlight">\(AB_2\)</span>, and so on for a while, but sooner or later there comes a point <span class="math notranslate nohighlight">\(B_n\)</span> of whose connection with the point <span class="math notranslate nohighlight">\(A\)</span> by a straight segment there can be no talk without this concept losing its character as a primitive concept. One does indeed say (by calling every sequence of straight segments, in which any two adjacent ones unite into a straight segment, again a straight segment) that the segment <span class="math notranslate nohighlight">\(AB\)</span> has been extended to <span class="math notranslate nohighlight">\(B_1\)</span>, the segment <span class="math notranslate nohighlight">\(AB_1\)</span> to <span class="math notranslate nohighlight">\(B_2\)</span>, the segment <span class="math notranslate nohighlight">\(AB_2\)</span> to <span class="math notranslate nohighlight">\(B_3\)</span>, and so forth. That changes nothing, however, in the manner in which the points <span class="math notranslate nohighlight">\(B_1 B_2 \ldots\)</span> are actually obtained; for when <span class="math notranslate nohighlight">\(B_n\)</span> has receded too far from <span class="math notranslate nohighlight">\(A\)</span>, one can no longer use <span class="math notranslate nohighlight">\(A\)</span> in producing <span class="math notranslate nohighlight">\(B_{n+1}\)</span>, though one can indeed use <span class="math notranslate nohighlight">\(B_{n-1}\)</span>. Thus one will also not make use of the sixth axiom (or of the ninth<a class="footnote-reference brackets" href="#f0028-2" id="id9" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a> theorem) arbitrarily often in one and the same figure, where once again a sharp boundary does not exist.</p>
+        <figure class="photon-picture archival-plate">
+        <a href="0028.g2.png">
+        <picture>
+        <source srcset="0028.g2_800w_b483c7ec.webp" type="image/webp">
+            <img src="0028.g2.png" alt="Inline diagram: line with successively extended points A, B, B_1, B_2, B_3">
+        </picture>
+        </a>
+        <figcaption>Inline diagram: line with points <span class="math notranslate nohighlight">\(A, B, B_1, B_2, B_3\)</span> (p. 18).</figcaption>
+        </figure>
+        <p>The following developments, like the preceding ones, always presuppose figures<a class="footnote-reference brackets" href="#f0028-3" id="id10" role="doc-noteref"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></a> whose parts lie close enough together…</p>
+        <div class="admonition note">
+        <p class="admonition-title">Note</p>
+        <p><strong>Archival Witness — Folio 0029 (p. 19):</strong> Verbatim transcription of this printed page awaits manual review (automated text-filter block during initial capture; no wording has been fabricated or substituted). <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0029.png">Inspect original scan (GitHub)</a> · <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0029.notes.rst">Read folio notes</a>.</p>
+        </div>
+        <figure class="photon-picture archival-plate">
+        <a href="0029.g1.png">
+        <picture>
+        <source srcset="0029.g1_800w_c508af76.webp" type="image/webp">
+            <img src="0029.g1.png" alt="Fig. 3: Closed curve with nearby points A, B and distant point M">
+        </picture>
+        </a>
+        <figcaption>Fig. 3. (Folio 0029, p. 19).</figcaption>
+        </figure>
+        <figure class="photon-picture archival-plate">
+        <a href="0029.g2.png">
+        <picture>
+        <source srcset="0029.g2_800w_afd83d44.webp" type="image/webp">
+            <img src="0029.g2.png" alt="Fig. 4: Quadrilateral ABCD with diagonal AC (congruent triangles ABC and CDA)">
+        </picture>
+        </a>
+        <figcaption>Fig. 4. (Folio 0029, p. 19).</figcaption>
+        </figure>
+        <div class="admonition note">
+        <p class="admonition-title">Note</p>
+        <p><strong>Archival Witness — Folio 0030 (p. 20):</strong> Verbatim transcription of this printed page awaits manual review (automated text-filter block during initial capture; no wording has been fabricated or substituted). <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0030.png">Inspect original scan (GitHub)</a> · <a class="reference external" href="https://github.com/geometor/pasch/blob/main/resources/vorlesungen_1882/folios/0030.notes.rst">Read folio notes</a>.</p>
+        </div>
+        <hr class="docutils" />
+        <aside class="footnote-list brackets">
+        <aside class="footnote brackets" id="f0016-1" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">1</a><span class="fn-bracket">]</span></span>
+        <p>Cf. § 12, end.</p>
+        </aside>
+        <aside class="footnote brackets" id="f0028-1" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id8">2</a><span class="fn-bracket">]</span></span>
+        <p>Cf. the more detailed discussion in § 23.</p>
+        </aside>
+        <aside class="footnote brackets" id="f0028-2" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id9">3</a><span class="fn-bracket">]</span></span>
+        <p>The twentieth rests upon the eighth and ninth.</p>
+        </aside>
+        <aside class="footnote brackets" id="f0028-3" role="doc-footnote">
+        <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id10">4</a><span class="fn-bracket">]</span></span>
+        <p>Cf. Riemann, <em>Gesammelte Werke</em>, p. 266; <a class="person-ref" id="occ-person-klein-1" href="../../people/klein.html" data-person="klein" title="Klein (1849–1925): Felix Klein (1849–1925)">F. Klein</a>, <em>Mathem. Ann.</em>, Vol. 4, pp. 576 and 624, Vol. 6, p. 134.</p>
+        </aside>
+        </aside>
+        <div class="toctree-wrapper compound">
+        </div>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../einleitung/index.html" title="Introduction">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Lectures on Modern Geometry</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../sec_02/index.html" title="§ 2. On Planes"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+          <nav class="book-footer-folios" aria-label="Source Folios">
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0014.png" target="_blank" rel="noopener" title="View Folio 0014 PNG" data-folio="0014">0014</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0015.png" target="_blank" rel="noopener" title="View Folio 0015 PNG" data-folio="0015">0015</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0016.png" target="_blank" rel="noopener" title="View Folio 0016 PNG" data-folio="0016">0016</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0017.png" target="_blank" rel="noopener" title="View Folio 0017 PNG" data-folio="0017">0017</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0018.png" target="_blank" rel="noopener" title="View Folio 0018 PNG" data-folio="0018">0018</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0019.png" target="_blank" rel="noopener" title="View Folio 0019 PNG" data-folio="0019">0019</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0020.png" target="_blank" rel="noopener" title="View Folio 0020 PNG" data-folio="0020">0020</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0021.png" target="_blank" rel="noopener" title="View Folio 0021 PNG" data-folio="0021">0021</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0022.png" target="_blank" rel="noopener" title="View Folio 0022 PNG" data-folio="0022">0022</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0023.png" target="_blank" rel="noopener" title="View Folio 0023 PNG" data-folio="0023">0023</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0024.png" target="_blank" rel="noopener" title="View Folio 0024 PNG" data-folio="0024">0024</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0025.png" target="_blank" rel="noopener" title="View Folio 0025 PNG" data-folio="0025">0025</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0026.png" target="_blank" rel="noopener" title="View Folio 0026 PNG" data-folio="0026">0026</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0027.png" target="_blank" rel="noopener" title="View Folio 0027 PNG" data-folio="0027">0027</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0028.png" target="_blank" rel="noopener" title="View Folio 0028 PNG" data-folio="0028">0028</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0029.png" target="_blank" rel="noopener" title="View Folio 0029 PNG" data-folio="0029">0029</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/pasch/main/resources/vorlesungen_1882/folios/0030.png" target="_blank" rel="noopener" title="View Folio 0030 PNG" data-folio="0030">0030</a>
+          </nav>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Lectures on Modern Geometry</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.319-000000/index.html">Initialize pasch (codex)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/codex.html">codex</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/initialization.html">initialization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/contents.html">contents</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/notes.html">notes</a></li>
+        <li><a href="../../types/person.html">person</a></li>
+        <li><a href="../../types/reference.html">reference</a></li>
+        <li><a href="../../types/section.html">section</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../changelog.html"  >Changelog</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="https://github.com/geometor/pasch" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/pasch/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>
