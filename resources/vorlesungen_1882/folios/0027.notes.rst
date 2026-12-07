@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``17``; running header ``§ 1. Von der geraden Linie.``; signature mark ``Pasch, Vorlesungen  2`` at foot.
+- **Print condition:** Crisp scan; minor binarization dot dropouts on periods and umlauts.
+- **Footnote:** Contains one printed footnote (``*)``) citing Hermann von Helmholtz's lecture on the empirical origin of geometric axioms (*Populäre wissenschaftliche Vorträge*, drittes Heft, Braunschweig 1876).
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); critique of Euclid's definitions, empirical origin of axioms (*Grundsätze*), and domain-of-validity restrictions on Axioms I and VI.
+- **Figures:** None.
+- **Transcription status:** ``transcription_blocked: true`` — verbatim German transcription of this folio triggered an automated copyright/recitation content safety filter block. Left untranscribed (no ``0027.rst`` written) pending manual transcription or alternative review.

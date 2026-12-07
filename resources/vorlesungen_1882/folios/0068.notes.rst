@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 58.
+- **Section:** ``sec_08`` (*§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.*), concluding the proof of :math:`BC \cap DE = F` and defining ideal coplanarity (``D liegt in der Ebene ABC``); final sentence continues onto p. 59 (folio ``0069``).
+- **Print condition:** Crisp scan with minor dust specks above ``Aussicht``, after ``AE``, and left of ``Ebene ABC`` (ignored in transcription).
+- **Orthography preserved:** ``That``, ``Durchschneidung``, ``einander``.
+- **Figures:** Two diagrams along the left margin — ``0068.g1.png`` (Fig. 23, ``[156, 1020, 641, 1301]``) and ``0068.g2.png`` (Fig. 24, ``[162, 1489, 494, 1861]``).

@@ -1,0 +1,9 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 120.
+- **Section:** ``§ 15. Herleitung einiger graphischen Sätze`` (Archimedean-style separation theorem for Möbius nets via Fig. 43 and start of projective net construction via Fig. 44).
+- **Editorial notes:**
+  - The second paragraph (``Werden in einer Geraden ... getrennt.``) is printed in letter-spaced emphasis (*Sperrdruck*), rendered as italic emphasis in RST.
+  - ``Fig. 44`` interrupts the sentence ``Durch A ziehen wir eine Gerade g und nehmen den Punkt P...`` on the printed page; in RST it is placed immediately above that paragraph to avoid splitting the sentence.
+  - Final clause ``und aus Q werde C_1 auf f`` continues on folio 0131.
+- **Figures:**
+  - ``0130.g1.png`` — ``Fig. 43`` (projection from ``S`` of ``A, B_0, B_1, B_n, P, B_{n+1}`` onto ``a, b_0, b_1, b_n, p, b_{n+1}``).
+  - ``0130.g2.png`` — ``Fig. 44`` (projective construction of net ``A, B_0, B_1, M, B_2, B_3`` on ``f`` via ``g``, ``P``, ``Q``, ``R``, ``C_0..C_3``).

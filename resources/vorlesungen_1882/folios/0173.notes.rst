@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 163 (``§ 20. Die absoluten Polarsysteme.``).
+- **Continuity:** Continues sentence from p. 162 (folio 0172); final sentence continues onto p. 164 (folio 0174).
+- **Typography & orthography:** Preserves 1882 orthography (``definirt``, ``heisse``, ``Gaussschen`` [line 29–30 without apostrophe] vs. ``Gauss'schen`` [line 31], ``Riemann'schen``, ``Mathem. Ann.``). Sperrdruck on *Gaussschen* and *Riemann'schen*.
+- **Footnotes:** One printed footnote (``*)`` citing Baltzer, *Die Elemente der Mathematik II Planimetrie* § 2, and Felix Klein's parabolic/hyperbolic/elliptic terminology in *Mathem. Ann.* Bd. 4 S. 577).
+- **Figures:** None.

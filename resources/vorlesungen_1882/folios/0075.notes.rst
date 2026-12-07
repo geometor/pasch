@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 65 (signature ``PASCH, Vorlesungen 5`` at foot).
+- **Section:** ``sec_09`` (*§ 9. Ausgedehntere Anwendung des Wortes „zwischen“.*).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim transcription of ``0075.rst`` triggered an unrecoverable model recitation/copyright content filter block (despite the 1882 edition being public domain, likely due to verbatim overlap with later editions); left untranscribed without attempting to bypass.
+- **Print condition:** Crisp scan; faded periods after ``extr``, ``6``, ``9``, ``Fig``, ``28`` and running-header ``9`` / ``„zwischen“``; faint umlaut on ``für``.
+- **Figures:** ``0075.g1.png`` (Fig. 28, ``bbox`` ``[153, 1611, 1015, 2076]``), showing triangle :math:`ABC` cut by two transversals at :math:`a, b, c` and :math:`a', b', c'`.

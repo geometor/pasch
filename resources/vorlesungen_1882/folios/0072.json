@@ -1,0 +1,30 @@
+{
+  "folio": "0072",
+  "printed_page": "62",
+  "section": "sec_08",
+  "sections_present": [
+    "sec_08"
+  ],
+  "running_header": "§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0072.g1",
+      "file": "0072.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        147,
+        359,
+        685,
+        553
+      ],
+      "figure_number": 27,
+      "label": "Fig. 27.",
+      "caption": "Fig. 27.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``13``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Crisp scan; minor binarization dot/tail dropouts on umlauts in ``für``, ``überall``, ``Sätze,``, comma after ``A`` (in ``A, B, C, E``), period in ``d. h.``, comma after ``Sätzen,``, and running header ``§ 1. ... Linie.``.
+- **Typography:** Letterspaced emphasis (*Sperrdruck*) on ``Grenzpunkt`` and ``A und B werden durch C und E ... getrennt`` encoded as italics. Lettered paragraph labels ``a)``–``g)`` escaped as ``a\)``–``g\)`` so RST renders them as normal paragraphs matching the 1882 layout without non-ordinal enumerated-list warnings.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); introduces *Grenzpunkt* (boundary point), separation (*getrennt*) on closed curves, and statements a)–g).
+- **Figures:** None.

@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 32.
+- **Section:** ``sec_04`` (§ 4. Vom Ebenenbüschel); states separation axioms/theorems for pencils of planes and establishes the order-preserving correspondence between a pencil of rays and a pencil of planes.
+- **Running header:** ``32`` (left), ``§ 4. Vom Ebenenbüschel.`` (center; periods and umlaut faint).
+- **Editorial note / misprint:** Line 31 prints the mechanical turned-sort misprint ``zngeordnete`` (inverted ``u``), emended to ``zugeordnete``. Minor bitonal erosion on colon after ``sagen`` (line 1), full stops after ``aus``, ``werden``, ``getrennt``, and umlaut dots in ``Büschel``/``wählen``/``Fällen``.
+- **Orthography:** Preserved 1882 forms: ``dass``, ``schliesst``, ``mit einander``, ``auf einander``, ``im Stande``, ``resp.``, ``d. h.``, trailing em-dash after ``getrennt. —``.
+- **Figures:** None.

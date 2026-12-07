@@ -1,0 +1,33 @@
+:math:`A'BC` gehört, so liegt jeder Punkt der Ebene :math:`A'BC` auch in der Ebene :math:`ABC`. Die Ebenen :math:`ABC` und :math:`A'BC` sind identisch.
+
+Jetzt seien :math:`A'B'C'` beliebige Punkte der Ebene :math:`ABC`, aber nicht in einer Geraden. Dann ergiebt sich, wie beim Beweise des Lehrsatzes 3. in § 2, die Identität der Ebenen :math:`ABC` und :math:`A'B'C'`. *Die Ebene* :math:`ABC` *ist also durch die Forderung, dass sie die drei nicht in gerader Linie gelegenen Punkte* :math:`A'B'C'` *enthalten soll, völlig bestimmt.*
+
+Alle auf die Ebenen bezüglichen Definitionen und Bezeichnungen werden beibehalten, abgesehen von den Ausnahmen, welche bereits bei den Begriffen „Punkt“ und „Gerade“ erwähnt werden mussten. Wir können daher die Erweiterungen, welche jetzt in den Sätzen 1—14. des vorigen Paragraphen eintreten (unter Wiederholung der Sätze, deren Inhalt keine Aenderung erfährt), folgendermassen aussprechen.
+
+**1.** Durch zwei Punkte kann man stets eine Gerade legen.
+
+**2.** Jede Gerade ist durch zwei beliebige von ihren Punkten bestimmt.
+
+**3.** Jede Gerade, welche einen eigentlichen Punkt enthält, ist eine eigentliche Gerade.
+
+**4.** Durch drei Punkte kann man stets eine Ebene legen.
+
+**5.** Jede Ebene ist durch drei beliebige von ihren Punkten, welche nicht in gerader Linie liegen, bestimmt.
+
+**6.** Jede Ebene, welche einen eigentlichen Punkt enthält, ist eine eigentliche Ebene.
+
+**7.** Eine Gerade, welche mit einer Ebene zwei Punkte gemein hat, liegt ganz in ihr.
+
+Denn sind :math:`A`, :math:`B`, :math:`C` Punkte einer Ebene :math:`P`, nicht in gerader Linie, also die Ebene :math:`ABC` mit :math:`P` identisch, so müssen alle Punkte der Geraden :math:`AB` „Punkte der Ebene :math:`ABC`“ genannt werden.
+
+**8.** Durch eine Gerade und einen Punkt kann man stets eine Ebene legen.
+
+**9.** Jede Ebene ist bestimmt, wenn man von ihr eine Gerade und einen Punkt ausserhalb der Geraden kennt.
+
+**10.** Durch zwei Geraden, welche einen Punkt gemein haben, kann man immer eine Ebene legen.
+
+**11.** Jede Ebene ist durch irgend zwei von ihren Geraden bestimmt.
+
+**12.** Zwei Geraden in einer Ebene haben stets einen Punkt gemein.
+
+**Beweis:** In der Ebene :math:`P` mögen die Geraden :math:`e` und :math:`f` liegen. Nimmt man zwei Punkte :math:`A` und :math:`B` in der Geraden :math:`e` beliebig, zwei

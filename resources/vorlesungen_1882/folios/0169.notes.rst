@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 159 (``§ 20. Die absoluten Polarsysteme.``).
+- **Continuity:** Continues italic theorem from p. 158 (folio 0168); final sentence continues onto p. 160 (folio 0170).
+- **Typography & orthography:** Preserves 1882 orthography (``ausserdem``, ``ergiebt``, ``heisst``, ``aufeinanderliegenden``, ``giebt``, ``ausser``, ``Axe``, ``lässt``, ``Polarsystemes``).
+- **Figures:** None.

@@ -1,0 +1,35 @@
+mithin :math:`a'b'` mit :math:`\alpha'\beta'` für :math:`u` äquivalent, :math:`a'b'` ein Paar der verlangten Art. Wenn ausserdem Indices der Paare :math:`rs, ab` und :math:`rs, \alpha\beta` für :math:`u` existiren, so hat man bei unveränderter Bedeutung von :math:`a'b'`:
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{rs}{ab} \cdot \overset{u}{\operatorname{ind}} \binom{ab}{a'b'} = \overset{u}{\operatorname{ind}} \binom{rs}{a'b'} = \overset{u}{\operatorname{ind}} \binom{rs}{\alpha\beta} \cdot \overset{u}{\operatorname{ind}} \binom{\alpha\beta}{a'b'}
+
+oder
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{ab} \cdot \overset{u}{\operatorname{ind}} \binom{rs}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{rs}{ab} \cdot \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta},
+
+d. h. bei Vertauschung von :math:`ab` mit :math:`\alpha\beta` bleibt das Verhältniss
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{rs}{ab} : \overset{u}{\operatorname{ind}} \binom{pq}{ab}
+
+ungeändert und ist mithin durch :math:`rspqu` allein bestimmt. Indem wir jetzt dieses Verhältniss den Index der Paare :math:`rs, pq` für das Grenzelement :math:`u` nennen und mit
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{rs}{pq}
+
+bezeichnen, erhalten wir als Indices alle endlichen rationalen Zahlen, ohne mit den bisherigen Festsetzungen in Widerspruch zu gerathen. Ist in der That der Zähler :math:`= mn`, der Nenner :math:`= m`, wo :math:`m` und :math:`n` ganze Zahlen sind, :math:`m` nicht Null, so ist auch im früheren Sinne :math:`n` der Index der Paare :math:`rs, pq` für :math:`u`.
+
+Auf den erweiterten Begriff des Index lassen sich die oben aufgestellten Sätze leicht übertragen. Bei den Beweisen wird der Umstand benutzt, dass, wenn die Paare :math:`cd, \alpha_1\beta_1` und die Paare :math:`cd, \alpha_2\beta_2` Indices für :math:`u` bestimmen, bei geeigneter Wahl der Elemente :math:`\alpha'\beta'` Indices von :math:`\alpha_1\beta_1, \alpha'\beta'` und von :math:`\alpha_2\beta_2, \alpha'\beta'` existiren.
+
+*Besitzen die Paare* :math:`pq, \alpha\beta` *einen Index für* :math:`u`, *und sind* :math:`\alpha\beta, \alpha'\beta'` *für* :math:`u` *äquivalent, so haben die Paare* :math:`pq, \alpha'\beta'` *denselben Index. Besitzen die Paare* :math:`pq` *und* :math:`\alpha\beta` *denselben, von Null verschiedenen Index, wie die Paare* :math:`pq` *und* :math:`\alpha'\beta'`, *so sind* :math:`\alpha\beta` *und* :math:`\alpha'\beta'` *äquivalent.*
+
+*Sind drei verschiedene Elemente* :math:`pqu` *gegeben, so kann man* :math:`\alpha\beta` *derart bestimmen, dass der Index der Paare* :math:`pq, \alpha\beta` *oder auch der Index der Paare* :math:`\alpha\beta, pq` *für* :math:`u` *einer beliebigen rationalen, endlichen und von Null verschiedenen Zahl gleich wird.*
+
+*Besitzen die Paare* :math:`pq, \alpha\beta` *einen Index für* :math:`u`, *und sind* :math:`pq, p'q'` *für* :math:`u` *äquivalent, so besitzen die Paare* :math:`p'q', \alpha\beta` *denselben Index. Haben die Paare* :math:`pq` *und* :math:`\alpha\beta` *denselben Index, wie die Paare* :math:`p'q'` *und* :math:`\alpha\beta`, *so sind* :math:`pq` *und* :math:`p'q'` *äquivalent.*
+
+*Besitzen die Paare* :math:`pq` *und* :math:`\alpha\beta` *einen Index für* :math:`u`, *so ist*

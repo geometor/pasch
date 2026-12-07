@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 45.
+- **Section:** ``sec_06`` (§ 6. Ausgedehntere Anwendung des Wortes „Punkt“); completes Pasch's critique of Euclid I.1 and formulates his formalist standard of proof (*„bei einem vollkommenen Beweise ist die Figur entbehrlich“*).
+- **Running header:** ``§ 6. Ausgedehntere Anwendung des Wortes „Punkt“.`` (center; period after ``6`` faint), ``45`` (right).
+- **Footnotes:** Contains one printed footnote ``*) S. noch § 12 Schluss.`` (final period faint), encoded as folio-scoped ``[#f0055_1]_``.
+- **Print condition & orthography:** Clean scan with light bitonal erosion on several periods (after ``werden``, ``versucht``, ``hat``, ``angeführt``, ``entbehrlich``, ``kann``, ``Schluss``), the colon after ``müssen``, and several umlauts. Small ink smudge on ``voll-`` (para. 2, line 24). Preserved 1882 forms: ``andern``, ``musste``, ``so lange``, ``in Zweifel``, ``existirt``, ``Thatsache`` / ``Thatsachen``, ``Construction``, ``formulirt``, ``irgendwelcher``, ``bloss`` / ``blosse``, ``Irrthümer``, ``zu Tage``, ``irgend eine``.
+- **Figures:** None.

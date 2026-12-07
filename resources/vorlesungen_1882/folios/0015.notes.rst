@@ -1,0 +1,5 @@
+- **Witness:** Supplemental scan from GDZ SUB Göttingen (``gdz:PPN577825054``).
+- **Printed page:** ``5`` (page numeral ``5`` at top right is faint/clipped in the GDZ witness); running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Moderately heavy ink/speckling typical of GDZ bitonal scan; all text and axiom statements fully legible. Letterspaced emphasis (*Sperrdruck*) on the foundational principle *"Alles, was zur Begründung der Lehrsätze gehört, ohne Ausnahme sich in den Grundsätzen niedergelegt finden muss."*
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); introduces Axioms I–V (*Grundsätze I.—V.*).
+- **Figures:** ``0015.g1.png`` — unnumbered inline diagram of segment ``AB`` with interior point ``C`` (``[119, 978, 538, 1067]``, 419 × 89 px).

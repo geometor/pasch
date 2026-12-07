@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 148 (``§ 19. Congruente Figuren in der eigentlichen Ebene.``).
+- **Continuity:** Continues sentence from p. 147 (folio 0157); Theorem **2.** breaks mid-word (``der-``) onto p. 149 (folio 0159).
+- **Typography & orthography:** Preserves 1882 orthography (``ausserhalb``, ``heisst``, ``Ausserdem``, ``giebt``, ``d. i.``). Bold numerals ``1.`` and ``2.`` for numbered theorems.
+- **Figures:** ``0158.g1.png`` — Fig. 50 (intersecting rays :math:`b, c` with symmetry axis :math:`f`, vertex :math:`S`, points :math:`P, Q, P', Q'`); ``0158.g2.png`` — Fig. 51 (perpendicular rays :math:`b, c` through :math:`S`).

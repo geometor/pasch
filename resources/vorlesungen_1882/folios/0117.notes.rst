@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 107, running header ``§ 13. Von den congruenten Figuren``.
+- **Section:** ``sec_13`` (§ 13. Von den congruenten Figuren.), continuing sentence from p. 106 (folio 0116) and breaking mid-sentence to p. 108 (folio 0118).
+- **Typography & Scan Notes:** Clean 1-bit print; faint periods (``d. h.``, ``u. s. w.``, ellipsis dots after ``abcd`` and ``\alpha\beta\gamma\delta``) and faint umlaut dots (``gleichgültig``, ``Hülfsfigur``) restored. Preserves 1882 ``nothwendig``, ``gleichvielen``, ``im Stande``, ``Hülfsfigur``, ``Theile``, ``Theil``.
+- **Figures:** None.

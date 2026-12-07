@@ -1,0 +1,31 @@
+{
+  "folio": "0031",
+  "printed_page": "21",
+  "section": "sec_02",
+  "sections_present": [
+    "sec_02"
+  ],
+  "running_header": "§ 2. Von den Ebenen.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0031.g1",
+      "file": "0031.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        188,
+        368,
+        576,
+        528
+      ],
+      "figure_number": 5,
+      "label": "Fig. 5: Pasch's Axiom diagram — triangle ABC with transversal DE through F on AB and G on AC",
+      "caption": "Fig. 5.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

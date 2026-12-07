@@ -1,0 +1,15 @@
+und :math:`a'b'c'\ldots k'` sich decken. Alle diese Thatsachen umfasst der folgende Grundsatz, sobald man zulässt, dass ein einzelner Punkt eine Figur bildet und zwei Punkte immer zu den congruenten Figuren gerechnet werden.
+
+**VIII. Grundsatz.** — Wird von zwei congruenten Figuren die eine um einen eigentlichen Punkt erweitert, so kann man die andere um einen eigentlichen Punkt so erweitern, dass die erweiterten Figuren wieder congruent sind.
+
+In den beiden einfachsten Fällen kann man über die hiermit ausgesprochene Möglichkeit noch hinausgehen. Soll nämlich bei gegebenem :math:`a` die Figur :math:`ab` congruent der gegebenen Figur :math:`fg` hergestellt werden, so darf man noch fordern, dass :math:`b` in eine durch :math:`a` beliebig gezogene Gerade fällt (II.), und hat in der letzteren zwischen zwei Punkten auf verschiedenen Seiten von :math:`a` die Wahl. Aehnliches findet nun statt, wenn die Figuren :math:`ab` und :math:`fgh` so gegeben werden, dass :math:`ab` und :math:`fg` congruent sind, und die Figur :math:`abc` congruent mit :math:`fgh` bestimmt werden soll; dabei ist jedoch vorauszusetzen, dass :math:`fgh` nicht in gerader Linie liegen. Es sei nämlich :math:`FGH` eine gegen :math:`ab` und :math:`fgh` bewegliche Figur, welche :math:`fgh` zu decken vermag, so dass auch :math:`ab` und :math:`FG` sich decken können. Ist alsdann durch die Punkte :math:`a` und :math:`b` irgend eine Ebene gelegt, so kann man :math:`FGH` bewegen, bis nicht bloss :math:`FG` und :math:`ab` sich decken, sondern auch gleichzeitig :math:`H` einen Punkt der Ebene deckt, und zwar kann dies auf zwei Arten geschehen. In der gegebenen Ebene findet man demnach zwei Punkte :math:`c` und :math:`d`, welche Figuren :math:`abc` und :math:`abd` congruent mit :math:`fgh` liefern, und man bemerkt überdies, dass :math:`c` und :math:`d` auf verschiedenen Seiten der Geraden :math:`ab` liegen.
+
+.. figure:: 0119.g1.png
+   :alt: Fig. 40 — Dreieck fgh und zwei congruente Dreiecke abc, abd auf verschiedenen Seiten der Geraden ab
+   :class: archival-plate
+
+   Fig. 40.
+
+**IX. Grundsatz.** — Sind zwei Figuren :math:`ab` und :math:`fgh` gegeben, :math:`fgh` nicht in einer geraden Strecke enthalten, :math:`ab` und :math:`fg` congruent, und wird durch :math:`a` und :math:`b` eine ebene Fläche gelegt, so kann man in dieser oder in ihrer Erweiterung genau zwei Punkte :math:`c` und :math:`d` so angeben, dass die Figuren :math:`abc` und :math:`abd` der Figur :math:`fgh` congruent sind, und zwar hat die Strecke :math:`cd` mit der Strecke :math:`ab` oder deren Verlängerung einen Punkt gemein.
+
+Mit anderen Worten, unter Berücksichtigung früherer Bemerkungen: Sind zwei Figuren :math:`ab` und :math:`fgh` gegeben, :math:`fgh` nicht in gerader Linie, und wird durch :math:`a` und :math:`b` eine Ebene gelegt, so kann

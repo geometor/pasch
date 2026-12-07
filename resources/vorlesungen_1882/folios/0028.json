@@ -1,0 +1,46 @@
+{
+  "folio": "0028",
+  "printed_page": "18",
+  "section": "sec_01",
+  "sections_present": [
+    "sec_01"
+  ],
+  "running_header": "§ 1. Von der geraden Linie.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0028.g1",
+      "file": "0028.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        138,
+        452,
+        476,
+        86
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: line with points A, C_2, C_1, C, B",
+      "caption": "Inline diagram: line with points A, C_2, C_1, C, B (p. 18).",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0028.g2",
+      "file": "0028.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        142,
+        1126,
+        498,
+        84
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: line with points A, B, B_1, B_2, B_3",
+      "caption": "Inline diagram: line with points A, B, B_1, B_2, B_3 (p. 18).",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

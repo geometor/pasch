@@ -1,0 +1,19 @@
+:math:`SP'PQ_2`. Nach Satz 4. fallen daher die Strahlen :math:`SQ_1` und :math:`SQ_2` zusammen, und man erhält wieder :math:`c'` als zugeordneten Strahl zu :math:`c`.
+
+**7.** Wird bei einer Congruenz in einem Strahlenbüschel mit eigentlichem Scheitel :math:`S` der Strahl :math:`b` sich selbst zugeordnet, so ist auch der auf :math:`b` senkrechte Strahl :math:`\beta` des Büschels ein Doppelstrahl, und es werden entweder je zwei homologe Strahlen durch :math:`b\beta` harmonisch getrennt, oder es entspricht jeder Strahl sich selbst.
+
+Beweis: Der homologe Strahl zu :math:`\beta` ist senkrecht zu :math:`b`, also mit :math:`\beta` identisch. Ich nehme nun im Büschel :math:`b\beta` einen dritten Strahl :math:`c` und nenne :math:`c'` den homologen Strahl. Fallen :math:`c` und :math:`c'` zusammen, so gilt dies von allen Strahlen; anderenfalls gehört zu :math:`c'` ein von :math:`c'` verschiedener homologer Strahl :math:`d`, welcher :math:`bc'` und :math:`bd`, also :math:`bc` und :math:`bd` congruent macht und mithin nach dem vorigen Satze von :math:`c` nicht verschieden sein kann, die Beziehung ist also involutorisch und hat die beiden Doppelstrahlen :math:`b\beta`.
+
+Zwei congruente (aber verschiedene) Strahlenbüschel in einer Ebene, welche einen und denselben eigentlichen Punkt zum Scheitel haben, heissen invers congruent, wenn Doppelstrahlen vorkommen, anderenfalls direct congruent. Zwei identische Strahlenbüschel sind allemal zu den direct congruenten zu rechnen.
+
+Invers congruente Büschel liegen in Involution und haben zwei auf einander senkrechte Doppelstrahlen, die Beziehung ist durch einen Doppelstrahl bestimmt; nach Satz 4 ist auf dem einen Doppelstrahl jeder Punkt sich selbst homolog, während auf dem andern invers congruente Punktreihen liegen; nach § 16 (Seite 131) wird kein Paar homologer Strahlen durch ein anderes getrennt.
+
+**8.** Wird durch den eigentlichen Punkt :math:`S` irgend eine Ebene :math:`E` angenommen, so liegen die in der Ebene :math:`E` mit :math:`S` verknüpften Punkte auf einer Geraden.
+
+Beweis. In der Ebene :math:`E` lege ich durch :math:`S` zwei senkrechte Strahlen :math:`a\alpha`, einen beliebigen dritten Strahl :math:`b` und zu :math:`a\alpha b` den vierten harmonischen Strahl :math:`c`, so dass :math:`ab` und :math:`ac` congruent werden. Sind :math:`a_1\alpha_1 b_1 c_1` die resp. auf :math:`a\alpha bc` mit :math:`S` verknüpften Punkte, so sind :math:`a_1\alpha_1` die absoluten Pole resp. von :math:`\alpha a` in der Ebene :math:`E`. Ich stelle nun in der Ebene :math:`E` eine Congruenz auf, bei welcher alle Punkte der :math:`a` sich selbst, die Strahlen :math:`bc` einander entsprechen; auch :math:`b_1` und :math:`c_1` werden homolog, und den eigentlichen Punkten :math:`AB` der :math:`b` werden :math:`A'B'` auf :math:`c` zugeordnet. Die Punktreihen :math:`SABb_1`, :math:`SA'B'c_1` sind perspectiv, die Strahlen :math:`AA'` und :math:`BB'` stehen senkrecht auf :math:`a` und
+
+.. figure:: 0161.g1.png
+   :class: archival-plate
+   :alt: Fig. 56
+
+   Fig. 56.

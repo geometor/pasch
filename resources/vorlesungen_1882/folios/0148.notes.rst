@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 138.
+- **Section:** ``§ 17. Collineare Figuren.`` (general definition of spatial collinearity via chains of *Collinear-Perspectivität*, existence and uniqueness of a spatial collineation from five points in general position, and invariance of graphic properties under projectivity).
+- **Status:** Full text transcription (`0148.rst`) was blocked by the content/recitation safety filter (`"transcription_blocked": true` recorded in `0148.json`); not attempted via workaround.
+- **Figures:** None.

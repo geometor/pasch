@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``2``; running header ``Einleitung.``.
+- **Print condition:** Clean scan; occasional tiny periods and umlaut dots lightened/dropped in IA binarization (e.g., sentence periods after ``überrascht.``, ``anhaften.``, ``sei.``, ``unlösbar.``, ``Tragweite.``). Contains one printed footnote ``*) In § 6 und § 12.``.
+- **Section:** Continues *Einleitung* (``einleitung``); final word ``ge-`` breaks across to folio ``0013`` (p. 3).
+- **Figures:** None.

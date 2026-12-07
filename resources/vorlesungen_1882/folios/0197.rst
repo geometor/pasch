@@ -1,0 +1,60 @@
+.. math::
+
+   CD(A, B, E, xyp) = \frac{\Sigma \pm x_2 y_3 p_4}{\Sigma \pm x_3 y_1 p_4},
+
+ebenso
+
+.. math::
+
+   CD(A, B, E, xyq) = \frac{\Sigma \pm x_2 y_3 q_4}{\Sigma \pm x_3 y_1 q_4}
+
+u. s. w. Folglich bestimmen die Ebenen :math:`xyp, xyq, xyr, xys` ein
+Doppelverhältniss
+
+.. math::
+
+   &\frac{\Sigma \pm x_2 y_3 p_4 \cdot \Sigma \pm x_3 y_1 r_4 - \Sigma \pm x_3 y_1 p_4 \cdot \Sigma \pm x_2 y_3 r_4}{\Sigma \pm x_2 y_3 q_4 \cdot \Sigma \pm x_3 y_1 r_4 - \Sigma \pm x_3 y_1 q_4 \cdot \Sigma \pm x_2 y_3 r_4} \\
+   \times\ &\frac{\Sigma \pm x_2 y_3 q_4 \cdot \Sigma \pm x_3 y_1 s_4 - \Sigma \pm x_3 y_1 q_4 \cdot \Sigma \pm x_2 y_3 s_4}{\Sigma \pm x_2 y_3 p_4 \cdot \Sigma \pm x_3 y_1 s_4 - \Sigma \pm x_3 y_1 p_4 \cdot \Sigma \pm x_2 y_3 s_4}
+
+Bedeutet daher z. B. :math:`(xypr)` die Determinante :math:`\Sigma \pm x_1 y_2 p_3 r_4`, so ist
+
+.. math::
+
+   xy(pqrs) = \frac{(xypr)(xyqs)}{(xyqr)(xyps)}
+
+Im Falle :math:`x_3 y_4 - x_4 y_3 = 0`, d. i. :math:`x_3 : x_4 = y_3 : y_4`, ersetzt man :math:`ABCD`
+durch eine Permutation.
+
+Auf der Durchschnittslinie zweier Ebenen :math:`u` und :math:`v` des Netzes
+:math:`abcde` werden vier Punkte des Netzes bestimmt, indem man die
+Gerade :math:`uv` mit vier Ebenen :math:`\alpha\beta\gamma\delta` des Netzes durchschneidet. Für
+diese Punkte ergiebt sich das Doppelverhältniss
+
+.. math::
+
+   uv(\alpha\beta\gamma\delta) = \frac{(uv\alpha\gamma)(uv\beta\delta)}{(uv\beta\gamma)(uv\alpha\delta)}.
+
+Sind also :math:`xypqrs` gleichartige Elemente des Netzes :math:`abcde`, und
+liegen von den fünf Elementen :math:`pqrsx` keine vier in einem Gebilde
+zweiter Stufe, so existiren mindestens drei von den Doppelverhältnissen
+
+.. math::
+
+   rs(pqxy), \qquad qs(prxy), \qquad qr(psxy) \quad \text{u. s. w.,}
+
+d. h. :math:`y` ist ein Element des Netzes :math:`pqrsx`, und überhaupt alle Elemente
+des Netzes :math:`abcde` gehören zum Netze :math:`pqrsx`, insbesondere
+:math:`abcde\, ABCDE` selbst. *Bezeichnet man mit* :math:`pqrsx` *fünf Punkte des
+Netzes* :math:`abcde`, *von denen keine vier in einer Ebene liegen, oder fünf
+Ebenen des Netzes* :math:`abcde`, *von denen keine vier durch einen Punkt
+gehen, so sind alle Elemente des Netzes* :math:`abcde` *auch Elemente des
+Netzes* :math:`pqrsx` *und umgekehrt.*
+
+§ 23. Die stetige Zahlenreihe in der Geometrie.
+-----------------------------------------------
+
+Wurden fünf Punkte :math:`a, b, c, d, e` festgehalten, von denen keine
+vier in einer Ebene liegen, so konnten wir jedes Element des Netzes
+:math:`abcde` durch Zahlen darstellen. Jeder graphischen Beziehung zwischen
+solchen Elementen entsprach ein gewisser Zusammenhang
+zwischen den Zahlen, welche zur Darstellung der Elemente dienten.

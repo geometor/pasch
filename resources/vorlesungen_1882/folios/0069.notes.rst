@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 59.
+- **Section:** ``sec_08`` (*§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.*), continuing definition of ideal plane :math:`ABC` and proving plane invariance under point replacement (:math:`ABC = A'BC`); final sentence continues onto p. 60 (folio ``0070``).
+- **Print condition:** Crisp scan; minor dust speck above horizontal line near ``G`` in Fig. 26.
+- **Orthography preserved:** ``u. s. w.``, ``ausserhalb``, ``so lange``, ``zweckmässig``, ``d. h.``, ``bloss``, ``von einander``.
+- **Figures:** ``0069.g1.png`` (Fig. 25, ``[139, 1287, 507, 1696]``) and ``0069.g2.png`` (Fig. 26, ``[145, 1905, 572, 2294]``).

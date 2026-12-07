@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 102, running header ``§ 13. Von den congruenten Figuren``.
+- **Section:** ``sec_13`` (§ 13. Von den congruenten Figuren.), continuing sentence from p. 101 (folio 0111) and breaking mid-word (``con-`` / ``gruent``) to p. 103 (folio 0113).
+- **Typography & Scan Notes:** Clean 1-bit print; faint periods (``umgekehrt.``, ``nicht.``, ``decken.``) and faint umlaut dots (``können``, ``vollständig``, ``Hülfsfigur``) restored. Preserves 1882 ``im Stande``, ``andern``, ``nöthig``, ``nothwendig``, ``Hülfsfigur``, ``Theile``.
+- **Figures:** None.

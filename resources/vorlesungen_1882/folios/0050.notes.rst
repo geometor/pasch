@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 40.
+- **Section:** ``sec_06`` (§ 6. Ausgedehntere Anwendung des Wortes „Punkt“); opens § 6 introducing extended (*uneigentliche* / *ideale*) vs. proper (*eigentliche*) points as shorthand for *Strahlenbündel*. Final sentence continues onto p. 41 / folio ``0051``.
+- **Running header:** ``40`` (left), ``§ 6. Ausgedehntere Anwendung des Wortes „Punkt“.`` (center; period after ``6`` faint).
+- **Footnotes:** Contains one printed footnote ``*)`` citing Staudt (*Geometrie der Lage* § 5) and Felix Klein (*Math. Ann.* Bd. 4 S. 624, Bd. 6 S. 131 u. 141), encoded as folio-scoped ``[#f0050_1]_``.
+- **Print condition & orthography:** Clean scan with light bitonal erosion on several periods (after ``ist``, ``P``, ``Gelegenheiten``, and abbreviations in footnote) and umlauts (``allmählich``, ``nöthig``, ``förderlich``, ``näheren``, ``ähnlichen``). Minor stray speck above ``Geraden`` (para. 3). Preserved 1882 forms: ``bloss``, ``Aenderung``, ``complicirtere``, ``veranlasst``, ``Entwickelungen``, ``nöthig``, ``Nachtheil``, ``in der That``, ``genöthigt``, ``muss``, ``Function``, ``Vergl.``.
+- **Figures:** None.

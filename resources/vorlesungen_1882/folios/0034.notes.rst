@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 24.
+- **Section:** ``sec_02`` (§ 2. Von den Ebenen); completes the proof preceding 7. Lehrsatz (from p. 23 / folio ``0033``) and presents 7., 8., and 9. Lehrsatz. Final word ``eben-`` continues onto p. 25 / folio ``0035`` (``falls``).
+- **Running header:** ``24`` (left), ``§ 2. Von den Ebenen.`` (center; period after ``2`` faint).
+- **Print condition & orthography:** Clean scan; minor bitonal erosion on full stops after ``legen``, ``gemein``, ``genannt``, and ``8. Lehrsatz``. Preserved 1882 forms: ``Ueberhaupt``, ``ausserhalb``, ``dass``, ``existirt``, ``d. h.``, ``von einander``.
+- **Figures:** None.

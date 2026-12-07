@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 47.
+- **Section:** ``sec_07`` (§ 7. Ausgedehntere Anwendung des Wortes „Gerade“); formulates the independence question for plane pencils without an explicit axis (whether ``ABF`` and ``ACF`` coincide for any three common points ``A, B, C`` of planes ``P, Q``) and begins the proof via Desargues' spatial configuration (continues onto p. 48 / folio ``0058``).
+- **Running header:** ``§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.`` (center; periods faint), ``47`` (right).
+- **Print condition & orthography:** Clean scan with minor bitonal erosion on several umlauts (``für``, ``ausführbar``) and the period after ``h`` in ``d. h.``. Preserved 1882 forms: ``existirt``, ``Axe``, ``heissen``, ``Construction``, ``Ergebniss``, ``in der That``.
+- **Figures:**
+  - ``0057.g1.png`` (**Fig. 13**, printed label ``Fig 13.``, bbox ``[175, 1180, 1408, 2102]``): spatial Desargues-type diagram with planes ``P`` and ``Q``, perspective center ``K``, triangles ``a, b, c`` in ``P`` and ``\alpha, \beta, \gamma`` in ``Q``, and common points ``A, B, C`` on corresponding pairs of sides.

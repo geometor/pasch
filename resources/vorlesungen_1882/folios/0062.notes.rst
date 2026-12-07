@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 52.
+- **Section:** ``sec_07`` (§ 7. Ausgedehntere Anwendung des Wortes „Gerade“); states the expanded incidence propositions 1.–12. (with proofs for 1., 2., 11., and beginning of proof for 12., which continues seamlessly onto p. 53 / folio ``0063``).
+- **Running header:** ``52`` (left), ``§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.`` (center; periods faint).
+- **Print condition & orthography:** Clean scan with minor bitonal erosion on several periods (after ``1``, ``2``, ``4``, ``5``, ``8``, ``9``, ``12``, ``legen`` in 3, ``ihr`` in 5, and in ``d. i.`` and ``M. a. W.``) and umlauts (``Büschel``, ``enthält``). Minor stray flecks above ``Punkte`` (item 2) and below ``stets`` (item 12). Preserved 1882 forms: ``d. i.``, ``M. a. W.``, ``ausserhalb``, ``irgend einen``.
+- **Figures:** None.

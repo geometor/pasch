@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``[1]`` (unnumbered opening page of body; gathering signature ``PASCH, Vorlesungen.`` / ``1`` printed at foot).
+- **Print condition:** Crisp, clean scan; all text clearly legible.
+- **Section transition:** Opens *Einleitung* (``einleitung``); final sentence continues onto folio ``0012`` (p. 2).
+- **Figures:** None.

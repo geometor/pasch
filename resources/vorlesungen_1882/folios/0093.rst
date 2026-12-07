@@ -1,0 +1,14 @@
+wird alsdann von der sechsten Seite in einem bestimmten, von :math:`h` verschiedenen Punkte :math:`h_1` getroffen. Es liefert demnach folgende Construction ein von den benutzten Hülfslinien unabhängiges Resultat (:math:`h_1`). Durch :math:`fgh` ziehe man drei Geraden, welche sich in :math:`abc` so treffen, dass :math:`bc` durch :math:`f`, :math:`ca` durch :math:`g`, :math:`ab` durch :math:`h` geht, und bestimme den Schnittpunkt :math:`d` der Geraden :math:`af` und :math:`bg`, sodann den Schnittpunkt :math:`h_1` der Geraden :math:`cd` mit der gegebenen Geraden. Man darf hierbei :math:`f` mit :math:`g` vertauschen. Durch die Punkte :math:`fgh_1` wird :math:`h` in derselben Weise bestimmt, wie :math:`h_1` durch :math:`fgh`.
+
+.. figure:: 0093.g1.png
+   :alt: Fig. 33
+   :class: archival-plate
+
+   Fig. 33.
+
+§ 11. Harmonische Gebilde.
+--------------------------
+
+Wenn zwei (gerade) Punktreihen auf verschiedenen Trägern aus gleichviel Elementen bestehen, und es soll geprüft werden, ob sie sich als perspective Gebilde auffassen lassen, so besteht das erste Erforderniss darin, dass die Träger in einer Ebene enthalten sein und also in einem Punkte :math:`k` sich schneiden müssen. Ist dies der Fall, und wählt man in der einen Geraden zwei Punkte :math:`fg`, in der anderen :math:`cd` beliebig (von :math:`k` verschieden), so ist sowohl zwischen :math:`fg` und :math:`cd` als auch zwischen :math:`gf` und :math:`cd` Perspectivität vorhanden; denn die Strahlen :math:`cf` und :math:`dg` schneiden sich in einem Punkte :math:`b`, die Strahlen :math:`cg` und :math:`df` in einem Punkte :math:`a`, und es werden :math:`cd` aus :math:`b` nach :math:`fg`, aus :math:`a` nach :math:`gf` projicirt. Wählt man aber in einer Geraden drei Punkte :math:`fgh`, in einer andern Geraden, welche jener in :math:`k` (von :math:`fgh` verschieden) begegnet, drei Punkte :math:`cde` beliebig (von :math:`k` verschieden), so ist es durchaus nicht nothwendig, dass :math:`fgh` und :math:`cde` in irgend einer Anordnung perspectiv sind. Vielmehr müssen, wenn :math:`fgh` und :math:`cde` in dieser Reihenfolge perspectiv, also :math:`b` das Centrum der Perspectivität sein soll, :math:`beh` in einer Geraden liegen; sollen :math:`gfh` und :math:`cde` perspectiv sein, so müssen :math:`aeh` in einer Geraden liegen, u. s. w. Wenn zu :math:`f` und :math:`g` die Punkte :math:`c` und :math:`d` als homologe Punkte gegeben werden, so ist zu jedem Punkte :math:`h` der :math:`fg` der homologe Punkt :math:`e` in :math:`cd` bestimmt.
+
+Es seien :math:`fgh` und :math:`cde` perspective Punktreihen, :math:`b` das Centrum der Perspectivität, der Punkt :math:`k` entsprechend gemein; dann ist es

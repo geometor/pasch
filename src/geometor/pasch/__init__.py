@@ -15,7 +15,7 @@ from .order import (
 )
 from .render import build_all_figures, get_repo_root
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 __all__ = [
     "PaschAuditResult",

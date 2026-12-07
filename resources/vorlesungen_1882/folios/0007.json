@@ -1,0 +1,30 @@
+{
+  "folio": "0007",
+  "printed_page": "[I]",
+  "section": "vorwort",
+  "sections_present": [
+    "vorwort"
+  ],
+  "running_header": null,
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "title",
+  "graphics": [
+    {
+      "id": "0007.g1",
+      "file": "0007.g1.png",
+      "kind": "vignette",
+      "bbox": [
+        637,
+        1651,
+        121,
+        125
+      ],
+      "figure_number": null,
+      "label": "B. G. Teubner printer's monogram (BGT)",
+      "caption": "Printer's device of B. G. Teubner (title page).",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

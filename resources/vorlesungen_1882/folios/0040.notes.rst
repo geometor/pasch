@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 30.
+- **Section transition:** Mid-page transition from ``sec_03`` (§ 3. Vom Strahlenbüschel; finishes the four separation theorems begun on p. 29 with ``ent-`` / ``weder``) to ``sec_04`` (§ 4. Vom Ebenenbüschel.). Final phrase ``folglich eine`` continues onto p. 31 / folio ``0041``.
+- **Running header:** ``30`` (left), ``§ 4. Vom Ebenenbüschel.`` (center; periods and umlaut faint).
+- **Print condition & orthography:** Clean scan; minor bitonal erosion on colon after ``Weiteres`` and umlaut dots in ``Büschel``/``wählen``/``Für``. Preserved 1882 forms: ``schliesst``, ``dass``, ``ausserhalb``, ``ohne Weiteres``.
+- **Figures:** None.

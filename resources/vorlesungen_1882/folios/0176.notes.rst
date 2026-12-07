@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 166 (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Continues sentence from p. 165 (folio 0175); italic theorem at bottom continues onto p. 167 (folio 0177).
+- **Typography & notation:** Introduces Pasch's stacked index notation :math:`\overset{u a_0 a_1}{\operatorname{ind}} p = \overset{u}{\operatorname{ind}} \binom{a_0 p}{a_0 a_1}`. Preserves 1882 orthography (``lässt``, ``äquivalent``).
+- **Figures:** None.

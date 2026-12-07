@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 115.
+- **Section:** ``§ 14. Ausdehnung der Congruenz auf beliebige Elemente`` (continues from folio 0124; theorems 3–7, proof of 7, and definition of the midpoint of a segment).
+- **Quire signature:** ``8*`` at bottom right.
+- **Editorial notes:** Bitonal scan thresholding faintly loses the terminal period after ``entstehen`` (statement 5) and the umlaut dots on ``fünfte`` in the footnote; both are restored according to standard 1882 German orthography. The final word ``con-`` continues as ``gruent`` on folio 0126.
+- **Figures:** ``0125.g1.png`` — unnumbered inline left-wrapped diagram of collinear points ``A``, ``B``, ``C`` illustrating midpoint ``B`` of segment ``AC``.

@@ -1,5 +1,7 @@
-"""Moritz Pasch's linear betweenness, planar separation axiom (*Vorlesungen*, 1882),
-and symbolic order audits of Euclid's *Elements* ``I.16`` and ``I.21``.
+"""Linear betweenness, planar separation (*Vorlesungen*, 1882), and Euclid order audits.
+
+Implements Moritz Pasch's linear betweenness, planar separation axiom, and symbolic order
+audits of Euclid's *Elements* ``I.16`` and ``I.21``.
 """
 
 from __future__ import annotations
@@ -50,10 +52,10 @@ def is_collinear(A: spg.Point, B: spg.Point, C: spg.Point) -> bool:
 
 
 def is_between(A: spg.Point, B: spg.Point, C: spg.Point) -> bool:
-    """Return ``True`` iff ``C`` lies strictly between ``A`` and ``B`` (Pasch § 1 Grundsatz V–VIII).
+    r"""Return ``True`` iff ``C`` lies strictly between ``A`` and ``B`` (Pasch § 1 Axioms V–VIII).
 
     Verifies exact collinearity together with positive inner product of directed segments
-    :math:`\\overrightarrow{AC} \\cdot \\overrightarrow{CB} > 0`.
+    :math:`\overrightarrow{AC} \cdot \overrightarrow{CB} > 0`.
     """
     if not is_collinear(A, B, C):
         return False
@@ -88,7 +90,7 @@ def pair_separates(
 
 @dataclass(frozen=True)
 class PaschAuditResult:
-    """Exact symbolic audit of Pasch's planar transversal axiom on :math:`\\triangle ABC`."""
+    r"""Exact symbolic audit of Pasch's planar transversal axiom on :math:`\triangle ABC`."""
 
     triangle: tuple[spg.Point, spg.Point, spg.Point]
     transversal: spg.Line
@@ -107,15 +109,16 @@ def demonstrate_pasch_axiom(
     line_P: spg.Point,
     line_Q: spg.Point,
 ) -> PaschAuditResult:
-    """Audit and verify Pasch's *IV. Grundsatz* (1882, § 2, p. 21) & *10. Lehrsatz* (p. 25) on :math:`\\triangle ABC`.
+    r"""Audit Pasch's *IV. Grundsatz* (p. 21) & *10. Lehrsatz* (p. 25) on :math:`\triangle ABC`.
 
     Given non-collinear vertices :math:`A, B, C` in the plane and a straight line
-    :math:`\\ell = [P Q]`:
+    :math:`\ell = [P Q]`:
 
-    * Computes exact signed half-plane orientations :math:`\\operatorname{orient}(P, Q, V) \\in \\{-1, 0, +1\\}`
-      for each vertex :math:`V \\in \\{A, B, C\\}`.
-    * When :math:`\\ell` passes through **no vertex** (:math:`\\operatorname{orient} \\neq 0` for all three):
-      if :math:`\\ell` meets any open triangle side strictly between its endpoints
+    * Computes exact signed half-plane orientations
+      :math:`\operatorname{orient}(P, Q, V) \in \{-1, 0, +1\}` for each vertex
+      :math:`V \in \{A, B, C\}`.
+    * When :math:`\ell` passes through **no vertex** (:math:`\operatorname{orient} \neq 0` for
+      all three): if :math:`\ell` meets any open triangle side strictly between its endpoints
       (:func:`~geometor.pasch.order.is_between`), it **must** exit strictly through
       **one and only one** of the remaining two sides (*10. Lehrsatz*, p. 25: it cannot meet
       all three open sides, nor meet only one).
@@ -172,7 +175,8 @@ def demonstrate_pasch_axiom(
         satisfies = len(entered) in (0, 2)
         if not satisfies:
             raise ProofAssertionError(
-                f"Pasch's Grundsatz IV / Lehrsatz 10 violated: vertex-free line cut {len(entered)} sides!"
+                "Pasch's Grundsatz IV / Lehrsatz 10 violated: "
+                f"vertex-free line cut {len(entered)} sides!"
             )
         if len(entered) == 2:
             model.conclude(
@@ -200,22 +204,22 @@ def demonstrate_pasch_axiom(
 
 
 def demonstrate_euclid_i16_pasch_gap() -> tuple[Model, dict[str, Any]]:
-    """Construct Euclid ``I.16`` (Exterior Angle Theorem) and verify the Pasch order step.
+    r"""Construct Euclid ``I.16`` (Exterior Angle Theorem) and verify the Pasch order step.
 
     In ``Elements`` Book I Prop. 16, Euclid bisects :math:`AC` at :math:`E`, prolongs median
     :math:`BE` to :math:`F` with :math:`BE = EF`, joins :math:`CF`, and infers from visual
-    inspection of the diagram that :math:`F` lies inside exterior angle :math:`\\angle ACD`
-    so that :math:`\\angle ACD > \\angle ECF` (Common Notion 5). On a sphere (elliptic plane)
+    inspection of the diagram that :math:`F` lies inside exterior angle :math:`\angle ACD`
+    so that :math:`\angle ACD > \angle ECF` (Common Notion 5). On a sphere (elliptic plane)
     where straight lines are closed geodesics lacking open linear betweenness, :math:`F` can
     wrap past the antipode and violate ``I.16``.
 
     Using Pasch's linear betweenness (§ 1) and planar separation (*IV. Grundsatz*, § 2):
-    since :math:`C` lies between :math:`B` and :math:`D` (:math:`B\\text{--}C\\text{--}D`),
-    :math:`E` lies between :math:`A` and :math:`C` (:math:`A\\text{--}E\\text{--}C`), and
-    :math:`E` lies between :math:`B` and :math:`F` (:math:`B\\text{--}E\\text{--}F`),
-    ray :math:`CF` lies strictly inside :math:`\\angle ACD` (i.e., any segment joining
-    :math:`A_1 \\in CA_{\\text{ext}}` or :math:`D \\in BC_{\\text{ext}}` to :math:`A` is cut
-    internally by ray :math:`CF` via Pasch's Axiom on :math:`\\triangle ABD`).
+    since :math:`C` lies between :math:`B` and :math:`D` (:math:`B\text{--}C\text{--}D`),
+    :math:`E` lies between :math:`A` and :math:`C` (:math:`A\text{--}E\text{--}C`), and
+    :math:`E` lies between :math:`B` and :math:`F` (:math:`B\text{--}E\text{--}F`),
+    ray :math:`CF` lies strictly inside :math:`\angle ACD` (i.e., any segment joining
+    :math:`A_1 \in CA_{\text{ext}}` or :math:`D \in BC_{\text{ext}}` to :math:`A` is cut
+    internally by ray :math:`CF` via Pasch's Axiom on :math:`\triangle ABD`).
     """
     model = Model("euclid_i16_pasch", auto_intersect=False, enable_logging=False)
     A = model.given_point(0, 4, label="A")
@@ -257,25 +261,26 @@ def demonstrate_euclid_i16_pasch_gap() -> tuple[Model, dict[str, Any]]:
 
 
 def demonstrate_euclid_i21_pasch_gap() -> tuple[Model, dict[str, Any]]:
-    """Prove Euclid ``I.21``'s unstated ray-exit assumption directly from Pasch's *IV. Grundsatz*.
+    r"""Prove Euclid ``I.21``'s unstated ray-exit assumption directly from Pasch's *IV. Grundsatz*.
 
-    In ``Elements`` Book I Prop. 21, given :math:`\\triangle ABC` and an interior point :math:`D`,
+    In ``Elements`` Book I Prop. 21, given :math:`\triangle ABC` and an interior point :math:`D`,
     Euclid writes *"let BD be drawn through to E [on AC]"* without proving that prolonging
     :math:`BD` must intersect open side :math:`AC` between :math:`A` and :math:`C`.
 
     **Deductive proof via Pasch's Axiom** (*Vorlesungen* § 2, p. 21):
 
-    1. For interior point :math:`D` of :math:`\\triangle ABC`, line :math:`[CD]` meets open side
+    1. For interior point :math:`D` of :math:`\triangle ABC`, line :math:`[CD]` meets open side
        :math:`AB` at :math:`M` strictly between :math:`A` and :math:`B`, with :math:`D` strictly
        between :math:`C` and :math:`M`.
-    2. Apply :func:`demonstrate_pasch_axiom` to sub-triangle :math:`\\triangle AMC` and
-       transversal :math:`\\ell = [BD]`:
+    2. Apply :func:`demonstrate_pasch_axiom` to sub-triangle :math:`\triangle AMC` and
+       transversal :math:`\ell = [BD]`:
 
-       - :math:`\\ell` misses all three vertices :math:`A, M, C` (since :math:`A\\text{--}M\\text{--}B`).
-       - :math:`\\ell` enters side :math:`CM` strictly at :math:`D`.
-       - :math:`\\ell` cannot exit side :math:`AM`, because :math:`\\ell \\cap [AM] = B` lies
+       - :math:`\ell` misses all three vertices :math:`A, M, C`
+         (since :math:`A\text{--}M\text{--}B`).
+       - :math:`\ell` enters side :math:`CM` strictly at :math:`D`.
+       - :math:`\ell` cannot exit side :math:`AM`, because :math:`\ell \cap [AM] = B` lies
          outside segment :math:`AM`.
-       - Therefore, by **Pasch's Grundsatz IV**, :math:`\\ell = [BD]` **must** exit side
+       - Therefore, by **Pasch's Grundsatz IV**, :math:`\ell = [BD]` **must** exit side
          :math:`AC` at an interior point :math:`E` strictly between :math:`A` and :math:`C`!
     """
     model = Model("euclid_i21_pasch", auto_intersect=False, enable_logging=False)

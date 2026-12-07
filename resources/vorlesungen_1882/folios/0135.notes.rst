@@ -1,0 +1,10 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 125.
+- **Section:** ``§ 15. Herleitung einiger graphischen Sätze`` (projective transfer of quadruples sharing all graphic properties via Fig. 46; discussion of deriving projective theorems without congruence via a continuity postulate).
+- **Editorial notes:**
+  - Continues ``die`` / ``Punktreihen`` from folio 0134.
+  - The theorem statement ``Wenn ABCD vier verschiedene Punkte ... gelangen.`` is printed in letter-spaced emphasis (*Sperrdruck*), rendered as italic emphasis in RST.
+  - The unnumbered inline diagram sits between ``liegt u. s. w., so`` and ``existirt in jener Strecke`` on the scan; in RST it is placed immediately above the quoted postulate to avoid splitting the sentence.
+  - Final hyphenated word ``zusammen-`` continues as ``fallen kann)`` on folio 0136.
+- **Figures:**
+  - ``0135.g1.png`` — ``Fig. 46`` (two-step perspectivity mapping ``A, B, C`` via ``\alpha, B', C'`` to ``\alpha, \beta, \gamma``).
+  - ``0135.g2.png`` — unnumbered full-width inline diagram of monotone sequence ``A, A_1, A_2, A_3, ..., C, B``.

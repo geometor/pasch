@@ -1,0 +1,46 @@
+durch :math:`\frac{r}{v}, \frac{s}{v}` dargestellt werden mögen. Da :math:`p` zwischen :math:`h'` und :math:`k'`
+liegt, so können (§ 21 Seite 176) als etwaige Indices von :math:`p` im
+Netze :math:`ABE` nur diejenigen (positiven, echt gebrochenen) Zahlen
+in Betracht kommen, welche zwischen :math:`\frac{r}{v}` und :math:`\frac{s}{v}` liegen. Mindestens
+eine solche Zahl kommt in der Reihe
+
+.. math::
+
+   \frac{1}{v+1}, \frac{2}{v+1}, \ldots, \frac{v}{v+1}
+
+vor; der entsprechende Punkt ist, wenn er nicht genau mit :math:`p` zusammenfällt,
+doch nicht merklich von :math:`p` verschieden, da er sonst
+zwischen :math:`h'` und :math:`p` oder zwischen :math:`p` und :math:`k'` musste eingeschaltet werden
+können. Dasselbe gilt für die Nenner :math:`v+2, v+3, \ldots`;
+überhaupt werden die Punkte, welche den Zahlen zwischen :math:`\frac{r}{v}` und
+:math:`\frac{s}{v}` entsprechen, soweit deren Construction gelingt, von :math:`p` nicht merklich
+differiren.
+
+Wenn man nicht schon unter den positiven echten Brüchen
+mit kleinerem Nenner eine Zahl angetroffen hat, welche den Punkt
+:math:`p` genau darstellt, so wird es hiernach zwecklos sein, die Versuche
+über den Nenner :math:`v+1` hinaus fortzusetzen, und so führt immer
+eine endliche Anzahl von Constructionen zu einer Zahl :math:`\xi`, welche
+als Index im Netze :math:`ABE` den Punkt :math:`p` mit hinreichender Genauigkeit
+darstellt. Endlich berechnet man eine rationale Zahl :math:`x`,
+welche als Index im Netze :math:`abe` den Punkt :math:`p` hinreichend genau
+angiebt, aus der Gleichung
+
+.. math::
+
+   \xi = \frac{(abeA) - (abeE)}{(abeB) - (abeE)} \frac{(abeB) - x}{(abeA) - x}.
+
+Es werde jetzt ein Strahlenbüschel mit eigentlichem Scheitel
+angenommen, und in ihm werden drei Strahlen :math:`\alpha\beta\varepsilon` festgehalten.
+Bezeichnet man mit :math:`\varrho` einen beliebigen Strahl des Büschels, so entsteht
+die Frage, ob :math:`\varrho` durch einen Index im Netze :math:`\alpha\beta\varepsilon` dargestellt
+werden kann. Man lege durch einen (vom Scheitel des Büschels
+möglichst entfernten) eigentlichen Punkt :math:`p` des Strahles :math:`\varrho` eine Gerade,
+welche :math:`\alpha, \beta, \varepsilon` in resp. :math:`a, b, e` schneidet, und bestimme
+eine rationale Zahl :math:`x`, welche als Index im Netze :math:`abe` den Punkt :math:`p`
+genau oder doch hinreichend genau wiedergiebt; die Zahl :math:`x`, als
+Index im Netze :math:`\alpha\beta\varepsilon` aufgefasst, darf für einen hinreichend genauen
+Repräsentanten des Strahles :math:`\varrho` erklärt werden. Auf diese Bestimmung
+kann man immer zurückgehen, wenn in einem einförmigen
+Gebilde vier Elemente :math:`a'b'e'p'` gegeben sind und gefragt wird, ob
+zu :math:`p'` ein Index im Netze :math:`a'b'e'` gehört; denn man kann im Büschel :math:`\alpha\beta`

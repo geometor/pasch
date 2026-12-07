@@ -1,0 +1,41 @@
+Man bemerke noch: *Wenn Doppelverhältnisse* :math:`(abp_1p_2)`, :math:`(abp_1p_3)` *existiren, so geben auch* :math:`abp_2p_3` *ein Doppelverhältniss, und zwar ist*
+
+.. math::
+
+   (abp_2p_3)(abp_3p_1)(abp_1p_2) = 1.
+
+*Wenn Doppelverhältnisse*
+
+.. math::
+
+   (abcp_1) = x_1,\quad (abcp_2) = x_2,\quad (abcp_3) = x_3,\quad (abcp_4) = x_4
+
+*existiren, so geben auch* :math:`p_1p_2p_3p_4` *ein Doppelverhältniss*
+
+.. math::
+
+   (p_1p_2p_3p_4) = \frac{(x_1 - x_3)(x_2 - x_4)}{(x_2 - x_3)(x_1 - x_4)}.
+
+An dem Vorzeichen des Doppelverhältnisses :math:`(abcd)` erkennt man, ob die Paare :math:`ab` und :math:`cd` getrennt liegen oder nicht. Ist das Doppelverhältniss :math:`(abcd)` positiv, so werden :math:`ab` nicht durch :math:`cd` getrennt; ist es negativ, so werden :math:`ab` durch :math:`cd` getrennt. Es seien nämlich :math:`m` und :math:`n` positive ganze Zahlen, und bei gegebenen :math:`a, b, c` seien die Elemente :math:`e, d, d'` so construirt, dass
+
+.. math::
+
+   (abce) = \frac{1}{n},\quad (abcd) = \frac{m}{n},\quad (abcd') = -\frac{m}{n};
+
+da :math:`(abec) = n`, :math:`(abed) = (abec)(abcd) = m` wird, so ist :math:`c` das :math:`n^{\mathrm{te}}`, :math:`d` das :math:`m^{\mathrm{te}}` Element des Netzes :math:`abe`, folglich (§ 15 Seite 119) :math:`ae` durch :math:`bc` und durch :math:`bd` getrennt, mithin :math:`ab` weder durch :math:`ce` noch durch :math:`de`, schliesslich :math:`ab` nicht durch :math:`cd`, da
+
+.. math::
+
+   (abdd') = (abdc)(abcd') = -1,
+
+so werden :math:`ab` durch :math:`dd'` getrennt, aber nicht durch :math:`dc`, folglich werden :math:`ab` durch :math:`cd'` getrennt.
+
+Aus drei verschiedenen Elementen :math:`abc` können wir die Doppelverhältnisse :math:`(abcb) = 0` und :math:`(abcc) = 1` bilden. Es empfiehlt sich aber, Doppelverhältnisse zuzulassen, in denen irgend zwei Elemente identisch sind. Um die soeben abgeleiteten Sätze (wenn auch zum Theil mit Modificationen) aufrecht zu erhalten, hat man :math:`(acbc) = (cacb) = 0`, :math:`(abcc) = (ccab) = 1`, :math:`(cabc) = (accb) = \infty` und dem entsprechend
+
+.. math::
+
+   \overset{abc}{\operatorname{ind}} a = (abca) = \infty
+
+anzunehmen; die zwölf Permutationen der Elemente :math:`abcc` geben die je viermal auftretenden Doppelverhältnisse :math:`0, 1, \infty`.
+
+Jetzt gehört zu jeder rationalen Zahl :math:`\lambda`, mit Einschluss der Zahl :math:`\infty`, ein und nur ein Element :math:`p`, welches mit :math:`abc` ein Doppelverhältniss :math:`(abcp) = \lambda` bildet und allemal ein Element des Netzes :math:`abc` heissen soll. Je vier von einander und von :math:`a` verschiedene Elemente :math:`p_1p_2p_3p_4` des Netzes :math:`abc` liefern ein Doppelverhältniss, welches nach der auf Seite 172 gegebenen Formel aus ihren Indices berechnet wird. Aber auch wenn ein Element nach :math:`a` gelegt wird,

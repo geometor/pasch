@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 136.
+- **Section:** ``§ 17. Collineare Figuren.`` (uniqueness of planar collineation from four points, spatial homology / *Collinear-Perspectivität* defined by center ``O``, axis plane ``P``, and homologous pair ``a, a'``, and independence from auxiliary point ``b``).
+- **Status:** Full text transcription (`0146.rst`) was blocked by the content/recitation safety filter (`"transcription_blocked": true` recorded in `0146.json`); not attempted via workaround.
+- **Figures:** None.

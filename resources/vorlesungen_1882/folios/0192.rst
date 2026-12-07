@@ -1,0 +1,58 @@
+.. math::
+
+   u(\alpha\beta\gamma\delta) = \frac{(u\alpha\gamma)(u\beta\delta)}{(u\beta\gamma)(u\alpha\delta)}
+
+Sind also :math:`xpqrs` gleichartige Elemente des Netzes :math:`abce`, und
+liegen von den vier Elementen :math:`pqrs` keine drei in einem einförmigen
+Gebilde, so existiren mindestens zwei von den Doppelverhältnissen
+
+.. math::
+
+   p(qrsx), \qquad q(rpsx), \qquad r(pqsx),
+
+d. h. :math:`x` ist ein Element des Netzes :math:`pqrs`, und überhaupt alle Punkte
+und Geraden des Netzes :math:`abce` gehören zum Netze :math:`pqrs`, insbesondere
+:math:`abce\, ABCE` selbst. *Bezeichnet man mit* :math:`pqrs` *vier Punkte des
+Netzes* :math:`abce`, *von denen keine drei in gerader Linie liegen, oder vier
+Geraden des Netzes* :math:`abce`, *von denen keine drei sich in einem Punkte
+treffen, so gehören alle Elemente des Netzes* :math:`abce` *auch zum Netze*
+:math:`pqrs` *und umgekehrt.*
+
+Die vorstehenden planimetrischen Betrachtungen lassen sich sofort
+auf centrische Figuren übertragen. Durch einen beliebigen
+Punkt ziehe man drei Strahlen :math:`abc`, welche durch drei Ebenen :math:`ABC`
+verbunden werden, und ausserhalb dieser Ebenen einen Strahl :math:`e`
+nebst der (nach § 11 Seite 92) als Polare für :math:`abc` zu :math:`e` gehörigen
+Ebene :math:`E`. Diejenigen Strahlen und Ebenen des Bündels :math:`abc`, welche
+aus den Strahlen :math:`abce` oder aus den Ebenen :math:`ABCE` dadurch hervorgehen,
+dass man nur Strahlen durch Ebenen verbindet und
+Durchschnittslinien von Ebenen aufsucht, werden Elemente des
+Netzes :math:`abce` oder :math:`ABCE` genannt. Sind :math:`pqrs` vier Strahlen
+oder vier Ebenen des Netzes :math:`abce`, von denen keine drei in einem
+Büschel liegen, so gehören alle Elemente des Netzes :math:`abce` auch
+zum Netze :math:`pqrs` und umgekehrt. Diese Elemente haben je drei
+homogene Coordinaten im Netze :math:`abce` oder :math:`ABCE`; :math:`abc`
+heissen Fundamentalstrahlen, :math:`e` Einheitsstrahl, :math:`ABC`
+Fundamentalebenen, :math:`E` Einheitsebene des Coordinatensystemes.
+Sind :math:`x_1 x_2 x_3` die Coordinaten des Strahles :math:`x`, :math:`u_1 u_2 u_3` die der
+Ebene :math:`u` im Netze :math:`abce`, so hat man:
+
+.. math::
+
+   \frac{x_2}{x_3} = a(bcex) \text{ u. s. w.,} \qquad \frac{u_2}{u_3} = A(BCEu) \text{ u. s. w.}
+
+Der Strahl :math:`x` und die Ebene :math:`u` liegen dann und nur dann aneinander,
+wenn
+
+.. math::
+
+   x_1 u_1 + x_2 x_2 + x_3 u_3 = 0.
+
+Sind :math:`xpqrs` Strahlen oder Ebenen des Netzes, so hat man:
+
+.. math::
+
+   x(pqrs) = \frac{(xpr)(xqs)}{(xqr)(xps)}
+
+Damit verlassen wir die Gebilde zweiter Stufe. Wir nehmen
+jetzt fünf feste Punkte an, :math:`abcde`, von denen keine vier auf einer

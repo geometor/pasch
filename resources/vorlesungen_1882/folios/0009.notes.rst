@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``[III]`` (opening page of *Vorwort*, unnumbered).
+- **Print condition:** Clean, crisp 1882 Teubner Antiqua scan; occasional fine dots over ``i`` slightly light in binarization, all text fully legible.
+- **Section transition:** Opens *Vorwort* (``vorwort``); final sentence continues onto folio ``0010`` (p. IV).
+- **Figures:** None.

@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 39.
+- **Section:** ``sec_05`` (§ 5. Vom Strahlenbündel); proves existence of common bundles for coplanar lines, line-plane, plane-plane, and three planes (when two intersect), and distinguishes incidence theorems from order (*zwischen*) theorems.
+- **Running header:** ``§ 5. Vom Strahlenbündel.`` (center; periods and umlaut faint), ``39`` (right).
+- **Print condition & orthography:** Clean scan with minor bitonal erosion on several periods (after ``soll``, ``blieb``, ``gehören``) and umlauts (``Bündel``, ``dürfen``). Stray ink dot above ``i`` in ``schneiden`` (para. 2). Note ``Und:`` is set italic in paragraph 2 but roman in paragraph 3. Preserved 1882 forms: ``dass``, ``ausserhalb``, ``giebt``, ``so lange``, ``andern`` (vs. ``anderen`` in same para.), ``vornherein``, ``Demgemäss``, ``Formulirung``.
+- **Figures:** None.

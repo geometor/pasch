@@ -1,0 +1,29 @@
+{
+  "folio": "0128",
+  "printed_page": "118",
+  "section": "sec_15",
+  "sections_present": [
+    "sec_14",
+    "sec_15"
+  ],
+  "running_header": "§ 15. Herleitung einiger graphischen Sätze",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "graphics": [
+    {
+      "id": "0128.g1",
+      "file": "0128.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        102,
+        1306,
+        1375,
+        117
+      ],
+      "figure_number": null,
+      "label": "Unnumbered inline diagram (p. 118)",
+      "caption": "Harmonische Punktreihe A, B_0, B_1, ..., B_lambda, P, B_{lambda+1} mit Vergleichspunkten C_2, C_3, ..., C_6.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

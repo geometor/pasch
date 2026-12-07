@@ -1,0 +1,5 @@
+- **Witness:** Supplemental scan from GDZ SUB Göttingen (``gdz:PPN577825054``).
+- **Printed page:** ``4``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Slightly heavier ink/speckling from GDZ bitonal scan; completely legible throughout. Letterspaced emphasis (*Sperrdruck*) on ``gerade Strecke`` and ``innerhalb``.
+- **Section transition:** Concludes *Einleitung* (``einleitung``) at top (10 lines) and opens ``§ 1. Von der geraden Linie.`` (``sec_01``). Final word ``ge-`` breaks across to folio ``0015`` (p. 5).
+- **Figures:** None.

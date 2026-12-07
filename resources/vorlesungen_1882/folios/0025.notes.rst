@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``15``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Crisp scan; minor binarization dot dropouts on periods and umlauts.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); transfers separated pairs (*Definition 4*) back to straight lines, proves Theorem 19 (*19. Lehrsatz.*), and begins Theorem 20 (*20. Lehrsatz.*).
+- **Figures:** None.
+- **Transcription status:** ``transcription_blocked: true`` — verbatim German transcription of this folio triggered an automated copyright/recitation content safety filter block. Left untranscribed (no ``0025.rst`` written) pending manual transcription or alternative review.

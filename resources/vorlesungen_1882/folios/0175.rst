@@ -1,0 +1,19 @@
+nächst dadurch erweitern, dass wir die Paare :math:`a_1a_0, a_0b_1, b_1b_2, \ldots` ebenfalls für das Grenzelement :math:`u` äquivalent machen. Die so hinzutretenden, von einander und von :math:`ua_0a_1a_2a_3\ldots` verschiedenen Elemente :math:`b_1, b_2, \ldots` mögen auch mit
+
+.. math::
+
+   a_{-1}, a_{-2}, \ldots
+
+bezeichnet und :math:`(-1)^{\mathrm{tes}}, (-2)^{\mathrm{tes}}, \ldots` Element des Netzes :math:`ua_0a_1`
+
+.. figure:: 0175.g1.png
+   :class: archival-plate
+   :alt: Unnumbered diagram showing net elements a_{-2}, a_{-1}, a_0, a_1, a_2, u on a line
+
+   Unnumbered diagram (p. 165): net elements :math:`a_{-2}, a_{-1}, a_0, a_1, a_2` and limit element :math:`u`.
+
+genannt werden. *Wenn jetzt* :math:`\lambda` *und* :math:`\mu` *beliebige ganze Zahlen vorstellen, so sind die Paare* :math:`a_\lambda a_{\lambda+1}` *und* :math:`a_\mu a_{\mu+1}` *für* :math:`u` *äquivalent; das Gebilde* :math:`a_{\lambda-1}a_{\lambda+1}a_\lambda u` *ist harmonisch; zu drei Elementen* :math:`ua_0a_\lambda` *lässt sich* :math:`a_1` *eindeutig so bestimmen, dass* :math:`a_\lambda` *das* :math:`\lambda^{\mathrm{te}}` *Element des Netzes* :math:`ua_0a_1` *wird.* — Nimmt man in demselben Gebilde das Element :math:`p` beliebig, von :math:`u` verschieden, so kann man die ganze Zahl :math:`n` derart angeben, dass das :math:`n^{\mathrm{te}}` Element des Netzes entweder mit :math:`p` zusammenfällt oder vom :math:`(n+1)^{\mathrm{ten}}` durch :math:`p` und :math:`u` getrennt wird. Denn wenn :math:`p` von :math:`a_0, a_1, b_1` verschieden ist, so werden entweder :math:`a_0a_1` durch :math:`pu` oder :math:`a_0p` durch :math:`a_1u` oder :math:`a_1p` durch :math:`a_0u` getrennt; im ersten Falle ist :math:`n = 0`, der zweite ist in § 15 (Seite 120) erledigt; im dritten Falle werden, da :math:`a_1b_1` und :math:`a_0u` getrennt liegen, :math:`b_1p` nicht durch :math:`a_0u` getrennt, sondern entweder :math:`a_0b_1` durch :math:`pu` — und dann ist :math:`n = -1` zu nehmen — oder :math:`a_0p` durch :math:`b_1u`, so dass man den citirten Satz aus § 15 auf das Netz :math:`ua_0b_1` anwenden kann.
+
+In der Euklidischen Geometrie ist der Fall von besonderem Interesse, wo :math:`a_0` und :math:`a_1` eigentliche Punkte sind und :math:`u` in den absoluten Punkt der Geraden :math:`a_0a_1` gelegt wird. Die Aequivalenz mit dem Grenzpunkte :math:`u` und den einander zugeordneten Punkten :math:`a_0a_1` ist dort nach § 19 (Seite 146) eine directe Congruenz auf der Geraden :math:`a_0a_1`, die Paare :math:`a_\lambda a_{\lambda+1}` und :math:`a_\mu a_{\mu+1}` sind also direct congruent. Der absolute Betrag der Zahl :math:`\lambda` giebt an, in wie viele mit :math:`a_0a_1` direct congruente Strecken sich bei positivem :math:`\lambda` die Strecke von :math:`a_0` bis :math:`a_\lambda`, bei negativem :math:`\lambda` die Strecke von :math:`a_\lambda` bis :math:`a_0` zerlegen lässt. Die Zahl :math:`\lambda` wird deshalb das Verhältniss der beiden Strecken :math:`a_0a_\lambda` und :math:`a_0a_1`, und weiter die Zahl :math:`\frac{\lambda}{\mu}` das Verhältniss der Strecken :math:`a_0a_\lambda` und :math:`a_0a_\mu` genannt, wobei jede Strecke durch eine direct congruente ersetzt werden kann.
+
+Ist aber :math:`p` das :math:`\lambda^{\mathrm{te}}` Element des beliebigen Netzes :math:`ua_0a_1`, so werden wir die durch :math:`ua_0a_1p` vollkommen bestimmte ganze Zahl :math:`\lambda` den Index des Elementes :math:`p` im Netze :math:`ua_0a_1` oder auch den

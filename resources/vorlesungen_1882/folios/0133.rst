@@ -1,0 +1,17 @@
+*punkt* :math:`A` *äquivalent sind, ebenso die Paare* :math:`cd` *und* :math:`c'd'`, *so sind es auch die Paare* :math:`bd` *und* :math:`b'd'`, *man kann dann* :math:`Abcd` *durch wiederholte Projection nach* :math:`Ab'c'd'` *überführen, und wenn* :math:`bc` *durch* :math:`Ad` *getrennt werden, so werden auch* :math:`b'c'` *durch* :math:`Ad'` *getrennt.*
+
+*Sind in einer Geraden* :math:`f` *die Paare* :math:`bc` *und* :math:`b'c'` *äquivalent für den Grenzpunkt* :math:`A`, *ebenso die Paare* :math:`bc` *und* :math:`b_1c_1`, *so sind es auch die Paare* :math:`b'c'` *und* :math:`b_1c_1`. Denn zieht man durch :math:`A` die Gerade :math:`g` beliebig, nimmt den Punkt :math:`P` in der Ebene :math:`fg` (ausserhalb :math:`f` und :math:`g`) und projicirt :math:`bc` aus :math:`P` auf :math:`g` nach :math:`\beta\gamma`, so treffen sich die Strahlen :math:`b'\beta` und :math:`c'\gamma` in einem Punkte :math:`Q` der Geraden :math:`AP`, ebenso die Strahlen :math:`b_1\beta` und :math:`c_1\gamma` in einem Punkte :math:`S` dieser Geraden. Daraus folgt unmittelbar die Behauptung.
+
+Auf den Begriff der Aequivalenz lässt sich der des Netzes folgendermassen zurückführen. Wählen wir z. B. ein Netz in einer Geraden, :math:`A` als Grenzpunkt, :math:`B_0` als Nullpunkt, :math:`B_1` als ersten Punkt, nennen wir :math:`B_2` den zweiten Punkt u. s. w. Dann sind :math:`B_0B_1` und :math:`B_1B_2` äquivalente Paare für :math:`A`, ebenso :math:`B_1B_2` und :math:`B_2B_3` u. s. f. Dadurch werden die Punkte :math:`B_2B_3\ldots` unter Festhaltung von :math:`AB_0B_1` vollkommen bestimmt. Nach dem vorigen Satze sind die Paare :math:`B_\lambda B_{\lambda+1}` und :math:`B_\mu B_{\mu+1}` äquivalent für den Grenzpunkt :math:`A`, wenn :math:`\lambda` und :math:`\mu` beliebige (nicht negative) ganze Zahlen sind.
+
+Die vorstehenden Sätze sind gesammelt worden, um einen zur Begründung der projectiven Geometrie unentbehrlichen Satz zu beweisen. Die Frage, um die es sich handelt, tritt auf, wenn vier Punkte :math:`ABCD` in einer Geraden wiederholt projicirt werden, bis man in jene Gerade zurückgelangt. Es kann dabei vorkommen, dass die letzten Projectionen von drei gegebenen Punkten mit diesen selbst zusammenfallen; dann gilt vom vierten Punkte dasselbe, wie jetzt bewiesen werden soll.
+
+Ich setze also voraus, dass :math:`ABCD` durch wiederholte Projection nach :math:`ABCE` übergeführt worden sind, und habe zu zeigen, dass :math:`D` mit :math:`E` zusammenfällt.
+
+.. figure:: 0133.g1.png
+   :class: archival-plate
+   :alt: Unnumbered inline diagram showing collinear points A, B, F, G, C_1, B_1, C, B_n, C_lambda, D, C_{lambda+1}, E
+
+   Punktreihe :math:`A, B, F, G, C_1, B_1, C, B_n, C_\lambda, D, C_{\lambda+1}, E`.
+
+Zu dem Ende werde die Annahme, dass :math:`D` von :math:`E` verschieden sei, geprüft. Bei geeigneter Bezeichnungsweise werden :math:`AC` durch :math:`BD` und mithin auch durch :math:`BE` getrennt. Bei ausgeschlossenem :math:`B` liegen dann :math:`D` und :math:`E` zwischen :math:`A` und :math:`C`, folglich entweder :math:`D` zwischen :math:`A` und :math:`E` oder :math:`E` zwischen :math:`A` und :math:`D`; es mag das letztere stattfinden, d. h. :math:`AD` durch :math:`BE` getrennt sein, folglich auch :math:`AD` und :math:`BD` durch :math:`CE`. Man mache nun das Paar :math:`BB_1` dem Paare :math:`DE` für

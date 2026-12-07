@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 34.
+- **Section:** ``sec_05`` (§ 5. Vom Strahlenbündel); completes hyphenated word ``ver-`` / ``schiedenen`` from p. 33 and proves Pasch's fundamental coplanarity / bundle transitivity theorem (Desargues-type construction in space). Final clause continues onto p. 35 / folio ``0045``.
+- **Running header:** ``34`` (left), ``§ 5. Vom Strahlenbündel.`` (center; periods and umlaut faint).
+- **Original 1882 printer's error (preserved diplomatically):**
+  - Paragraph 3, line 32: prints ``wo weder l noch \lambda noch \mu der Strecke AB begegnen`` (mathematically ``m`` instead of ``l``, since ``A`` and ``B`` lie on ``l``).
+- **Print condition & orthography:** Clean scan; minor bitonal erosion on full stops after ``Ebene``, ``E'``, ``G`` and in ``u. s. w.``. Preserved 1882 forms: ``dass``, ``ausserhalb``, ``resp.``, ``u. s. w.``, ``existirt``, ``construire``.
+- **Figures:** None.

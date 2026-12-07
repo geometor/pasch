@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 135.
+- **Section:** Closing lines of ``§ 16. Projective einförmige Gebilde.`` and beginning of ``§ 17. Collineare Figuren.`` (definition of second-stage primitive forms — plane figures and centric figures — collinearity by projections, and existence/determination of a collineation from four general elements).
+- **Status:** Full text transcription (`0145.rst`) was blocked by the content/recitation safety filter (`"transcription_blocked": true` recorded in `0145.json`); not attempted via workaround.
+- **Figures:** None.

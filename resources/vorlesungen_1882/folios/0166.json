@@ -1,0 +1,30 @@
+{
+  "folio": "0166",
+  "printed_page": "156",
+  "section": "sec_20",
+  "sections_present": [
+    "sec_20"
+  ],
+  "running_header": "§ 20. Die absoluten Polarsysteme.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0166.g1",
+      "file": "0166.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        149,
+        1825,
+        448,
+        482
+      ],
+      "figure_number": 65,
+      "label": "Fig. 65",
+      "caption": "Fig. 65.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

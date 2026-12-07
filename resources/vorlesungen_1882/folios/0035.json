@@ -1,0 +1,46 @@
+{
+  "folio": "0035",
+  "printed_page": "25",
+  "section": "sec_02",
+  "sections_present": [
+    "sec_02"
+  ],
+  "running_header": "§ 2. Von den Ebenen.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0035.g1",
+      "file": "0035.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        149,
+        1021,
+        376,
+        305
+      ],
+      "figure_number": 6,
+      "label": "Fig. 6.",
+      "caption": "Fig. 6. Dreieck ABC mit Punkt D zwischen A und B und Gerader g (10. Lehrsatz).",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0035.g2",
+      "file": "0035.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        162,
+        1784,
+        369,
+        310
+      ],
+      "figure_number": 7,
+      "label": "Fig. 7.",
+      "caption": "Fig. 7. Dreieck ABC mit inneren Seitenpunkten a, b, c (11. Lehrsatz).",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

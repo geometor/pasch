@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 28.
+- **Section:** ``sec_03`` (§ 3. Vom Strahlenbüschel); completes hyphenated word ``Bün-`` / ``dels`` from p. 27, defines ``Strahlenbüschel`` and ray-betweenness (``Schenkel zwischen Schenkeln``). Sentence at bottom continues onto p. 29 / folio ``0039``.
+- **Running header:** ``28`` (left), ``§ 3. Vom Strahlenbüschel.`` (center; periods and umlaut faint).
+- **Print condition & orthography:** Clean scan with a small ink speck after ``Bündels.`` (line 3) and minor bitonal erosion on full stops after ``gebraucht``, ``SC``, ``liegt`` and umlaut dots in ``Büschels``/``wählen``. Preserved 1882 forms: ``heisst``, ``u. s. w.``, ``resp.``, ``dass``, ``unter Anderem``.
+- **Figures:**
+  - ``0038.g1.png`` — **Fig. 9.** (left-margin woodcut; rays from ``S`` through ``A``, ``B``, ``C`` with segment ``AB`` meeting ``SC`` at ``M``; bbox ``[151, 1145, 559, 1420]``).

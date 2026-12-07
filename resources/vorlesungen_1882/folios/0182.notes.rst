@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 172 (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Continues sentence from p. 171 (folio 0181); final line opens sentence continuing onto p. 173 (folio 0183).
+- **Typography & orthography:** Preserves 1882 orthography (``Product``, ``Anschluss``, ``Verhältniss``, ``Theilungsverhältniss``, ``Doppelverhältniss``). Derives the rational cross-ratio transformation formula.
+- **Figures:** None.

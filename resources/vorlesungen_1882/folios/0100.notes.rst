@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 90, running header ``§ 11. Harmonische Gebilde``.
+- **Section:** ``sec_11`` (§ 11. Harmonische Gebilde), continuing sentence from p. 89 (folio 0099) and breaking mid-sentence to p. 91 (folio 0101).
+- **Typography & Scan Notes:** Clean 1-bit print; faint umlaut dots on ``Kürze``, ``hätte`` and faint period after ``gelangen`` restored. Notice ``fgku`` (not ``fghu``) in the theorem statement matching the projection sequence ``fgku -> fbcc' -> fdaa' -> fghv``.
+- **Figures:** ``0100.g1.png`` — **Fig. 35.** Complete quadrangle :math:`abcd` with auxiliary points :math:`a', c'` illustrating repeated projection of :math:`fgku` onto :math:`fghv`, cropped tightly excluding the printed ``Fig 35`` caption.

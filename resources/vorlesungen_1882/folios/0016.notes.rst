@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``6``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Crisp scan with minor binarization dot dropouts (colon after ``Oder``, period after ``(V)``, ``u. s. w.``, ``werden.``, ``Schluss.``). Letterspaced emphasis (*Sperrdruck*) on the closing methodological pledge (*"von allen Beweisgründen ohne Unterschied Rechenschaft abzulegen, auch von den unscheinbarsten"*). One printed footnote ``*) Vgl. § 12 Schluss.``.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); contains Theorem 1 (*1. Lehrsatz.*), Definition 1, and Theorem 2 (*2. Lehrsatz.*).
+- **Figures:** ``0016.g1.png`` — unnumbered inline diagram of points ``A, C, D, B`` beside 1. Lehrsatz (``[148, 802, 574, 885]``, 426 × 83 px).

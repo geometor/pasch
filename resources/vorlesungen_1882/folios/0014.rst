@@ -1,0 +1,13 @@
+Aehnlich verhält es sich mit der begrenzten (einfachen) Linie, auf der es unmöglich sein muss, unter Innehaltung der der Beobachtung gesteckten Grenzen verschiedene Wege zwischen denselben Punkten zurückzulegen; je zwei Theile stossen höchstens in einem Punkte aneinander. Die geschlossene (einfache) Linie setzt sich aus zwei begrenzten Linien zusammen. Theile einer Fläche dürfen nur in Punkten oder Linien aneinanderstossen. Die Anwendung dieser Begriffe bleibt mit einer gewissen Unsicherheit verbunden, wie dies bei fast allen Begriffen, die wir zur Auffassung der Erscheinungen geschaffen haben, der Fall ist.
+
+§ 1. Von der geraden Linie.
+---------------------------
+
+Wir werden uns zunächst mit der geraden Linie beschäftigen. Man sagt: durch zwei Punkte kann man eine gerade Linie ziehen. Die Linie kann aber verschieden begrenzt werden; die Unbestimmtheit der Begrenzung hat dahin geführt, dass von der geraden Linie gesagt wird, sie sei nicht begrenzt, sie müsse unbegrenzt, in unendlicher Ausdehnung „vorgestellt werden“. Diese Forderung entspricht keinem wahrnehmbaren Object; vielmehr wird unmittelbar aus den Wahrnehmungen nur die wohlbegrenzte gerade Linie, der gerade Weg zwischen zwei Punkten, die *gerade Strecke* aufgefasst. Den letzten Ausdruck wollen wir festhalten und sprechen
+
+1) von einer zwischen zwei Punkten gezogenen geraden Strecke,
+2) von Punkten, welche *innerhalb* einer geraden Strecke liegen.
+
+Alle Wendungen, welche in diesem Paragraphen vorkommen, lassen sich auf die beiden angegebenen zurückführen. Wir werden meist „Strecke“ statt „gerade Strecke“ sagen. Ist eine Strecke zwischen den Punkten :math:`A` und :math:`B` (oder :math:`B` und :math:`A`) gezogen, so wird auch gesagt: die Strecke verbindet :math:`A` mit :math:`B`, sie geht von :math:`A` nach :math:`B`, sie hat die Endpunkte :math:`A` und :math:`B`, sie ist durch die Punkte :math:`A` und :math:`B` begrenzt. Wenn ein Punkt :math:`C` „Punkt einer Strecke“ genannt oder behauptet wird, :math:`C` gehört der Strecke an, die Strecke geht durch :math:`C`, so ist gemeint, dass :math:`C` entweder innerhalb der Strecke gelegen oder ein Endpunkt ist. Ein Punkt, von dem dies nicht gilt, liegt „ausserhalb der Strecke“.
+
+Die folgende Betrachtung soll uns mit den Eigenschaften bekannt machen, welche an den geraden Strecken und ihren Punkten bemerkt werden. Wir sprechen dieselben in Form von einzelnen Sätzen aus. Die Sätze werden aber in verschiedener Weise eingeführt. Einige von ihnen werden bewiesen, d. h. es wird ge-

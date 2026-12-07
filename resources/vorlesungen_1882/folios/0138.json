@@ -1,0 +1,28 @@
+{
+  "folio": "0138",
+  "printed_page": "128",
+  "section": "sec_16",
+  "sections_present": [
+    "sec_16"
+  ],
+  "running_header": "§ 16. Projective einförmige Gebilde",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "graphics": [
+    {
+      "id": "0138.g1",
+      "file": "0138.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        157,
+        1004,
+        634,
+        463
+      ],
+      "figure_number": 47,
+      "label": "Fig. 47",
+      "caption": "Fig. 47.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

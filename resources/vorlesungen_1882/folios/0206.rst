@@ -1,0 +1,47 @@
+mussten und nur diejenigen Elemente durch Coordinaten darstellbar
+waren, welche sich aus den das Coordinatensystem bestimmenden
+Elementen durch gewisse Constructionen ergeben. Der Coordinatenbegriff
+wird derart erweitert, dass aus irgend fünf Punkten, von
+denen keine vier in einer Ebene liegen, ein Coordinatensystem gebildet
+werden kann, wobei die Doppelverhältnisse in jedem Coordinatensysteme
+in gleicher Weise aus den Coordinaten berechnet
+werden und die Bedingung des Aneinanderliegens von Punkt und
+Ebene immer die nämliche Gestalt besitzt.
+
+Die Stammbegriffe der projectiven Geometrie haben durch die
+vorstehenden Festsetzungen diejenige umfassendere Bedeutung erlangt,
+auf welche am Ende des :math:`15^{\text{ten}}` Paragraphen hingewiesen
+wurde. Um den dort besprochenen Satz aufstellen zu können, bedarf
+es nur noch der Bestimmung, dass,
+
+8. wenn :math:`abc` eigentliche Punkte auf einer Geraden sind, :math:`c`
+   zwischen :math:`a` und :math:`b` gelegen, jeder durch :math:`a` und :math:`b` nicht von :math:`c` getrennte
+   Punkt der Geraden :math:`ab` ein „Punkt der Strecke :math:`ab`“
+   oder ein „zwischen :math:`a` und :math:`b` gelegener Punkt“ und
+
+9. wenn :math:`d` und :math:`e` Punkte der Strecke :math:`ab` sind, jeder durch
+   :math:`d` und :math:`e` von :math:`a` oder :math:`b` getrennte Punkt :math:`f` der Geraden :math:`ab` ein
+   „zwischen :math:`d` und :math:`e` gelegener Punkt“ genannt wird.
+
+Von den Punkten der Strecke :math:`ab` gelten die Sätze 6—18. und
+die Definition 4 des ersten Paragraphen; zum Beweise kann man
+die Indices im Netze :math:`abc` einführen, wobei die Punkte der Strecke
+:math:`ab` allen positiven Werthen entsprechen und der Index von :math:`f` zwischen
+die Indices von :math:`d` und :math:`e` fällt (vgl. § 21 Seite 176). Nehmen
+wir nun innerhalb einer geraden Strecke :math:`AB` den uneigentlichen
+Punkt :math:`E`, und setzen wir voraus, dass auf der Geraden :math:`AB` Punkte
+:math:`A_1 A_2 A_3 \ldots` in unbegrenzter Anzahl definirt werden. Im Netze
+:math:`ABE` seien :math:`a_1 a_2 a_3 \ldots` die Indices der Punkte :math:`A_1 A_2 A_3 \ldots`; diese
+positiven Zahlen besitzen eine positive untere Grenze :math:`c`, derart dass
+keine jener Zahlen unter den Werth :math:`c` sinkt, dass aber, wenn :math:`d`
+irgend eine über :math:`c` gelegene Zahl bedeutet, nicht alle Zahlen
+:math:`a_1 a_2 a_3 \ldots` über :math:`d` liegen. Ordnet man den Indices :math:`c` und :math:`d` die
+Punkte :math:`C` und :math:`D` zu, so fällt :math:`C` entweder nach :math:`B` oder zwischen
+:math:`A` und :math:`B`; kein Punkt der Reihe :math:`A_1 A_2 A_3 \ldots` liegt zwischen :math:`B`
+und :math:`C`; zwischen :math:`A` und :math:`D` liegen nicht alle Punkte der Reihe.
+Damit ist der in § 15 Seite 125 f. formulirte Satz bewiesen, zugleich
+aber auch der allgemeinere:
+
+Sind drei Elemente :math:`ABF` in einem einförmigen Gebilde
+gegeben, und kann man in diesem Gebilde Elemente :math:`A_1 A_2 A_3 \ldots`
+in unbegrenzter Anzahl definiren, welche von :math:`F` durch :math:`A` und :math:`B`

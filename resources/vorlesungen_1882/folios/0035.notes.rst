@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 25.
+- **Section:** ``sec_02`` (§ 2. Von den Ebenen); finishes sentence from p. 24 (``eben-`` / ``falls``), states 10. Lehrsatz (Pasch's theorem / planar separation consequence of the 4th axiom), 11. Lehrsatz with proof, and opens 12. Lehrsatz (completed on p. 26 / folio ``0036``).
+- **Running header:** ``§ 2. Von den Ebenen.`` (center; ``§ 2`` slightly faded), ``25`` (right).
+- **Print condition & orthography:** Crisp scan; minor bitonal drop of period after ``Geraden``, ``10. Lehrsatz``, ``§ 1``, and ``Fig 7``. Preserved 1882 forms: ``heisst``, ``theils``, ``Construction``, ``Constructionen``, ``d. h.``, ``ergiebt``, ``anschliessen``.
+- **Figures:**
+  - ``0035.g1.png`` — **Fig. 6.** (left-margin woodcut beside 10. Lehrsatz; triangle ``ABC`` with ``D`` on ``AB`` and transversal ``g``; bbox ``[149, 1021, 525, 1326]``).
+  - ``0035.g2.png`` — **Fig. 7.** (left-margin woodcut beside 11. Lehrsatz; extended sides of triangle ``ABC`` with marked interior points ``a``, ``b``, ``c``; bbox ``[162, 1784, 531, 2094]``).

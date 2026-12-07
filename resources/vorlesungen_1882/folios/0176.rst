@@ -1,0 +1,47 @@
+Index der Paare :math:`a_0p, a_0a_1` für das Grenzelement :math:`u` nennen und schreiben:
+
+.. math::
+
+   \overset{ua_0a_1}{\operatorname{ind}} p = \overset{u}{\operatorname{ind}} \binom{a_0 p}{a_0 a_1} = \lambda,
+
+so dass
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{a_0 a_0}{a_0 a_1} = 0, \quad \overset{u}{\operatorname{ind}} \binom{a_0 a_1}{a_0 a_1} = 1.
+
+Dabei kann das Paar :math:`a_0a_1` das Einheitspaar genannt werden. Versteht man unter :math:`\alpha\beta` ein mit dem Einheitspaare für :math:`u` äquivalentes Paar in demselben Gebilde (:math:`\alpha, \beta` von einander und von :math:`u` verschieden), so lässt sich das Element :math:`a_1` und mithin überhaupt das Einheitspaar durch die Elemente :math:`\alpha\beta a_0` eindeutig bestimmen. In Rücksicht hierauf wollen wir die Zahl :math:`\lambda` auch den Index der Paare :math:`a_0p, \alpha\beta` für das Grenzelement :math:`u`, in Zeichen
+
+.. math::
+
+   \lambda = \overset{u}{\operatorname{ind}} \binom{a_0 p}{\alpha\beta},
+
+und :math:`\alpha\beta` ein Einheitspaar nennen. Jedes mit :math:`\alpha\beta` für :math:`u` äquivalente Paar ist ein Einheitspaar. Bei einem von Null verschiedenen Index sind alle Einheitspaare für :math:`u` äquivalent.
+
+Im gegenwärtigen Paragraphen werden nur Elemente eines und desselben einförmigen Gebildes in Betracht gezogen. Die Gleichung
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = 0
+
+bedeutet alsdann, dass :math:`p` und :math:`q` zusammenfallen. Die Gleichung
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = 1
+
+bedeutet, dass die Paare :math:`pq` und :math:`\alpha\beta` für :math:`u` äquivalent sind. Endlich wird durch die Gleichung
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{\alpha\gamma}{\alpha\beta} = -1
+
+die harmonische Lage der Elemente :math:`\beta\gamma\alpha u` dargestellt. Dabei sind allemal :math:`\alpha\beta\gamma pq` von :math:`u`, :math:`\alpha` von :math:`\beta` verschieden.
+
+*Sind drei verschiedene Elemente* :math:`pqu` *gegeben, so kann man ein Einheitspaar* :math:`\alpha\beta` *derart bestimmen, dass der Index der Paare* :math:`pq, \alpha\beta` *für* :math:`u` *einer beliebigen ganzen, von Null verschiedenen Zahl* :math:`\lambda` *gleich wird.* Man kann nämlich :math:`r` so bestimmen, dass :math:`q` das :math:`\lambda^{\mathrm{te}}` Element des Netzes :math:`upr` wird, und braucht dann nur :math:`\alpha\beta` für :math:`u` mit :math:`pr` äquivalent zu machen.
+
+*Sind die Paare* :math:`pq, p'q'` *für das Grenzelement* :math:`u` *äquivalent und*
+
+.. math::
+
+   \lambda = \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta},

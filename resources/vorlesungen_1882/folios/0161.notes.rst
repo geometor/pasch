@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 151 (``§ 19. Congruente Figuren in der eigentlichen Ebene.``).
+- **Continuity:** Continues proof of Theorem **6.** from p. 150 (folio 0160); proof of Theorem **8.** continues onto p. 152 (folio 0162).
+- **Typography & orthography:** Preserves 1882 orthography (``heissen``, ``andern``, ``perspectiv``). Faint periods at sentence ends and after ``Beweis.`` in Theorem **8.** restored.
+- **Figures:** ``0161.g1.png`` — Fig. 56 (perpendicular rays :math:`a, \alpha` through :math:`S`, symmetric rays :math:`b, c`, perpendicular chords :math:`AA', BB'`).

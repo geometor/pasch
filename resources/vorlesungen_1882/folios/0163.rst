@@ -1,0 +1,29 @@
+geordnet, so muss die Beziehung involutorisch werden. Es seien dann :math:`AB` homologe eigentliche Punkte resp. von :math:`a\alpha`, und auf :math:`a` seien die Strecken :math:`SA, SC` congruent. Dem Punkte :math:`B` ist :math:`A` oder :math:`C` zugeordnet; wäre es :math:`A`, so gäbe es nach Satz 5. einen Doppelstrahl; folglich sind :math:`BC` homolog. Man ziehe nun einen Strahl :math:`b` des Büschels zwischen :math:`A` und :math:`B` hindurch und nenne :math:`\beta` den (in beiderlei Sinn) homologen Strahl. Da :math:`\beta` zwischen :math:`B` und :math:`C` hindurchgeht, so werden :math:`a\alpha` durch :math:`b\beta` getrennt, die durch die Paare :math:`SS, AB, BC` bestimmte Congruenz ist direct, die Strahlen :math:`b\beta` stehen aufeinander senkrecht. Durch die beiden Paare :math:`a\alpha, b\beta` ist die Involution bestimmt, sie fällt daher mit der absoluten Involution des Büschels zusammen.
+
+.. figure:: 0163.g1.png
+   :class: archival-plate
+   :alt: Fig. 59
+
+   Fig. 59.
+
+Die directe Congruenz im Strahlenbüschel ist hiernach im Allgemeinen nicht involutorisch, nur die absolute Involution des Büschels ist als eine directe Congruenz aufzufassen. Je zwei senkrechte Strahlen des Büschels werden durch jedes andere Paar senkrechter Strahlen desselben getrennt.
+
+**12.** Sind zwischen drei eigentlichen Punkten :math:`ABC` senkrechte Strahlen :math:`AB, AC` gezogen und aus :math:`A` nach :math:`BC` eine Senkrechte gefällt, welche der :math:`BC` in :math:`a` begegnet, so liegt :math:`a` zwischen :math:`B` und :math:`C`.
+
+Beweis: Läge etwa :math:`C` zwischen :math:`a` und :math:`B`, so müsste der Schnittpunkt :math:`\beta` der :math:`AB` mit der auf :math:`BC` im Punkte :math:`C` und in der Ebene :math:`ABC` errichteten Senkrechten zwischen :math:`A` und :math:`B` fallen. Errichtet man in derselben Ebene :math:`C\gamma` senkrecht auf :math:`AC`, so wären die Senkrechten :math:`CA, C\gamma` durch die Senkrechten :math:`CB, C\beta` nicht getrennt.
+
+.. figure:: 0163.g2.png
+   :class: archival-plate
+   :alt: Fig. 60
+
+   Fig. 60.
+
+**13.** Liegen die eigentlichen Punkte :math:`ABC` beliebig, nicht in gerader Linie, und werden die Geraden :math:`BC, CA, AB` von den resp. aus :math:`A, B, C` nach ihnen gefällten Senkrechten in :math:`a, b, c` getroffen, so liegt entweder :math:`a` zwischen :math:`B` und :math:`C`, oder :math:`b` zwischen :math:`C` und :math:`A`, oder :math:`C` zwischen :math:`A` und :math:`B`.
+
+Beweis: Nehmen wir an, dass etwa :math:`b` nicht zwischen :math:`C` und :math:`A` liegt, sondern :math:`A` zwischen :math:`b` und :math:`C`. Die Senkrechte auf :math:`AC` in :math:`A` und in der Ebene :math:`ABC` trifft dann :math:`BC` in :math:`\beta` zwischen :math:`B` und :math:`C` (oder in :math:`B` selbst), folglich liegt :math:`a` zwischen :math:`\beta` und :math:`C` (Satz 12), d. i. zwischen :math:`B` und :math:`C`.
+
+.. figure:: 0163.g3.png
+   :class: archival-plate
+   :alt: Fig. 61
+
+   Fig. 61.

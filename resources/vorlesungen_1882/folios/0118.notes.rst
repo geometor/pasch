@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 108, running header ``§ 13. Von den congruenten Figuren``.
+- **Section:** ``sec_13`` (§ 13. Von den congruenten Figuren.), continuing sentence from p. 107 (folio 0117) and breaking mid-sentence to p. 109 (folio 0119).
+- **Axioms:** Introduces **VI. Grundsatz** (congruence of homologous parts) and **VII. Grundsatz** (transitivity of congruence).
+- **Footnotes:** One printed asterisk footnote ``*) Ich muss diesen Satz unter die Grundsätze aufnehmen, um nicht genöthigt zu sein, in den späteren Paragraphen auf die Definition der Congruenz zurückzugehen.`` encoded as ``[#f0118_1]_``.
+- **Typography & Scan Notes:** Faint periods (``z. B.``, ``werden.``, ``congruent.``, ``werden.``, ``zurückzugehen.``) and faint umlaut dots (``fähig``, ``erwähnt``, ``lässt``, ``Grundsätze``, ``späteren``, ``zurückzugehen``) restored. Preserves 1882 ``Theile``, ``zu Theil``, ``nothwendig``, ``Ueberhaupt``, ``genöthigt``.
+- **Figures:** None.

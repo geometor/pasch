@@ -1,0 +1,45 @@
+so liegen :math:`\gamma_{12} p_3 p_4` auf einer Geraden (nämlich auf den Ebenen :math:`P`
+und :math:`cdp`) u. s. w.
+
+Wenn von den Geraden :math:`g_1 g_2 g_3 g_4` keine drei durch einen Punkt
+gehen (d. h. wenn :math:`P` keinen Fundamentalpunkt enthält, oder wenn
+:math:`u_1 u_2 u_3 u_4` von Null verschieden sind), so kann man auf der Ebene
+:math:`P` etwa von :math:`g_1` den Pol :math:`\varepsilon` in Bezug auf :math:`g_2 g_3 g_4` (oder :math:`\gamma_{34}\gamma_{24}\gamma_{23}`) construiren
+und findet
+
+.. math::
+
+   x_2 u_2, \qquad x_3 u_3, \qquad x_4 u_4
+
+als Coordinaten von :math:`p_2` im Netze :math:`g_2 g_3 g_4 g_1` (oder :math:`\gamma_{34}\gamma_{24}\gamma_{23}\varepsilon`),
+
+.. math::
+
+   -x_1 u_1 - x_3 u_3 - x_4 x_4, \qquad x_3 u_3, \qquad x_4 u_4
+
+als Coordinaten von :math:`p_1` in demselben Netze, u. s. w. Wird nämlich
+in der Ebene :math:`A` der Punkt :math:`p'` aus :math:`b` auf die Gerade :math:`cd` nach :math:`p''`
+projicirt, so erhält man nach einer oben (Seite 180) gemachten Bemerkung,
+wenn man noch berücksichtigt, dass :math:`p'' p_2 \gamma_{34}` auf einer
+Geraden (nämlich auf den Ebenen :math:`P` und :math:`abp`) liegen, und dass die
+Indices permutirt werden dürfen:
+
+.. math::
+
+   (\gamma_{13}\gamma_{14}\gamma_{12} p'') &= -\frac{x_4 u_4}{x_3 u_3}, \\
+   p_2(\gamma_{13}\gamma_{14}\gamma_{12}\gamma_{34}) &= \gamma_{34}(\gamma_{13}\gamma_{14}\gamma_{12} p_2) = -\frac{x_4 u_4}{x_3 u_3}, \\
+   p_2(\gamma_{34}\gamma_{14}\gamma_{24}\gamma_{13}) &= -\frac{x_1 u_1}{x_3 u_3}, \qquad \gamma_{34}(\gamma_{24}\gamma_{23}\gamma_{12} p_1) = -\frac{x_3 u_3}{x_4 u_4}; \\
+   p_2(\gamma_{34}\gamma_{14}\gamma_{24}\gamma_{12}) &= p_2(\gamma_{34}\gamma_{14}\gamma_{24}\gamma_{13}) \cdot p_2(\gamma_{34}\gamma_{14}\gamma_{13}\gamma_{12}) = \frac{-x_1 u_1}{x_3 u_3 + x_4 u_4}, \\
+   p_2(\gamma_{13}\gamma_{34}\gamma_{23}\gamma_{24}) &= \frac{-x_4 u_4}{x_1 u_1 + x_3 u_3}, \qquad \gamma_{24}(\gamma_{23}\gamma_{34}\gamma_{13} p_2) = \frac{x_4 u_4}{x_1 u_1 + x_3 u_3 + x_4 u_4}; \\
+   \gamma_{34}(\gamma_{24}\gamma_{23}\varepsilon p_1) &= \gamma_{34}(\gamma_{24}\gamma_{23}\varepsilon\gamma_{12}) \cdot \gamma_{34}(\gamma_{24}\gamma_{23}\gamma_{12} p_1) = \frac{x_3 u_3}{x_4 u_4}, \\
+   \gamma_{24}(\gamma_{23}\gamma_{34}\varepsilon p_1) &= \frac{x_4 u_4}{x_2 u_2}, \qquad \gamma_{23}(\gamma_{34}\gamma_{24}\varepsilon p_1) = \frac{x_2 u_2}{x_3 u_3}; \\
+   \gamma_{34}(\gamma_{24}\gamma_{23}\varepsilon p_2) &= \gamma_{34}(\gamma_{24}\gamma_{23}\varepsilon p_1) = \frac{x_3 u_3}{x_4 u_4}, \\
+   \gamma_{24}(\gamma_{23}\gamma_{34}\varepsilon p_2) &= \frac{-x_4 u_4}{x_1 u_1 + x_3 u_3 + x_4 u_4}, \\
+   \gamma_{23}(\gamma_{34}\gamma_{24}\varepsilon p_2) &= \frac{x_1 u_1 + x_3 u_3 + x_4 u_4}{-x_3 u_3}.
+
+Liegt :math:`p` auf :math:`P`, so fällt :math:`p` mit :math:`p_1, p_2, p_3, p_4` zusammen, die
+Summe :math:`x_1 u_1 + x_2 u_2 + x_3 u_3 + x_4 u_4` wird Null, und umgekehrt. Von
+der Beschränkung, dass :math:`P` keinen Fundamentalpunkt enthalten
+soll, kann man sich leicht befreien. Sind daher :math:`q(y_1 y_2 y_3 y_4)`,
+:math:`r(z_1 z_2 z_3 z_4)`, :math:`s(t_1 t_2 t_3 t_4)` Punkte des Netzes :math:`abcde`, und setzt man
+die Determinanten

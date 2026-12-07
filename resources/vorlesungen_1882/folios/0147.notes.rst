@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 137.
+- **Section:** ``§ 17. Collineare Figuren.`` (properties of spatial *Collinear-Perspectivität*: homologous lines and planes, self-dual definition from center ``O``, plane ``P``, and one homologous pair, preservation of all graphic properties).
+- **Editorial notes:**
+  - Continues sentence from p. 136 (folio 0146) and breaks mid-sentence at bottom onto p. 138 (folio 0148).
+  - The wording ``an denen nur sich selbst homologe Ebenen liegen`` (line 18–19) is preserved verbatim as printed in 1882.
+  - Faint scan periods (after ``diese``, ``reciprok``, ``Beziehung``) and umlauts (``lässt``, ``Collinear-Perspectivität``, ``einförmige``, ``gehört``) are restored.
+- **Figures:** None.

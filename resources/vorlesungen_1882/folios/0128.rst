@@ -1,0 +1,16 @@
+aus den Theilen 1 und 2, die Strecke II aus den Theilen 3 und 4 besteht, und es ist 1 kleiner als 3, 2 nicht grösser als 4, so ist I kleiner als II.
+
+§ 15. Herleitung einiger graphischen Sätze.
+-------------------------------------------
+
+Die Lehre von den congruenten Figuren wollen wir zunächst benutzen, um die Stammsätze der projectiven Geometrie zu vervollständigen. Dabei muss wieder die Bestimmung festgehalten werden, wonach alle in die Betrachtung eingehenden Elemente eine Figur bilden.
+
+In einer Geraden seien vier eigentliche Punkte :math:`AB_0B_1P` gegeben, :math:`B_1` zwischen :math:`A` und :math:`P`, :math:`B_0` zwischen :math:`A` und :math:`B_1`. Aus :math:`AB_0B_1` werden neue Punkte :math:`B_2B_3B_4\ldots` durch Construction gewonnen, und zwar sollen :math:`AB_1B_0B_2`, :math:`AB_2B_1B_3`, :math:`AB_3B_2B_4,\ldots` harmonische Gebilde sein. Ferner werde die Strecke :math:`B_0B_1` um die congruente Strecke :math:`B_1C_2` verlängert, diese um die congruente Strecke :math:`C_2C_3`, diese um die congruente Strecke :math:`C_3C_4` u. s. f. Wenn :math:`B_2` zur Strecke :math:`AP` gehört (also zur Strecke :math:`B_1P`), so ist :math:`B_1B_2` grösser als :math:`B_0B_1`, d. i. grösser als :math:`B_1C_2`, also :math:`AB_2` grösser als :math:`AC_2`. Wenn auch :math:`B_3` zur Strecke :math:`AP` gehört (also zur Strecke :math:`B_2P`), so ist :math:`B_2B_3` grösser als :math:`B_1B_2`, mithin grösser als :math:`C_2C_3`, also :math:`AB_3` grösser als :math:`AC_3`. Wenn auch :math:`B_4` zur Strecke :math:`AP` gehört (also zur Strecke :math:`B_3P`), so ist :math:`B_3B_4` grösser als :math:`B_2B_3`, mithin grösser als :math:`C_3C_4`, also :math:`AB_4` grösser als :math:`AC_4`, u. s. f. Nun giebt es (IV. Grundsatz in § 13) in der Reihe der Strecken :math:`B_1C_2`, :math:`C_2C_3,\ldots` eine bestimmte :math:`C_nC_{n+1}`, welche den Punkt :math:`P` enthält (nöthigenfalls ist :math:`B_1` für :math:`C_1` zu nehmen). Folglich giebt es in der Reihe der Punkte :math:`B_2B_3B_4\ldots` einen bestimmten :math:`B_{\lambda+1}`, dem nur Punkte der Strecke :math:`AP` vorangehen, während er selbst zur Strecke :math:`AP` nicht gehört; :math:`B_\lambda` fällt dann entweder mit :math:`P` zusammen oder wird von :math:`B_{\lambda+1}` durch :math:`A` und :math:`P` getrennt.
+
+.. figure:: 0128.g1.png
+   :class: archival-plate
+   :alt: Unnumbered inline diagram showing harmonic net points A, B_0, B_1, B_2, B_3, B_4, ..., B_lambda, P, B_{lambda+1} and congruent segment markers C_2 through C_6
+
+   Harmonische Punktreihe :math:`A, B_0, B_1, \ldots, B_\lambda, P, B_{\lambda+1}` mit Vergleichspunkten :math:`C_2, C_3, \ldots, C_6`.
+
+Diese Betrachtung lässt sich derart verallgemeinern, dass sie in jeder Geraden möglich wird. Sind :math:`AB_0B_1` beliebige Punkte in einer Geraden, so lässt sich aus ihnen eine gewisse Reihe von Punkten :math:`B_2B_3B_4\ldots` durch Construction gewinnen; es sollen nämlich :math:`AB_1B_0B_2`, :math:`AB_2B_1B_3`, :math:`AB_3B_2B_4,\ldots` harmonische Gebilde

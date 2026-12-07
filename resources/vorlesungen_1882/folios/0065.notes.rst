@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 55.
+- **Section:** Transition folio — begins in ``sec_07`` (*§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.*), concluding with four italicized theorems on separated point pairs on an arbitrary line; transitions mid-page to ``sec_08`` (*§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.*), whose opening sentence breaks across the page boundary (``hindurch-`` -> ``0066``).
+- **Print condition:** Crisp scan; minor faint punctuation after ``getrennt``, ``d. h.``, ``aus``, ``3.`` restored from context.
+- **Orthography preserved:** ``ausserhalb``, ``ebensowenig``, ``d. h.``, ``Anderem``, ``schliesst``.
+- **Figures:** None.

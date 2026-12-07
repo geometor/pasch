@@ -1,0 +1,110 @@
+{
+  "folio": "0018",
+  "printed_page": "8",
+  "section": "sec_01",
+  "sections_present": [
+    "sec_01"
+  ],
+  "running_header": "§ 1. Von der geraden Linie.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0018.g1",
+      "file": "0018.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        144,
+        286,
+        428,
+        81
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: collinear points A, C, B, D (Theorem 3)",
+      "caption": "Inline diagram: collinear points A, C, B, D (p. 8, Theorem 3).",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0018.g2",
+      "file": "0018.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        144,
+        440,
+        431,
+        80
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: collinear points D, A, B, C (Theorem 3)",
+      "caption": "Inline diagram: collinear points D, A, B, C (p. 8, Theorem 3).",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0018.g3",
+      "file": "0018.g3.png",
+      "kind": "diagram",
+      "bbox": [
+        144,
+        542,
+        431,
+        80
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: collinear points A, B, C, D (Theorem 3)",
+      "caption": "Inline diagram: collinear points A, B, C, D (p. 8, Theorem 3).",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0018.g4",
+      "file": "0018.g4.png",
+      "kind": "diagram",
+      "bbox": [
+        144,
+        696,
+        429,
+        81
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: collinear points A, D, B, C (Theorem 3)",
+      "caption": "Inline diagram: collinear points A, D, B, C (p. 8, Theorem 3).",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0018.g5",
+      "file": "0018.g5.png",
+      "kind": "diagram",
+      "bbox": [
+        145,
+        1409,
+        428,
+        80
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: collinear points C, B, A, D (Definition 3)",
+      "caption": "Inline diagram: collinear points C, B, A, D (p. 8, Definition 3).",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0018.g6",
+      "file": "0018.g6.png",
+      "kind": "diagram",
+      "bbox": [
+        143,
+        1612,
+        426,
+        81
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: collinear points A, C, D, B (Definition 3)",
+      "caption": "Inline diagram: collinear points A, C, D, B (p. 8, Definition 3).",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

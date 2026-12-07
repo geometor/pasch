@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 167 (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Continues italic theorem from p. 166 (folio 0176); final ``oder`` continues into display equations on p. 168 (folio 0178).
+- **Typography & textual notes:** Preserves 1882 orthography (``projective``, ``Aequivalenz``, ``bloss``, ``andern``, ``Aenderung``, ``Dann`` [line 15, printed ``Dann`` for ``Denn``]). Line 27 prints :math:`b_{\lambda+1}b_\lambda` (verbatim preserved; printer error for :math:`b_{\lambda-1}b_\lambda`).
+- **Figures:** None.

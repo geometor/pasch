@@ -1,0 +1,55 @@
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\beta\alpha} = -\lambda, \quad \overset{u}{\operatorname{ind}} \binom{qp}{\beta\alpha} = \lambda
+
+und folglich
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{qp}{\alpha\beta} = -\overset{u}{\operatorname{ind}} \binom{qp}{\beta\alpha} = -\lambda.
+
+Dieselben Beziehungen erhält man, wenn man
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = \lambda = -\mu
+
+negativ voraussetzt. Wenn also die Paare :math:`pq, \alpha\beta` für :math:`u` einen Index besitzen, so ist
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = -\overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{qp}{\beta\alpha},
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = -\overset{u}{\operatorname{ind}} \binom{qp}{\alpha\beta}.
+
+Die hieraus sich ergebende Gleichung
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{qp}{\alpha\beta} = 0
+
+lässt sich unter Hinzunahme eines Elementes :math:`r` zur folgenden
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{qr}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{rp}{\alpha\beta} = 0
+
+erweitern, sofern solche Indices überhaupt existiren. Um die neue Gleichung zu beweisen, beachte man zunächst, dass sie sich nicht ändert, wenn man die Elemente :math:`pqr` cyklisch permutirt oder :math:`p` mit :math:`q` (:math:`pqr` mit :math:`qpr`) vertauscht, also überhaupt, wenn man :math:`pqr` beliebig permutirt. Da nun mindestens zwei von den drei Addenden einerlei Zeichen haben, so kann ich durch geeignete Vertheilung der Buchstaben bewirken, dass die beiden ersten Addenden
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pq}{\alpha\beta} = m, \quad \overset{u}{\operatorname{ind}} \binom{qr}{\alpha\beta} = n
+
+ein und dasselbe Zeichen und zwar das positive besitzen, und brauche die Gleichung nur unter dieser Voraussetzung zu beweisen. Zu dem Zwecke mache man die Paare :math:`a_0a_1, a_1a_2, \ldots, a_{m-1}a_m, a_ma_{m+1}, \ldots, a_{m+n-1}a_{m+n}` für :math:`u` mit :math:`\alpha\beta` äquivalent; es wird dann :math:`a_0a_m` mit :math:`pq`, :math:`a_ma_{m+n}` mit :math:`qr`, folglich (nach § 15 Seite 122 f.) :math:`a_0a_{m+n}` mit :math:`pr` äquivalent, d. h.
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pr}{\alpha\beta} = m + n, \quad \overset{u}{\operatorname{ind}} \binom{rp}{\alpha\beta} = -m - n.
+
+Bei jeder Anordnung der von :math:`u` verschiedenen Elemente :math:`pqr s r_1 r_2 \ldots r_{n-1}` haben wir jetzt:
+
+.. math::
+
+   \overset{u}{\operatorname{ind}} \binom{pr}{\alpha\beta} = \overset{u}{\operatorname{ind}} \binom{pr}{\alpha\beta} + \overset{u}{\operatorname{ind}} \binom{rq}{\alpha\beta}

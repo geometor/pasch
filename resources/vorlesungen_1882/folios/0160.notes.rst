@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 150 (``§ 19. Congruente Figuren in der eigentlichen Ebene.``).
+- **Continuity:** Continues proof of Theorem **4.** from p. 149 (folio 0159); proof of Theorem **6.** continues onto p. 151 (folio 0161).
+- **Typography & emendations:** Preserves 1882 orthography (``ergiebt``, ``d. h.``). In the final line of Theorem 5's proof, the prime on ``PP'`` dropped out in print (printed ``PP``); restored to ``PP'``.
+- **Figures:** ``0160.g1.png`` — Fig. 54 (perpendicular bisector :math:`f` of :math:`PP'` at :math:`S` with :math:`Q, Q', R`); ``0160.g2.png`` — Fig. 55 (rays :math:`b, c, c'` through :math:`S` with :math:`P, P', Q, Q_1, Q_2`).

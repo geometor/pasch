@@ -1,0 +1,35 @@
+Wenn der Punkt :math:`B` innerhalb der Strecke :math:`AC` angenommen wird, so setzen die Strecken :math:`AB` und :math:`BC` die Strecke :math:`AC` zusammen, und man kann dann sagen: Die Strecke :math:`BC` ist eine Verlängerung der Strecke :math:`AB` über :math:`B` hinaus, die Strecke :math:`AB` ist über :math:`B` hinaus bis :math:`C` verlängert. Wie auch die Punkte :math:`A` und :math:`B` angenommen werden (in den am Ende dieses Paragraphen näher zu erörternden Grenzen), immer kann man die Strecke :math:`AB` über :math:`A` hinaus und über :math:`B` hinaus verlängern. Verlängert man nun die Strecke :math:`AB` erst über :math:`B` hinaus bis :math:`C`, dann wieder über :math:`B` hinaus bis :math:`D`, so entstehen die Strecken :math:`AC` und :math:`AD`, von denen die eine mit allen ihren Punkten in die andere fällt. Wird die Strecke :math:`AB` erst über :math:`B` hinaus bis :math:`C`, dann aber über :math:`A` hinaus bis :math:`E` verlängert und :math:`C` mit :math:`E` durch eine gerade Strecke verbunden, so fällt die Strecke :math:`AB` mit allen ihren Punkten in die Strecke :math:`CE`. Wir erhalten somit drei weitere Grundsätze, die letzten, welche in diesem Paragraphen noch zu geben sind.
+
+**VI. Grundsatz.** — Sind :math:`A` und :math:`B` beliebige Punkte, so kann man den Punkt :math:`C` so wählen, dass :math:`B` innerhalb der Strecke :math:`AC` liegt.
+
+**VII. Grundsatz.** — Liegt der Punkt :math:`B` innerhalb der Strecken :math:`AC` und :math:`AD`, so liegt entweder der Punkt :math:`C` innerhalb der Strecke :math:`AD` oder der Punkt :math:`D` innerhalb der Strecke :math:`AC`.
+
+.. figure:: 0017.g1.png
+   :alt: Collinear points in order A, B, C, D illustrating Axiom VII
+   :class: archival-plate
+
+   Inline diagram: collinear points :math:`A, B, C, D` (p. 7, Axiom VII).
+
+**VIII. Grundsatz.** — Liegt der Punkt :math:`B` innerhalb der Strecke :math:`AC` und der Punkt :math:`A` innerhalb der Strecke :math:`BD`, und sind :math:`CD` durch eine gerade Strecke verbunden, so liegt der Punkt :math:`A` auch innerhalb der Strecke :math:`CD`.
+
+.. figure:: 0017.g2.png
+   :alt: Collinear points in order D, A, B, C illustrating Axiom VIII
+   :class: archival-plate
+
+   Inline diagram: collinear points :math:`D, A, B, C` (p. 7, Axiom VIII).
+
+Ebenso liegt dann auch der Punkt :math:`B` innerhalb der Strecke :math:`CD`. —
+
+Drei Punkte, von denen einer innerhalb der durch die beiden andern begrenzten geraden Strecke liegt, mögen eine gerade Reihe heissen (Definition 2).
+
+**3. Lehrsatz.** — Bilden die Punkte :math:`ABC` und :math:`ABD` gerade Reihen, so gilt dies auch von den Punkten :math:`ACD` und :math:`BCD`.
+
+**Beweis.** — Der Voraussetzung zufolge liegt (Def. 2) entweder :math:`A` innerhalb der Strecke :math:`BC` oder :math:`B` innerhalb :math:`AC` oder :math:`C` innerhalb :math:`AB`; zugleich liegt (Def. 2) entweder :math:`A` innerhalb :math:`BD` oder :math:`B` innerhalb :math:`AD` oder :math:`D` innerhalb :math:`AB`. Liegen :math:`C` und :math:`D` innerhalb :math:`AB`, so liegt (V) entweder :math:`D` innerhalb :math:`BC` und (1) :math:`C` innerhalb :math:`AD`, oder :math:`D` innerhalb :math:`AC` und (1) :math:`C` innerhalb :math:`BD`.
+
+.. figure:: 0017.g3.png
+   :alt: Collinear points in order A, C, D, B illustrating case 1 of Theorem 3
+   :class: archival-plate
+
+   Inline diagram: collinear points :math:`A, C, D, B` (p. 7, Theorem 3).
+
+Liegt :math:`C` innerhalb und :math:`D` ausserhalb :math:`AB`, so können wir für die Punkte :math:`A` und :math:`B` die Be-

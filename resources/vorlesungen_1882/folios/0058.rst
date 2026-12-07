@@ -1,0 +1,47 @@
+Punkt :math:`\alpha` in der Ebene :math:`Q` beliebig, nicht in :math:`P`
+zugleich (so dass weder :math:`AB\alpha` noch :math:`AC\alpha` noch
+:math:`BC\alpha` in gerader Linie liegen), sodann den eigentlichen Punkt
+:math:`\beta` in der Geraden :math:`\alpha C` (von :math:`C` verschieden),
+mit :math:`\alpha` auf derselben Seite der Ebene :math:`P`; die Geraden
+:math:`A\beta` und :math:`B\alpha` sind von einander verschieden und
+treffen sich in einem Punkte :math:`\gamma`. Obgleich nur :math:`\alpha`
+und :math:`\beta` eigentliche Punkte zu sein brauchen, und gerade der
+Fall, wo unter den Punkten :math:`ABC` sich ein eigentlicher befindet,
+uns nicht interessirt, so tragen wir doch kein Bedenken, auch die Punkte
+:math:`ABC\gamma` in den zur Erläuterung dienenden Figuren als
+eigentliche anzunehmen, in Hinblick auf die der Figur zukommende, nur
+nebensächliche Bedeutung.
+
+Die Punkte :math:`\alpha` und :math:`\beta` liegen auf derselben Seite
+von :math:`P`; auf der andern Seite nehme ich den eigentlichen Punkt
+:math:`K` (nicht in :math:`Q`). Dann wird die Ebene :math:`P` von der
+Geraden :math:`K\alpha` in einem eigentlichen Punkte :math:`a` zwischen
+:math:`K` und :math:`\alpha`, von der Geraden :math:`K\beta` in einem
+eigentlichen Punkte :math:`b` zwischen :math:`K` und :math:`\beta`, von
+der Geraden :math:`K\gamma` in einem Punkte :math:`c` getroffen. Die
+Punkte :math:`Abc` befinden sich zugleich in der Ebene
+:math:`K\beta\gamma` (nämlich resp. in den Geraden :math:`\beta\gamma`,
+:math:`K\beta`, :math:`K\gamma`), die Punkte :math:`Bca` in der Ebene
+:math:`K\gamma\alpha`, die Punkte :math:`Cab` in der Ebene
+:math:`K\alpha\beta`. Da :math:`a` und :math:`b` eigentliche Punkte sind,
+so folgt hieraus, dass sowohl :math:`Abc` als :math:`Bca` und
+:math:`Cab` je in einer Geraden liegen.
+
+In der Ebene :math:`P` wähle ich jetzt den eigentlichen Punkt :math:`L`
+beliebig, jedoch ausserhalb der Ebene :math:`Q` und der Geraden
+:math:`bc`, :math:`ca`, :math:`ab`, ferner in der Geraden :math:`aL` den
+eigentlichen Punkt :math:`a'` zwischen :math:`a` und :math:`L`. Dann sind
+in der Ebene :math:`aKL` die Punkte :math:`\alpha` und :math:`a'`,
+folglich die Gerade :math:`\alpha a'` enthalten, welche nicht zwischen
+:math:`a` und :math:`K`, wohl aber zwischen :math:`a` und :math:`L`,
+demnach auch zwischen :math:`K` und :math:`L` hindurchgeht, d. h. die
+Gerade :math:`KL` wird von :math:`\alpha a'` in einem eigentlichen Punkte
+:math:`M` zwischen :math:`K` und :math:`L` überschritten. Den Punkt
+:math:`M` kann ich in gleicher Weise, wie dies mit :math:`K` geschehen
+ist, verwenden, indem ich die Durchschnittspunkte
+
+.. figure:: 0058.g1.png
+   :class: archival-plate
+   :alt: Fig. 14. Desargues'sche Perspektivkonstruktion in der Ebene P mit den Zentren K, M, L, den Dreiecken abc und a'b'c' sowie den Punkten A, B, C
+
+   Fig. 14.

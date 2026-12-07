@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 74.
+- **Section:** ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim transcription of ``0084.rst`` triggered a model recitation/copyright content filter block (1882 edition is public domain, likely due to verbatim overlap with later editions); left untranscribed without attempting to bypass.
+- **Footnote noted:** ``*) Dabei ist der Fall zweier perspectiven Strahlenbüschel mit inbegriffen, welcher erst später zur Sprache kommt.``
+- **Print condition:** Crisp scan; faded periods after ``zusammensetzt``, ``Elemente``, and running-header ``10`` / ``Figuren``; faint umlauts on ``Ebenenbüschel``, ``Büschel``, ``Strahlenbüschel``, ``Ausdrücke``, ``gegenüber``, ``später``.
+- **Figures:** None.

@@ -1,0 +1,28 @@
+{
+  "folio": "0127",
+  "printed_page": "117",
+  "section": "sec_14",
+  "sections_present": [
+    "sec_14"
+  ],
+  "running_header": "§ 14. Ausdehnung der Congruenz auf beliebige Elemente",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "graphics": [
+    {
+      "id": "0127.g1",
+      "file": "0127.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        137,
+        1585,
+        555,
+        129
+      ],
+      "figure_number": null,
+      "label": "Unnumbered inline diagram (p. 117)",
+      "caption": "Streckenvergleichung auf der Geraden acbd.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

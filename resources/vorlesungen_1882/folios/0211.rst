@@ -1,0 +1,33 @@
+:math:`AD` zusammen, in der Gauss'schen fällt er zwischen die Schenkel
+:math:`AD` und :math:`Aa`, in der Riemann'schen zwischen die Schenkel :math:`AD`
+und :math:`Aa'`. Danach ist das Doppelverhältniss
+:math:`A(BDaE)` entweder Null oder negativ oder
+positiv. Der Versuch lehrt, dass die Schenkel
+:math:`AD` und :math:`AE` zusammenfallen oder
+doch nicht merklich auseinandergehen.
+Wir sind daher berechtigt, den Werth jenes
+Doppelverhältnisses, den Index des Strahles :math:`AE`
+im Netze :math:`A(BDa)`, aus einer stetigen Folge von
+positiven und negativen Zahlen, welche in gewisser
+Nähe der Null liegen, beliebig zu entnehmen;
+aber wir sind nicht genöthigt, ihn genau gleich Null zu
+setzen, wie es die Euklidische Geometrie verlangt, welche freilich
+für die von uns betrachteten Figuren (vgl. § 1 Seite 18) hinreichende
+Genauigkeit besitzt.
+
+.. figure:: 0211.g1.png
+   :class: archival-plate
+   :alt: Fig. 69
+
+   Fig. 69.
+
+----
+
+Berichtigungen.
+~~~~~~~~~~~~~~~
+
+| Seite 37, Ueberschrift, lies „Strahlenbündel“ statt „Ebenenbündel“.
+| „ 64, Ueberschrift, lies „Anwendung“ statt „Anwenduug“
+| „ 119, Fussnote, lies „Calcul“ statt „Calcul“
+| „ 185 Z. 9 v. o. lies :math:`p_1` statt :math:`p_2`
+| „ „ Z. 11 v. o. lies :math:`p_2` statt :math:`p_1`.

@@ -1,0 +1,40 @@
+müssen: „Zwei Kreise in einer Ebene, deren jeder durch den Mittelpunkt
+des andern hindurchgeht, schneiden sich“; dieser Satz musste entweder ein
+Axiom abgeben oder als Theorem auf einen Beweis gestützt werden. Dass
+hier die dem Satze vom gleichseitigen Dreieck beigegebene Figur allein
+irregeführt hat, erkennt man sofort, wenn man den Beweis ohne die Figur
+herzustellen versucht. Nach wie vor kann man dann die beiden Kreise
+einführen, weil man über das dritte Postulat verfügt; um jedoch von da
+weiterzukommen, fehlt jede Handhabe, so lange man keine Figur vor Augen
+hat. Die Figur freilich lässt nicht in Zweifel darüber, ob der Punkt
+:math:`C` existirt. Aber die Figur lässt auch die Existenz der Kreise um
+:math:`A` und :math:`B` und der Strecken :math:`AC` und :math:`BC` nicht
+zweifelhaft, und doch wird die Thatsache, dass solche Kreise und Strecken
+möglich sind, besonders ausgesprochen und angeführt. Mit welchem Rechte
+werden nun von den Thatsachen, auf denen die Construction beruht, und
+welche kaum in verschiedenem Grade einleuchtend und durch einfache
+Beobachtungen verbürgt sind, die einen ausdrücklich formulirt, die andern
+aber nicht?
+
+Zwischen den Beweisgründen, welche in der Anwendung früherer Sätze und
+Definitionen bestehen, und andern irgendwelcher Natur werden wir nicht
+versuchen, eine Grenze zu ziehen — was schwerlich gelingen dürfte —,
+sondern wir werden nur diejenigen Beweise anerkennen, in denen man Schritt
+für Schritt sich auf vorhergehende Sätze und Definitionen beruft oder
+berufen kann. Wenn zur Auffassung eines Beweises die entsprechende Figur
+unentbehrlich ist, so genügt der Beweis nicht den Anforderungen, welche
+wir an ihn stellen, — Anforderungen, welche erfüllbar sind, bei einem
+vollkommenen Beweise ist die Figur entbehrlich. Nicht bloss in der von
+Euklid überlieferten Form tragen zahlreiche Beweise der Geometrie jene
+Unvollkommenheit an sich, sondern auch nach den vielfachen
+Umgestaltungen, welche sie im Laufe der Zeit erfahren haben; nur dass bei
+Euklid die Irrthümer rein zu Tage treten und nirgends durch Worte verhüllt
+sind. — Man darf nicht einwenden, dass häufig, ohne Anfertigung der Figur,
+durch ihre blosse Vorstellung der Zweck erreicht werden kann. Die
+vorgestellte Figur ist nur zulässig, sofern sie mit einer wirklichen
+übereinstimmt. Aber selbst wenn irgend eine der Einbildungskraft allein
+entstammende Figur Berechtigung hätte, so wären wir nicht der
+Verpflichtung überhoben, von den aus ihr entnommenen Beweismitteln
+sorgfältig Rechenschaft zu geben\ [#f0055_1]_.
+
+.. [#f0055_1] S. noch § 12 Schluss.

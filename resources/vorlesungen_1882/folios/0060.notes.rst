@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 50.
+- **Section:** ``sec_07`` (§ 7. Ausgedehntere Anwendung des Wortes „Gerade“); completes the proof that ``ABF``, ``ACF``, ``BCF`` coincide (establishing the extended concept of an *Ebenenbüschel* ``PQ`` without assuming an actual line of intersection). Final hyphenated word ``gemeinschaft-`` continues onto p. 51 / folio ``0061``.
+- **Running header:** ``50`` (left), ``§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.`` (center; periods faint).
+- **Print condition & orthography:** Clean scan with minor bitonal erosion on several periods (after ``verschieden``, ``war``, ``h`` in ``d. h.``, ``PQ``) and umlauts (``über``, ``übrigen``). Preserved 1882 forms: ``von einander``, ``umfasst``, ``mit einander``, ``Ergebniss``, ``ertheilen``, ``Ueberhaupt``.
+- **Figures:**
+  - ``0060.g1.png`` (**Fig. 16**, printed label ``Fig 16`` without period, bbox ``[159, 364, 1016, 1425]``): left-aligned diagram with right-wrapped text showing spatial vertices ``N, O`` and triangle ``F, G, H`` over plane ``P`` containing ``a, b, c``, ``a', b', c'``, and ``L``. Placed immediately after paragraph 1 in RST.

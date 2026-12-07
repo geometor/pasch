@@ -1,0 +1,28 @@
+{
+  "folio": "0126",
+  "printed_page": "116",
+  "section": "sec_14",
+  "sections_present": [
+    "sec_14"
+  ],
+  "running_header": "§ 14. Ausdehnung der Congruenz auf beliebige Elemente",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "graphics": [
+    {
+      "id": "0126.g1",
+      "file": "0126.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        161,
+        1093,
+        631,
+        337
+      ],
+      "figure_number": 41,
+      "label": "Fig. 41",
+      "caption": "Fig. 41.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

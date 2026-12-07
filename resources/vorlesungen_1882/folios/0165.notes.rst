@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 155 (``§ 20. Die absoluten Polarsysteme.``).
+- **Section start:** Opens ``§ 20. Die absoluten Polarsysteme.`` cleanly at top of page (``sec_19`` concluded at bottom of p. 154, folio 0164).
+- **Typography & orthography:** Preserves 1882 orthography (``Punktepaare``, ``specielle``, ``projectiven``, ``citirte``, ``d. h.``, ``vgl.``).
+- **Footnotes:** One printed footnote (``*)`` citing Cayley's Sixth Memoir on Quantics via p. 146 and Felix Klein, *Math. Ann.* Bd. 4 S. 573 ff.).
+- **Figures:** ``0165.g1.png`` — Fig. 64 (orthogonal pairs :math:`a\alpha` at :math:`R` and :math:`a'\alpha'` at :math:`S`).

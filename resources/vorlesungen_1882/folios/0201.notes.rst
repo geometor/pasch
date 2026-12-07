@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 191 (running header ``§ 23. Die stetige Zahlenreihe in der Geometrie.``).
+- **Section:** ``sec_23`` (§ 23. Die stetige Zahlenreihe in der Geometrie).
+- **Textual notes:**
+  - Continues mid-sentence from p. 190; ends mid-sentence continuing on p. 192.
+  - Contains one printed footnote (``*)``), encoded as folio-scoped RST footnote ``[#f0201_1]_``.
+  - Cursive Greek kappa (``ϰ``) rendered as ``\varkappa``.
+- **Figures:** None.

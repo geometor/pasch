@@ -1,0 +1,30 @@
+{
+  "folio": "0015",
+  "printed_page": "5",
+  "section": "sec_01",
+  "sections_present": [
+    "sec_01"
+  ],
+  "running_header": "§ 1. Von der geraden Linie.",
+  "witness": "gdz:PPN577825054",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0015.g1",
+      "file": "0015.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        119,
+        978,
+        419,
+        89
+      ],
+      "figure_number": null,
+      "label": "Inline diagram: segment AB with interior point C",
+      "caption": "Inline diagram: segment AB with interior point C (p. 5).",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

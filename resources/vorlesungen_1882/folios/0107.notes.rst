@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 97, running header ``§ 12. Von der Reciprocität``.
+- **Section:** ``sec_12`` (§ 12. Von der Reciprocität.), continuing sentence from p. 96 (folio 0106) and breaking mid-sentence to p. 98 (folio 0108).
+- **Signature:** Gathering signature ``PASCH, Vorlesungen`` (bottom left) and ``7`` (bottom right); omitted from body text.
+- **Typography & Scan Notes:** Letterspaced emphasis (*Sperrdruck*) on ``Gesetz der Dualität für die Planfiguren`` (paragraph 2) and ``Für die centrischen Figuren`` (paragraph 4) is rendered in italics. Faint periods (``wollen.``, ``gelangen.``, ``Paare.``, ``bleibt.``, ``d. h.``, ``Planimetrie.``, ``gehören.``) and faint umlaut dots (``Verknüpfung``, ``ausgeführt``, ``ähnliches``, ``Sätze``, ``demgemäss``, ``gültigen``) restored. Preserves 1882 ``andern``, ``besondern``, ``Uebergang``, ``Uebertragungsregeln``, ``direct``, ``Uebertragungen``, ``nach einander``.
+- **Figures:** None.

@@ -1,0 +1,44 @@
+{
+  "folio": "0130",
+  "printed_page": "120",
+  "section": "sec_15",
+  "sections_present": [
+    "sec_15"
+  ],
+  "running_header": "§ 15. Herleitung einiger graphischen Sätze",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "graphics": [
+    {
+      "id": "0130.g1",
+      "file": "0130.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        144,
+        373,
+        709,
+        340
+      ],
+      "figure_number": 43,
+      "label": "Fig. 43",
+      "caption": "Fig. 43.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0130.g2",
+      "file": "0130.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        147,
+        1565,
+        1315,
+        590
+      ],
+      "figure_number": 44,
+      "label": "Fig. 44",
+      "caption": "Fig. 44.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 35.
+- **Section:** ``sec_05`` (§ 5. Vom Strahlenbündel); completes the coplanarity/transitivity proof from p. 34, introduces the extended definition of a *Strahlenbündel* (distinguishing *eigentliches Strahlenbündel* with a vertex), and proves two bundle-basis theorems before starting a third theorem that continues onto p. 36 / folio ``0046``.
+- **Running header:** ``§ 5. Vom Strahlenbündel.`` (center; periods and umlaut faint), ``35`` (right). Bottom signature mark ``3*`` on right below final line.
+- **Print condition & orthography:** Clean scan with typical light bitonal erosion of full stops (after ``Ebene``, ``fh``, ``u. s. w.``), colon after ``mag``, and umlaut dots (``kürzer``, ``Bündel``). Small stray ink speck between ``und`` and ``ist`` in paragraph 2. Preserved 1882 forms: ``existirt``, ``vortheilhaft``, ``heissen``, ``nothwendig``, ``dass``, ``ausserhalb``, ``giebt``, ``ausschliesst``, ``beidemal``.
+- **Figures:** None.

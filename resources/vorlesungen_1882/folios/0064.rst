@@ -1,0 +1,13 @@
+zunächst durch eine erhöhte Geschmeidigkeit der Sprache bewährte.
+
+Eine gewisse Gattung von Sätzen ist auf eigentliche Punkte und eigentliche Geraden beschränkt geblieben, weil nur von drei eigentlichen Punkten in einer Geraden gesagt werden kann, dass einer zwischen den beiden andern liegt. Ein Theil jener Sätze enthält aber nicht den der Ausdehnung sich entziehenden Begriff direct, sondern den abgeleiteten Begriff getrennter Paare. Dieser letztere erweist sich nun der Uebertragung in demselben Umfange fähig, wie die Begriffe des Punktes, der Geraden und der Ebene selbst, und ich will ihn jetzt für beliebige Punkte in einer beliebigen Geraden bilden. Der Uebertragung auf beliebige Punkte in einer eigentlichen Geraden stand schon im vorigen Paragraphen nichts im Wege; sie würde jedoch eine Wiederholung derselben Betrachtungsweise an der gegenwärtigen Stelle uns nicht erspart haben.
+
+In einer beliebigen Geraden :math:`l` werden die Punkte :math:`ABCD` angenommen. Versteht man unter :math:`M` und :math:`M'` eigentliche Punkte ausserhalb der Geraden :math:`l`, unter :math:`U` und :math:`U'` die Ebenen :math:`lM` und :math:`lM'`, unter :math:`efgh` die eigentlichen Strahlen :math:`MA`, :math:`MB`, :math:`MC`, :math:`MD` in der Ebene :math:`U`, unter :math:`e'f'g'h'` die eigentlichen Strahlen :math:`M'A`, :math:`M'B`, :math:`M'C`, :math:`M'D` in der Ebene :math:`U'`, so werden entweder :math:`fg` durch :math:`eh` oder :math:`ge` durch :math:`fh` oder :math:`ef` durch :math:`gh` getrennt.
+
+.. figure:: 0064.g1.png
+   :alt: Fig. 17
+   :class: archival-plate
+
+   Fig. 17.
+
+Ich nehme an, dass :math:`ef` durch :math:`gh` getrennt werden, und führe den Nachweis, dass alsdann auch :math:`e'f'` durch :math:`g'h'` getrennt werden. Dieser Nachweis ergiebt sich aus den am Ende des § 4 gegebenen Sätzen zunächst für den Fall, wo die Ebenen :math:`U` und :math:`U'` von einander verschieden sind. Bezeichne ich dann die durch die eigentliche Gerade :math:`MM'` gehenden Ebenen :math:`ee'`, :math:`ff'`, :math:`gg'`, :math:`hh'` mit :math:`PQRS`, so werden nach dem vorletzten Satze des § 4 die Ebenen :math:`PQ` durch :math:`RS`, mithin nach dem letzten auch die Strahlen :math:`e'f'` durch :math:`g'h'` getrennt. Wenn die Ebenen :math:`U` und :math:`U'` in eine einzige zusammenfallen, so wird ausserhalb derselben ein eigentlicher Punkt :math:`M''` angenommen und durch die Strahlen :math:`e''f''g''h''` mit :math:`ABCD` verbunden. Wir wissen jetzt, dass :math:`e''f''` durch :math:`g''h''` getrennt werden, und können daraus das behauptete Verhalten der Strahlen :math:`e'f'g'h'` schliessen. Die Erscheinung, dass die Strahlen :math:`MA`, :math:`MB` durch die Strahlen :math:`MC`, :math:`MD` getrennt

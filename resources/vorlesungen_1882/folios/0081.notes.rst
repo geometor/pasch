@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 71.
+- **Section:** ``sec_09`` (*§ 9. Ausgedehntere Anwendung des Wortes „zwischen“.*).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim transcription of ``0081.rst`` triggered a model recitation/copyright content filter block (1882 edition is public domain, likely due to verbatim overlap with later editions); left untranscribed without attempting to bypass.
+- **Print condition:** Crisp scan; faded periods after ``resp`` (in **c)**), ``getrennt``, and running-header ``9`` / ``„zwischen“``; faint umlauts on ``für``, ``Büschel``, ``ähnlicher``, ``gedrängt``, ``nöthig``.
+- **Original misprint noted:** In **d)**, the 1882 edition prints capital ``Q`` where lowercase :math:`q` (of :math:`p, q, r`) is expected.
+- **Figures:** None.

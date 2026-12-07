@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 154 (``§ 19. Congruente Figuren in der eigentlichen Ebene.``).
+- **Continuity:** Self-contained page covering Theorems **14.** (rotation) and **15.** (translation as product of two half-turns).
+- **Typography & orthography:** Preserves 1882 orthography (``ausserhalb``, ``giebt``, ``lässt``, ``vgl.``).
+- **Figures:** ``0164.g1.png`` — Fig. 62 (rotation about :math:`S` carrying ray :math:`SF` to :math:`SF'` with :math:`A, A', B, B', B_1`); ``0164.g2.png`` — Fig. 63 (translation along line :math:`g` carrying :math:`A \to A' \to A''` and :math:`B \to B_1 \to B'` via midpoint :math:`M`).

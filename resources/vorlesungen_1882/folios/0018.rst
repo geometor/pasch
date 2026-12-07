@@ -1,0 +1,55 @@
+zeichnung derart wählen, dass die Strecke :math:`AD` durch :math:`B` geht; es geht dann (IV) :math:`AD` auch durch :math:`C` und (1) :math:`CD` durch :math:`B`.
+
+.. figure:: 0018.g1.png
+   :alt: Collinear points in order A, C, B, D
+   :class: archival-plate
+
+   Inline diagram: collinear points :math:`A, C, B, D` (p. 8, Theorem 3).
+
+Liegt :math:`C` ausserhalb :math:`AB`, so bezeichnen wir die Punkte :math:`A` und :math:`B` derart, dass die Strecke :math:`AC` durch :math:`B` geht. Entweder liegt jetzt :math:`A` innerhalb :math:`BD`, mithin (VIII) :math:`A` und :math:`B` innerhalb :math:`CD`;
+
+.. figure:: 0018.g2.png
+   :alt: Collinear points in order D, A, B, C
+   :class: archival-plate
+
+   Inline diagram: collinear points :math:`D, A, B, C` (p. 8, Theorem 3).
+
+oder :math:`B` innerhalb :math:`AD`, mithin (VII) entweder :math:`C` innerhalb :math:`AD` und (1) :math:`BD`, oder :math:`D` innerhalb :math:`AC` und (1) :math:`BC`;
+
+.. figure:: 0018.g3.png
+   :alt: Collinear points in order A, B, C, D
+   :class: archival-plate
+
+   Inline diagram: collinear points :math:`A, B, C, D` (p. 8, Theorem 3).
+
+oder :math:`D` innerhalb :math:`AB`, mithin (IV) :math:`D` innerhalb :math:`AC` und (1) :math:`B` innerhalb :math:`CD`.
+
+.. figure:: 0018.g4.png
+   :alt: Collinear points in order A, D, B, C
+   :class: archival-plate
+
+   Inline diagram: collinear points :math:`A, D, B, C` (p. 8, Theorem 3).
+
+Demnach bilden :math:`ACD` und :math:`BCD` in allen Fällen gerade Reihen (Def. 2).
+
+Bei der hier in Betreff der Punkte :math:`ABC` gemachten Annahme wird der über die Punkte :math:`A` und :math:`B` führende gerade Weg, gehörig ausgedehnt, den Punkt :math:`C` überschreiten. Man sagt deshalb (Definition 3): :math:`C` liegt in der geraden Linie der Punkte :math:`A` und :math:`B`, kürzer: in der geraden Linie :math:`AB` oder in der Geraden :math:`AB` (oder :math:`BA`). Gleichbedeutend ist: Die Gerade :math:`AB` geht durch :math:`C`, ist durch :math:`C` gelegt, :math:`C` ist ein Punkt der Geraden :math:`AB`, u. s. w. Die Aussagen: :math:`A` liegt in der Geraden :math:`BC`, :math:`B` liegt in der Geraden :math:`AC`, :math:`C` liegt in der Geraden :math:`AB`, haben einerlei Sinn. Wie auch die Punkte :math:`C` und :math:`D` angenommen werden, immer existirt eine Gerade, welche durch sie hindurchgeht; denn nimmt man etwa (I, II) :math:`A` innerhalb der Strecke :math:`CD` und (I, II) :math:`B` innerhalb der Strecke :math:`AC`, so sind (Def. 2) :math:`ABC` und (1) :math:`ABD` gerade Reihen, d. h. (Def. 3) die Gerade :math:`AB` geht durch :math:`C` und :math:`D`;
+
+.. figure:: 0018.g5.png
+   :alt: Collinear points in order C, B, A, D
+   :class: archival-plate
+
+   Inline diagram: collinear points :math:`C, B, A, D` (p. 8, Definition 3).
+
+ebenso wenn man (VI) :math:`A` und :math:`B` so nimmt, dass :math:`C` innerhalb der Strecke :math:`AD` und :math:`D` innerhalb der Strecke :math:`AB` (IV).
+
+.. figure:: 0018.g6.png
+   :alt: Collinear points in order A, C, D, B
+   :class: archival-plate
+
+   Inline diagram: collinear points :math:`A, C, D, B` (p. 8, Definition 3).
+
+Daher gilt der
+
+**4. Lehrsatz.** — Durch zwei beliebige Punkte kann man stets eine gerade Linie legen.
+
+Es sei :math:`A'` ein Punkt der Geraden :math:`AB` (also :math:`A` ein Punkt der Geraden :math:`A'B`). Wenn :math:`C` ebenfalls einen Punkt der Geraden :math:`AB` bedeutet, so ist :math:`C` entweder von :math:`A'` verschieden oder nicht. Im ersten Falle sind (Def. 3) :math:`ABC` und :math:`ABA'` gerade Reihen, folglich (3) auch :math:`BCA'`, d. h. :math:`C` in der Geraden :math:`A'B` (Def. 3). Trifft man nun die Bestimmung, dass auch :math:`A` und :math:`B` Punkte der Geraden :math:`AB` genannt werden, also :math:`A'` ein Punkt der Geraden :math:`A'B`, so gehört auch im zweiten Falle :math:`C` zur Geraden :math:`A'B`. (Im ersten Falle ist dann nachträglich noch die Möglichkeit des Zusammenfallens von :math:`C` mit :math:`A` oder :math:`B` zu berücksichtigen, welche am Resultat nichts

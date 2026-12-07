@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``7``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Crisp scan; minor binarization dot dropouts on periods after ``VI. Grundsatz.``, ``VII. Grundsatz.``, ``Def. 2``, and umlaut on ``für``.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); introduces Axioms VI–VIII (*Grundsätze VI.—VIII.*), Definition 2 (*gerade Reihe*), and Theorem 3 (*3. Lehrsatz.*). Final word ``Be-`` breaks across to folio ``0018`` (p. 8).
+- **Figures:**
+  - ``0017.g1.png`` — inline collinear points ``A, B, C, D`` beside Axiom VII (``[140, 1226, 573, 1310]``, 433 × 84 px).
+  - ``0017.g2.png`` — inline collinear points ``D, A, B, C`` beside Axiom VIII (``[140, 1439, 576, 1524]``, 436 × 85 px).
+  - ``0017.g3.png`` — inline collinear points ``A, C, D, B`` in proof of Theorem 3 (``[142, 2185, 576, 2269]``, 434 × 84 px).

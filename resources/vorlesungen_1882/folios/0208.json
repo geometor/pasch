@@ -1,0 +1,30 @@
+{
+  "folio": "0208",
+  "printed_page": "198",
+  "section": "sec_23",
+  "sections_present": [
+    "sec_23"
+  ],
+  "running_header": "§ 23. Die stetige Zahlenreihe in der Geometrie.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0208.g1",
+      "file": "0208.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        229,
+        1502,
+        1130,
+        157
+      ],
+      "figure_number": null,
+      "label": "Unnumbered inline diagram (p. 198)",
+      "caption": "Line with points a, b, A_v, f', B_v, e_2, e_1, beta, alpha approximating an irrational involution double point.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

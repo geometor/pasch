@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 72.
+- **Section:** Transition folio — concludes ``sec_09`` (*§ 9. Ausgedehntere Anwendung des Wortes „zwischen“.*) and opens ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Print condition:** Crisp scan; faint top bar on page number ``72``; faded periods after ``Figur`` (end of first paragraph of § 10) and running-header ``10`` / ``Figuren`` restored; faint umlauts on ``sämmtliche``, ``unbekümmert``, ``zusammenhängenden`` restored.
+- **Orthography preserved:** ``demgemäss``, ``Construction``, ``sämmtliche``, ``specielle``, ``Perspective``, ``centrische``, ``ausserhalb``, ``Uebergang``, ``perspectiv``.
+- **Figures:** None.

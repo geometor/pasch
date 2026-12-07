@@ -1,0 +1,41 @@
+weicht, so verliert der Sinn des Beweisverfahrens überhaupt jede
+Bestimmtheit.
+
+Bei Euklid sehen wir zwischen den Grundsätzen und Lehrsätzen äusserlich
+eine deutliche Trennung vollzogen. Im ersten Buche der Elemente stehen
+35 Definitionen an der Spitze; diese sollen für das erste Buch das
+vorstellen, was wir ein Verzeichniss der Grundbegriffe und abgeleiteten
+Begriffe nennen würden, jedoch ohne scharfe Unterscheidung. Sodann werden
+3 Postulate und 12 Axiome angeführt; diese 15 Sätze sind als Grundsätze
+zu betrachten. Ihnen lässt Euklid die Theoreme folgen, in der Meinung —
+so darf man wohl annehmen —, bis dahin Alles in Bereitschaft gesetzt zu
+haben, womit die Sätze des ersten Buches bewiesen werden können. Aber
+schon der erste Beweis lässt die Unvollständigkeit der Sammlung erkennen.
+Es handelt sich darum, zu zeigen, dass (in einer Ebene) auf jeder geraden
+Strecke :math:`AB` ein gleichseitiges Dreieck construirt werden kann. Zu
+dem Zweck wird (in jener Ebene) um den Punkt :math:`A` mit dem Halbmesser
+:math:`AB` ein Kreis beschrieben, ebenso um den Punkt :math:`B`; vom
+Punkte :math:`C`, in welchem die beiden Kreise sich schneiden, zieht man
+gerade Strecken nach :math:`A` und :math:`B`. Für jedes Glied des
+Beweises und jede in ihm gebrauchte Construction muss nun die
+Rechtfertigung erbracht werden, und zwar mittels eines vorher
+aufgestellten Satzes. Dass die beiden Kreise um :math:`A` und :math:`B`
+mit dem Halbmesser :math:`AB` existiren, folgt in der That aus dem
+dritten Postulat, wonach gefordert werden darf, (in einer Ebene) um jeden
+Punkt in jedem Abstande einen Kreis zu beschreiben. Dass die geraden
+Strecken :math:`AC` und :math:`BC` existiren, folgt aus dem ersten
+Postulate, wonach gefordert werden darf, von jedem Punkte nach jedem
+andern eine gerade Strecke zu ziehen. Also bezüglich der beiden Kreise
+und der beiden Strecken ist Euklid im Stande, die erforderlichen Hinweise
+auf frühere Sätze zu geben. Es ist aber, unmittelbar nachdem die beiden
+Kreise eingeführt sind, vom Punkte :math:`C` die Rede, in welchem sie
+sich schneiden. Nach welchem Satze existirt ein derartiger Punkt? Bei
+Euklid findet sich keine darauf bezügliche Angabe, und diese Lücke kann
+auch aus seinem Material nicht ergänzt werden, denn es geht dem ersten
+Lehrsatze keine Aussage voran, wonach jene Kreise sich schneiden müssen.
+
+Wenn es also Euklid's Absicht war, den Lehrsätzen des ersten Buches alle
+Beweismittel voranzuschicken, um sich später bei jedem Schlusse und jeder
+Construction auf dieselben berufen zu können, so hat er seine Absicht
+nicht vollständig erreicht. Er hätte beispielsweise in Rücksicht auf das
+erste Theorem den Satz mit aufnehmen

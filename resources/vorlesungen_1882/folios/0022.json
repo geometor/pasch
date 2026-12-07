@@ -1,0 +1,30 @@
+{
+  "folio": "0022",
+  "printed_page": "12",
+  "section": "sec_01",
+  "sections_present": [
+    "sec_01"
+  ],
+  "running_header": "§ 1. Von der geraden Linie.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0022.g1",
+      "file": "0022.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        166,
+        1935,
+        454,
+        347
+      ],
+      "figure_number": 2,
+      "label": "Fig. 2: Closed oval curve with points A, C, B, and excluded point E",
+      "caption": "Fig. 2.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

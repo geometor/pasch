@@ -1,0 +1,48 @@
+Einheitselement, :math:`x` die Coordinate von :math:`p` in dem durch :math:`a` als
+erstes, :math:`b` als zweites Fundamentalelement und :math:`e` als Einheitselement
+definirten Coordinatensysteme, kürzer die Coordinate von :math:`p`
+im Netze :math:`abe` heissen.
+
+Jede Zahl kann man als Quotient zweier endlichen Zahlen
+:math:`x_1 : x_2` schreiben; :math:`x_1` und :math:`x_2` nehmen unabhängig von einander alle
+endlichen Werthe an, nur dürfen sie nicht gleichzeitig :math:`= 0` angenommen
+werden. Jedes derartige Werthepaar :math:`(x_1, x_2)` kann als Repräsentant
+einer bestimmten Zahl, nämlich des Quotienten :math:`x_1 : x_2`,
+gelten; aber umgekehrt hat diese Zahl nicht einen, sondern unendlich
+viele Repräsentanten, nämlich alle Werthepaare von der Form
+:math:`(\varrho x_1, \varrho x_2)`, wo :math:`\varrho` eine beliebige endliche und von Null verschiedene
+Zahl bedeutet. Diejenigen Werthepaare, deren Glieder in rationalem
+Verhältniss stehen, werden die Coordinaten aller Elemente eines
+Netzes repräsentiren und dürfen deshalb als Repräsentanten der Elemente
+selbst angesehen werden. Ist im Netze :math:`abe` das Paar :math:`(x_1, x_2)`
+der Repräsentant des Elementes :math:`p` mit der Coordinate :math:`x`, so heissen
+:math:`x_1, x_2` der (gewöhnlichen) Coordinate :math:`x = \frac{x_1}{x_2}` entsprechende
+homogene Coordinaten oder homogene Coordinaten des
+Elementes :math:`p` im Netze :math:`abe`, und man bezeichnet das Element :math:`p`
+durch :math:`(x_1, x_2)`. Bei endlichem :math:`x` kann man :math:`x_1 = x, x_2 = 1`, bei
+:math:`x = \infty` kann man :math:`x_1 = 1, x_2 = 0` nehmen. Die Fundamentalelemente
+werden durch :math:`(1, 0)` und :math:`(0, 1)`, das Einheitselement durch
+:math:`(1, 1)` dargestellt.
+
+Die homogenen Coordinaten erweisen sich als zweckmässig schon
+bei der Lösung der Aufgabe: Das Doppelverhältniss von vier
+Elementen :math:`pqrs` zu berechnen, welche im Netze :math:`abe` durch
+:math:`(x_1, x_2)`, :math:`(y_1, y_2)`, :math:`(z_1, z_2)`, :math:`(t_1, t_2)` repräsentirt werden. Sind
+zuerst :math:`pqrs` von einander und von :math:`a` verschieden, so kommt:
+
+.. math::
+
+   (pqrs) &= \frac{\left(\frac{x_1}{x_2} - \frac{z_1}{z_2}\right)\left(\frac{y_1}{y_2} - \frac{t_1}{t_2}\right)}{\left(\frac{y_1}{y_2} - \frac{z_1}{z_2}\right)\left(\frac{x_1}{x_2} - \frac{t_1}{t_2}\right)} = \frac{(x_1 z_2 - x_2 z_1)(y_1 t_2 - y_2 t_1)}{(y_1 z_2 - y_2 z_1)(x_1 t_2 - x_2 t_1)} \\
+          &= (srqp) = (rspq) = (qpsr),
+
+.. math::
+
+   (pqra) = \frac{\frac{x_1}{x_2} - \frac{z_1}{z_2}}{\frac{y_1}{y_2} - \frac{z_1}{z_2}} = \frac{(x_1 z_2 - x_2 z_1)(y_1 \cdot 0 - y_2 \cdot 1)}{(y_1 z_2 - y_2 z_1)(x_1 \cdot 0 - x_2 \cdot 1)}.
+
+Demnach bleibt die Formel
+
+.. math::
+
+   (pqrs) = \frac{(x_1 z_2 - x_2 z_1)(y_1 t_2 - y_2 t_1)}{(y_1 z_2 - y_2 z_1)(x_1 t_2 - x_2 t_1)}
+
+noch gültig, wenn eines der Elemente nach :math:`a` fällt, und schliess-

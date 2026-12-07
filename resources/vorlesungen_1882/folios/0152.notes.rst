@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 142.
+- **Section:** ``§ 18. Reciproke Figuren`` (unconditional proof of the three laws of duality in projective geometry via the null system, and definition of general reciprocal / dual relations by composing a null system with a collineation).
+- **Editorial notes:**
+  - Continues ``be-`` / ``liebig`` from p. 141 (folio 0151) and breaks mid-word ``sol-`` onto p. 143 (folio 0153).
+  - ``Damit ist nun das Gesetz der Dualität ... der projectiven Geometrie.`` is printed in letter-spaced emphasis (*Sperrdruck*), rendered in italics.
+  - Faint scan umlauts (``wählt``, ``übergeht``, ``Dualität``, ``Stammsätze``) and period after ``zugeordnet`` are restored.
+- **Figures:** None.

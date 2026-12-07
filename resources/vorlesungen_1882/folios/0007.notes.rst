@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``[I]`` (title page, unnumbered).
+- **Print condition:** High-contrast binarized scan. Small diacritics and fine punctuation are partially lost in thresholding (umlaut dots on ``ÜBER`` and ``UNIVERSITÄT``, periods after ``GIESSEN`` and ``B.``/``TEUBNER``), and the imprint year ``1882.`` at the foot of the title page is dropped/invisible in this IA scan (supplied in brackets ``[1882.]``).
+- **Figures:** ``0007.g1.png`` — B. G. Teubner publisher's monogram vignette (``[637, 1651, 758, 1776]``).
+- **Section:** Frontmatter / Title page (grouped under ``vorwort``).

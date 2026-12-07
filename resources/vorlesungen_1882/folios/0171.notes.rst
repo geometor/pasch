@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 161 (``§ 20. Die absoluten Polarsysteme.``).
+- **Signature:** Quire signature ``PASCH, Vorlesungen.`` (left) and ``11`` (right) at bottom margin.
+- **Continuity:** Continues sentence from p. 160 (folio 0170); final word breaks across page boundary (``wer-`` / ``den``) onto p. 162 (folio 0172).
+- **Print condition:** Small ink blot in line 29 between ``ABC`` and ``und`` (``die Ebenen ABC und ABD``); text fully legible.
+- **Typography & orthography:** Preserves 1882 orthography (``heissen``, ``variirt``, ``Polarsystemes``, ``Reciprocität``, ``d. h.``, ``d. i.``, ``u. s. w.``).
+- **Figures:** None.

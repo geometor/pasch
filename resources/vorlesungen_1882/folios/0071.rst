@@ -1,0 +1,15 @@
+Punkte :math:`C` und :math:`D` in der Geraden :math:`f` derart, dass :math:`C` nicht in :math:`e` liegt, also :math:`A`, :math:`B`, :math:`C` nicht in gerader Linie, dann ist die Ebene :math:`ABC` mit :math:`P` identisch, und :math:`D` liegt in der Ebene :math:`ABC`. Folglich haben die Geraden :math:`AB` und :math:`CD` einen Punkt gemein. —
+
+Was nun die Durchschneidung einer Geraden mit einer Ebene oder die Durchschneidung zweier Ebenen anbelangt, so wissen wir zunächst nur, dass eine Gerade und eine eigentliche Ebene stets einen gemeinschaftlichen Punkt, zwei eigentliche Ebenen stets eine gemeinschaftliche Gerade besitzen. Daraus kann ich aber jetzt folgern, dass auch eine eigentliche Ebene und eine beliebige Ebene allemal eine Gerade gemein haben. Nehme ich in der That den Punkt :math:`A` in der beliebigen Ebene :math:`P`, ausserhalb der eigentlichen Ebene :math:`Q`, und ziehe in :math:`P` durch :math:`A` zwei Geraden, so treffen diese die eigentliche Ebene :math:`Q` in zwei Punkten :math:`B` und :math:`C`, und die Ebenen :math:`P`, :math:`Q` haben die Gerade :math:`BC` gemein.
+
+**13.** Eine Gerade und eine Ebene haben stets einen Punkt gemein.
+
+**Beweis:** Die Gerade :math:`h` sei nicht ganz in der Ebene :math:`P` gelegen. Nimmt man den eigentlichen Punkt :math:`A` ausserhalb von :math:`h`, so ist :math:`h` eine Gerade der eigentlichen Ebene :math:`hA`. Die Ebenen :math:`P` und :math:`hA` haben eine Gerade :math:`k` gemein, :math:`h` und :math:`k` schneiden sich in einem Punkte; dieser Punkt ist in :math:`h` und :math:`P` enthalten.
+
+**14.** Zwei Ebenen haben stets eine Gerade gemein.
+
+**Beweis:** In der Ebene :math:`P` nehme ich den Punkt :math:`A` ausserhalb der Ebene :math:`Q` und ziehe durch ihn zwei Geraden in :math:`P`. Von diesen wird :math:`Q` in zwei Punkten :math:`B` und :math:`C` getroffen, und die Gerade :math:`BC` liegt zugleich in :math:`P` und :math:`Q`.
+
+**15.** Drei Ebenen haben stets einen Punkt oder eine Gerade gemein. —
+
+So lange eine Ebene nicht als eigentliche erkannt ist, bleibt man darauf angewiesen, sie durch drei Punkte oder durch eine Gerade und einen Punkt oder durch zwei Geraden darzustellen. Dennoch brauchen wir uns nicht hindern zu lassen, wenn eine beliebige Ebene vorkommt und die Betrachtung durch eine Figur erläutert wird, jene Ebene in der Figur als eigentliche Ebene zu behandeln, wie dies bezüglich der Punkte und Geraden geschah. Ist also von vier Strahlen :math:`efgh` die Rede, welche in einer beliebigen Ebene :math:`U` verlaufen und sich in einem Punkte :math:`M` begegnen sollen, so trage ich kein Bedenken, ein solches Strahlenbüschel in einer eigentlichen Ebene und mit einem eigentlichen Scheitel zu entwerfen und mich darauf zu beziehen. Wird in der Ebene :math:`U` eine beliebige Gerade :math:`l` (nicht durch :math:`M`) angenommen, so gebe ich sie

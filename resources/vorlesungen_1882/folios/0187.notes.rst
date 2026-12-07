@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 177 (running header ``§ 22. Coordinaten.``; gathering signature ``PASCH, Vorlesungen`` / ``12`` at foot).
+- **Section:** ``sec_22`` (§ 22. Coordinaten).
+- **Textual notes:**
+  - Begins mid-sentence continuing from p. 176 (``Einheitselement, x die Coordinate von p ...``); ends mid-word ``schliess-`` continuing as ``lich`` on p. 178.
+  - In the displayed formula for ``(pqra)``, the 1882 print mistakenly typesets the denominator fraction ``\frac{z_1}{z_2}`` as ``\frac{z_1}{z^2}`` (inverted/raised subscript ``2``); transcribed as ``\frac{z_1}{z_2}`` for mathematical correctness.
+  - Print omits multiplication dots in ``y_1 0``, ``x_1 0``, ``x_2 1`` (while printing ``y_2 \cdot 1``); normalized with ``\cdot`` for clarity.
+- **Figures:** None.

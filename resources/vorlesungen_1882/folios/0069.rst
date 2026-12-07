@@ -1,0 +1,23 @@
+:math:`CA` und :math:`BD`, :math:`AB` und :math:`CD` sich schneiden, während wir die Benennung „eigentliche Ebene“ überall anwenden werden, wo nach dem bisher festgehaltenen Sprachgebrauche von einer Ebene ohne Zusatz die Rede sein würde. Die Punkte :math:`ABC` können dabei beliebig umgestellt werden, und es liegt zugleich :math:`A` in der Ebene :math:`BCD` u. s. w.
+
+Der Punkt :math:`E` liegt in der Geraden :math:`BC`, ohne mit :math:`B` oder :math:`C` zusammenzufallen; :math:`A` liegt ausserhalb :math:`BC`. Ich erhalte einen „in der Ebene :math:`ABC` gelegenen“ Punkt :math:`D`, indem ich in der Geraden :math:`AE` einen Punkt beliebig annehme; nur :math:`A` oder :math:`E` selbst darf ich nicht wählen, so lange alle in der obigen Definition enthaltenen Bestimmungen aufrecht erhalten werden. Es ist zweckmässig, diese Ausnahmestellung der Punkte :math:`A` und :math:`E` in der Geraden :math:`AE` zu beseitigen und auch die Punkte der Geraden :math:`BC`, :math:`CA` und :math:`AB` (also insbesondere die Punkte :math:`A`, :math:`B`, :math:`C` selbst) „Punkte der Ebene :math:`ABC`“ zu nennen, jedoch ohne an der Bestimmung, dass :math:`ABC` nicht in gerader Linie liegen sollen, etwas zu ändern.
+
+Sind :math:`ABC` beliebige Punkte, aber nicht in einer Geraden, so kann man von einer Ebene :math:`ABC` reden, d. h. man kann einen Punkt :math:`D` so annehmen, dass er „in der Ebene :math:`ABC` liegt“, und zwar kann man dazu nicht bloss einen Punkt in der Geraden :math:`BC` oder :math:`CA` oder :math:`AB`, sondern stets auch einen Punkt ausserhalb dieser drei Geraden wählen.
+
+.. figure:: 0069.g1.png
+   :alt: Fig. 25
+   :class: archival-plate
+
+   Fig. 25.
+
+In der Geraden :math:`AB` nenne ich :math:`F` einen Punkt, dessen Verbindungslinie mit :math:`C` durch :math:`D` hindurchgeht; die Geraden :math:`AB` und :math:`CF` sind von einander verschieden, und jeder Punkt der Geraden :math:`CF` liegt in der Ebene :math:`ABC`. Daran ändert sich aber nichts, wenn ich :math:`A` und :math:`B` durch zwei beliebige Punkte der Geraden :math:`AB` ersetze. Ist also :math:`A'` irgend ein von :math:`B` verschiedener Punkt der Geraden :math:`AB`, so liegt :math:`D` auch in der Ebene :math:`A'BC`.
+
+Diese Bemerkung lässt sich aber verallgemeinern, indem man nur zu fordern braucht, dass :math:`A'` in der Ebene :math:`ABC` und ausserhalb der Geraden :math:`BC` liegt.
+
+.. figure:: 0069.g2.png
+   :alt: Fig. 26
+   :class: archival-plate
+
+   Fig. 26.
+
+Die Geraden :math:`BC` und :math:`AA'` schneiden sich in einem Punkte :math:`G`, welcher in :math:`B` oder :math:`C` fallen kann; er sei von :math:`B` verschieden. Jeder Punkt der Ebene :math:`ABC` liegt dann in der Ebene :math:`ABG`, folglich in der Ebene :math:`A'BG`, mithin auch in der Ebene :math:`A'BC`. Da hiernach :math:`A` selbst zur Ebene

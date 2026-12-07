@@ -1,0 +1,28 @@
+{
+  "folio": "0125",
+  "printed_page": "115",
+  "section": "sec_14",
+  "sections_present": [
+    "sec_14"
+  ],
+  "running_header": "§ 14. Ausdehnung der Congruenz auf beliebige Elemente",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "graphics": [
+    {
+      "id": "0125.g1",
+      "file": "0125.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        135,
+        1863,
+        517,
+        91
+      ],
+      "figure_number": null,
+      "label": "Unnumbered inline diagram (p. 115)",
+      "caption": "Strecke AC mit der Mitte B.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

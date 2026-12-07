@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 141.
+- **Section:** ``§ 18. Reciproke Figuren`` (incidence preservation of the null-polarity, homologous/conjugate lines ``h, h'``, definition of a *Nullsystem*, projectivity between ranges and pencils of planes, and determination of a null system from five self-homologous lines).
+- **Editorial notes:**
+  - Continues sentence from p. 140 (folio 0150) and breaks mid-word ``be-`` onto p. 142 (folio 0152).
+  - Faint scan period after ``getroffen`` and umlaut on ``Strahlenbüschel`` are restored.
+- **Figures:** None.

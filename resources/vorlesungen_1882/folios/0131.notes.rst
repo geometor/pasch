@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 121.
+- **Section:** ``§ 15. Herleitung einiger graphischen Sätze`` (completion of projective net construction of Fig. 44 and definition of equivalent point-pairs with respect to limit point ``A``).
+- **Editorial notes:**
+  - Continues sentence from folio 0130 (``und aus Q werde C_1 auf f`` / ``nach B_2 projicirt``).
+  - Faintly lost periods/umlauts from bitonal thresholding (after ``lässt``, ``sein``, ``reciprok``, ``d. h.``; umlauts on ``nämlich``, ``zusammenfällt``, ``für``, ``äquivalent``, ``Ebenenbüschel``) are restored.
+  - Final hyphenated word ``harmo-`` continues as ``nische`` on folio 0132.
+- **Figures:** None.

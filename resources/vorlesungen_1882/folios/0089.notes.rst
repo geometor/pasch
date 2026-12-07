@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 79.
+- **Section:** ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Print condition:** Crisp scan; faded periods after ``sollen``, ``Fig``, ``31``, and running-header ``10`` / ``Figuren`` restored; faint umlaut on ``aufgeführt`` restored.
+- **Orthography preserved:** ``centrische``, ``heissen``, ``perspectiv``, ``Ueberhaupt``, ``Projection``, ``zu Stande``, ``That``, ``projicirt``, ``Projectionen``, ``ausserhalb``.
+- **Figures:** ``0089.g1.png`` (Fig. 31, ``bbox`` ``[147, 528, 818, 1018]``), showing perspective triangles :math:`abc` and :math:`a'b'c'` from center :math:`O` with corresponding side intersections :math:`f, g, h` (Desargues configuration).

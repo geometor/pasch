@@ -1,0 +1,7 @@
+Aufzählung der erforderlichen Grundbegriffe und Grundsätze und schliesst mit der Einführung der Coordinaten und der Coordinatenrechnung für Punkte und Ebenen; eine wesentliche Folge der oben entwickelten Auffassung ist es, dass der Begriff des Punktes erst in seiner letzten Gestalt die Merkmale erhält, welche man sonst von vornherein mit dem sog. „mathematischen Punkte“ zu verbinden pflegt. Perspectivität, Collineation und Reciprocität werden in Betracht gezogen, imaginäre Elemente und krumme Gebilde bleiben jedoch ausgeschlossen. Dass die projective Geometrie unabhängig von der Parallelentheorie besteht und sich ohne deren Zuziehung begründen lässt, hat zuerst Herr F. Klein bemerkt und mehrfach erörtert. Vollständig aber konnte ich die Massbegriffe nicht vermeiden, ohne den eingenommenen Standpunkt zu beeinträchtigen, und musste deshalb die Lehre von der Congruenz hineinziehen, welche bei dieser Gelegenheit bis zur Aufstellung des Polarsystemes, worin jeder Ebene der Durchschnittspunkt ihrer Senkrechten entspricht, fortgeführt wird.
+
+Schliesslich sei bemerkt, dass die vorliegende Schrift aus akademischen Vorlesungen hervorgegangen ist, welche zuerst im Wintersemester 1873/74 gehalten wurden.
+
+Giessen, im März 1882.
+
+**M. Pasch.**

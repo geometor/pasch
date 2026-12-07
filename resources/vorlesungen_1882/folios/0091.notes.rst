@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 81 (signature ``PASCH, Vorlesungen 6`` at foot).
+- **Section:** ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Print condition:** Crisp scan; faded periods after running-header ``10`` / ``Figuren`` restored; stray ink speck before ``Wenn`` at start of last line.
+- **Original misprint preserved diplomatically:** In paragraph 2, line 2, the 1882 edition prints :math:`f_1g_1h_1` in ``wenn sowohl fgh als f_1g_1h_1 in Geraden liegen`` (for :math:`f_1g_1h`, as correctly printed two lines below in ``die durch fgh und f_1g_1h gehenden Geraden``); preserved as printed.
+- **Orthography preserved:** ``heissen``, ``formulirt``, ``perspectiv``, ``nothwendig``, ``bloss``.
+- **Figures:** None.

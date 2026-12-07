@@ -1,0 +1,29 @@
+treffen sich in :math:`\alpha_1`, folglich geht :math:`b_1c_1` durch :math:`\alpha_1`. Aber dann muss :math:`b_1c_1` ebenso durch :math:`a_1` gehen, d. h. auf der Geraden :math:`a_1\alpha_1` liegt :math:`b_1` und mithin jeder mit :math:`S` verknüpfte Punkt der Ebene :math:`E`.
+
+Diese Gerade heisse die absolute Polare des Punktes :math:`S` in der Ebene :math:`E`. Sie enthält den Punkt :math:`S` nicht, ist überhaupt eine uneigentliche Gerade; jeder ihrer Punkte ist mit :math:`S` verknüpft. Sie ist zugleich der Ort der absoluten Pole, welche in der Ebene :math:`E` zu den in dieser Ebene durch :math:`S` gelegten Strahlen gehören.
+
+**9.** Liegen an einem eigentlichen Punkte :math:`S` und an einer Ebene zwei congruente Strahlenbüschel derart, dass zwei nicht senkrechte Strahlen :math:`cc'` einander in beiderlei Sinn entsprechen, so sind die Büschel invers congruent; die Beziehung ist durch das Paar :math:`cc'` bestimmt.
+
+Beweis: Machen wir auf :math:`c` die Strecken :math:`SC` und :math:`SC_1` congruent und nennen :math:`C'` den auf :math:`c'` gelegenen homologen Punkt zu :math:`C`, so werden :math:`SC` und :math:`SC'` congruent. Der homologe Punkt zu :math:`C'` soll auf :math:`c` liegen und ist daher :math:`C`; denn sonst wären :math:`C'C_1` homolog, :math:`SCC'` und :math:`SC'C_1` congruent, also :math:`SCC'` und :math:`SC_1C'` congruent, :math:`c` auf :math:`c'` senkrecht. Folglich entspricht die Gerade :math:`CC'` sich selbst, ebenso die Mitte der Strecke :math:`CC'` und der Strahl :math:`b`, welcher diese Mitte mit :math:`S` verbindet, u. s. w.
+
+.. figure:: 0162.g1.png
+   :class: archival-plate
+   :alt: Fig. 57
+
+   Fig. 57.
+
+**10.** In jedem Strahlenbüschel mit eigentlichem Scheitel bilden die Paare senkrechter Strahlen :math:`b\beta` eine Involution.
+
+Beweis: Nimmt man in dem Büschel den Strahl :math:`a` beliebig, aber von :math:`b` und :math:`\beta` verschieden, so sind :math:`ab` homologe Strahlen einer, nach Satz 6. völlig bestimmten, nicht involutorischen (also directen) Congruenz in dem Büschel; dem Strahle :math:`b` entspricht ein von :math:`a` und :math:`b` verschiedener Strahl :math:`c`, welcher :math:`ba` und :math:`bc` congruent macht. Zu :math:`ac\beta` ist :math:`\beta` der vierte harmonische Strahl. Mit :math:`b` variirt nun :math:`\beta`, und die Paare :math:`b\beta` bilden eine Involution nach § 16 extr.
+
+.. figure:: 0162.g2.png
+   :class: archival-plate
+   :alt: Fig. 58
+
+   Fig. 58.
+
+Diese Involution soll die absolute Involution in dem Strahlenbüschel genannt werden; sie hat keine Doppelstrahlen.
+
+**11.** In jedem Strahlenbüschel mit eigentlichem Scheitel :math:`S` wird durch Zuordnung zweier beliebiger Strahlen eine directe Congruenz bestimmt.
+
+Beweis: Sind die beiden Strahlen nicht senkrecht, so folgt die Behauptung, wie bereits im vorigen Beweise erwähnt wurde, aus Satz 6. Werden aber zwei senkrechte Strahlen :math:`a\alpha` einander zu-

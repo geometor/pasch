@@ -1,0 +1,28 @@
+{
+  "folio": "0136",
+  "printed_page": "126",
+  "section": "sec_15",
+  "sections_present": [
+    "sec_15"
+  ],
+  "running_header": "§ 15. Herleitung einiger graphischen Sätze",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "graphics": [
+    {
+      "id": "0136.g1",
+      "file": "0136.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        172,
+        649,
+        1259,
+        97
+      ],
+      "figure_number": null,
+      "label": "Unnumbered inline diagram (p. 126)",
+      "caption": "Punkte A, B_0, B_1, D, B_n, C, P in der Geraden AP.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 60.
+- **Section:** ``sec_08`` (*§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.*), proving full plane determination by three non-collinear ideal points and restating extended incidence theorems 1–12; proof of Satz 12 continues onto p. 61 (folio ``0071``).
+- **Print condition:** Crisp scan; light binarization slightly fades periods after ``3``, ``8``, ``legen``, ``bestimmt`` and adds stray specks near ``bezüglichen`` and ``ihren``.
+- **Orthography preserved:** ``ergiebt``, ``Aenderung``, ``folgendermassen``, ``ausserhalb``.
+- **Figures:** None.

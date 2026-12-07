@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 122.
+- **Section:** ``§ 15. Herleitung einiger graphischen Sätze`` (projective construction and additivity of equivalent pairs via Fig. 45).
+- **Editorial notes:**
+  - Continues ``harmo-`` / ``nische`` from folio 0131.
+  - ``Fig. 45`` interrupts the sentence ``Schneiden sich nun die Geraden...`` on the printed page; in RST it is placed immediately after the first paragraph to keep the sentence unbroken.
+  - Umlauts/periods faintly lost in scan thresholding (``müssen``, ``gemein.``, ``zunächst``, ``übergeführt``, ``äquivalent``, ``für``, ``völlig``) are restored.
+  - Final italic hyphenated word ``Grenz-`` continues as ``punkt`` on folio 0133.
+- **Figures:** ``0132.g1.png`` — ``Fig. 45`` (full-width diagram showing lines ``f``, ``g``, ``APQS``, points ``A, b_1, c_1, b, c, d, M, b', c', d'`` on ``f``, ``\beta, \gamma, \mu, \beta', \gamma'`` on ``g``, and center ``R``).

@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 27.
+- **Section:** ``sec_03`` (§ 3. Vom Strahlenbüschel); continues italic sentence from p. 26 (``Lie-`` / ``gen``), introduces half-lines (``Schenkel``), half-planes, and ``Strahlenbündel``. Final hyphenated word ``Bün-`` continues on p. 28 / folio ``0038`` (``dels``).
+- **Running header:** ``§ 3. Vom Strahlenbüschel.`` (center; periods and umlaut faint), ``27`` (right).
+- **Print condition & orthography:** Clean scan; minor bitonal drop of full stop after ``genannt`` (paragraph 4) and tiny speck below ``er`` (paragraph 2). Preserved 1882 forms: ``ausserhalb``, ``in Folge dessen``, trailing em-dash after ``übertragen. —``.
+- **Figures:** None.

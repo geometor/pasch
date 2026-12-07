@@ -1,0 +1,25 @@
+Netze :math:`abc`. — *Sind* :math:`e` *und* :math:`f` *eigentliche Punkte,* :math:`abc` *beliebige Punkte der Geraden* :math:`ef`, *so giebt es eigentliche Punkte des Netzes* :math:`abc`, *welche zwischen* :math:`e` *und* :math:`f` *liegen.*
+
+*Sind* :math:`efu` *Elemente des Netzes* :math:`abc`, *so liegt der Index von* :math:`u` *zwischen den Indices von* :math:`e` *und* :math:`f`, *wenn* :math:`ef` *durch* :math:`au` *getrennt werden,* und umgekehrt. Denn wenn :math:`ef` und :math:`au` getrennt liegen, so ist das Doppelverhältniss
+
+.. math::
+
+   (efua) = \frac{(abce) - (abcu)}{(abcf) - (abcu)}
+
+negativ, also Zähler und Nenner von verschiedenem Zeichen, u. s. w. — *Sind* :math:`abc` *Punkte einer eigentlichen Geraden,* :math:`efu` *eigentliche Punkte des Netzes* :math:`abc`, :math:`u` *zwischen* :math:`e` *und* :math:`f` *gelegen, so liegt der Index von* :math:`u` *zwischen den Indices von* :math:`e` *und* :math:`f`, *wenn* :math:`a` *nicht zur Strecke* :math:`ef` *gehört,* und umgekehrt.
+
+Das Doppelverhältniss von vier Punkten, welche aus einer Geraden :math:`g` durch vier Ebenen :math:`ABCD` herausgeschnitten werden, bezeichnet man durch :math:`g(ABCD)`. Das Doppelverhältniss von vier Strahlen, welche in einer Ebene von einem Punkte :math:`p` nach vier Punkten :math:`abcd` gezogen werden, bezeichnet man durch :math:`p(abcd)`. U. s. w.
+
+§ 22. Coordinaten\ [#f0186_1]_.
+-------------------------------
+
+Werden in einem einförmigen Gebilde drei Elemente :math:`abe` festgehalten, und wird unter :math:`p` ein beliebiges Element des Netzes :math:`abe`, unter :math:`x` der Index von :math:`p` in dem Netze verstanden, so durchläuft :math:`x = (abep)` alle rationalen Werthe\ [#f0186_2]_, mit Einschluss der Zahl :math:`\infty`, und es wird durch den Werth von :math:`x` das Element :math:`p` im Netze :math:`abe` ebenso vollständig bestimmt, wie umgekehrt :math:`x` durch :math:`p`. Nach dem Sprachgebrauch der analytischen Geometrie können wir daher die Zahl :math:`x` eine Coordinate des Elementes :math:`p` nennen. Da
+
+.. math::
+
+   (abea) = \infty,\quad (abeb) = 0,\quad (abee) = 1,
+
+so haben :math:`a, b, e` die Coordinaten resp. :math:`\infty, 0, 1`; es wird :math:`a` das Unendlichkeitselement oder erste Fundamentalelement, :math:`b` das Nullelement oder zweite Fundamentalelement, :math:`e` das
+
+.. [#f0186_1] Vergl. zu diesem Paragraphen Möbius, der barycentrische Calcul, zweiter Abschnitt, sechstes Capitel; Staudt, Beiträge zur Geometrie der Lage § 29, Lüroth, Mathem. Annalen Bd. 8 S. 207 ff., Sturm, ebendas. Bd. 9 S. 343 ff., Fiedler, darstellende Geometrie II. Aufl. S. 523 ff. und S. 739 f. — Der Inhalt dieses und des vorhergehenden Paragraphen stammt im Wesentlichen aus einer im Wintersemester 1873/74 gehaltenen Vorlesung.
+.. [#f0186_2] Mit der Einschränkung, welche in § 23 zur Sprache kommt.

@@ -1,0 +1,9 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 196 (running header ``§ 23. Die stetige Zahlenreihe in der Geometrie.``).
+- **Section:** ``sec_23`` (§ 23. Die stetige Zahlenreihe in der Geometrie).
+- **Textual notes:**
+  - Continues mid-sentence from p. 195; ends mid-sentence continuing on p. 197.
+  - Continues numbered analytical definitions with items ``8.`` and ``9.``; punctuation after ``dass`` preceding item ``8.`` appears with a broken comma tail (like a dot) in the scan, transcribed as ``dass,``.
+  - Cross-references to ``15ten Paragraphen``, ``Sätze 6—18. und die Definition 4 des ersten Paragraphen``, ``§ 21 Seite 176``, and ``§ 15 Seite 125 f.``.
+  - Several dots in ellipses after ``A_1 A_2 A_3`` and ``a_1 a_2 a_3`` are faintly inked in the 1882 scan; rendered uniformly as ``\dots``.
+- **Figures:** None.

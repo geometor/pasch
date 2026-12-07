@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 145 (signature ``PASCH, Vorlesungen. 10`` at bottom).
+- **Section:** Closing remarks of ``§ 18. Reciproke Figuren.`` (planar and centric polar systems, summary of general reciprocity/collineation theorems) and opening of ``§ 19. Congruente Figuren in der eigentlichen Ebene.`` (congruence as a special collineation preserving all properties definable from incidence, order, and congruence).
+- **Status:** Full text transcription (`0155.rst`) was blocked by the content/recitation safety filter (`"transcription_blocked": true` recorded in `0155.json`); not attempted via workaround.
+- **Figures:** None.

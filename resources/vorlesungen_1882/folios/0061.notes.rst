@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 51.
+- **Section:** ``sec_07`` (§ 7. Ausgedehntere Anwendung des Wortes „Gerade“); completes hyphenated ``gemeinschaft-`` / ``liche`` from p. 50, extends *Gerade* (proper vs. arbitrary *Ebenenbüschel*), and introduces the expanded versions of the § 6 propositions (beginning on p. 52 / folio ``0062``).
+- **Running header:** ``§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.`` (center; periods faint), ``51`` (right).
+- **Print condition & orthography:** Clean scan except for a faint purple/black library stamp (``PROPERTY OF``) overlapping the final words ``bleibt davon unberührt.`` (fully legible). Minor bitonal erosion on several periods (after ``bezeichnet``, ``g``, ``h`` in ``d. h.``, ``hat``) and umlauts (``Büschels``, ``Ebenenbüscheln``, ``zweckmässiger``, ``Gültigkeit``). Preserved 1882 forms: ``schliessen``, ``Axe``, ``bloss``, ``zweckmässiger``, ``definiren``.
+- **Figures:** None.

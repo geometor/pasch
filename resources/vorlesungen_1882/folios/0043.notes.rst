@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 33.
+- **Section:** ``sec_05`` (§ 5. Vom Strahlenbündel; begins cleanly at top of page). Final hyphenated word ``ver-`` continues onto p. 34 / folio ``0044`` (``schiedenen``).
+- **Running header & quire signature:** ``§ 5. Vom Strahlenbündel.`` (center; periods and umlaut faint), ``33`` (right); bottom quire signature ``PASCH, Vorlesungen.`` (left) and ``3`` (right), omitted from body text.
+- **Original 1882 printer's error (preserved diplomatically):**
+  - Paragraph 2, line 15: prints ``mit der Ebene ABC zusammen`` (mathematically ``ABS``, where ``S`` is the intersection of ``l`` and ``m``).
+- **Print condition & orthography:** Clean scan; minor bitonal drop of periods after ``lm`` (line 2) and ``nicht`` (line 11). Preserved 1882 forms: ``ausserhalb``, ``d. h.``, ``Construction``, ``dass``.
+- **Figures:**
+  - ``0043.g1.png`` — **Fig. 11.** (left-margin woodcut; rays ``m``, ``l``, ``\lambda`` with points ``A``, ``B``, ``C``, ``D``, ``E``, ``F``, ``G``, ``C'``, ``D'``, ``E'``, ``F'``; bbox ``[148, 1443, 772, 2125]``).

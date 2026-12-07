@@ -1,0 +1,9 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 182 (running header ``§ 22. Coordinaten.``).
+- **Section:** ``sec_22`` (§ 22. Coordinaten).
+- **Textual notes:**
+  - Opens with the displayed cross-ratio formula concluding the final sentence of p. 181; ends mid-sentence continuing on p. 183.
+  - Cross-reference to ``§ 11 Seite 92``.
+  - **1882 print erratum preserved diplomatically:** The incidence condition near the bottom of p. 182 is printed as ``x_1 u_1 + x_2 x_2 + x_3 u_3 = 0.`` (misprint for ``x_1 u_1 + x_2 u_2 + x_3 u_3 = 0.``).
+  - Several punctuation marks (period after ``umgekehrt``, ``genannt``, ``Coordinatensystemes``, and final periods on displayed equations) are lightly inked or omitted in the 1882 impression.
+- **Figures:** None.

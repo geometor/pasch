@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 164 (running header ``§ 21. Doppelverhältnisse.``).
+- **Section transition:** Mid-page transition from ``sec_20`` (``§ 20. Die absoluten Polarsysteme``, concluding the Gauss/Riemann angle-sum comparison) to ``sec_21`` (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Continues sentence from p. 163 (folio 0173); final word breaks across page boundary (``zu-`` / ``nächst``) onto p. 165 (folio 0175).
+- **Typography & orthography:** Preserves 1882 orthography (``Riemann'schen``, ``grösser``, ``selbstständige``, ``eigenthümliche``, ``z. B.``, ``Construction``, ``Schluss``).
+- **Footnotes:** One printed footnote (``*) S. noch § 23 Schluss.``) attached to ``gestreckter`` at the end of ``§ 20``.
+- **Figures:** None.

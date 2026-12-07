@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 132.
+- **Section:** ``§ 16. Projective einförmige Gebilde`` (parabolic projectivity / *Aequivalenz* with a single double element / *Grenzelement*, and Pasch's Crelle Bd. 91 construction for superposed non-involutory projective ranges via auxiliary line ``g`` and center ``O``).
+- **Editorial notes:**
+  - Continues sentence from p. 131 (folio 0141) and breaks mid-sentence at bottom onto p. 133 (folio 0143).
+  - ``Aequivalenz`` is printed in letter-spaced emphasis (*Sperrdruck*), rendered in italics.
+  - Faint scan periods (after ``projectiv``, ``d. h.``, ``a\beta``, ``Vgl.``, ``S.``, ``349.``) and umlaut on ``Strahlenbüschel`` are restored.
+  - Footnote ``*)`` mapped to folio-scoped ``[#f0142_1]_``.
+- **Figures:** None.

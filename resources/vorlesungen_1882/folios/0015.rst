@@ -1,0 +1,25 @@
+zeigt, wie ihr Inhalt bedingt ist durch andere Sätze; die beim Beweise benutzten Sätze müssen jedesmal vorangehen. Wir stellen nun die Sätze, welche bewiesen werden, als Lehrsätze (Theoreme) den andern gegenüber, die wir als Grundsätze bezeichnen. Die Lehrsätze werden aus den Grundsätzen deducirt, so dass *Alles, was zur Begründung der Lehrsätze gehört, ohne Ausnahme sich in den Grundsätzen niedergelegt finden muss.*
+
+Die primitivsten Beobachtungen über die geraden Strecken und ihre Punkte liefern eine Reihe von Beziehungen; ein Theil der letzteren bildet den Inhalt der Grundsätze in diesem Paragraphen. Wie auch die Punkte :math:`A` und :math:`B` angenommen werden (in den am Ende dieses Paragraphen näher zu erörternden Grenzen), immer kann man :math:`A` mit :math:`B` durch eine gerade Strecke verbinden; aber man kann dies nicht auf mehrere Arten leisten. Innerhalb der Strecke kann ein Punkt :math:`C` angenommen werden. Man kann von :math:`A` nach :math:`C` eine gerade Strecke ziehen; diese geht nicht durch :math:`B`; aber mit allen ihren Punkten fällt sie in die vorige Strecke. Wenn man also :math:`A` mit :math:`C` und :math:`C` mit :math:`B` verbindet, so begegnet man keinem Punkte, der nicht schon in der ersten Strecke anzutreffen war; aber die Punkte der ersten Strecke werden auch ihrerseits durch jene beiden Strecken erschöpft. Die Grundsätze I.—V. geben diese Bemerkungen wieder.
+
+.. figure:: 0015.g1.png
+   :alt: Straight segment AB with interior point C
+   :class: archival-plate
+
+   Inline diagram: segment :math:`AB` with interior point :math:`C` (p. 5).
+
+**I. Grundsatz.** — Zwischen zwei Punkten kann man stets eine gerade Strecke ziehen, und zwar nur eine.
+
+Demnach reicht die Angabe der Endpunkte zur Bezeichnung der Strecke hin. Die Strecke von :math:`A` nach :math:`B` wird mit :math:`AB` oder :math:`BA` bezeichnet.
+
+**II. Grundsatz.** — Man kann stets einen Punkt angeben, der innerhalb einer gegebenen geraden Strecke liegt.
+
+**III. Grundsatz.** — Liegt der Punkt :math:`C` innerhalb der Strecke :math:`AB`, so liegt der Punkt :math:`A` ausserhalb der Strecke :math:`BC`.
+
+Ebenso liegt der Punkt :math:`B` ausserhalb der Strecke :math:`AC`.
+
+**IV. Grundsatz.** — Liegt der Punkt :math:`C` innerhalb der Strecke :math:`AB`, so sind alle Punkte der Strecke :math:`AC` zugleich Punkte der Strecke :math:`AB`.
+
+Oder: Liegt der Punkt :math:`C` innerhalb der Strecke :math:`AB`, der Punkt :math:`D` innerhalb der Strecke :math:`AC` oder :math:`BC`, so liegt :math:`D` auch innerhalb der Strecke :math:`AB`.
+
+**V. Grundsatz.** — Liegt der Punkt :math:`C` innerhalb der Strecke :math:`AB`, so kann ein Punkt, der keiner der Strecken :math:`AC` und :math:`BC` angehört, nicht zur Strecke :math:`AB` gehören.

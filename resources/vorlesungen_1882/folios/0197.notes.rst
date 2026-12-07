@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 187 (running header ``§ 23. Die stetige Zahlenreihe in der Geometrie.``).
+- **Section:** Mid-page section transition from ``sec_22`` (§ 22. Coordinaten) to ``sec_23`` (§ 23. Die stetige Zahlenreihe in der Geometrie).
+- **Textual notes:**
+  - Opens with displayed cross-ratio formulas concluding § 22; begins § 23 at the lower third of the page.
+  - Multiplication dots in the large determinant cross-ratio expansion are inconsistently inked in the 1882 print; normalized uniformly to ``\cdot``.
+  - Period after ``dienten.`` at page foot is uninked in the scan; supplied before the capitalized sentence starting p. 188.
+- **Figures:** None.

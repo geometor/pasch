@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``19``; running header ``§ 1. Von der geraden Linie.``; signature mark ``2*`` at foot.
+- **Print condition:** Crisp scan; minor binarization dot dropouts on periods and umlauts.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); thought experiment of an observer restricted to a small neighborhood on a closed curve (Fig. 3), and application to the question whether opposite sides ``AB`` and ``CD`` of a figure with congruent triangles ``ABC`` and ``CDA`` can meet (Fig. 4).
+- **Figures:**
+  - ``0029.g1.png`` — **Fig. 3**: closed oval curve with nearby points ``A, B`` at bottom and opposite point ``M`` at top (``[150, 1222, 478, 1538]``, 328 × 316 px; printed ``Fig. 3.`` label below cropped out).
+  - ``0029.g2.png`` — **Fig. 4**: quadrilateral ``ABCD`` with diagonal ``AC`` (``[185, 1606, 628, 1868]``, 443 × 262 px; printed ``Fig 4`` label below cropped out).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim German transcription of this folio triggered an automated copyright/recitation content safety filter block. Figures cropped and verified; ``0029.rst`` left unwritten pending manual transcription or alternative review.

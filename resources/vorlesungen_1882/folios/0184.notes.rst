@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 174 (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Opens after the em-dash at the end of p. 173 (folio 0183); final clause opens a sentence continuing onto p. 175 (folio 0185).
+- **Typography & orthography:** Preserves 1882 orthography (``existiren``, ``Doppelverhältniss``, ``construirt``, ``schliesslich``, ``Theil``, ``Modificationen``, ``Einschluss``). Establishes the cocycle identity, cross-ratio expression in terms of indices, sign/separation criterion, and degenerate cross-ratios (``0, 1, \infty``). Period after ``getrennt`` at end of paragraph 2 is faintly dropped by 1-bit scan binarization and restored.
+- **Figures:** None.

@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 165 (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Continues ``zu-`` / ``nächst`` from p. 164 (folio 0174); final sentence continues onto p. 166 (folio 0176).
+- **Typography & orthography:** Preserves 1882 orthography (``citirten``, ``Aequivalenz``, ``giebt``, ``Verhältniss``).
+- **Figures:** ``0175.g1.png`` — unnumbered inline diagram displaying the extended projective net :math:`a_{-2}, a_{-1}, a_0, a_1, a_2, u` on a straight line.

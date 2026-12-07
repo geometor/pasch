@@ -1,0 +1,50 @@
+getrennt werden, so existirt ein von :math:`F` durch :math:`A` und :math:`B` getrenntes
+oder mit :math:`B` identisches Element :math:`C`, derart dass, wie immer das
+von :math:`F` und :math:`A` durch :math:`C` getrennte Element :math:`D` in dem Gebilde
+gelegen sein mag, nicht alle Elemente der Reihe :math:`A_1 A_2 A_3 \ldots`
+durch :math:`A` und :math:`D` von :math:`F` getrennt werden, während kein Element
+der Reihe durch :math:`B` und :math:`C` von :math:`F` getrennt wird.
+
+Diesen Satz kann man beispielsweise bei der Aufsuchung der
+Doppelelemente einer Involution im einförmigen Gebilde anwenden.
+Die Involution ist durch zwei Elementenpaare bestimmt; liegen die
+Paare getrennt, so sind keine Doppelelemente vorhanden (§ 16
+Seite 131). Demnach seien etwa auf einer Geraden :math:`h` die Punktepaare
+:math:`a\alpha, b\beta` in nicht getrennter Lage gegeben; die Paare :math:`a\beta, b\alpha`
+mögen getrennt liegen. Nimmt man auf :math:`h` den Punkt :math:`c` zwischen
+
+.. figure:: 0207.g1.png
+   :class: archival-plate
+   :alt: Unnumbered inline diagram showing line h with points a, b, c, f, gamma, beta, alpha
+
+:math:`b` und :math:`\beta` für den Grenzpunkt :math:`a` und nennt :math:`\gamma` den homologen Punkt
+in der durch die Paare :math:`a\alpha, b\beta` bestimmten Involution, so liegt für
+:math:`a` auch :math:`\gamma` zwischen :math:`b` und :math:`\beta` (§ 16 Seite 131), folglich :math:`\gamma` entweder
+zwischen :math:`b` und :math:`c` oder zwischen :math:`c` und :math:`\beta`. Fassen wir nur diejenigen
+Lagen von :math:`c` in's Auge, bei denen das letztere eintritt, und
+nennen wir :math:`f` den durch diese Punktmenge nach dem vorstehenden
+Satze bestimmten Punkt der Geraden :math:`h` zwischen :math:`b` und :math:`\beta`, so liegt
+:math:`f` zwischen :math:`c` und :math:`\gamma` (denn zwischen :math:`\beta` und :math:`\gamma` liegt kein Punkt :math:`c`);
+jedem Punkte zwischen :math:`b` und :math:`f` entspricht in der Involution ein
+Punkt zwischen :math:`\beta` und :math:`f`, und umgekehrt; folglich entspricht :math:`f` sich
+selbst, ebenso (§ 16 Seite 131) der vierte harmonische Punkt :math:`g` zu
+:math:`a\alpha f`. *Sind also in einem einförmigen Gebilde zwei nicht getrennte
+Elementenpaare gegeben, so besitzt die dadurch bestimmte Involution
+zwei Doppelelemente.* Die Frage nach den Doppelelementen
+zweier aufeinanderliegenden einförmigen Gebilde,
+welche projectiv, aber weder äquivalent noch involutorisch
+sind, lässt sich auf den Fall der Involution zurückführen;
+denn solche Doppelelemente müssen zugleich Doppelelemente
+der durch die gegebene Projectivität nach dem letzten Satze des
+§ 16 bestimmten Involution werden, und umgekehrt\ [#f0207_1]_.
+
+Zu demselben Ergebniss bezüglich der Involution führt die
+Gleichheit der Doppelverhältnisse :math:`(ab\beta x)` und :math:`(\alpha\beta b\xi)` für conjugirte
+Elemente :math:`x\xi`. Setzt man zur Abkürzung die negative Grösse
+:math:`(a\beta b\alpha) = -m`, so wird
+
+.. math::
+
+   (ab\beta x) = 1 - (a\beta bx),
+
+.. [#f0207_1] Vgl. Zeitschrift f. Math. u. Phys., Jahrg. 27 S. 124.

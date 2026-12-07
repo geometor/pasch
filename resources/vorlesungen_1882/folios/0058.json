@@ -1,0 +1,30 @@
+{
+  "folio": "0058",
+  "printed_page": "48",
+  "section": "sec_07",
+  "sections_present": [
+    "sec_07"
+  ],
+  "running_header": "§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0058.g1",
+      "file": "0058.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        149,
+        1427,
+        861,
+        766
+      ],
+      "figure_number": 14,
+      "label": "Fig. 14.",
+      "caption": "Fig. 14. Perspektive Dreiecke abc und a'b'c' in der Ebene P mit dem Zentrum L, den Punkten K und M auf der Geraden KL sowie den Punkten A, B, C.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

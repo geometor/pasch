@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 98, running header ``§ 12. Von der Reciprocität``.
+- **Section:** ``sec_12`` (§ 12. Von der Reciprocität.), continuing sentence from p. 97 (folio 0107) and breaking mid-word (``Stamm-`` / ``sätzen``) to p. 99 (folio 0109).
+- **Historical Significance:** Paragraph 3 contains Moritz Pasch's celebrated hypothetico-deductive manifesto on formal deduction independent of the meaning of geometric concepts and figures (*Sinn*, *Beziehungen*, *keineswegs nöthig*, *Stammsätze*). Verified word-for-word against the 1882 scan.
+- **Typography & Scan Notes:** Italic emphasis in paragraph 3 (``*Sinn*``, ``*Beziehungen*``, ``*keineswegs nöthig*``) preserved verbatim. Faint umlaut dots (``Dualität``, ``erwähnten``, ``Beschränkung``, ``Sätzen``, ``nützlich``, ``nöthig``, ``Lückenhaftigkeit``, ``veränderten``) restored. Preserves 1882 ``deductiv``, ``Process``, ``Deduction``, ``nöthig``, ``Raisonnements``, ``deducirt``, ``Werth``.
+- **Figures:** None.

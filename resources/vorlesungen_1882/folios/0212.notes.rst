@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** ``[202]`` (unnumbered verso of p. 201; no running header).
+- **Section:** ``inhalt`` (Inhaltsverzeichniss).
+- **Textual notes:**
+  - Authentic printed Table of Contents at the back of the 1882 edition, listing *Einleitung* and ``§ 1`` through ``§ 23`` with exact starting page numbers (1–187).
+  - Preserves original 1882 spelling (``Inhaltsverzeichniss``, ``Reciprocität``, ``congruenten``, ``Projective``, ``Collineare``, ``Doppelverhältnisse``, ``Coordinaten``).
+  - Leader dots between section titles and page numbers are lightly/intermittently inked in the scan; formatted cleanly as a structured 3-column RST ``.. list-table::``.
+- **Figures:** None.

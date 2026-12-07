@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 124.
+- **Section:** ``§ 15. Herleitung einiger graphischen Sätze`` (completion of proof of von Staudt's theorem, projective uniqueness of the fourth element, and projective map of any three collinear points onto any three).
+- **Editorial notes:**
+  - Continues ``dem Paare DE für`` / ``den Grenzpunkt A äquivalent`` from folio 0133.
+  - Final line prints ``aus einem Punkte A\alpha`` verbatim (ellipsis for a point on the line ``A\alpha``); final word ``die`` continues on folio 0135.
+  - Umlauts/periods faintly thinned in bitonal scan (``für``, ``äquivalent``, ``zurück``, ``war.``, ``Strahlenbüschels``, ``Ebenenbüschels``, ``fällt``, ``können``, ``übertragen``) are restored.
+- **Figures:** None.

@@ -1,0 +1,31 @@
+Die Ebenen :math:`P` und :math:`Q` können eine Gerade :math:`g` gemein
+haben; ist dies der Fall, so existirt ein Ebenenbüschel :math:`PQ` mit
+der Axe :math:`g`. Durch den beliebigen Punkt :math:`F`, der nicht
+zugleich in den Ebenen :math:`P` und :math:`Q` liegen soll, geht alsdann
+eine und zwar nur eine Ebene des Büschels hindurch, welche :math:`R`
+heissen mag. Wenn ich mich nun auf einen eigentlichen Punkt :math:`F`
+beschränke, so kann ich die Ebene :math:`R` herstellen, ohne die Axe des
+Ebenenbüschels zu benutzen; irgend zwei den Ebenen :math:`P` und
+:math:`Q` gemeinschaftliche Punkte :math:`A` und :math:`B` genügen, um
+mit :math:`F` zusammen die Ebene :math:`R` zu bestimmen. Auch wenn die
+Existenz einer den Ebenen :math:`P` und :math:`Q` gemeinschaftlichen
+Geraden nicht feststeht, ist die für die Ebene :math:`R` angegebene
+Construction ausführbar. Aber es entsteht die Frage, ob das Ergebniss der
+Construction unter allen Umständen von den benutzten gemeinschaftlichen
+Punkten der Ebenen :math:`P` und :math:`Q` unabhängig ist, d. h. wenn
+:math:`ABC` drei solche Punkte sind, ob die Ebenen :math:`ABF` und
+:math:`ACF` immer zusammenfallen, ob also die Punkte :math:`ABCF` immer
+in einer Ebene liegen. Dass dies in der That zutrifft, lässt sich
+beweisen.
+
+.. figure:: 0057.g1.png
+   :class: archival-plate
+   :alt: Fig. 13. Raumkonstruktion zu den Ebenen P, Q, dem Zentrum K, den Dreiecken abc und alpha beta gamma und den Schnittpunkten A, B, C
+
+   Fig. 13.
+
+Mit :math:`ABC` werden drei beliebige, zu zwei Ebenen :math:`P` und
+:math:`Q` zugleich gehörige Punkte, mit :math:`F` ein nicht in jenen
+Ebenen enthaltener eigentlicher Punkt bezeichnet; weder :math:`ABF` noch
+:math:`ACF` noch :math:`BCF` liegen also in einer Geraden. Ich nehme den
+eigentlichen

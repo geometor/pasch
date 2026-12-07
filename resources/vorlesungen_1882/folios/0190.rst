@@ -1,0 +1,58 @@
+:math:`(0, \varrho, 0)`, für :math:`C` :math:`(0, 0, 1)` oder :math:`(0, 0, \varrho)`, :math:`E` wird durch :math:`(1, 1, 1)`
+oder :math:`(\varrho, \varrho, \varrho)` dargestellt. Die Geraden :math:`ABCE` bestimmen, die
+drei ersten als Fundamentallinien, die letzte als Einheitslinie,
+das Coordinatensystem.
+
+Man pflegt in der Ebene Punkt- und Liniencoordinaten gleichzeitig
+einzuführen, indem man in ihr ein Dreieck und ein Paar
+Elemente, welche in Bezug auf das Dreieck Pol und Polare (§ 11
+Seite 91) sind, festhält. Es seien :math:`abc` die Ecken des Dreiecks,
+:math:`ABC` ihre Gegenseiten, der Punkt :math:`e` Pol der Geraden :math:`E` für :math:`abc`;
+von den Punkten :math:`abce` sollen keine drei auf einer Geraden, also
+auch von den Strahlen :math:`ABCE` keine drei in einem Büschel liegen.
+(Die Figuren :math:`abce\, ABCE` und :math:`ABCE\, abce` sind polarreciprok.)
+Nehmen wir einen Punkt :math:`p(x_1, x_2, x_3)` im Netze :math:`abce` und eine
+Gerade :math:`G(u_1, u_2, u_3)` im Netze :math:`ABCE`, dann wird :math:`G` von den
+Strahlen :math:`A, B, C, ap, bp, cp` resp. in :math:`\gamma_1, \gamma_2, \gamma_3, p_1, p_2, p_3` so
+getroffen, dass
+
+.. math::
+
+   (\gamma_2 \gamma_3 \gamma_1 p_1) = -\frac{x_3 u_3}{x_2 u_2}, \qquad (\gamma_3 \gamma_1 \gamma_2 p_2) = -\frac{x_1 u_1}{x_3 u_3}, \qquad (\gamma_1 \gamma_2 \gamma_3 p_3) = -\frac{x_2 u_2}{x_1 u_1},
+
+oder
+
+.. math::
+
+   (\gamma_1 \gamma_2 \gamma_3 p_1) = \frac{x_2 u_2}{x_2 u_2 + x_3 u_3}, \qquad (\gamma_1 \gamma_2 \gamma_3 p_2) = \frac{x_1 u_1 + x_3 u_3}{x_1 u_1}, \\
+   (\gamma_1 \gamma_2 \gamma_3 p_3) = -\frac{x_2 u_2}{x_1 u_1};
+
+denn bedeutet für einen Augenblick :math:`\varepsilon` den Punkt :math:`AE`, so ist
+
+.. math::
+
+   a(bcep) = \frac{x_2}{x_3}, \qquad A(BCEG) = (cb\varepsilon\gamma_1) = \frac{u_2}{u_3}, \qquad a(cbe\varepsilon) = -1, \\
+   -\frac{x_2 u_2}{x_3 u_3} = a(cbpe) \cdot a(cbe\varepsilon) \cdot a(cb\varepsilon\gamma_1) = a(cbp\gamma_1) = (\gamma_2 \gamma_3 p_1 \gamma_1) \text{ u. s. w.}
+
+Liegt :math:`p` auf :math:`G`, so fällt :math:`p` mit :math:`p_1, p_2, p_3` zusammen, die Doppelverhältnisse
+:math:`(\gamma_1 \gamma_2 \gamma_3 p_1)`, :math:`(\gamma_1 \gamma_2 \gamma_3 p_2)`, :math:`(\gamma_1 \gamma_2 \gamma_3 p_3)` werden identisch, die
+Summe :math:`x_1 u_1 + x_2 u_2 + x_3 u_3` wird Null, und umgekehrt. Man überzeugt
+sich leicht, dass dies auch dann richtig bleibt, wenn eine
+oder mehrere Coordinaten verschwinden.
+
+Sind nun :math:`q(y_1, y_2, y_3)` und :math:`r(z_1, z_2, z_3)` Punkte des Netzes
+:math:`abce`, und macht man
+
+.. math::
+
+   v_1 = y_2 z_3 - y_3 z_2, \qquad v_2 = y_3 z_1 - y_1 z_3, \qquad v_3 = y_1 z_2 - y_2 z_1,
+
+so verhalten sich :math:`v_1, v_2, v_3` wie ganze Zahlen, ohne gleichzeitig
+verschwinden zu können, und stellen, da
+
+.. math::
+
+   y_1 v_1 + y_2 v_2 + y_3 v_3 = 0, \qquad z_1 v_1 + z_2 v_2 + z_3 v_3 = 0,
+
+eine Gerade dar, welche zum Netze :math:`ABCE` gehört und die Punkte
+:math:`qr` enthält, d. h.: *Verbindet man zwei Punkte des Netzes* :math:`abce`, *so*

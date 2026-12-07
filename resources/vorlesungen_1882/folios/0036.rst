@@ -1,0 +1,16 @@
+:math:`BD` und :math:`AC`, oder :math:`CD` und :math:`AB` (mindestens) einen Punkt gemein.
+
+**Beweis.** — Befinden sich unter den gegebenen Punkten drei in gerader Linie, so treten mindestens drei solche Durchschnittspunkte gleichzeitig auf. Liegen keine drei in gerader Linie, verlaufen also die Geraden :math:`AD`, :math:`BD`, :math:`CD` in ihrer Ebene getrennt, so braucht nur gezeigt zu werden, dass die Geraden :math:`CD` und :math:`AB` sich schneiden, wenn weder die Gerade :math:`AD` mit der Strecke :math:`BC`, noch die Gerade :math:`BD` mit der Strecke :math:`AC` einen Punkt gemein hat. Verlängert man nun unter dieser Voraussetzung die Strecke :math:`AD` über :math:`D` hinaus bis :math:`A'`, so wird (10) die Gerade :math:`AC` von :math:`BD` zwischen :math:`A'` und :math:`C` in einem Punkte :math:`M` getroffen, und zwar liegt :math:`D` nicht zwischen :math:`B` und :math:`M`, da sonst (10) die Gerade :math:`AD` entweder der Geraden :math:`CM` zwischen :math:`C` und :math:`M` oder der Geraden :math:`BC` zwischen :math:`B` und :math:`C` begegnen müsste. Da also die Gerade :math:`CD` weder mit der Strecke :math:`A'M` noch mit der Strecke :math:`BM` einen Punkt gemein hat, so hat sie auch mit der Strecke :math:`A'M` keinen Punkt gemein (10), mithin begegnet sie (10) der Geraden :math:`AB` zwischen :math:`A` und :math:`B`.
+
+.. figure:: 0036.g1.png
+   :class: archival-plate
+   :alt: Fig. 8. Vier Punkte A, B, C, D mit Verlängerung A' und Schnittpunkt M
+
+   Fig. 8.
+
+§ 3. Vom Strahlenbüschel.
+-------------------------
+
+Wenn in einer Geraden :math:`m` drei Punkte :math:`A`, :math:`B`, :math:`C` angenommen werden, so muss einer zwischen den beiden andern liegen. Wie schon in § 1 erwähnt worden ist, sagt man: die Punkte :math:`A` und :math:`B` liegen auf derselben Seite von :math:`C`, wenn :math:`C` nicht zwischen ihnen liegt; dagegen sagt man: die Punkte :math:`A` und :math:`B` liegen auf verschiedenen Seiten von :math:`C`, wenn :math:`C` sich zwischen :math:`A` und :math:`B` befindet.
+
+In der Geraden :math:`m` fixire ich einen Punkt :math:`S`. Wenn :math:`A`, :math:`B`, :math:`C` drei (von :math:`S` verschiedene) Punkte der Geraden :math:`m` sind, so kann ich aus dem Verhalten zweier Paare in folgender Weise auf das des dritten Paares schliessen. *Liegen* :math:`A` *und* :math:`B` *auf derselben,* :math:`A` *und* :math:`C` *auf verschiedenen Seiten von* :math:`S`, *so liegen* :math:`B` *und* :math:`C` *auf verschiedenen Seiten.* Entweder liegt nämlich :math:`A` zwischen :math:`B` und :math:`S`, :math:`S` zwischen :math:`A` und :math:`C`, folglich :math:`S` zwischen :math:`B` und :math:`C` nach § 1, 16; oder :math:`S` liegt zwischen :math:`A` und :math:`C`, :math:`B` zwischen :math:`A` und :math:`S`, folglich :math:`S` zwischen :math:`B` und :math:`C` nach § 1, 13. *Liegen* :math:`A` *und* :math:`B`, *ebenso* :math:`A` *und* :math:`C` *auf derselben Seite von* :math:`S`, *so liegen auch* :math:`B` *und* :math:`C` *auf derselben Seite.* Denn sonst lägen :math:`A` und :math:`B` auf derselben Seite, :math:`B` und :math:`C` auf verschiedenen, folglich auch :math:`A` und :math:`C` auf verschiedenen. *Lie-*

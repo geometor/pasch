@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 61.
+- **Section:** ``sec_08`` (*§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.*), finishing proof of Satz 12, giving Sätze 13–15, and beginning extension of separated ray-pairs to arbitrary pencils; sentence continues onto p. 62 (folio ``0072``).
+- **Print condition:** Crisp scan with minor dust specks near ``aber``, ``ihn``, ``oder``, ``und``; faded periods after ``14``, ``15``, ``gemein``, ``enthalten``, ``darzustellen`` restored faithfully.
+- **Orthography preserved:** ``That``, ``ausserhalb``, ``So lange``, ``bezüglich``.
+- **Figures:** None.

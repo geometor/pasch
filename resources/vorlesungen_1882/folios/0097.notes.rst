@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 87, running header ``§ 11. Harmonische Gebilde``.
+- **Section:** ``sec_11`` (§ 11. Harmonische Gebilde), continuing sentence from p. 86 (folio 0096) and breaking mid-sentence inside an italicized theorem statement to p. 88 (folio 0098).
+- **Typography & Scan Notes:** Clean 1-bit print; faint umlaut dots on ``übertragen``, ``Büschels``, ``fällt``, ``Strahlenbüscheln``, ``Prüfung`` restored.
+- **Figures:** None.

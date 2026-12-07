@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 86, running header ``§ 11. Harmonische Gebilde``.
+- **Section:** ``sec_11`` (§ 11. Harmonische Gebilde), continuing sentence from p. 85 (folio 0095) and breaking mid-sentence to p. 87 (folio 0097).
+- **Typography & Scan Notes:**
+  - In the top permutation array, row 2 col. 1 prints a worn/mis-set ``kkfg`` for ``hkfg`` (emended to ``hkfg``).
+  - In paragraph 2 (line 30 of scan), the printed witness drops the ``n`` in ``vo einander verschieden`` (emended to ``von einander verschieden``).
+  - Faint umlaut dots on ``zunächst`` and ``geprüft``, and faint period after ``harmonisch`` (end of paragraph 3), restored.
+- **Figures:** None.

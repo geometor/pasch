@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 195 (running header ``§ 23. Die stetige Zahlenreihe in der Geometrie.``; gathering signature ``13*`` at foot).
+- **Section:** ``sec_23`` (§ 23. Die stetige Zahlenreihe in der Geometrie).
+- **Textual notes:**
+  - Continues mid-sentence from p. 194; ends mid-sentence continuing on p. 196.
+  - Cross-references to ``§ 15 (Seite 120)``, ``§§ 15—18``, ``§ 21`` (three times), and ``§ 22``.
+  - Preserves 1882 spelling ``in Folge dessen``.
+- **Figures:** None.

@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 95, running header ``§ 12. Von der Reciprocität``.
+- **Section:** ``sec_12`` (§ 12. Von der Reciprocität.), beginning a new paragraph at page top and breaking mid-sentence to p. 96 (folio 0106).
+- **Typography & Scan Notes:** Paragraph 3 is printed entirely in letterspaced emphasis (*Sperrdruck*) and rendered in italics. In paragraph 4 (line 35), ``Ebene`` has a slightly chipped lower stroke on the initial ``E``. Faint periods after ``6``, ``3``, ``finden``, ``Bezug`` and faint umlaut dots (``Hülfe``, ``erhält``, ``überall``, ``veränderte``, ``Grundsätze``) restored. Preserves 1882 ``unserm``, ``deduciren``, ``Hülfe``.
+- **Figures:** None.

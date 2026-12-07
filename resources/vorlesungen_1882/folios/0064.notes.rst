@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 54.
+- **Section:** ``sec_07`` (*§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.*), continuing final sentence from p. 53 and introducing separated point pairs (:math:`ABCD`) on an arbitrary line :math:`l`; last sentence continues onto p. 55 (folio ``0065``).
+- **Print condition:** Clean scan; occasional faint terminal periods (e.g., after ``bewährte``, ``haben``) restored from sentence capitalization.
+- **Orthography preserved:** ``Theil``, ``direct``, ``Uebertragung``, ``ausserhalb``, ``ergiebt``, ``schliessen``.
+- **Figures:** ``0064.g1.png`` — Fig. 17, cropped at ``[153, 1177, 803, 1583]`` with 15 px white margin excluding printed ``Fig 17`` caption below and right-hand prose column.

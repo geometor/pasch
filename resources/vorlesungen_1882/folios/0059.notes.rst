@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 49.
+- **Section:** ``sec_07`` (§ 7. Ausgedehntere Anwendung des Wortes „Gerade“); projects ``\alpha, \beta, \gamma`` from ``M`` to ``a', b', c'`` in ``P`` and constructs the corresponding spatial centers ``N, O`` and triangle ``F, G, H`` (referencing Fig. 16 on p. 50; final sentence continues onto p. 50 / folio ``0060``).
+- **Running header:** ``§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.`` (center; periods faint), ``49`` (right). Bottom signature line: ``PASCH, Vorlesungen.`` (left) and ``4`` (right).
+- **Print condition & orthography:** Clean scan with light bitonal erosion on several periods (after ``aufsuche``, ``\gamma KM)``, ``F``) and umlauts (``nämlich``, ``Verlängerung``, ``über``). Preserved 1882 forms: ``bloss``, ``zu Stande``, ``resp.``, ``ausserhalb``.
+- **Figures:**
+  - ``0059.g1.png`` (**Fig. 15**, printed label ``Fig 15`` without period, bbox ``[204, 350, 972, 1066]``): left-aligned diagram with right-wrapped text showing projection from ``M`` onto planes ``P`` (``a', b', c'``) and ``Q`` (``\alpha, \beta, \gamma``) with common points ``A, B, C``. Placed after paragraph 1 in RST.

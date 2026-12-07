@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 180 (running header ``§ 22. Coordinaten.``).
+- **Section:** ``sec_22`` (§ 22. Coordinaten).
+- **Textual notes:**
+  - Continues mid-sentence from p. 179 (``(0, \varrho, 0), für C ...``); ends mid-sentence inside an italicized theorem statement continuing on p. 181.
+  - Cross-reference to ``§ 11 Seite 91``.
+  - Multiplication dots in ``a(cbpe) . a(cbe\varepsilon) . a(cb\varepsilon\gamma_1)`` normalized to ``\cdot``.
+- **Figures:** None.

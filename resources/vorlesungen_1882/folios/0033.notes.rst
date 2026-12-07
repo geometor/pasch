@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 23.
+- **Section:** ``sec_02`` (§ 2. Von den Ebenen); concludes 3. Lehrsatz, presents 4., 5., and 6. Lehrsatz, and opens the proof leading to 7. Lehrsatz (sentence continues onto p. 24 / folio ``0034``).
+- **Running header:** ``§ 2. Von den Ebenen.`` (center), ``23`` (right).
+- **Print condition & orthography:** Crisp high-contrast scan; minor bitonal erosion on fine dots (comma tail after ``Punkte`` line 1, comma after ``beliebig`` line 6, periods in ``d. i.`` and after ``Ebene P`` and ``Ebene legen``). Preserved 1882 forms: ``ausserhalb``, ``d. i.``, ``u. s. w.``, ``in der That``, trailing em-dash after ``Ebene ABC. —``.
+- **Figures:** None.

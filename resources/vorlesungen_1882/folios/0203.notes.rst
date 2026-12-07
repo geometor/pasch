@@ -1,0 +1,9 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 193 (running header ``§ 23. Die stetige Zahlenreihe in der Geometrie.``; gathering signature ``PASCH, Vorlesungen.`` / ``13`` at foot).
+- **Section:** ``sec_23`` (§ 23. Die stetige Zahlenreihe in der Geometrie).
+- **Textual notes:**
+  - Opens with displayed coordinate definitions continuing p. 192; ends mid-sentence continuing on p. 194.
+  - Continues numbered analytical definitions with items ``6.`` and ``7.``.
+  - Vertical matrix/determinant rules in the Cauchy-Binet identity are lightly inked on outer edges in the 1882 scan; rendered cleanly with ``vmatrix`` environments.
+  - Uninked periods at the ends of items ``6.`` (``genannt.``) and ``7.`` (``ist.``) restored per standard punctuation.
+- **Figures:** None.

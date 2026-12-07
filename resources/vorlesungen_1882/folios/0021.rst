@@ -1,0 +1,11 @@
+Geraden, :math:`C` zwischen :math:`A` und :math:`B`, :math:`D` zwischen :math:`B` und :math:`C`, so liegt :math:`C` zwischen :math:`A` und :math:`D`.
+
+Dem siebenten Grundsatze entspricht:
+
+**14. Lehrsatz.** — Liegen :math:`A, B, C, D` in gerader Linie, :math:`B` zwischen :math:`A` und :math:`C`, zugleich :math:`B` zwischen :math:`A` und :math:`D`, so liegt :math:`A` nicht zwischen :math:`C` und :math:`D`.
+
+Diesen kann man aber aus 7. und 12. herleiten, mit Benutzung von 13. Läge nämlich unter jenen Voraussetzungen :math:`A` zwischen :math:`C` und :math:`D`, so läge (13) :math:`A` zwischen :math:`B` und :math:`D`, während doch :math:`B` zwischen :math:`A` und :math:`D` liegen soll (7).
+
+Nach (6) liegt entweder :math:`C` zwischen :math:`A` und :math:`D` und mithin (13) zwischen :math:`B` und :math:`D`, oder :math:`D` zwischen :math:`A` und :math:`C` und mithin (13) zwischen :math:`B` und :math:`C`, jedenfalls (7) :math:`B` nicht zwischen :math:`C` und :math:`D`, d. h.:
+
+**15. Lehrsatz.** — Liegen :math:`A, B, C, D` in gerader Linie, :math:`B` zwischen :math:`A` und :math:`C`, zugleich :math:`B` zwischen :math:`A` und :math:`D`, so liegt :math:`B` nicht zwischen :math:`C` und :math:`D`.

@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``3``; running header ``Einleitung.``; gathering signature ``1*`` printed at foot.
+- **Print condition:** Clean scan; occasional fine dots/periods slightly light in IA binarization (e.g., sentence periods after ``muss.``, ``hat.``, ``wird.``). Horizontal rule divides second and third paragraphs.
+- **Section:** Continues *Einleitung* (``einleitung``).
+- **Figures:** None.

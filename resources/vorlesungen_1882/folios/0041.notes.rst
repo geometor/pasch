@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 31.
+- **Section:** ``sec_04`` (§ 4. Vom Ebenenbüschel); defines half-planes (``Schenkel GA``), ``Ebenenbündel``, ``Ebenenbüschel``, and betweenness of half-planes. Final word ``zwischen`` continues onto p. 32 / folio ``0042``.
+- **Running header:** ``§ 4. Vom Ebenenbüschel.`` (center; ``§`` faint, periods dropped), ``31`` (right).
+- **Print condition & orthography:** Clean scan; ``Ebenenbündel`` and ``Ebenenbüschel`` printed with German letterspacing (*Sperrsatz*) for emphasis; minor bitonal erosion on umlaut dots in ``für``, ``Büschels``, ``nöthig``. Preserved 1882 forms: ``ausserhalb``, ``heisst``, ``Axe``, ``u. s. w.``, ``resp.``, ``nöthig``, ``dass``, ``nothwendig``, trailing em-dash after ``von P. —``.
+- **Figures:** None.

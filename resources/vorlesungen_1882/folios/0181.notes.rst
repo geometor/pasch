@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 171 (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Continues italic theorem from p. 170 (folio 0180); final equation continues onto p. 172 (folio 0182).
+- **Typography & orthography:** Preserves 1882 orthography (``schliessen``, ``Verhältniss``, ``Werthe``, ``Werth``, ``andern``, ``so lange``, ``permutirt``).
+- **Footnotes:** One printed footnote (``*) Mit der Einschränkung, welche in § 23 zur Sprache kommt.``).
+- **Figures:** None.

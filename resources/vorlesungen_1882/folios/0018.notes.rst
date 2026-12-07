@@ -1,0 +1,11 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``8``; running header ``§ 1. Von der geraden Linie.``.
+- **Print condition:** Crisp scan; some thin connecting horizontal rules inside the six inline collinear-point diagrams are slightly broken in binarization, while all dots and letter labels remain sharp. Minor dot dropouts on ``Def. 3`` and ``(IV).``.
+- **Section:** Continues ``§ 1. Von der geraden Linie.`` (``sec_01``); completes proof of Theorem 3, introduces Definition 3 (*gerade Linie / Gerade*), and states Theorem 4 (*4. Lehrsatz.*).
+- **Figures:** Six unnumbered inline collinear-point diagrams:
+  - ``0018.g1.png`` — ``A, C, B, D`` (``[144, 286, 572, 367]``, 428 × 81 px).
+  - ``0018.g2.png`` — ``D, A, B, C`` (``[144, 440, 575, 520]``, 431 × 80 px).
+  - ``0018.g3.png`` — ``A, B, C, D`` (``[144, 542, 575, 622]``, 431 × 80 px).
+  - ``0018.g4.png`` — ``A, D, B, C`` (``[144, 696, 573, 777]``, 429 × 81 px).
+  - ``0018.g5.png`` — ``C, B, A, D`` (``[145, 1409, 573, 1489]``, 428 × 80 px).
+  - ``0018.g6.png`` — ``A, C, D, B`` (``[143, 1612, 569, 1693]``, 426 × 81 px).

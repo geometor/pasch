@@ -1,0 +1,23 @@
+Oder: Liegen die Punkte :math:`C` und :math:`D` innerhalb der Strecke :math:`AB`, der Punkt :math:`D` ausserhalb der Strecke :math:`AC`, so liegt der Punkt :math:`D` innerhalb der Strecke :math:`BC`.
+
+Wenn wir nun den Punkt :math:`C` innerhalb der Strecke :math:`AB` und den Punkt :math:`D` innerhalb der Strecke :math:`BC` annehmen, so zeigt sich, dass der Punkt :math:`C` innerhalb der Strecke :math:`AD` liegt. Diese Bemerkung drängt sich ebenso unmittelbar auf, wie die vorhergehenden; allein sie lässt sich mit ihnen in einen Zusammenhang bringen, dessen Angabe nicht unterbleiben darf. So kommt es, dass die neue Beziehung nicht als Grundsatz, sondern als Lehrsatz auftritt.
+
+**1. Lehrsatz.** — Liegt der Punkt :math:`C` innerhalb der Strecke :math:`AB`, der Punkt :math:`D` innerhalb der Strecke :math:`BC`, so liegt der Punkt :math:`C` innerhalb der Strecke :math:`AD`.
+
+.. figure:: 0016.g1.png
+   :alt: Straight segment AB with interior points C and D in order A, C, D, B
+   :class: archival-plate
+
+   Inline diagram: collinear points :math:`A, C, D, B` (p. 6).
+
+**Beweis.** — Da der Punkt :math:`D` innerhalb der Strecke :math:`BC` angenommen wird, so liegt :math:`C` ausserhalb der Strecke :math:`BD` (III); da :math:`C` innerhalb der Strecke :math:`AB`, :math:`D` innerhalb der Strecke :math:`BC`, so liegt :math:`D` auch innerhalb der Strecke :math:`AB` (IV); da :math:`C` und :math:`D` innerhalb der Strecke :math:`AB`, :math:`C` ausserhalb der Strecke :math:`BD`, so liegt :math:`C` innerhalb der Strecke :math:`AD` (V).
+
+Die Strecke :math:`CD` heisst ein Theil der Strecke :math:`AB`, wenn die letztere alle Punkte der ersteren enthält, aber nicht bloss diese (Definition 1).
+
+**2. Lehrsatz.** — Sind :math:`C` und :math:`D` Punkte der Strecke :math:`AB` und mindestens einer von ihnen innerhalb derselben gelegen, so ist die Strecke :math:`CD` ein Theil der Strecke :math:`AB`.
+
+**Beweis.** — Es liege :math:`C` innerhalb der Strecke :math:`AB`. Dann gehört :math:`D` zu einer der beiden Strecken :math:`AC` oder :math:`BC` (V), etwa zu :math:`BC`; folglich liegt :math:`C` innerhalb der Strecke :math:`AD` (1), und :math:`A` ist kein Punkt der Strecke :math:`CD` (III), deren sämmtliche Punkte zur Strecke :math:`AD` gehören (IV) und mithin auch zur Strecke :math:`AB` (IV), d. h. die Strecken :math:`CD` und :math:`AB` stehen in der durch Def. 1 geforderten Beziehung.
+
+Der erste Grundsatz ist schon bei der Formulirung der übrigen benutzt worden; denn ohne ihn konnte nicht von „der“ Strecke :math:`AB`, von „der“ Strecke :math:`BC` u. s. w. die Rede sein. Einer so trivialen Aussage, wie sie z. B. der dritte Grundsatz enthält, erst eine besondere Fassung zu geben, wird leicht für zwecklos gehalten werden. Aber sie ist in den vorstehenden Beweisen in Anwendung gebracht worden, und wir nehmen uns vor, *von allen Beweisgründen ohne Unterschied Rechenschaft abzulegen, auch von den unscheinbarsten*\ [#f0016_1]_.
+
+.. [#f0016_1] Vgl. § 12 Schluss.

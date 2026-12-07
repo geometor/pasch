@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 66.
+- **Section:** ``sec_09`` (*§ 9. Ausgedehntere Anwendung des Wortes „zwischen“.*).
+- **Print condition:** Clean scan; faded periods after ``10``, ``resp``, ``bewiesen``, and running-header ``9`` / ``„zwischen“``; faint umlauts on ``für``, ``bezüglich``, ``Bündel`` and faint primes on :math:`a'`, :math:`c'`, :math:`e'`, :math:`f'` (note tiny ink smudge above ``f'`` looking like double prime, clearly :math:`f'` parallel to :math:`e'`, :math:`g'`).
+- **Orthography preserved:** ``formuliren``, ``ausser``.
+- **Figures:** None.

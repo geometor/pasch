@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 94, running header ``§ 12. Von der Reciprocität``.
+- **Section:** ``sec_12`` (§ 12. Von der Reciprocität.), continuing sentence from p. 93 (folio 0103) and ending a paragraph cleanly at page bottom.
+- **Typography & Scan Notes:** Letterspaced emphasis (*Sperrdruck*) on ``reciproke`` and ``duale`` (paragraph 2) is rendered in italics. Faint umlaut dots (``prüfen``, ``für``, ``begründen``, ``Sätze``, ``gleichgültig``, ``zugänglich``) and faint periods after ``benutzt`` and ``erkannt`` restored. Preserves 1882 ``in Folge dessen``, ``Kenntniss``, ``unsern``, ``bloss``, ``Ueberlegung``.
+- **Figures:** None.

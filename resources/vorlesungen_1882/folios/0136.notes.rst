@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 126.
+- **Section:** ``§ 15. Herleitung einiger graphischen Sätze`` (deduction of the net separation theorem from continuity; philosophical critique of Felix Klein's continuity axiom for von Staudt's projective geometry, with footnotes citing Klein, Cantor, Dedekind, von Staudt, Thomae, Reye, Darboux, and Schur).
+- **Editorial notes:**
+  - Continues ``zusammen-`` / ``fallen kann)`` from folio 0135.
+  - The unnumbered inline diagram sits between ``Wären die Punkte B_2B_3... des Netzes`` and ``AB_0B_1 sämmtlich`` on the scan; in RST it is placed immediately above that paragraph to avoid splitting the sentence.
+  - Abbreviation periods faintly lost in bitonal thresholding of the two small-type footnotes (``Bd.``, ``S.``, ``vgl.``, ``ebendas.``, ``F.``) and umlauts/periods in body text (``während``, ``für``, ``wäre``, ``sollte.``, ``Projectivität``, ``zulässig``) are restored.
+  - Final clause ``ohne dem Sinne des`` continues on folio 0137.
+- **Figures:** ``0136.g1.png`` — unnumbered full-width inline diagram of collinear points ``A, B_0, B_1, D, B_n, C, P``.

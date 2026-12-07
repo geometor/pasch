@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 186 (running header ``§ 22. Coordinaten.``).
+- **Section:** ``sec_22`` (§ 22. Coordinaten).
+- **Textual notes:**
+  - Opens with four 3×3 determinant definitions concluding the final sentence of p. 185; ends mid-sentence before the displayed cross-ratio formulas at the top of p. 187.
+  - Subscripts ``4`` in ``y_4, z_4, p_4`` and ``2`` in ``y_2`` of ``v_3`` are partially faint in the 1882 scan; verified mathematically from the determinant cofactors.
+- **Figures:** None.

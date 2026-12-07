@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 123.
+- **Section:** ``§ 15. Herleitung einiger graphischen Sätze`` (transitivity of pair equivalence, reduction of Möbius net to equivalence, and beginning of the proof of the Fundamental Theorem of Projective Geometry — von Staudt's theorem).
+- **Editorial notes:**
+  - Continues italic sentence ``Grenz-`` / ``punkt A äquivalent sind...`` from folio 0132.
+  - The unnumbered full-width line diagram sits on the scan between ``folglich entweder D zwischen`` and ``A und E oder E zwischen A und D``; in RST it is placed immediately above the final paragraph to keep the sentence unbroken.
+  - Faintly lost umlauts/periods in scan thresholding (``äquivalent``, ``getrennt.``, ``Geraden.``, ``für``, ``Sätze``, ``zurückgelangt.``, ``übergeführt``) are restored.
+  - Final phrase ``dem Paare DE für`` continues on folio 0134.
+- **Figures:** ``0133.g1.png`` — unnumbered full-width inline diagram of collinear points ``A, B, F, G, C_1, B_1, C, B_n, C_\lambda, D, C_{\lambda+1}, E``.

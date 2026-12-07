@@ -1,0 +1,60 @@
+.. math::
+
+   (\alpha\beta b\xi) = \frac{(\alpha\beta ba)}{(\alpha\beta\xi a)} = \frac{1 + m}{1 - (a\beta\xi\alpha)} = \frac{1 + m}{1 + \frac{m}{(a\beta b\xi)}},
+
+.. math::
+
+   \bigl(1 - (a\beta bx)\bigr)\bigl(m + (a\beta b\xi)\bigr) = (1 + m)(a\beta b\xi).
+
+Wird :math:`x` ein Doppelpunkt, werden also :math:`(a\beta bx)` und :math:`(a\beta b\xi)` einer
+und derselben Zahl :math:`\varphi` gleich, so kommt: :math:`\varphi^2 + 2m\varphi = m` und
+
+.. math::
+
+   \varphi = -m \pm \sqrt{m(m + 1)}.
+
+Diese beiden Werthe von :math:`\varphi` sind die Coordinaten der Doppelpunkte
+:math:`f` und :math:`g` im Netze :math:`a\beta b`. Da :math:`m(m + 1) < (1 + m)^2`, so entspricht
+dem oberen Zeichen ein Werth :math:`(a\beta bf)` zwischen :math:`0` und :math:`1`, dem
+unteren ein Werth :math:`(a\beta bg) < -m`.
+
+Beide Werthe sind im Allgemeinen *irrational*, und es entsteht
+daher die Frage, was dieselben geometrisch zu bedeuten haben.
+Dabei können wir uns auf den Fall beschränken, wo die gegebenen
+Punkte :math:`a, \alpha, b, \beta` eigentliche Punkte einer Geraden sind; :math:`m` ist
+dann eine positive rationale Zahl und bezeichnet, als Index im
+Netze :math:`a\beta b` aufgefasst, die Lage des Punktes :math:`\alpha` oder eines von :math:`\alpha`
+nicht merklich verschiedenen Punktes, der für die weitere Betrachtung
+an Stelle von :math:`\alpha` tritt. Der Index von :math:`f` in jenem Netze
+
+.. math::
+
+   (a\beta bf) = x, \qquad \text{wo } 0 < x < 1,
+
+ist im Allgemeinen irrational, aber auch wenn er rational ist, so
+kann es vorkommen, dass er mehr Constructionen verlangt, als die
+Figur auszuführen gestattet. Man bestimme nun die positive ganze
+
+.. figure:: 0208.g1.png
+   :class: archival-plate
+   :alt: Unnumbered inline diagram showing points a, b, A_v, f', B_v, e_2, e_1, beta, alpha on a line
+
+Zahl :math:`\lambda` so gross, dass der dem Index :math:`\lambda` im Netze :math:`\beta ab` entsprechende
+Punkt :math:`e_1` mit :math:`\beta` eine Strecke begrenzt, welche nicht grösser ist, als
+die auf Seite 188 definirte Strecke :math:`MN`. Wenn im Netze :math:`a\beta e_1`
+den Indices :math:`2, 3, \ldots` die Punkte :math:`e_2, e_3, \ldots` entsprechen, so ist
+
+.. math::
+
+   (a\beta be_1) = \frac{1}{\lambda}, \qquad (a\beta be_2) = \frac{2}{\lambda}, \qquad (a\beta be_3) = \frac{3}{\lambda}, \ldots;
+
+die Gebilde :math:`ae_1\beta e_2`, :math:`ae_2 e_1 e_3`, :math:`ae_3 e_2 e_4`, :math:`\ldots` sind harmonisch, und
+nach § 14 Seite 117 sind die Strecken :math:`e_1 e_2, e_2 e_3, \ldots` kleiner als
+die Strecke :math:`\beta e_1`, folglich auch kleiner als :math:`MN`. In der Reihe
+
+.. math::
+
+   0, \quad \frac{1}{w}, \quad \frac{2}{w}, \quad \ldots, \quad \frac{w - 1}{w}, \quad 1
+
+seien :math:`a_w, a_w + \frac{1}{w}` diejenigen Zahlen, zwischen denen :math:`x` liegt, :math:`A_w`
+und :math:`B_w` seien die entsprechenden Punkte, und in der Reihe :math:`2, 3,`

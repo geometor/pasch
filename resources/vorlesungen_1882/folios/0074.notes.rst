@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 64.
+- **Section:** Transition folio — concludes ``sec_08`` (*§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.*) and opens ``sec_09`` (*§ 9. Ausgedehntere Anwendung des Wortes „zwischen“.*), whose second paragraph continues onto p. 65 (folio ``0075``).
+- **Print condition:** Crisp scan; faded periods after ``Axe``, ``nicht``, ``Ebenen``, ``erblicken``, ``wären`` and faded umlaut on ``Büschels``, ``Grundsätzen`` restored cleanly. Note running header prints ``Anwenduug`` (inverted ``n`` for ``u`` in ``Anwendung``) in the original type.
+- **Orthography preserved:** ``Axe``, ``Ueberhaupt``, ``ausserhalb``, ``Theil``, ``Uebersicht``, ``Werth``, ``nothwendig``, ``Indess``.
+- **Figures:** None.

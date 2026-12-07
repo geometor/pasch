@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 178 (running header ``§ 22. Coordinaten.``).
+- **Section:** ``sec_22`` (§ 22. Coordinaten).
+- **Textual notes:**
+  - Begins mid-word ``lich`` continuing ``schliess-`` from p. 177.
+  - Fig. 68 is set flush left beside the opening lines of the second paragraph; embedded cleanly above the paragraph in RST.
+- **Figures:**
+  - ``0188.g1.png`` — **Fig. 68** (planar net ``abce`` with projections ``e_1, e_2, e_3`` and point ``p`` projecting to ``p_1, p_2, p_3`` on sides ``bc, ca, ab``), raw crop bbox ``[152, 613, 680, 1211]``.

@@ -1,0 +1,54 @@
+Es war aber noch nicht zu erkennen, ob sich die analytische Behandlung
+auf alle Elemente ausdehnen lässt.
+
+Zuerst waren Zahlen zur Unterscheidung der Elemente von
+Netzen in einförmigen Gebilden eingeführt worden; wir werden demgemäss
+auch jetzt zuerst ein einförmiges Gebilde in Betracht ziehen.
+Es seien :math:`a, b, e` beliebige Punkte einer Geraden, welche den eigentlichen
+Punkt :math:`p` enthält, und in dieser Geraden mögen die eigentlichen
+Punkte :math:`f` und :math:`g` auf verschiedenen Seiten von :math:`p` angenommen
+werden. Im Netze :math:`abe` kann ich (§ 21 Seite 176) einen eigentlichen
+Punkt :math:`B` zwischen :math:`f` und :math:`p`, einen eigentlichen Punkt :math:`E` zwischen
+:math:`p` und :math:`g`, endlich einen nicht zur Strecke :math:`BE` gehörigen Punkt :math:`A`
+construiren, so dass :math:`BE` durch :math:`Ap`
+getrennt werden, und um festzustellen,
+ob :math:`p` zum Netze :math:`abe` gehört, brauche
+ich nur die Beziehung jenes Punktes
+zum Netze :math:`ABE` zu untersuchen.
+
+.. figure:: 0198.g1.png
+   :class: archival-plate
+   :alt: Unnumbered inline diagram showing line segment BE with points h, p, k and approximating points h', k'
+
+Wenn nun der Punkt :math:`p` einen
+Index im Netze :math:`ABE` besitzt, so ist der letztere jedenfalls zwischen
+:math:`0` und :math:`1` gelegen (§ 21 Seite 176); es wird daher genügen, die
+Punkte des Netzes :math:`ABE`, welche den Indices
+
+.. math::
+
+   \frac{1}{2}; \quad \frac{1}{3}, \frac{2}{3}; \quad \frac{1}{4}, \frac{2}{4}, \frac{3}{4}; \quad \ldots
+
+entsprechen, der Reihe nach zu construiren und darauf zu achten,
+ob man unter ihnen dem Punkte :math:`p` begegnet.
+
+Allein nach den bereits in den beiden ersten Paragraphen
+(Seite 18 und 25, vergl. auch § 15 Schluss) gemachten Bemerkungen
+ist diese Construction nicht beliebig weit auszudehnen, vielmehr
+lässt sich allemal unter Berücksichtigung der Verhältnisse des einzelnen
+Falles eine Grenze angeben, welche man nicht zu überschreiten
+hat. Um eine solche Grenze zu ermitteln, geht man von
+der Erwägung aus:
+
+   dass man in jedem einzelnen Falle eine Strecke :math:`MN`
+   anzugeben vermag, innerhalb deren einzelne Punkte
+   nicht mehr von einander unterschieden werden, und
+   dass von jeder congruenten oder kleineren Strecke
+   dasselbe gilt.
+
+(Vergl. die Einleitung, Seite 3.) Man mache nun auf der Geraden
+:math:`ab` zu beiden Seiten von :math:`p` die Strecken :math:`ph` und :math:`pk` mit :math:`MN` congruent
+und bestimme zwei Punkte :math:`h'` und :math:`k'` des Netzes :math:`ABE`,
+welche zwischen :math:`p` und :math:`h`, resp. zwischen :math:`p` und :math:`k` fallen; die Indices
+von :math:`h'` und :math:`k'` im Netze :math:`ABE` sind positive echte Brüche,
+welche — auf den kleinsten gemeinschaftlichen Nenner gebracht —

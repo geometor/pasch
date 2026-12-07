@@ -1,0 +1,29 @@
+geht, so sind :math:`AB`, :math:`AC`, :math:`BC` Geraden dieser Ebene, welche auch durch die Gerade :math:`AB` und den Punkt :math:`C` oder durch die Geraden :math:`AB` und :math:`AC` bestimmt wird; nehme ich in der Geraden :math:`AB` den Punkt :math:`D` (von :math:`A` und :math:`B` verschieden) und in der Geraden :math:`AC` den Punkt :math:`E` (von :math:`A` und :math:`C` verschieden, also :math:`D` von :math:`E` verschieden), so ist unter derselben Voraussetzung auch :math:`DE` eine Gerade jener Ebene und muss der Geraden :math:`BC` in einem Punkte begegnen.
+
+.. figure:: 0066.g1.png
+   :alt: Fig. 18
+   :class: archival-plate
+
+   Fig. 18.
+
+Ich werde jetzt nachweisen, dass dieses Verhalten der Geraden :math:`BC` und :math:`DE` von der Existenz einer durch :math:`ABC` gehenden Ebene unabhängig ist, d. h. dass die Geraden :math:`BC` und :math:`DE` sich unter allen Umständen schneiden.
+
+Zum Beweise\ [#f0066_1]_ nehme ich eine eigentliche Gerade zu Hülfe, welche keiner der vier Geraden :math:`AB`, :math:`AC`, :math:`BC`, :math:`DE` begegnet, und in ihr die eigentlichen Punkte :math:`KLM` derart, dass :math:`ABC` weder mit :math:`K` noch mit :math:`M` durch Ebenen verbunden werden können. In der Geraden :math:`MA` wähle ich den eigentlichen Punkt :math:`\alpha` (von :math:`M` und :math:`A` verschieden) und bezeichne den Durchschnittspunkt der Geraden :math:`KA` und :math:`L\alpha` in der Ebene :math:`AKM` mit :math:`a`. Endlich lege ich durch :math:`a` eine Ebene :math:`P`, welche keinen der bisher erwähnten Punkte ausser :math:`a` enthält.
+
+.. figure:: 0066.g2.png
+   :alt: Fig. 19
+   :class: archival-plate
+
+   Fig. 19.
+
+Die Ebene :math:`P` wird vom Strahl :math:`KA` in :math:`a` getroffen, sie mag von den Strahlen :math:`KB`, :math:`KC`, :math:`KD`, :math:`KE` in den Punkten :math:`b`, :math:`c`, :math:`d`, :math:`e` überschritten werden. Diese Punkte sind unter einander und von den vorigen verschieden; :math:`abc` liegen nicht in gerader Linie; dagegen liegen :math:`abd` in einer Geraden (in den Ebenen :math:`P` und :math:`ABK`), ebenso :math:`ace` (in den Ebenen :math:`P` und :math:`ACK`).
+
+.. figure:: 0066.g3.png
+   :alt: Fig. 20
+   :class: archival-plate
+
+   Fig. 20.
+
+Sind :math:`a'b'c'd'e'` die Durchschnittspunkte der Ebene :math:`P` mit den Strahlen :math:`MA`, :math:`MB`, :math:`MC`, :math:`MD`, :math:`ME`, so sind auch die Punkte :math:`a'b'c'd'e'` unter einander und von den Punkten :math:`ABCDEKLM\alpha` verschieden; :math:`a'b'd'` und :math:`a'c'e'` liegen je in einer Geraden, aber nicht :math:`a'b'c'`. Da diese Figuren in einer Ebene enthalten sind, so
+
+.. [#f0066_1] Zuerst in einer Vorlesung December 1873 gegeben.

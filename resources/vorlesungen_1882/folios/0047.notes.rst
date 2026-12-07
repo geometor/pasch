@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 37.
+- **Section:** ``sec_05`` (§ 5. Vom Strahlenbündel); introduces the connecting ray ``ST`` of two bundles, shows a ray always joins an arbitrary bundle and a proper (*eigentliches*) bundle, and begins analyzing three bundles ``S, T, U`` determining a plane ``P`` (continues onto p. 38 / folio ``0048``).
+- **Running header (1882 printer's error, preserved diplomatically):** Prints ``§ 5. Vom Ebenenbündel.`` (umlaut and period after ``5`` faint) instead of ``§ 5. Vom Strahlenbündel.``, with ``37`` at right.
+- **Print condition & orthography:** Clean scan with light bitonal erosion on several periods (after ``gelegen``, ``bestimmt``, ``ertheilen``, ``sind``, ``bezeichnen``, ``S``), the colon after ``sagen``, and several umlaut dots. Stray ink dot before ``Ebene`` in paragraph 2. Preserved 1882 forms: ``construiren``, ``dass``, ``andern``, ``ertheilen``, ``existiren``, ``von einander``, ``resp.``, ``folgendermassen``.
+- **Figures:** None.

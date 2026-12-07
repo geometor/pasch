@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 131 (signature ``9*`` at bottom right).
+- **Section:** ``§ 16. Projective einförmige Gebilde`` (construction of conjugate point in an involution, elliptic vs. hyperbolic separation property, double elements of superposed projective forms and harmonic involution).
+- **Editorial notes:**
+  - Continues sentence from p. 130 (folio 0140) and breaks mid-sentence at bottom onto p. 132 (folio 0142).
+  - ``projectiven`` is printed twice in ``zwischen aufeinanderliegenden projectiven Gebilden`` (preserved verbatim as in the 1882 text).
+  - Faint scan umlauts and ellipsis dots (``Ebenenbüschel``, ``Strahlenbüschel``, ``lässt``, ``übertragen``, ``können``, ``erwähnenden``, ``\dots``) are restored.
+  - Footnote ``*)`` mapped to folio-scoped ``[#f0141_1]_``.
+- **Figures:** None.

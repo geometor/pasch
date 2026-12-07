@@ -1,0 +1,51 @@
+Ebene liegen, und projiciren :math:`e` aus den Punkten :math:`a, b, c, d` auf die
+Ebenen resp. :math:`bcd, cda, dab, abc` nach :math:`e_1, e_2, e_3, e_4`. Die Ebene
+:math:`abe` mag die Gerade :math:`cd` im Punkte :math:`e_{12}` schneiden, die Ebene :math:`ace`
+die Gerade :math:`bd` im Punkte :math:`e_{13}` u. s. w. Sind :math:`p_{12}, p_{23}, p_{34}` Punkte
+resp. der Netze :math:`cde_{12}, ade_{23}, abe_{34}`, ist :math:`p` der Durchschnittspunkt
+der Ebenen :math:`abp_{12}, bcp_{23}, cdp_{34}`, und werden die Geraden :math:`ac, ad`,
+:math:`bd` resp. von den Ebenen :math:`bdp, bcp, acp` in den Punkten :math:`p_{24}, p_{23}`,
+:math:`p_{13}` getroffen, so sind :math:`p_{24}, p_{23}, p_{13}` Punkte resp. der Netze :math:`ace_{24}`,
+:math:`ade_{23}, bde_{13}`; denn wenn man noch :math:`p` aus :math:`a, b, c, d` resp. auf :math:`bcd`,
+:math:`cda, dab, abc` nach :math:`p_1, p_2, p_3, p_4` projicirt, so ist in der Ebene
+:math:`cda` der Punkt :math:`e_2` aus :math:`c, d, a` auf resp. :math:`da, ac, cd` nach :math:`e_{23}, e_{24}`,
+:math:`e_{12}` projicirt, ebenso :math:`p_2` nach :math:`p_{23}, p_{24}, p_{12}`, folglich liegt :math:`p_{24}` im Netze
+:math:`ace_{24}` u. s. w.; und man bemerkt, dass die Punkte :math:`p_1, p_2, p_3, p_4`
+resp. zu den Netzen :math:`bcde_1, cdae_2, dabe_3, abce_4` gehören. Jeder
+Punkt :math:`p`, welcher sich aus :math:`a, b, c, d` auf resp. :math:`bcd, cda, dab, abc`
+nach Punkten der Netze :math:`bcde_1, cdae_2, dabe_3, abce_4` projicirt, wird
+ein Punkt des Netzes :math:`abcde` genannt; die Gerade :math:`cd` wird von
+der Ebene :math:`abp` in einem Punkte :math:`p_{12}` des Netzes :math:`cde_{12}` getroffen
+u. s. w. Insbesondere sind alle Punkte der Netze :math:`bcde_1, cdae_2`,
+:math:`dabe_3, abce_4` zum Netze :math:`abcde` zu rechnen.
+
+Es seien :math:`x_1 x_2 x_3` die Coordinaten von :math:`p_4` im Netze :math:`abce_4`, also
+
+.. math::
+
+   \frac{x_2}{x_3} = (bce_{14}p_{14}), \qquad \frac{x_3}{x_1} = (cae_{24}p_{24}), \qquad \frac{x_1}{x_2} = (abe_{34}p_{34}).
+
+Dann kann man die Zahl :math:`x_4` so hinzufügen, dass :math:`x_2 x_3 x_4` die Coordinaten
+von :math:`p_1` im Netze :math:`bcde_1` werden, dass also noch
+
+.. math::
+
+   \frac{x_3}{x_4} = (cde_{12}p_{12}), \qquad \frac{x_4}{x_2} = (dbe_{13}p_{13}).
+
+Aus den Werthen von :math:`(ace_{24}p_{24})` und :math:`(cde_{12}p_{12})`, oder von
+:math:`(abe_{34}p_{34})` und :math:`(bde_{13}p_{13})` folgt:
+
+.. math::
+
+   \frac{x_4}{x_1} = (dae_{23}p_{23}).
+
+Die Zahlen :math:`x_1 x_2 x_3 x_4` haben also die Eigenschaft, dass :math:`x_2 x_3 x_4` die
+Coordinaten von :math:`p_1` im Netze :math:`bcde_1`, :math:`x_3 x_4 x_1` die von :math:`p_2` im Netze
+:math:`cdae_2`, :math:`x_4 x_1 x_2` die von :math:`p_3` im Netze :math:`dabe_3`, :math:`x_1 x_2 x_3` die von :math:`p_4` im
+Netze :math:`abce_4` vorstellen. Solche Zahlen sind auch dann vorhanden,
+wenn :math:`p` mit zweien der Punkte :math:`abcd` in gerader Linie liegt, aber
+in keinen dieser Punkte fällt. Liegt :math:`p` z. B. in der :math:`ab`, aber nicht
+in :math:`a` oder :math:`b`, so fallen :math:`p_1 p_2 p_3 p_4` nach resp. :math:`bapp`, und man hat
+:math:`x_3 = 0, x_4 = 0`, aber :math:`x_1, x_2` nicht Null. Vereinigt sich :math:`p` mit einem
+der Punkte :math:`abcd`, so wird eine der Projectionen :math:`p_1 p_2 p_3 p_4` unbestimmt;
+fällt :math:`p` z. B. nach :math:`a`, so wird :math:`p_1` unbestimmt, :math:`p_2 p_3 p_4` fallen

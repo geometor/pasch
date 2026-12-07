@@ -1,0 +1,9 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 26.
+- **Section transition:** Mid-page transition from ``sec_02`` (§ 2. Von den Ebenen; concludes 12. Lehrsatz and its proof) to ``sec_03`` (§ 3. Vom Strahlenbüschel.). Final italic word ``Lie-`` continues onto p. 27 / folio ``0037`` (``gen``).
+- **Running header:** ``26`` (left), ``§ 3. Vom Strahlenbüschel.`` (center; periods and umlaut dots faint).
+- **Original 1882 printer's errors (preserved diplomatically):**
+  1. Proof of 12. Lehrsatz, line 16: prints ``die Gerade AC von BD zwischen A' und C`` (mathematically ``A'C``, since ``M`` lies between ``A'`` and ``C``).
+  2. Proof of 12. Lehrsatz, line 21: prints ``so hat sie auch mit der Strecke A'M keinen Punkt gemein (10)`` (mathematically ``A'B``, the third side of triangle ``A'BM``).
+- **Print condition & orthography:** Clean scan; fine dots in ``Fig 8`` and umlaut/i-dots faintly eroded. Preserved 1882 forms: ``dass``, ``fixire``, ``schliessen``.
+- **Figures:**
+  - ``0036.g1.png`` — **Fig. 8.** (left-margin woodcut beside Beweis of 12. Lehrsatz; points ``A``, ``D``, ``A'``, ``B``, ``C``, ``M``; bbox ``[144, 462, 574, 782]``).

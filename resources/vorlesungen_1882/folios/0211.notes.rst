@@ -1,0 +1,12 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), Carnegie Institute of Technology Library copy.
+- **Printed page:** 201 (running header ``§ 23. Die stetige Zahlenreihe in der Geometrie.``; gathering signature ``PASCH, Vorlesungen`` / ``13`` at foot).
+- **Section:** ``sec_23`` (§ 23. Die stetige Zahlenreihe in der Geometrie), followed by printed *Berichtigungen.* (errata list) after a horizontal rule.
+- **Textual notes:**
+  - Continues mid-sentence from p. 200 and concludes § 23 and the main body of the treatise.
+  - Cross-reference to ``§ 1 Seite 18``.
+  - Fig. 69 (final numbered figure in the treatise) is set flush left beside lines 3–13 of the closing paragraph; placed cleanly immediately after the paragraph so the mid-sentence join from p. 200 stays unbroken.
+  - In *Berichtigungen.*, line 3 literally prints ``lies „Calcul“ statt „Calcul“`` (the 1882 Teubner typesetter inadvertently corrected both occurrences in the erratum itself); preserved verbatim.
+  - Lines 4–5 of *Berichtigungen.* explicitly confirm the swapped ``p_1`` / ``p_2`` erratum recorded on folio ``0195`` (p. 185).
+  - Note gathering signature ``13`` repeated at foot of p. 201 (sheet 13 also starts on p. 193; p. 201–[202] forms the final leaf).
+- **Figures:**
+  - ``0211.g1.png`` — **Fig. 69** (perpendicular rays ``AD`` and ``aB`` to line ``a'Aa``, chord ``AB``, and ray ``AE`` illustrating Euclidean, Gaussian/hyperbolic, and Riemannian/elliptic cases), raw crop bbox ``[161, 337, 510, 745]``.

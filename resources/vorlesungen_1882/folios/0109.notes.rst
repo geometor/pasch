@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 99, running header ``§ 12. Von der Reciprocität.``.
+- **Section:** ``sec_12`` (§ 12. Von der Reciprocität.), continuing ``Stamm-sätzen`` from p. 98 (folio 0108) and breaking mid-sentence to p. 100 (folio 0110).
+- **Signature:** Gathering signature ``7*`` at bottom right; omitted from body text.
+- **Typography & Scan Notes:** Clean 1-bit print; faint umlaut dots (``vervollständigt``, ``unerfüllt``, ``Lehrsätze``, ``Wörter``, ``täglichen``, ``müssen``) restored. Preserves 1882 ``bloss``, ``Disciplinen``, ``Theil``, ``Thatsache``, ``Thatsachen``, ``andern``.
+- **Figures:** None.

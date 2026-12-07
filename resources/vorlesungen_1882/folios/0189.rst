@@ -1,0 +1,47 @@
+Dies bleibt auch dann richtig, wenn :math:`p` auf einer Seite des Dreiecks
+:math:`abc`, aber nicht in einer Ecke liegt. Fällt :math:`p` z. B. in die :math:`ab`, aber
+nicht nach :math:`a` oder :math:`b` selbst, so fallen :math:`p_1 p_2 p_3` resp. nach :math:`bap`, und
+man hat :math:`x_3 = 0`, während :math:`x_1` und :math:`x_2` von Null verschieden sind.
+Liegt :math:`p` aber in einer Ecke jenes Dreiecks, so wird einer der Punkte
+:math:`p_1 p_2 p_3` unbestimmt, wenn :math:`p` sich z. B. mit :math:`a` deckt, so wird :math:`p_1` unbestimmt,
+:math:`p_2` und :math:`p_3` fallen nach :math:`a`, man nimmt :math:`x_2 = 0, x_3 = 0` und
+für :math:`x_1` eine beliebige endliche, von Null verschiedene Zahl.
+
+Da von den Quotienten :math:`x_2 : x_3, x_3 : x_1, x_1 : x_2` höchstens einer
+unbestimmt werden kann, so liefern die Zahlen :math:`x_1, x_2, x_3` mindestens
+für zwei von den Punkten :math:`p_1, p_2, p_3` oder von den Strahlen :math:`ap_1`,
+:math:`bp_2, cp_3` bestimmte Lagen und also stets den Punkt :math:`p` als Durchschnittspunkt
+dieser Strahlen. Umgekehrt werden durch :math:`p` die drei
+Zahlen nicht vollkommen bestimmt, vielmehr sind mit dem Werthsystem
+:math:`(x_1, x_2, x_3)` als Repräsentanten des Punktes :math:`p` allemal unendlich
+viele andere gleichberechtigt, nämlich alle Systeme :math:`(\varrho x_1, \varrho x_2, \varrho x_3)`,
+wo :math:`\varrho` eine beliebige endliche, von Null verschiedene Zahl
+bedeutet. Wenn wir daher :math:`x_1, x_2, x_3` Coordinaten des Punktes
+:math:`p` im Netze :math:`abce` nennen, so sind diese Coordinaten als homogene
+zu bezeichnen. Abgesehen davon, dass sie nicht gleichzeitig
+Null werden können, unterliegen die Coordinaten noch der Beschränkung,
+dass ihre Verhältnisse rationale Zahlen sein müssen,
+können jedoch im Uebrigen beliebig angenommen werden.
+
+Für alle Punkte der Netze :math:`bce_1, cae_2, abe_3` — aber nur für
+diese — ist beziehungsweise :math:`x_1 = 0, x_2 = 0, x_3 = 0`. Die Punkte
+:math:`a, b, c` haben der Reihe nach die Repräsentanten :math:`(1, 0, 0), (0, 1, 0)`,
+:math:`(0, 0, 1)` und heissen der erste, zweite, dritte Fundamentalpunkt.
+Der Punkt :math:`e` hat die Coordinaten :math:`(1, 1, 1)` und heisst
+der Einheitspunkt. Die drei Fundamentalpunkte (in fester
+Reihenfolge) bestimmen mit dem Einheitspunkte das Coordinatensystem.
+
+Nimmt man jetzt auf einer Ebene vier feste Geraden :math:`ABCE`
+an, von denen keine drei durch einen Punkt laufen, und nennt jede
+Gerade :math:`G`, für welche zwei von den Doppelverhältnissen :math:`A(BCEG)`,
+:math:`B(CAEG)`, :math:`C(ABEG)` existiren, eine Gerade des Netzes
+:math:`ABCE`, so kann man für die Geraden dieses Netzes homogene
+Coordinaten :math:`u_1, u_2, u_3` derart einführen, dass im Allgemeinen
+
+.. math::
+
+   \frac{u_2}{u_3} = A(BCEG), \qquad \frac{u_3}{u_1} = B(CAEG), \qquad \frac{u_1}{u_2} = C(ABEG).
+
+Existiren zwei von diesen Doppelverhältnissen, so existirt auch das
+dritte, ausser wenn :math:`G` eine der Geraden :math:`ABC` ist. Für :math:`A` nimmt
+man als Coordinaten :math:`(1, 0, 0)` oder :math:`(\varrho, 0, 0)`, für :math:`B` :math:`(0, 1, 0)` oder

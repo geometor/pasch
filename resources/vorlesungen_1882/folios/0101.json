@@ -1,0 +1,30 @@
+{
+  "folio": "0101",
+  "printed_page": "91",
+  "section": "sec_11",
+  "sections_present": [
+    "sec_11"
+  ],
+  "running_header": "§ 11. Harmonische Gebilde",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0101.g1",
+      "file": "0101.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        136,
+        594,
+        637,
+        659
+      ],
+      "figure_number": 36,
+      "label": "Fig. 36",
+      "caption": "Fig. 36.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

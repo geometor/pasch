@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 119.
+- **Section:** ``§ 15. Herleitung einiger graphischen Sätze`` (definition of Möbius net ``AB_0B_1``, projective invariance, and subdivision construction via Fig. 42).
+- **Editorial notes:**
+  - Footnote ``*)`` cites Möbius, *Der barycentrische Calcul*, II.6.
+  - In the printed caption of ``Fig. 42``, bitonal thresholding thins the crossbar of ``4``; sequence between Fig. 41 (p. 116) and Fig. 43 (p. 120) confirms ``Fig. 42``.
+  - Line 23 prints ``Netzes AB_0P_1`` verbatim (note that geometrically ``B_0, P_1, P_n`` lie on ``B_0\alpha`` with limit point ``\alpha``).
+  - Final word ``Man`` continues on folio 0130.
+- **Figures:** ``0129.g1.png`` — ``Fig. 42`` showing lines ``f``, ``g``, points ``A, B_0, C_1, B_1, C_n, B_n`` on ``f``, ``\alpha, \gamma, \beta`` on ``g``, and projection centers ``P_1, P_n``.

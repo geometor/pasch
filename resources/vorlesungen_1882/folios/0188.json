@@ -1,0 +1,30 @@
+{
+  "folio": "0188",
+  "printed_page": "178",
+  "section": "sec_22",
+  "sections_present": [
+    "sec_22"
+  ],
+  "running_header": "§ 22. Coordinaten.",
+  "witness": "ia:vorlesungenubern028832mbp",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0188.g1",
+      "file": "0188.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        152,
+        613,
+        528,
+        598
+      ],
+      "figure_number": 68,
+      "label": "Fig. 68",
+      "caption": "Fig. 68.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

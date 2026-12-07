@@ -1,0 +1,13 @@
+eigentliche Punkte von :math:`g`, :math:`e'f'` die homologen Punkte, :math:`g'` deren Verbindungslinie, so ist :math:`g'` durch :math:`g` völlig bestimmt, und wir sagen: :math:`g` und :math:`g'` sind homologe Geraden bei der gegebenen Congruenz. Wird endlich mit :math:`P` irgend eine eigentliche Ebene bezeichnet, und sind in ihr :math:`hik` drei eigentliche Punkte, nicht in gerader Linie, :math:`h'i'k'` die homologen Punkte, :math:`P'` deren Ebene, so ist auch :math:`P'` durch :math:`P` bestimmt, und wir nennen die Ebenen :math:`PP'` homolog bei der Congruenz :math:`FF'`. Vermöge dieser Congruenz wird also jeder nur aus eigentlichen Punkten, Geraden und Ebenen bestehenden Figur eine völlig bestimmte Figur, nämlich die aus den homologen Elementen zusammengesetzte, als homologe entsprechen, und je zwei homologe Figuren werden congruent sein. Zur Begründung eines solchen Entsprechens sind zwei congruente Figuren von der Beschaffenheit wie :math:`abc` und :math:`a'b'c'` genügend.
+
+Aber das Entsprechen bleibt nicht auf eigentliche Elemente beschränkt. Es sei :math:`d` ein beliebiger Punkt; man wähle irgend zwei durch ihn gehende eigentliche Geraden :math:`lm`, bestimme die homologen Geraden :math:`l'm'` und bezeichne den Punkt :math:`l'm'` mit :math:`d'`. Dann ist unter Festhaltung der Congruenz :math:`FF'` der Punkt :math:`d'` durch :math:`d` bestimmt, da zu einem Strahlenbündel als homologe Figur ein Strahlenbündel gehört. Wir nennen :math:`d` und :math:`d'` homologe Punkte; es ist dann jedem Punkte ein und nur ein homologer Punkt zuzuordnen, und wenn der eine von zwei solchen Punkten ein eigentlicher Punkt ist, so ist es auch der andere.
+
+Wird jetzt in einer eigentlichen Geraden oder Ebene ein beliebiger Punkt angenommen, so liegt der homologe Punkt in der homologen Geraden oder Ebene. Punkten auf einer beliebigen Geraden oder auf einer beliebigen Ebene entsprechen ebensolche Punkte. Getrennten Punktpaaren auf einer Geraden entsprechen ebensolche Punktpaare.
+
+Somit unterliegt es keiner Schwierigkeit, auch jeder Geraden eine bestimmte homologe Gerade und jeder Ebene eine bestimmte homologe Ebene zuzuordnen. Dadurch aber erhält man zu jeder (aus beliebigen Punkten, Geraden und Ebenen bestehenden) Figur eine bestimmte homologe Figur, und wenn wir je zwei solche Figuren congruent nennen, so gelten folgende Sätze:
+
+1. Congruente Figuren haben alle graphischen Eigenschaften gemein.
+
+2. Wenn zwei Figuren congruent sind, so sind auch ihre homologen Theile congruent.
+
+Jede Figur ist sich selbst congruent. Zwei Punkte werden allemal zu den congruenten Figuren gerechnet.

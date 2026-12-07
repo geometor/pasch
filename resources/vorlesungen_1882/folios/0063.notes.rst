@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 53.
+- **Section:** ``sec_07`` (*§ 7. Ausgedehntere Anwendung des Wortes „Gerade“.*), continuing proof of Satz 12 from p. 52, presenting Sätze 13–14 and concluding remarks on extended constructions; final sentence continues onto p. 54 (folio ``0064``).
+- **Print condition:** Clean black-and-white scan; light binarization slightly fades isolated periods and umlaut diereses (e.g., ``Ebenenbüschel``, ``führen``, ``überall``), restored faithfully to standard 1882 German print.
+- **Orthography preserved:** ``Construction``, ``giebt``, ``operiren``, ``Nothwendigkeit``, ``Constructionsgebietes``, ``Vortheil``.
+- **Figures:** None.

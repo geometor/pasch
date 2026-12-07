@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 156 (``§ 20. Die absoluten Polarsysteme.``).
+- **Continuity:** Final word breaks across page boundary (``schnei-`` / ``den``) onto p. 157 (folio 0167).
+- **Typography & emendations:** Preserves 1882 orthography (``Reciprocität``, ``projectiv``, ``perspectiv``, ``Ueberhaupt``, ``Polarreciprocität``, ``andern``). Two turned sorts (inverted ``u`` printed as ``n``) emended: line 18 ``zngeordnet`` -> ``zugeordnet`` and line 29 ``nnd`` -> ``und``.
+- **Figures:** ``0166.g1.png`` — Fig. 65 (spatial perpendicularity: line :math:`e` through :math:`P` perpendicular to plane :math:`fg` with :math:`D, D', A, B, C, F, Q, G, f, f', g, k`).

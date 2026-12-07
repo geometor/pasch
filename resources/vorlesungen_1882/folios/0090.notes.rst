@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 80.
+- **Section:** ``sec_10`` (*§ 10. Perspective Figuren.*).
+- **Print condition:** Crisp scan; faded periods after ``Durchschnittspunkt C``, ``nicht`` (twice), ``bewegen``, and running-header ``10`` / ``Figuren`` restored; faint bottom dot of colon after ``Umgekehrt`` restored; faint umlauts on ``für`` (twice) restored.
+- **Orthography preserved:** ``projicirt``, ``perspectiv``, ``Projectionen``, ``projicire``, ``Perspectivität``.
+- **Figures:** None.

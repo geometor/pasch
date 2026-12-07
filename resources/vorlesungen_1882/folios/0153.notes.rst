@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 143.
+- **Section:** ``§ 18. Reciproke Figuren`` (uniqueness of a reciprocity determined by five general elements, characterization of a null system as an incidence-preserving reciprocity, and definitions of pole, polar, polar reciprocity, polar system, and ordinary polar system).
+- **Editorial notes:**
+  - Continues ``sol-`` / ``chen`` from p. 142 (folio 0152).
+  - Line 6 prints ``von fünf Punkten a'b'c'd'e' keine vier einen Punkt gemein haben`` (original 1882 slip for *fünf Ebenen*, as confirmed by ``Ebenen f' und f''`` below); preserved verbatim.
+  - Letter-spaced terms (*Sperrdruck*) ``Polare``, ``Pol``, ``polarreciprok``, ``Polarreciprocität``, ``Polarsystem``, and ``gewöhnliches Polarsystem`` are rendered in italics.
+  - Faint scan periods (after ``vorhanden``, ``auftreten``, ``müssten``) and umlauts (``Reciprocität``, ``nämlich``, ``fällt``, ``Ebenenbüschel``) are restored.
+- **Figures:** None.

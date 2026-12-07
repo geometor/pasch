@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 117.
+- **Section:** ``§ 14. Ausdehnung der Congruenz auf beliebige Elemente`` (continuation from folio 0126; completion of midpoint construction, harmonic comparison of segments, and order properties of segments).
+- **Editorial notes:**
+  - Line 15 prints ``durh`` (missing ``c``); emended to ``durch``.
+  - Line 21 terminal period after ``congruent`` is faintly lost in bitonal thresholding and restored.
+  - Umlaut dots faintly lost in scan thresholding on ``nämlich`` (line 25), ``grösser`` (line 34), and ``Möglichkeiten`` (line 35) are restored.
+  - Final sentence ``Wenn die Strecke I`` continues on folio 0128.
+- **Figures:** ``0127.g1.png`` — unnumbered inline left-wrapped diagram of collinear points ``a``, ``c``, ``b``, ``d`` illustrating segment comparison.

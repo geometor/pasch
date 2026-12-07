@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 169 (``§ 21. Doppelverhältnisse.``).
+- **Continuity:** Continues sentence from p. 168 (folio 0178); final equation continues onto p. 170 (folio 0180).
+- **Typography & orthography:** Preserves 1882 orthography (``existiren``, ``Existenz``). Low-baseline multiplication dot rendered as standard ``\cdot`` in display equations.
+- **Figures:** None.

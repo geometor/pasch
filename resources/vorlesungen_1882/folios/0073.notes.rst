@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 63.
+- **Section:** ``sec_08`` (*§ 8. Ausgedehntere Anwendung des Wortes „Ebene“.*), extending separated plane-pairs to arbitrary sheaves of planes; sentence continues from p. 62 and onto p. 64 (folio ``0074``).
+- **Print condition:** Crisp scan; minor dust speck before ``RU`` and faded umlaut dots on ``für``, ``Strahlenbüschel``, ``Rücksicht``, ``Büschel`` restored cleanly.
+- **Orthography preserved:** ``Axe``, ``von einander``, ``Hülfe``, ``schliessen``, ``andern``.
+- **Figures:** None.

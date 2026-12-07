@@ -1,0 +1,17 @@
+begegnen sich die Geraden :math:`bc` und :math:`de` in einem Punkte :math:`f`, die Geraden :math:`b'c'` und :math:`d'e'` in einem Punkte :math:`f'`. Wenn unsere Behauptung richtig ist, wonach :math:`BC` und :math:`DE` einen Punkt gemein haben, so müssen in ihm die Strahlen :math:`Kf` und :math:`Mf'` sich begegnen, wie :math:`Ka` und :math:`Ma'` in :math:`A`, :math:`Kb` und :math:`Mb'` in :math:`B`, :math:`Kc` und :math:`Mc'` in :math:`C`, :math:`Kd` und :math:`Md'` in :math:`D`, :math:`Ke` und :math:`Me'` in :math:`E`. Wir wollen also untersuchen, ob :math:`Kf` und :math:`Mf'` in einer Ebene liegen; dazu ist es aber nöthig, die Constructionen fortzusetzen.
+
+.. figure:: 0067.g1.png
+   :alt: Fig. 21
+   :class: archival-plate
+
+   Fig. 21.
+
+Die Strahlen :math:`La` und :math:`Ma'` haben den eigentlichen Punkt :math:`\alpha` gemein. Auch die Strahlen :math:`Lb` und :math:`Mb'` erzeugen, da sie in der Ebene :math:`BKM` verlaufen, einen Durchschnittspunkt :math:`\beta`, und ebenso die Strahlen :math:`Lc` und :math:`Mc'`, :math:`Ld` und :math:`Md'`, :math:`Le` und :math:`Me'` Durchschnittspunkte :math:`\gamma`, :math:`\delta`, :math:`\eta`. Es ist leicht zu ersehen, dass die Punkte :math:`\alpha`, :math:`\beta`, :math:`\delta` und :math:`\alpha`, :math:`\gamma`, :math:`\eta` je in einer Geraden liegen; denn die Ebenen :math:`abL` und :math:`a'b'M` sind von einander verschieden und haben die Punkte :math:`\alpha\beta\delta` gemein, die Ebenen :math:`acL` und :math:`a'c'M` sind ebenfalls von einander verschieden und haben die Punkte :math:`\alpha\gamma\eta` gemein.
+
+.. figure:: 0067.g2.png
+   :alt: Fig. 22
+   :class: archival-plate
+
+   Fig. 22.
+
+Aber die Punkte :math:`\alpha\beta\gamma` liegen nicht in gerader Linie, weil die Strahlen :math:`MA`, :math:`MB`, :math:`MC` nicht in einer Ebene liegen, und bestimmen demnach eine Ebene :math:`Q`, welche die Gerade :math:`\alpha\beta` mit dem Punkte :math:`\delta` und die Gerade :math:`\alpha\gamma` mit dem Punkte :math:`\eta` enthält. Wenn nun die Strahlen :math:`Kf` und :math:`Mf'` in einer Ebene liegen, so muss dieselbe Ebene auch die Strahlen :math:`Lf` und :math:`Mf'` mit einander verbinden; der

@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``).
+- **Printed page:** ``IV``; running header ``Vorwort.``.
+- **Print condition:** Clean scan with minor IA binarization dropouts on fine dots/strokes (periods after ``sog.``, ``F.``, ``wird.``, ``wurden.``, ``1882.``, several umlaut dots, and the middle letters ``er`` in ``werden`` on line 7). All restored unambiguously from context and letter-spacing.
+- **Section transition:** Concludes *Vorwort* (``vorwort``), dated Giessen, March 1882, signed ``M. Pasch.``.
+- **Figures:** None.

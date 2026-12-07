@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:vorlesungenubern028832mbp``), printed p. 29.
+- **Section:** ``sec_03`` (§ 3. Vom Strahlenbüschel); defines separation of rays in a pencil (closed cyclic order analogous to § 1, a–l). Final italic hyphenated word ``ent-`` continues onto p. 30 / folio ``0040`` (``weder``).
+- **Running header:** ``§ 3. Vom Strahlenbüschel.`` (center; periods and umlaut faint), ``29`` (right).
+- **Original 1882 printer's error (preserved diplomatically):**
+  - Paragraph 2, line 21: prints ``liegt mit A' und B auf derselben Seite von k`` (mathematically ``B'``, since ``A'`` and ``B'`` are the opposite-ray endpoints on the same side of ``k``).
+- **Print condition & orthography:** Clean scan with a small ink fleck in the left margin at line 6 and minor bitonal erosion on fine ellipsis dots (``...``) and periods in ``u. s. w.``, ``d. h.``, and ``Fig 10``. Preserved 1882 forms: ``existiren``, ``u. s. w.``, ``resp.``, ``dass``, ``vergl.``, ``d. h.``.
+- **Figures:**
+  - ``0039.g1.png`` — **Fig. 10.** (left-margin woodcut; ray pencil at ``S`` with opposite rays ``A/A'``, ``B/B'``, ``C/C'`` and boundary ray ``SM``; bbox ``[142, 806, 580, 1195]``).

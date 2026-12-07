@@ -1,0 +1,13 @@
+in :math:`P`), und wird irgend eine durch :math:`h` gelegte Ebene mit :math:`Q`, das Ebenenbüschel :math:`PQ` mit :math:`g` bezeichnet, so sind :math:`g` und :math:`h` Geraden der Ebene :math:`Q` und schneiden sich demnach. Der Punkt :math:`gh` ist der Geraden :math:`h` und der Ebene :math:`P` gemein.
+
+**13.** Zwei Ebenen haben stets eine Gerade gemein.
+
+**Beweis:** Durch die Ebenen :math:`P` und :math:`Q` kann man ein Ebenenbüschel :math:`PQ` legen. Wird dieses mit :math:`g` bezeichnet, so sind :math:`P` und :math:`Q` „Ebenen durch die Gerade :math:`g`“ zu nennen.
+
+**14.** Drei Ebenen haben stets einen Punkt oder eine Gerade gemein.
+
+**Beweis:** Von den Ebenen :math:`P`, :math:`Q`, :math:`R` liefern irgend zwei eine Durchschnittslinie, etwa :math:`P` und :math:`Q` die Gerade :math:`g`. Diese liegt entweder in der Ebene :math:`R` oder hat mit ihr einen Punkt gemein. Im letzteren Falle ist :math:`gR` der Schnittpunkt der Ebenen :math:`P`, :math:`Q`, :math:`R`. —
+
+Abgesehen vom zehnten Satze, haben wir kein Mittel, um zu entscheiden, ob eine gewisse Construction zu einer eigentlichen Geraden führen muss oder nicht. Ich wende dabei das Wort Construction in erweitertem Sinne an, — wie auch der Sinn des Wortes Figur eine Erweiterung erfährt, — indem ich nämlich statt der eigentlichen Geraden jetzt auch beliebige Geraden zulasse. Eine Gerade giebt man durch zwei von ihren Punkten oder von ihren Ebenen an. Durch die Begegnung zweier Geraden in einer Ebene, oder einer Geraden und einer Ebene, oder dreier Ebenen werden neue Punkte, durch die Verbindung zweier Punkte oder den Schnitt zweier Ebenen werden neue Geraden eingeführt; nur zur Herstellung von Ebenen können wir nicht beliebige Elemente verwenden, sondern müssen über einen eigentlichen Punkt oder eine eigentliche Gerade verfügen. Aber überall, wo keine eigentliche Gerade gefordert wird, kann man von der Geraden selbst absehen und mit zwei Punkten oder zwei Ebenen, welche ihr angehören, operiren. Die Nothwendigkeit eines solchen Ersatzmittels kann durch die beschränkte Ausdehnung des Constructionsgebietes herbeigeführt werden.
+
+Nach den Erörterungen, mit denen der vorige Paragraph geschlossen wurde, bedarf es kaum noch der Erwähnung, dass man überall, wo die Betrachtung durch Figuren erläutert wird, in diesen statt beliebiger Geraden eigentliche anwenden darf und nach Möglichkeit auch anwenden wird, weil die Figuren alsdann ihren Zweck nur um so besser erfüllen. Diesen wichtigen Vortheil hätte man der Geometrie nicht zugänglich machen können, wenn man die Anwendung der Worte „Punkt“ und „Gerade“ nicht in der Ausdehnung durchgeführt hätte, welche sich als zulässig darbot und
