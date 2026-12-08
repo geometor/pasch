@@ -10,7 +10,7 @@
 :page: 20–26
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :featured: true
-:card_image: ../_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg
+:card_image: ../../_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg
 :media_style: vector
 
 .. _vorlesungen_1882-sec_02-en:
