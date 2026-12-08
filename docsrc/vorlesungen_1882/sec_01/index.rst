@@ -10,7 +10,7 @@
 :page: 4–20
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :featured: true
-:card_image: ../_static/figures/pasch_sec01_linear_betweenness_separation.svg
+:card_image: ../../_static/figures/pasch_sec01_linear_betweenness_separation.svg
 :media_style: vector
 
 .. _vorlesungen_1882-sec_01-en:
