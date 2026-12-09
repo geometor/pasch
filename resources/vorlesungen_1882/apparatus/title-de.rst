@@ -40,7 +40,7 @@ Vorlesungen über neuere Geometrie
 .. picture:: 0007.g1.png
    :class: archival-plate
    :alt: Verlagsmonogramm von B. G. Teubner (BGT) auf dem Titelblatt von 1882.
-   :caption: **Verlagszeichen von B. G. Teubner (Titelblatt, Folio 0007).** Historisches Buchdruckerzeichen der Leipziger Erstausgabe von 1882.
+   :caption: **Verlagszeichen von B. G. Teubner (Titelblatt).** Historisches Buchdruckerzeichen der Leipziger Erstausgabe von 1882.
 
 .. epigraph::
 

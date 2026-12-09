@@ -2,6 +2,12 @@
 changelog
 =========
 
+
+0.2.1 (2026-12-08)
+------------------
+
+- **fixed**: Scrubbed accidental editorial folio leaks across ``apparatus/title-de.rst``, intro figure wiring in ``structure_map.json``, and English captions (preserving honest ``Archival Witness — Folio 0xxx`` blocked notices); verified zero-diff assembly and clean HTML.
+
 0.2.0 (2026-12-07)
 ------------------
 

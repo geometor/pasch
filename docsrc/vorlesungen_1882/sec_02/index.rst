@@ -10,7 +10,7 @@
 :page: 20–26
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :featured: true
-:card_image: ../../_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg
+:card_image: ../_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg
 :media_style: vector
 
 .. _vorlesungen_1882-sec_02-en:
@@ -37,7 +37,7 @@
 .. picture:: 0031.g1.png
    :class: archival-plate
    :alt: Fig. 5: Pasch's Axiom diagram — triangle ABC with transversal DE through F on AB and G on AC
-   :caption: Fig. 5. (Folio 0031, p. 21).
+   :caption: Fig. 5. (p. 21).
 
 .. picture:: /_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg
    :alt: Pasch's IV. Axiom (1882 p. 21) on triangle ABC and deductive proof of the interior ray exit E on side AC

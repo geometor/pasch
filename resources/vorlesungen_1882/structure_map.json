@@ -2767,6 +2767,9 @@
       "extra_blocks": [
         "Scholarly Apparatus\n-------------------\n\n* :ref:`Systematic Bibliography <bibliography>` · :ref:`People <persons>` · :ref:`Bilingual Mathematical Glossary <glossary>` · :doc:`Sources </sources/index>` · :doc:`Concordance </concordance/index>`",
         ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title & Summary\n\n   title-de\n   summary"
+      ],
+      "intro": [
+        ".. picture:: 0007.g1.png\n   :class: archival-plate\n   :alt: B. G. Teubner publisher monogram (BGT) from the 1882 Leipzig title page.\n   :caption: **B. G. Teubner Monogram (1882 Title Page).** Archival publisher emblem of the first Leipzig edition."
       ]
     }
   ]

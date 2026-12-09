@@ -9,7 +9,7 @@
 .. picture:: 0075.g1.png
    :class: archival-plate
    :alt: Fig. 28. Triangle ABC cut by two transversals at a, b, c and a', b', c'.
-   :caption: Fig. 28. (Folio 0075, p. 65).
+   :caption: Fig. 28. (p. 65).
 
 ...straight lines, formulate the theorem to the effect that the points :math:`AB` are separated by :math:`cc'` if :math:`BC` are separated by :math:`aa'` and :math:`CA` are not separated by :math:`bb'`.
 

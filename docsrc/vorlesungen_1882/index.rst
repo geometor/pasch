@@ -40,6 +40,11 @@ Lectures on Modern Geometry
 
    — :person:`Moritz Pasch <pasch>`, :cite:`*Vorlesungen über neuere Geometrie* (1882), § 12, p. 98 <pasch:1882>`
 
+.. picture:: 0007.g1.png
+   :class: archival-plate
+   :alt: B. G. Teubner publisher monogram (BGT) from the 1882 Leipzig title page.
+   :caption: **B. G. Teubner Monogram (1882 Title Page).** Archival publisher emblem of the first Leipzig edition.
+
 ----
 
 Sections

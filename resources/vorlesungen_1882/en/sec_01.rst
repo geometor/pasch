@@ -290,12 +290,12 @@ The following developments, like the preceding ones, always presuppose figures\ 
 .. picture:: 0029.g1.png
    :class: archival-plate
    :alt: Fig. 3: Closed curve with nearby points A, B and distant point M
-   :caption: Fig. 3. (Folio 0029, p. 19).
+   :caption: Fig. 3. (p. 19).
 
 .. picture:: 0029.g2.png
    :class: archival-plate
    :alt: Fig. 4: Quadrilateral ABCD with diagonal AC (congruent triangles ABC and CDA)
-   :caption: Fig. 4. (Folio 0029, p. 19).
+   :caption: Fig. 4. (p. 19).
 
 .. note::
 
