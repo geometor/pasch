@@ -463,7 +463,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/pasch/changelog.html",
       "kicker": "GEOMETOR • pasch",
-      "description": "Complete 1882 Archival Scan Corpus & Deterministic Assembly (geometor.pasch.assemble): Ingested all 217 archival 300-DPI scans of Moritz Pasch’s 1882 Vorlesungen über neuere Geometrie (Leipzig: B. G. Teubner; ia:vorlesungenubern028832mbp…",
+      "description": "fixed: Scrubbed accidental editorial folio leaks across apparatus/title-de.rst, intro figure wiring in structure_map.json, and English captions (preserving honest Archival Witness — Folio 0xxx blocked notices); verified zero-diff assembly…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image_alt": "changelog"
@@ -631,6 +631,26 @@
         ],
         "categories": [
           "initialization"
+        ]
+      }
+    },
+    "log/26.342-193000/index": {
+      "id": "log/26.342-193000/index",
+      "docname": "log/26.342-193000/index",
+      "type": "log",
+      "title": "Resource-Root Caption & Apparatus Folio Hygiene (v0.2.1)",
+      "url": "https://geometor.github.io/pasch/log/26.342-193000/",
+      "kicker": "GEOMETOR • pasch",
+      "description": "fixed: Scrubbed accidental editorial folio leaks across apparatus/title-de.rst, intro figure wiring in structure_map.json, and English captions (preserving honest Archival Witness — Folio 0xxx blocked notices); verified zero-diff assembly…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
+      "image_alt": "Resource-Root Caption & Apparatus Folio Hygiene (v0.2.1)",
+      "facets": {
+        "author": "phi",
+        "date": "26.342-193000",
+        "tags": [
+          "release",
+          "v0.2.1"
         ]
       }
     },
@@ -1306,7 +1326,7 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
       "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
-      "image_alt": "Lectures on Modern Geometry",
+      "image_alt": "B. G. Teubner publisher monogram (BGT) from the 1882 Leipzig title page.",
       "media_style": "vector",
       "facets": {
         "author": "Moritz Pasch",
@@ -1455,7 +1475,7 @@
       "description": "Establishes the eight nuclear axioms (Grundsätze I–VIII) of bounded straight segments and linear betweenness, derives the prolonged straight line, ray separation, four-point order, and examines the empirical limits of geometric observation.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec01_linear_betweenness_separation.svg",
+      "image": "https://geometor.github.io/pasch/_images/pasch_sec01_linear_betweenness_separation.svg",
       "image_alt": "Straight segment AB with interior point C",
       "media_style": "vector",
       "featured": 1,
@@ -1581,7 +1601,7 @@
       "description": "Introduces bounded planar surfaces and the four planar nuclear axioms—culminating in Pasch’s Axiom (IV. Grundsatz, p. 21)—and proves that a transversal enters and exits a triangle through strictly two open sides, dividing every plane into…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pasch/_static/medallion.svg",
-      "image": "https://geometor.github.io/pasch/_static/figures/pasch_sec02_planar_axiom_euclid_gaps.svg",
+      "image": "https://geometor.github.io/pasch/_images/pasch_sec02_planar_axiom_euclid_gaps.svg",
       "image_alt": "Fig. 5: Pasch's Axiom diagram — triangle ABC with transversal DE through F on AB and G on AC",
       "media_style": "vector",
       "featured": 1,
@@ -4123,7 +4143,7 @@
       "image_hero": "https://geometor.github.io/pasch/_thumbs/0007_g1_300w_d4558440_hero_739130403d.webp",
       "image_hero_width": 121,
       "image_hero_height": 125,
-      "image_alt": "Verlagsmonogramm von B. G. Teubner (BGT) auf dem Titelblatt von 1882.",
+      "image_alt": "B. G. Teubner publisher monogram (BGT) from the 1882 Leipzig title page.",
       "facets": {
         "languages": [
           "English",

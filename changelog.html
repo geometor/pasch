@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/pasch/changelog.html" />
-  <meta name="description" content="Complete 1882 Archival Scan Corpus &amp; Deterministic Assembly (geometor.pasch.assemble): Ingested all 217 archival 300-DPI scans of Moritz Pasch’s 1882 Vorlesungen über neuere Geometrie (Leipzig…" />
+  <meta name="description" content="fixed: Scrubbed accidental editorial folio leaks across apparatus/title-de.rst, intro figure wiring in structure_map.json, and English captions (preserving honest Archival Witness — Folio 0xxx…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="changelog — Moritz Pasch • GEOMETOR" />
-  <meta property="og:description" content="Complete 1882 Archival Scan Corpus &amp; Deterministic Assembly (geometor.pasch.assemble): Ingested all 217 archival 300-DPI scans of Moritz Pasch’s 1882 Vorlesungen über neuere Geometrie (Leipzig…" />
+  <meta property="og:description" content="fixed: Scrubbed accidental editorial folio leaks across apparatus/title-de.rst, intro figure wiring in structure_map.json, and English captions (preserving honest Archival Witness — Folio 0xxx…" />
   <meta property="og:url" content="https://geometor.github.io/pasch/changelog.html" />
   <meta property="og:image" content="https://geometor.github.io/pasch/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,16 +24,16 @@
   <meta property="og:image:alt" content="Moritz Pasch — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="changelog — Moritz Pasch • GEOMETOR" />
-  <meta name="twitter:description" content="Complete 1882 Archival Scan Corpus &amp; Deterministic Assembly (geometor.pasch.assemble): Ingested all 217 archival 300-DPI scans of Moritz Pasch’s 1882 Vorlesungen über neuere Geometrie (Leipzig…" />
+  <meta name="twitter:description" content="fixed: Scrubbed accidental editorial folio leaks across apparatus/title-de.rst, intro figure wiring in structure_map.json, and English captions (preserving honest Archival Witness — Folio 0xxx…" />
   <meta name="twitter:image" content="https://geometor.github.io/pasch/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Moritz Pasch — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=7a4e6df1" />
+  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=5ad1dc3a" />
   <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" type="text/css" href="_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="_static/favicon.ico" />
 </head>
@@ -105,14 +105,20 @@
         <section class="level-1" id="changelog">
         <h1>changelog<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
         <section class="level-2" id="id1">
-        <h2>0.2.0 (2026-12-07)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <h2>0.2.1 (2026-12-08)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><strong>fixed</strong>: Scrubbed accidental editorial folio leaks across <code class="docutils literal notranslate"><span class="pre">apparatus/title-de.rst</span></code>, intro figure wiring in <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>, and English captions (preserving honest <code class="docutils literal notranslate"><span class="pre">Archival</span> <span class="pre">Witness</span> <span class="pre">—</span> <span class="pre">Folio</span> <span class="pre">0xxx</span></code> blocked notices); verified zero-diff assembly and clean HTML.</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="id2">
+        <h2>0.2.0 (2026-12-07)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Complete 1882 Archival Scan Corpus &amp; Deterministic Assembly (``geometor.pasch.assemble``)</strong>: Ingested all 217 archival 300-DPI scans of Moritz Pasch’s 1882 <em>Vorlesungen über neuere Geometrie</em> (Leipzig: B. G. Teubner; <code class="docutils literal notranslate"><span class="pre">ia:vorlesungenubern028832mbp</span></code> + <code class="docutils literal notranslate"><span class="pre">gdz:PPN577825054</span></code>), vision-transcribed 182/205 content folios (honestly flagging 22 recitation-blocked + 1 partial folio with archival witness notices), cropped and dark-inverted all 97 figures (including the B. G. Teubner monogram and Fig. 5 Pasch’s Axiom), and deterministically assembled all 26 canonical units (<code class="docutils literal notranslate"><span class="pre">vorwort</span></code>, <code class="docutils literal notranslate"><span class="pre">einleitung</span></code>, <code class="docutils literal notranslate"><span class="pre">sec_01</span></code>–<code class="docutils literal notranslate"><span class="pre">sec_23</span></code>, <code class="docutils literal notranslate"><span class="pre">inhalt</span></code> — 107 synchronized RST track files) directly from <code class="docutils literal notranslate"><span class="pre">resources/vorlesungen_1882/</span></code> with 100% primary-source 1882 German/English title parity, universal <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code>, compact <code class="docutils literal notranslate"><span class="pre">provenance-colophon</span></code> notes, and <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> navigation.</p></li>
         <li><p>Retired legacy <code class="docutils literal notranslate"><span class="pre">sec_01_betweenness</span></code> and <code class="docutils literal notranslate"><span class="pre">sec_02_planar_separation</span></code> stub pages while preserving all Sphinx cross-reference anchors on <code class="docutils literal notranslate"><span class="pre">sec_01</span></code> and <code class="docutils literal notranslate"><span class="pre">sec_02</span></code>, cleaned <code class="docutils literal notranslate"><span class="pre">docsrc/sources/</span></code> (zero <code class="docutils literal notranslate"><span class="pre">_stats.rst.inc</span></code>), and added full cold-rebuild byte-for-byte parity &amp; title-parity test suites (<code class="docutils literal notranslate"><span class="pre">tests/test_assemble.py</span></code>, <code class="docutils literal notranslate"><span class="pre">tests/test_title_parity.py</span></code>).</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id2">
-        <h2>0.1.0 (2026-11-15)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id3">
+        <h2>0.1.0 (2026-11-15)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Initialize <code class="docutils literal notranslate"><span class="pre">geometor.pasch</span></code> (codex archetype): the German geometer whose 1882 Vorlesungen established the axioms of linear order, planar separation, and modern hypothetico-deductive rigor.</p></li>
         </ul>
@@ -158,6 +164,7 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
+        <li><a href="log/26.342-193000/index.html">Resource-Root Caption & Apparatus Folio Hygiene (v0.2.1)</a></li>
         <li><a href="log/26.319-000000/index.html">Initialize pasch (codex)</a></li>
       </ul>
     </aside>
@@ -166,6 +173,8 @@
       <ul>
         <li><a href="tags/codex.html">codex</a></li>
         <li><a href="tags/init.html">init</a></li>
+        <li><a href="tags/release.html">release</a></li>
+        <li><a href="tags/v0.2.1.html">v0.2.1</a></li>
       </ul>
     </aside>
     <aside class="aside-categories">
@@ -210,7 +219,7 @@
 
   <script src="_static/jquery.js?v=5d32c60e"></script>
   <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="_static/documentation_options.js?v=37f418d5"></script>
   <script src="_static/doctools.js?v=fd6eb6e6"></script>
   <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="_static/js/collection_controls.js?v=aec22690"></script>
