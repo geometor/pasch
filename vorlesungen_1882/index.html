@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -84,46 +84,123 @@
   </header>
   <main class="book-main">
     <article class="book-layout book-reading-pane" data-pagename="vorlesungen_1882/index" data-folio="0007" data-outline-src="outline-data.js" data-outline-url="outline.html">
-      <header class="book-header">
+      <header class="book-header is-book-root">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
             <span class="book-crumb-current is-section-root" aria-current="page">Lectures on Modern Geometry</span>
           </nav>
         </div>
-        <div class="book-header-nav">
-          <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../index.html" title="Moritz Pasch">&larr; <span class="nav-label">Prev</span></a>
-          </div>
-          <div class="book-nav-center">
-            <div class="book-nav-center-row">
-              <nav class="book-tracks-nav" aria-label="Document Tracks">
-                <strong class="book-track-item is-active" aria-current="page">English</strong>
-                <span class="book-track-sep">&middot;</span>
-                <a class="book-track-item" href="title-de.html">German</a>
-                <span class="book-track-sep">&middot;</span>
-                <a class="book-track-item" href="summary.html">Summary</a>
-              </nav>
-              <span class="book-track-divider" aria-hidden="true">|</span>
-              <a class="book-outline-trigger" href="outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
-            </div>
-          </div>
-          <div class="book-nav-next">
-            <a class="book-nav-btn" href="vorwort/index.html" title="Preface"><span class="nav-label">Next</span> &rarr;</a>
-          </div>
-        </div>
       </header>
-      <div class="content body book-content folio-book-page" role="main">
+      <div class="content body book-content folio-book-page is-book-root-page" role="main">
+<section class="book-cover-masthead" aria-label="Edition Overview">
+  <figure class="book-cover-visual plate-vector">
+    <div class="book-cover-svg"><svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-label="Moritz Pasch (1882) §§ 1 &amp; 11: Open Linear Betweenness vs. 4-Point Projective Separation" width="760" height="400" data-graphic-id="pasch_sec01_linear_betweenness_separation" data-svg-scope="s-755194dc">
+  <style>
+    svg[data-svg-scope="s-755194dc"] .line-primary { stroke: var(--color-gold, #c8922a); stroke-width: 2.2px; stroke-linecap: round }
+    svg[data-svg-scope="s-755194dc"] .line-secondary { stroke: var(--color-indigo, #3b5998); stroke-width: 1.8px; stroke-linecap: round }
+    svg[data-svg-scope="s-755194dc"] .line-accent { stroke: var(--color-crimson, #b02a30); stroke-width: 1.8px; stroke-linecap: round }
+    svg[data-svg-scope="s-755194dc"] .line-guide { stroke: var(--color-text-muted, #8a8a8a); stroke-width: 1.1px; stroke-dasharray: 4 3; opacity: 0.85 }
+    svg[data-svg-scope="s-755194dc"] .line-result { stroke: var(--color-emerald, #1f7a4d); stroke-width: 2.4px; stroke-linecap: round }
+    svg[data-svg-scope="s-755194dc"] .poly-fill { fill: var(--color-poly-fill, rgba(200, 146, 42, 0.08)); stroke: var(--color-gold, #c8922a); stroke-width: 1.6px; stroke-linejoin: round }
+    svg[data-svg-scope="s-755194dc"] .poly-accent { fill: var(--color-poly-fill-accent, rgba(59, 89, 152, 0.10)); stroke: var(--color-indigo, #3b5998); stroke-width: 1.5px; stroke-linejoin: round }
+    svg[data-svg-scope="s-755194dc"] .pt-given { fill: var(--color-indigo, #3b5998); stroke: var(--color-surface, #ffffff); stroke-width: 1.5px }
+    svg[data-svg-scope="s-755194dc"] .pt-aux { fill: var(--color-text-muted, #666666); stroke: var(--color-surface, #ffffff); stroke-width: 1.5px }
+    svg[data-svg-scope="s-755194dc"] .pt-result { fill: var(--color-crimson, #b02a30); stroke: var(--color-surface, #ffffff); stroke-width: 1.5px }
+    svg[data-svg-scope="s-755194dc"] .pt-emerald { fill: var(--color-emerald, #1f7a4d); stroke: var(--color-surface, #ffffff); stroke-width: 1.5px }
+    svg[data-svg-scope="s-755194dc"] .lbl-pt { font-family: "Cinzel", "STIX Two Text", "DejaVu Serif", serif; font-size: 13.5px; fill: var(--color-text-primary, #1a1a1a); font-style: italic }
+    svg[data-svg-scope="s-755194dc"] .lbl-caption { font-family: "Cinzel", "STIX Two Text", "DejaVu Serif", serif; font-size: 13.5px; fill: var(--color-text-primary, #2a2a2a); font-style: italic }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .line-primary { stroke: #e0aa3e }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .line-secondary { stroke: #6b8fd4 }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .line-accent { stroke: #e0535a }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .line-guide { stroke: #7a8291 }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .line-result { stroke: #38b775 }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .poly-fill { fill: rgba(224, 170, 62, 0.12); stroke: #e0aa3e }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .poly-accent { fill: rgba(107, 143, 212, 0.14); stroke: #6b8fd4 }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .pt-given { fill: #6b8fd4; stroke: #14161a }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .pt-aux { fill: #9aa0a6; stroke: #14161a }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .pt-result { fill: #e0535a; stroke: #14161a }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .pt-emerald { fill: #38b775; stroke: #14161a }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .lbl-pt { fill: #e6e8eb }
+    body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-755194dc"] .lbl-caption { fill: #e6e8eb }
+  </style>
+<title>Moritz Pasch (1882) §§ 1 &amp; 11: Open Linear Betweenness vs. 4-Point Projective Separation</title>
+<desc>Segment interior points C between A and B vs. exterior point D, showing pair separation AB // CD preserved across perspective section.</desc>
+  <line x1="90.29" y1="305.86" x2="664.14" y2="305.86" class="line-primary" />
+  <line x1="129.29" y1="305.86" x2="463.57" y2="305.86" class="line-accent" />
+  <line x1="101.43" y1="199.07" x2="658.57" y2="106.21" class="line-secondary" />
+  <line x1="352.14" y1="83.00" x2="129.29" y2="305.86" class="line-guide" />
+  <line x1="352.14" y1="83.00" x2="296.43" y2="305.86" class="line-guide" />
+  <line x1="352.14" y1="83.00" x2="463.57" y2="305.86" class="line-guide" />
+  <line x1="352.14" y1="83.00" x2="630.71" y2="305.86" class="line-guide" />
+  <circle cx="352.14" cy="83.00" r="4.2" class="pt-aux" />
+  <text x="352.14" y="73.00" class="lbl-pt" text-anchor="middle">S</text>
+  <circle cx="129.29" cy="305.86" r="4.2" class="pt-given" />
+  <text x="129.29" y="324.86" class="lbl-pt" text-anchor="middle">A</text>
+  <circle cx="296.43" cy="305.86" r="4.2" class="pt-result" />
+  <text x="296.43" y="324.86" class="lbl-pt" text-anchor="middle">C (inside AB)</text>
+  <circle cx="463.57" cy="305.86" r="4.2" class="pt-given" />
+  <text x="463.57" y="324.86" class="lbl-pt" text-anchor="middle">B</text>
+  <circle cx="630.71" cy="305.86" r="4.2" class="pt-emerald" />
+  <text x="630.71" y="324.86" class="lbl-pt" text-anchor="middle">D (outside AB)</text>
+  <circle cx="263.00" cy="172.14" r="4.2" class="pt-aux" />
+  <text x="255.00" y="164.14" class="lbl-pt" text-anchor="end">A&#x27;</text>
+  <circle cx="332.76" cy="160.52" r="4.2" class="pt-result" />
+  <text x="328.76" y="150.52" class="lbl-pt" text-anchor="middle">C&#x27;</text>
+  <circle cx="386.43" cy="151.57" r="4.2" class="pt-aux" />
+  <text x="392.43" y="141.57" class="lbl-pt" text-anchor="start">B&#x27;</text>
+  <circle cx="428.99" cy="144.48" r="4.2" class="pt-emerald" />
+  <text x="436.99" y="136.48" class="lbl-pt" text-anchor="start">D&#x27;</text>
+  <text x="380.0" y="382.0" class="lbl-caption" text-anchor="middle">Pasch (1882) § 1 Grundsätze V–VIII &amp; Lehrsätze 19–23: C lies between A and B while D lies outside AB, yielding invariant pair separation AB // CD</text>
+</svg></div>
+  </figure>
+  <div class="book-cover-meta">
+    <p class="book-cover-kicker">
+      Leipzig · 1882 (B. G. Teubner) · Vorwort, Einleitung, §§ 1–23 & Inhalt · 217 Folios · 4 Tracks
+    </p>
+    <h1 class="book-cover-title">Lectures on Modern Geometry</h1>
+    <p class="book-cover-subtitle">Vorlesungen über neuere Geometrie</p>
+    <p class="book-cover-byline">
+      <strong>Moritz Pasch</strong>
+      <span class="book-cover-sep">&middot;</span>
+      <span>1882</span>
+    </p>
+    <p class="book-cover-synopsis">Moritz Pasch’s foundational 1882 treatise establishing the axioms of linear order, planar separation, ideal sheaves without infinity, projective congruence, cross-ratios, coordinates, and modern hypothetico-deductive rigor.</p>
+    <div class="book-cover-actions">
+      <a class="book-cover-btn is-primary" href="vorwort/index.html" title="Preface">Start Reading &rarr;</a>
+      <a class="book-cover-btn is-secondary" href="outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer">Full Outline (26 units)</a>
+    </div>
+    <div class="book-cover-guide">
+      <div class="book-cover-guide-group">
+        <span class="book-cover-guide-label">Tracks</span>
+        <nav class="book-cover-pills" aria-label="Reading Tracks">
+          <strong class="book-cover-pill is-active" aria-current="page">English</strong>
+          <a class="book-cover-pill" href="title-de.html">German</a>
+          <a class="book-cover-pill" href="summary.html">Summary</a>
+        </nav>
+      </div>
+      <div class="book-cover-guide-group">
+        <span class="book-cover-guide-label">Apparatus</span>
+        <nav class="book-cover-pills" aria-label="Scholarly Apparatus">
+          <a class="book-cover-pill" href="../glossary.html">Glossary</a>
+          <a class="book-cover-pill" href="../bibliography/index.html">Bibliography</a>
+          <a class="book-cover-pill" href="../people/index.html">People</a>
+          <a class="book-cover-pill" href="../sources/index.html">Sources</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
         <section class="level-1" id="lectures-on-modern-geometry">
-        <span id="vorlesungen-1882-index"></span><span id="vorlesungen-index"></span><span id="pasch-index"></span><h1>Lectures on Modern Geometry<a class="headerlink" href="#lectures-on-modern-geometry" title="Link to this heading">¶</a></h1>
-        <p class="rubric"><em>Vorlesungen über neuere Geometrie</em> (Leipzig, 1882) — Moritz Pasch</p>
-        <div class="title-page docutils container">
+        <span id="vorlesungen-1882-index"></span><span id="vorlesungen-index"></span><span id="pasch-index"></span>
+
+        <details class="book-witness-dossier"><summary>Archival Witness &amp; Edition Details</summary><div class="book-witness-body">
         <div class="line-block">
         <div class="line"><strong>Author:</strong> <a class="person-ref" id="occ-person-pasch-1" href="../people/pasch.html" data-person="pasch" title="Pasch (1843–1930): Moritz Pasch (1843–1930)">Moritz Pasch</a></div>
         <div class="line"><strong>First German Edition (1882):</strong> <em>Vorlesungen über neuere Geometrie</em>, Leipzig: Druck und Verlag von B. G. Teubner, 1882 (iv + 202 pp.; Internet Archive <code class="docutils literal notranslate"><span class="pre">vorlesungenubern028832mbp</span></code> &amp; GDZ SUB Göttingen <code class="docutils literal notranslate"><span class="pre">PPN577825054</span></code>, 217 archival folios).</div>
         <div class="line"><strong>English Translation:</strong> Faithful direct-voice scholarly translation curated for the GEOMETOR Digital Scriptorium.</div>
         <div class="line"><strong>Digital Critical Codex:</strong> Synchronized 4-track edition (<em>English · German · Summary · Notes</em>) across all 26 units with dark-inverted archival diagrams and calibrated vector plates.</div>
         </div>
-        </div>
+        </div></details>
         <blockquote class="epigraph">
         <div><p>“Indeed, if geometry is to be genuinely deductive, the process of inference must everywhere be independent of the meaning of the geometrical concepts, just as it must be independent of the diagrams; only the relations among the geometrical concepts laid down in the propositions and definitions employed may be taken into account.”</p>
         <p class="attribution">—<a class="person-ref" id="occ-person-pasch-2" href="../people/pasch.html" data-person="pasch" title="Pasch (1843–1930): Moritz Pasch (1843–1930)">Moritz Pasch</a>, <a class="citation-ref" id="occ-cite-pasch-1882-1" href="../bibliography/pasch-1882.html" data-cite="pasch:1882" title="Pasch, Moritz (1882). — Vorlesungen über neuere Geometrie (1882): Pasch, Moritz (1882). Vorlesungen über neuere Geometrie. Leipzig: Verlag von B. G. Teubner, 1882 (iv + 202 pp.). First axiomatization of…"><em>Vorlesungen über neuere Geometrie</em> (1882), § 12, p. 98</a></p>
@@ -163,21 +240,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Pasch announces his program of grounding projective geometry on its irreducible empirical kernel of nuclear concepts and propositions, excluding unexamined intuitions and establishing projective geometry independently of the parallel…</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="vorwort/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="vorwort/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="vorwort/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="vorwort/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -202,21 +264,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Contrasts elementary Euclidean, analytic, and modern synthetic geometry, isolating the empirical notions of physical body, bounded surface, bounded line, and point as the starting point of rigorous geometric deduction.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="einleitung/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="einleitung/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="einleitung/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="einleitung/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -304,21 +351,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Establishes the eight nuclear axioms (Grundsätze I–VIII) of bounded straight segments and linear betweenness, derives the prolonged straight line, ray separation, four-point order, and examines the empirical limits of geometric observation.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_01/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_01/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_01/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_01/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -411,21 +443,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Introduces bounded planar surfaces and the four planar nuclear axioms—culminating in Pasch’s Axiom (IV. Grundsatz, p. 21)—and proves that a transversal enters and exits a triangle through strictly two open sides, dividing every plane into…</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_02/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_02/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_02/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_02/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -456,21 +473,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Defines the flat pencil of rays through a vertex in a plane, transfers linear order to rays via transversals, and derives the separation of four coplanar rays without invoking angular measurement.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_03/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_03/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_03/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_03/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -495,21 +497,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Extends order and separation to space, showing how every plane partitions space into two half-spaces and how a pencil of planes sharing an axis inherits separation from any transverse pencil of rays.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_04/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_04/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_04/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_04/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -541,21 +528,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Constructs the sheaf of rays determined by two coplanar non-intersecting lines purely through finite intersections of planes, laying the finite geometric basis for ideal points without Euclid’s parallel postulate.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_05/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_05/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_05/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_05/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -580,21 +552,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Extends the name point to improper ray sheaves, proves incidence theorems uniformly for proper and improper points, and delivers a penetrating critique of unstated order gaps in Euclid’s Elements.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_06/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_06/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_06/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_06/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -626,21 +583,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Introduces improper straight lines determined by two improper points, proves the fundamental theorems of perspective triangles (Desargues), and establishes full planar incidence across proper and improper lines.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_07/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_07/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_07/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_07/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -670,21 +612,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Completes the finite projective extension of space by defining improper planes, proving universal incidence of points, lines, and planes, and demonstrating invariance of four-element separation under central projection.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_08/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_08/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_08/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_08/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -716,21 +643,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Extends betweenness and separation uniformly to all proper and improper elements of lines, flat pencils, and axial pencils so projective order obeys identical laws across every primitive one-dimensional form.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_09/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_09/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_09/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_09/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -760,21 +672,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Develops the theory of perspective figures in plane and space, proves Desargues’s theorem and its converse for complete quadrangles and quadrilaterals, and lays the groundwork for harmonic constructions.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_10/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_10/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_10/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_10/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -806,21 +703,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Defines harmonic quadruples via complete quadrangles, proves uniqueness, projective invariance, and mutual separation of conjugate harmonic pairs purely from the axioms of order, and derives harmonic poles and polars.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_11/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_11/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_11/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_11/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -845,21 +727,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Establishes the Principle of Reciprocity (duality between points and planes) from the formal symmetry of incidence and separation, culminating on p. 98 in Pasch’s landmark manifesto of modern formal deduction.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_12/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_12/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_12/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_12/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -891,21 +758,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Introduces congruence as an empirical nuclear relation on finite figures via ten explicit congruence axioms, proving segment transport, symmetry, transitivity, and rigid extension of congruent triangles and spatial figures.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_13/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_13/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_13/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_13/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -935,21 +787,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Extends congruence from proper point configurations to arbitrary proper and improper elements, proving existence and uniqueness of segment midpoints, perpendicularity, and comparison of unequal segments.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_14/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_14/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_14/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_14/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -981,21 +818,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Derives key projective graphic theorems—including Möbius’s harmonic net density, Pappus’s hexagon configuration, and the invariance of projectivities—combining order and congruence axioms before ascending to general projectivity.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_15/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_15/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_15/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_15/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -1026,21 +848,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Establishes the theory of projective one-dimensional primitive forms, proves the Fundamental Theorem of Projective Geometry (uniqueness from three homologous element pairs), and analyzes superposed projectivities and involutions.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_16/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_16/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_16/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_16/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -1066,21 +873,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Develops planar and spatial collineations, proving determination from four general points in a plane or five in space, and characterizing collineations as bijections preserving all graphic properties.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_17/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_17/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_17/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_17/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -1105,21 +897,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Constructs reciprocal (correlative) transformations between dual figures in plane and space, classifies involutory correlations into polar systems and null systems, and establishes their projective determination.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_18/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_18/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_18/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_18/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -1151,21 +928,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Treats plane congruences as special collineations, derives perpendicularity, absolute poles and polars, axial reflections, rotations, and translations without presupposing the Euclidean parallel axiom.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_19/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_19/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_19/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_19/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -1195,21 +957,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Synthesizes Cayley and Klein’s projective metric viewpoint through the spatial absolute polar system, unifying Euclidean, hyperbolic (Gauss-Lobachevsky), and elliptic (Riemann) geometries under one projective framework.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_20/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_20/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_20/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_20/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -1241,21 +988,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Introduces numerical indices and projective cross-ratios directly from harmonic nets (following von Staudt and Möbius), proving the algebraic identities, permutation laws, and order-sign criterion of cross-ratios.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_21/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_21/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_21/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_21/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -1285,21 +1017,6 @@
               </header>
               <div class="card-body collection-directory-excerpt">
                 <p>Constructs homogeneous projective coordinates for points, lines, and planes from fundamental reference frames, derives linear equations of incidence and duality, and represents projectivities, collineations, and correlations algebraically.</p>
-              </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_22/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_22/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_22/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_22/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
               </div>
             </section>
           </div>
@@ -1331,21 +1048,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Completes the treatise by analyzing the passage from rational harmonic nets to the real continuum via nested intervals, establishing analytic geometry over continuous coordinates, and assessing Euclidean versus non-Euclidean accuracy…</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="sec_23/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_23/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_23/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="sec_23/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -1371,21 +1073,6 @@
               <div class="card-body collection-directory-excerpt">
                 <p>Authentic 1882 Leipzig B. G. Teubner printed Table of Contents (Inhaltsverzeichniss, p. [202]) listing the Introduction and all twenty-three paragraphs (§§ 1–23) with original pagination.</p>
               </div>
-              <nav class="excerpt-tracks" aria-label="Tracks">
-                <a class="excerpt-track-link" href="inhalt/index.html">English</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="inhalt/de.html">German</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="inhalt/summary.html">Summary</a>
-                <span class="excerpt-track-sep">·</span>
-                <a class="excerpt-track-link" href="inhalt/notes.html">Notes</a>
-              </nav>
-              <div class="card-listing-footer">
-                <div class="card-tags collection-directory-tags">
-                  <span class="card-tag collection-directory-tag">English</span>
-                  <span class="card-tag collection-directory-tag">German</span>
-                </div>
-              </div>
             </section>
           </div>
         </article>
@@ -1405,7 +1092,6 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../index.html" title="Moritz Pasch">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -1531,7 +1217,7 @@
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../_static/js/book_outline.js?v=d1e92592"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
 </body>
